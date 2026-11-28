@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "generated_at": "2026-11-28T14:02:03Z",
+ "generated_at": "2026-11-28T22:32:34Z",
  "season": "2026-27",
  "games": 5,
  "entries": [
@@ -534,8 +534,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "McConnell (hamstring) has been ruled out for Friday's game against the 76ers, Alex Golden of SI.com reports.",
-    "date": "2026-11-27T23:02Z"
+    "note": "McConnell (hamstring) is listed as questionable for Saturday's game against Chicago.",
+    "date": "2026-11-28T19:07Z"
    },
    "status_note": "Out",
    "career": [],
@@ -738,39 +738,13 @@
     "note": "PHI gives up the 3rd-most assists to centers (3.7 a game, 20 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "Adams (knee) is questionable for Saturday's game against the 76ers.",
-    "date": "2026-11-27T22:06Z"
+    "status": "Out",
+    "note": "Adams (knee) has been ruled out for Saturday's game against the 76ers.",
+    "date": "2026-11-28T17:41Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 5,
-      "lo": 2,
-      "hi": 6
-     },
-     {
-      "label": "Reb",
-      "proj": 6.0,
-      "lo": 2,
-      "hi": 10
-     },
-     {
-      "label": "Ast",
-      "proj": 1.2,
-      "lo": 0,
-      "hi": 2
-     }
-    ],
-    "games_used": 6,
-    "minutes": 16,
-    "sims": 1000,
-    "opp_factor": 1.01,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 4997526,
@@ -2639,8 +2613,12 @@
     "best": "reb",
     "note": "OKC gives up the 20th-most rebounds to guards (14.4 a game, 19 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Out",
+    "note": "Herro (foot) has been ruled out for Saturday's game against the Thunder.",
+    "date": "2026-11-28T19:37Z"
+   },
+   "status_note": "Out",
    "career": [
     {
      "kind": "hometown",
@@ -2653,33 +2631,7 @@
      "scope": ""
     }
    ],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 22,
-      "lo": 7,
-      "hi": 31
-     },
-     {
-      "label": "Reb",
-      "proj": 4.3,
-      "lo": 1,
-      "hi": 10
-     },
-     {
-      "label": "Ast",
-      "proj": 4.5,
-      "lo": 2,
-      "hi": 8
-     }
-    ],
-    "games_used": 19,
-    "minutes": 32,
-    "sims": 1000,
-    "opp_factor": 0.99,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 4683860,

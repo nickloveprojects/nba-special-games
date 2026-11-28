@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "generated_at": "2026-11-28T14:04:56Z",
+ "generated_at": "2026-11-28T22:36:33Z",
  "season": "2026-27",
  "games": 10,
  "entries": [
@@ -472,13 +472,39 @@
     "note": "NOP gives up the 5th-most points to guards (60.3 a game, 20 games)."
    },
    "injury": {
-    "status": "Out",
+    "status": "Day-To-Day",
     "note": "Lillard (calf) has been ruled out for Friday's game against the Warriors. The veteran guard is dealing with right calf tightness and soreness.",
-    "date": "2026-11-27T18:38Z"
+    "date": "2026-11-28T16:13Z"
    },
-   "status_note": "Out",
+   "status_note": "Day-To-Day",
    "career": [],
-   "projection": null
+   "projection": {
+    "lines": [
+     {
+      "label": "Pts",
+      "proj": 21,
+      "lo": 9,
+      "hi": 29
+     },
+     {
+      "label": "Reb",
+      "proj": 3.1,
+      "lo": 0,
+      "hi": 6
+     },
+     {
+      "label": "Ast",
+      "proj": 4.4,
+      "lo": 2,
+      "hi": 7
+     }
+    ],
+    "games_used": 18,
+    "minutes": 30,
+    "sims": 1000,
+    "opp_factor": 1.02,
+    "locked": false
+   }
   },
   {
    "player_id": 4395724,
@@ -2723,11 +2749,11 @@
    ],
    "score": 15.18,
    "stats": {
-    "gp": 17,
-    "min": 25.9,
-    "pts": 6.4,
-    "reb": 4.4,
-    "ast": 2.0
+    "gp": 18,
+    "min": 26.3,
+    "pts": 6.6,
+    "reb": 4.3,
+    "ast": 1.9
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4592691",
    "recent": {
@@ -3438,11 +3464,11 @@
    ],
    "score": 14.95,
    "stats": {
-    "gp": 15,
-    "min": 23.3,
-    "pts": 9.1,
+    "gp": 16,
+    "min": 22.8,
+    "pts": 8.6,
     "reb": 2.3,
-    "ast": 1.7
+    "ast": 1.8
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4433137",
    "recent": {
