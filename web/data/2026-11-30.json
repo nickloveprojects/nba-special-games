@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-29T21:18:09Z",
+ "generated_at": "2026-11-29T23:20:48Z",
  "season": "2026-27",
  "games": 7,
  "entries": [
@@ -503,39 +503,13 @@
     "note": "LAL gives up the 28th-most rebounds to centers (7.5 a game, 19 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "Adams (knee) has been ruled out for Saturday's game against the 76ers.",
-    "date": "2026-11-29T04:49Z"
+    "status": "Out",
+    "note": "Adams (knee) won't play in Monday's game against the Lakers.",
+    "date": "2026-11-29T22:26Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 5,
-      "lo": 2,
-      "hi": 6
-     },
-     {
-      "label": "Reb",
-      "proj": 5.6,
-      "lo": 2,
-      "hi": 9
-     },
-     {
-      "label": "Ast",
-      "proj": 1.1,
-      "lo": 0,
-      "hi": 2
-     }
-    ],
-    "games_used": 6,
-    "minutes": 16,
-    "sims": 1000,
-    "opp_factor": 0.94,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 3155942,
@@ -1081,39 +1055,13 @@
     "note": "SAC gives up the 3rd-most points to forwards (47.8 a game, 18 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "Williamson has been downgraded to questionable for Sunday's game against the Trail Blazers due to left thigh contusion injury management.",
-    "date": "2026-11-29T21:07Z"
+    "status": "Out",
+    "note": "Williamson (thigh) is out for Sunday's game against the Trail Blazers.",
+    "date": "2026-11-29T22:07Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 22,
-      "lo": 16,
-      "hi": 25
-     },
-     {
-      "label": "Reb",
-      "proj": 5.7,
-      "lo": 4,
-      "hi": 8
-     },
-     {
-      "label": "Ast",
-      "proj": 3.0,
-      "lo": 1,
-      "hi": 5
-     }
-    ],
-    "games_used": 18,
-    "minutes": 33,
-    "sims": 1000,
-    "opp_factor": 1.03,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 4066218,
@@ -1555,7 +1503,7 @@
    "matchup": {
     "notes": {
      "pts": "CHA gives up the 14th-most points to guards (57.3 a game, 18 games).",
-     "reb": "CHA gives up the 10th-most rebounds to guards (16.2 a game, 18 games).",
+     "reb": "CHA gives up the 9th-most rebounds to guards (16.2 a game, 18 games).",
      "ast": "CHA gives up the 12th-most assists to guards (15.8 a game, 18 games)."
     },
     "group": "G",
@@ -1569,7 +1517,7 @@
      },
      "reb": {
       "value": 16.2,
-      "rank": 10,
+      "rank": 9,
       "of": 30,
       "color": "green"
      },
@@ -1580,11 +1528,11 @@
       "color": "yellow"
      }
     },
-    "score": 62,
+    "score": 63,
     "grade": "B",
     "color": "yellow",
     "best": "reb",
-    "note": "CHA gives up the 10th-most rebounds to guards (16.2 a game, 18 games)."
+    "note": "CHA gives up the 9th-most rebounds to guards (16.2 a game, 18 games)."
    },
    "injury": null,
    "status_note": null,
@@ -2552,12 +2500,8 @@
     "best": "reb",
     "note": "BOS gives up the 27th-most rebounds to guards (13.4 a game, 19 games)."
    },
-   "injury": {
-    "status": "Day-To-Day",
-    "note": "Head coach Dusty May said he expects Irving (knee) to play in Monday's game against the Celtics, Brad Townsend of The Dallas Morning News reports.",
-    "date": "2026-11-29T18:58Z"
-   },
-   "status_note": "Day-To-Day",
+   "injury": null,
+   "status_note": null,
    "career": [
     {
      "kind": "revenge",
@@ -2811,7 +2755,7 @@
    "matchup": {
     "notes": {
      "pts": "CHA gives up the 12th-most points to forwards (43.3 a game, 18 games).",
-     "reb": "CHA gives up the 25th-most rebounds to forwards (16.4 a game, 18 games).",
+     "reb": "CHA gives up the 24th-most rebounds to forwards (16.4 a game, 18 games).",
      "ast": "CHA gives up the 29th-most assists to forwards (6.8 a game, 18 games)."
     },
     "group": "F",
@@ -2825,7 +2769,7 @@
      },
      "reb": {
       "value": 16.4,
-      "rank": 25,
+      "rank": 24,
       "of": 30,
       "color": "red"
      },
@@ -2836,7 +2780,7 @@
       "color": "red"
      }
     },
-    "score": 28,
+    "score": 29,
     "grade": "D",
     "color": "red",
     "best": "pts",
@@ -3085,16 +3029,16 @@
    "opponent_logo": "img/teams/HOU.png",
    "matchup": {
     "notes": {
-     "pts": "HOU gives up the 23rd-most points to forwards (39.0 a game, 20 games).",
+     "pts": "HOU gives up the 24th-most points to forwards (39.0 a game, 20 games).",
      "reb": "HOU gives up the 17th-most rebounds to forwards (17.9 a game, 20 games).",
-     "ast": "HOU gives up the 12th-most assists to forwards (8.3 a game, 20 games)."
+     "ast": "HOU gives up the 11th-most assists to forwards (8.3 a game, 20 games)."
     },
     "group": "F",
     "games": 20,
     "stats": {
      "pts": {
       "value": 39.0,
-      "rank": 23,
+      "rank": 24,
       "of": 30,
       "color": "red"
      },
@@ -3106,7 +3050,7 @@
      },
      "ast": {
       "value": 8.3,
-      "rank": 12,
+      "rank": 11,
       "of": 30,
       "color": "yellow"
      }
@@ -3115,7 +3059,7 @@
     "grade": "C",
     "color": "yellow",
     "best": "ast",
-    "note": "HOU gives up the 12th-most assists to forwards (8.3 a game, 20 games)."
+    "note": "HOU gives up the 11th-most assists to forwards (8.3 a game, 20 games)."
    },
    "injury": null,
    "status_note": null,
@@ -3358,7 +3302,7 @@
     "notes": {
      "pts": "LAL gives up the 21st-most points to forwards (39.9 a game, 19 games).",
      "reb": "LAL gives up the 13th-most rebounds to forwards (18.3 a game, 19 games).",
-     "ast": "LAL gives up the 23rd-most assists to forwards (7.5 a game, 19 games)."
+     "ast": "LAL gives up the 22nd-most assists to forwards (7.5 a game, 19 games)."
     },
     "group": "F",
     "games": 19,
@@ -3377,12 +3321,12 @@
      },
      "ast": {
       "value": 7.5,
-      "rank": 23,
+      "rank": 22,
       "of": 30,
       "color": "red"
      }
     },
-    "score": 38,
+    "score": 39,
     "grade": "D",
     "color": "yellow",
     "best": "reb",
@@ -3914,7 +3858,7 @@
    "matchup": {
     "notes": {
      "pts": "SAS gives up the 17th-most points to guards (55.9 a game, 20 games).",
-     "reb": "SAS gives up the 2nd-most rebounds to guards (18.2 a game, 20 games).",
+     "reb": "SAS gives up the 1st-most rebounds to guards (18.2 a game, 20 games).",
      "ast": "SAS gives up the 18th-most assists to guards (14.7 a game, 20 games)."
     },
     "group": "G",
@@ -3928,7 +3872,7 @@
      },
      "reb": {
       "value": 18.2,
-      "rank": 2,
+      "rank": 1,
       "of": 30,
       "color": "green"
      },
@@ -3939,18 +3883,14 @@
       "color": "yellow"
      }
     },
-    "score": 61,
+    "score": 62,
     "grade": "B",
     "color": "yellow",
     "best": "reb",
-    "note": "SAS gives up the 2nd-most rebounds to guards (18.2 a game, 20 games)."
+    "note": "SAS gives up the 1st-most rebounds to guards (18.2 a game, 20 games)."
    },
-   "injury": {
-    "status": "Day-To-Day",
-    "note": "Herro (foot) has been ruled out for Saturday's game against the Thunder.",
-    "date": "2026-11-29T04:46Z"
-   },
-   "status_note": "Day-To-Day",
+   "injury": null,
+   "status_note": null,
    "career": [
     {
      "kind": "hometown",
