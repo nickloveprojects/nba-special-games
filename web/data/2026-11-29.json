@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "generated_at": "2026-11-29T16:17:56Z",
+ "generated_at": "2026-11-29T21:16:52Z",
  "season": "2026-27",
  "games": 10,
  "entries": [
@@ -1519,8 +1519,12 @@
     "best": "reb",
     "note": "POR gives up the 16th-most rebounds to forwards (18.1 a game, 19 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Day-To-Day",
+    "note": "Williamson has been downgraded to questionable for Sunday's game against the Trail Blazers due to left thigh contusion injury management.",
+    "date": "2026-11-29T21:07Z"
+   },
+   "status_note": "Day-To-Day",
    "career": [],
    "projection": {
     "lines": [
@@ -2967,7 +2971,7 @@
     "minutes": 28,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -3673,7 +3677,7 @@
     "minutes": 22,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -3926,7 +3930,7 @@
     "minutes": 15,
     "sims": 1000,
     "opp_factor": 0.96,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -4224,7 +4228,7 @@
     "minutes": 15,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -4507,7 +4511,7 @@
     "minutes": 30,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -5586,11 +5590,11 @@
     "note": "MIN gives up the 13th-most rebounds to guards (15.8 a game, 20 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "LaVine (knee) is questionable for Sunday's game against the Timberwolves.",
-    "date": "2026-11-29T01:29Z"
+    "status": "Out",
+    "note": "LaVine (knee) has been ruled out for Sunday's game against Minnesota.",
+    "date": "2026-11-29T19:50Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [
     {
      "kind": "revenge",
@@ -5603,33 +5607,7 @@
      "scope": ""
     }
    ],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 19,
-      "lo": 11,
-      "hi": 30
-     },
-     {
-      "label": "Reb",
-      "proj": 3.8,
-      "lo": 3,
-      "hi": 6
-     },
-     {
-      "label": "Ast",
-      "proj": 2.4,
-      "lo": 0,
-      "hi": 5
-     }
-    ],
-    "games_used": 16,
-    "minutes": 32,
-    "sims": 1000,
-    "opp_factor": 0.98,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 3934673,
