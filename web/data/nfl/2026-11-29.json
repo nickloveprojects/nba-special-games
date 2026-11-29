@@ -46,8 +46,18 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 3 FG, 1.6 XP",
+     "text": "avg 3.4 FG, 1.6 XP",
      "games": [
+      {
+       "date": "2026-11-29",
+       "home": false,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "3/4",
+        "2/2"
+       ]
+      },
       {
        "date": "2026-11-22",
        "home": false,
@@ -87,24 +97,24 @@
         "4/4",
         "3/3"
        ]
-      },
-      {
-       "date": "2026-10-25",
-       "home": true,
-       "opp": "MIA",
-       "result": "L",
-       "cells": [
-        "1/2",
-        "2/2"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "MIA",
-     "n": 1,
-     "text": "avg 1 FG, 2 XP",
+     "n": 2,
+     "text": "avg 2 FG, 2 XP",
      "games": [
+      {
+       "date": "2026-11-29",
+       "home": false,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "3/4",
+        "2/2"
+       ]
+      },
       {
        "date": "2026-10-25",
        "home": true,
@@ -188,8 +198,21 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 213.2 pass yds, 1.6 TD, 0.4 INT",
+     "text": "avg 204.4 pass yds, 1.2 TD, 0.2 INT",
      "games": [
+      {
+       "date": "2026-11-29",
+       "home": false,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "14/22",
+        "243",
+        "1",
+        "0",
+        "-2"
+       ]
+      },
       {
        "date": "2026-11-22",
        "home": false,
@@ -241,27 +264,27 @@
         "1",
         "4"
        ]
-      },
-      {
-       "date": "2026-10-25",
-       "home": true,
-       "opp": "MIA",
-       "result": "L",
-       "cells": [
-        "23/30",
-        "287",
-        "3",
-        "1",
-        "0"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "MIA",
-     "n": 2,
-     "text": "avg 288 pass yds, 2 TD, 1.5 INT",
+     "n": 3,
+     "text": "avg 273 pass yds, 1.7 TD, 1 INT",
      "games": [
+      {
+       "date": "2026-11-29",
+       "home": false,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "14/22",
+        "243",
+        "1",
+        "0",
+        "-2"
+       ]
+      },
       {
        "date": "2026-10-25",
        "home": true,
@@ -612,8 +635,20 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 3 rec, 27.4 yds, 0.4 TD",
+     "text": "avg 2.6 rec, 25 yds, 0 TD",
      "games": [
+      {
+       "date": "2026-11-29",
+       "home": false,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "3",
+        "3",
+        "50",
+        "0"
+       ]
+      },
       {
        "date": "2026-11-22",
        "home": false,
@@ -661,26 +696,26 @@
         "19",
         "0"
        ]
-      },
-      {
-       "date": "2026-10-25",
-       "home": true,
-       "opp": "MIA",
-       "result": "L",
-       "cells": [
-        "5",
-        "6",
-        "62",
-        "2"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "MIA",
-     "n": 3,
-     "text": "avg 5 rec, 59.3 yds, 0.7 TD",
+     "n": 4,
+     "text": "avg 4.5 rec, 57 yds, 0.5 TD",
      "games": [
+      {
+       "date": "2026-11-29",
+       "home": false,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "3",
+        "3",
+        "50",
+        "0"
+       ]
+      },
       {
        "date": "2026-10-25",
        "home": true,
@@ -1239,12 +1274,12 @@
    "tip_utc": "2026-11-29T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 64,
-    "wind": 13,
-    "gust": 25,
+    "temp": 66,
+    "wind": 11,
+    "gust": 18,
     "rain": 4
    },
-   "weather_text": "64\u00b0F, wind 13 mph",
+   "weather_text": "66\u00b0F, wind 11 mph",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "categories": [
@@ -1929,6 +1964,18 @@
      "text": "avg 0.4 rec, 0.4 yds, 0.2 TD",
      "games": [
       {
+       "date": "2026-11-29",
+       "home": false,
+       "opp": "MIN",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
        "date": "2026-11-15",
        "home": true,
        "opp": "KC",
@@ -1975,11 +2022,18 @@
         "2",
         "1"
        ]
-      },
+      }
+     ]
+    },
+    "vs": {
+     "opp": "MIN",
+     "n": 1,
+     "text": "avg 0 rec, 0 yds, 0 TD",
+     "games": [
       {
-       "date": "2026-10-18",
-       "home": true,
-       "opp": "CHI",
+       "date": "2026-11-29",
+       "home": false,
+       "opp": "MIN",
        "result": "L",
        "cells": [
         "0",
@@ -1988,13 +2042,7 @@
         "0"
        ]
       }
-     ]
-    },
-    "vs": {
-     "opp": "MIN",
-     "n": 0,
-     "text": "",
-     "games": [],
+     ],
      "note": "No games vs MIN in his NFL career so far."
     }
    },
@@ -2288,12 +2336,12 @@
    "tip_utc": "2026-11-29T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 64,
-    "wind": 13,
-    "gust": 25,
+    "temp": 66,
+    "wind": 11,
+    "gust": 18,
     "rain": 4
    },
-   "weather_text": "64\u00b0F, wind 13 mph",
+   "weather_text": "66\u00b0F, wind 11 mph",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "categories": [
@@ -2514,7 +2562,7 @@
     "sims": 1000,
     "weather_factor": 0.97,
     "opp_factor": 1.04,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -2573,8 +2621,20 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 1.8 rec, 34 yds, 0.2 TD",
+     "text": "avg 1.4 rec, 27.4 yds, 0.2 TD",
      "games": [
+      {
+       "date": "2026-11-29",
+       "home": false,
+       "opp": "HOU",
+       "result": "L",
+       "cells": [
+        "0",
+        "1",
+        "0",
+        "0"
+       ]
+      },
       {
        "date": "2026-11-22",
        "home": false,
@@ -2622,26 +2682,26 @@
         "22",
         "0"
        ]
-      },
-      {
-       "date": "2026-10-25",
-       "home": true,
-       "opp": "CIN",
-       "result": "L",
-       "cells": [
-        "2",
-        "4",
-        "33",
-        "0"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "HOU",
-     "n": 4,
-     "text": "avg 1.8 rec, 21.5 yds, 0 TD",
+     "n": 5,
+     "text": "avg 1.4 rec, 17.2 yds, 0 TD",
      "games": [
+      {
+       "date": "2026-11-29",
+       "home": false,
+       "opp": "HOU",
+       "result": "L",
+       "cells": [
+        "0",
+        "1",
+        "0",
+        "0"
+       ]
+      },
       {
        "date": "2025-10-05",
        "home": true,
@@ -2944,7 +3004,7 @@
     "sims": 1000,
     "weather_factor": 1.0,
     "opp_factor": 0.97,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -2979,12 +3039,12 @@
    "tip_utc": "2026-11-29T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 64,
-    "wind": 13,
-    "gust": 25,
+    "temp": 66,
+    "wind": 11,
+    "gust": 18,
     "rain": 4
    },
-   "weather_text": "64\u00b0F, wind 13 mph",
+   "weather_text": "66\u00b0F, wind 11 mph",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "categories": [
@@ -3152,7 +3212,7 @@
     "sims": 1000,
     "weather_factor": 0.97,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -3171,53 +3231,11 @@
  ],
  "matchups": [
   {
-   "away": "NYJ",
-   "home": "MIA",
-   "tip": "1:00 PM ET",
-   "away_logo": "img/nfl/teams/NYJ.png",
-   "home_logo": "img/nfl/teams/MIA.png"
-  },
-  {
-   "away": "BAL",
-   "home": "HOU",
-   "tip": "1:00 PM ET",
-   "away_logo": "img/nfl/teams/BAL.png",
-   "home_logo": "img/nfl/teams/HOU.png"
-  },
-  {
    "away": "NE",
    "home": "LAC",
    "tip": "4:05 PM ET",
    "away_logo": "img/nfl/teams/NE.png",
    "home_logo": "img/nfl/teams/LAC.png"
-  },
-  {
-   "away": "NO",
-   "home": "CIN",
-   "tip": "1:00 PM ET",
-   "away_logo": "img/nfl/teams/NO.png",
-   "home_logo": "img/nfl/teams/CIN.png"
-  },
-  {
-   "away": "NYG",
-   "home": "IND",
-   "tip": "1:00 PM ET",
-   "away_logo": "img/nfl/teams/NYG.png",
-   "home_logo": "img/nfl/teams/IND.png"
-  },
-  {
-   "away": "ATL",
-   "home": "MIN",
-   "tip": "1:00 PM ET",
-   "away_logo": "img/nfl/teams/ATL.png",
-   "home_logo": "img/nfl/teams/MIN.png"
-  },
-  {
-   "away": "TEN",
-   "home": "JAX",
-   "tip": "1:00 PM ET",
-   "away_logo": "img/nfl/teams/TEN.png",
-   "home_logo": "img/nfl/teams/JAX.png"
   },
   {
    "away": "WSH",
@@ -3234,6 +3252,48 @@
    "home_logo": "img/nfl/teams/SF.png"
   },
   {
+   "away": "NO",
+   "home": "CIN",
+   "tip": "1:00 PM ET",
+   "away_logo": "img/nfl/teams/NO.png",
+   "home_logo": "img/nfl/teams/CIN.png"
+  },
+  {
+   "away": "NYG",
+   "home": "IND",
+   "tip": "1:00 PM ET",
+   "away_logo": "img/nfl/teams/NYG.png",
+   "home_logo": "img/nfl/teams/IND.png"
+  },
+  {
+   "away": "NYJ",
+   "home": "MIA",
+   "tip": "1:00 PM ET",
+   "away_logo": "img/nfl/teams/NYJ.png",
+   "home_logo": "img/nfl/teams/MIA.png"
+  },
+  {
+   "away": "ATL",
+   "home": "MIN",
+   "tip": "1:00 PM ET",
+   "away_logo": "img/nfl/teams/ATL.png",
+   "home_logo": "img/nfl/teams/MIN.png"
+  },
+  {
+   "away": "TEN",
+   "home": "JAX",
+   "tip": "1:00 PM ET",
+   "away_logo": "img/nfl/teams/TEN.png",
+   "home_logo": "img/nfl/teams/JAX.png"
+  },
+  {
+   "away": "BAL",
+   "home": "HOU",
+   "tip": "1:00 PM ET",
+   "away_logo": "img/nfl/teams/BAL.png",
+   "home_logo": "img/nfl/teams/HOU.png"
+  },
+  {
    "away": "LV",
    "home": "CLE",
    "tip": "8:20 PM ET",
@@ -3242,5 +3302,5 @@
   }
  ],
  "warnings": [],
- "generated_at": "2026-11-29T21:18:39+00:00"
+ "generated_at": "2026-11-29T23:21:10+00:00"
 }

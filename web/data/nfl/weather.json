@@ -1,180 +1,7 @@
 {
  "week": 12,
- "generated_at": "2026-11-29T21:18:40+00:00",
+ "generated_at": "2026-11-29T23:21:11+00:00",
  "games": [
-  {
-   "id": "401873089",
-   "date": "2026-11-29",
-   "away": "NYJ",
-   "home": "MIA",
-   "away_logo": "img/nfl/teams/NYJ.png",
-   "home_logo": "img/nfl/teams/MIA.png",
-   "tip": "1:00 PM ET",
-   "tip_utc": "2026-11-29T18:00:00+00:00",
-   "arena": "Hard Rock Stadium",
-   "location": "Miami Gardens, FL",
-   "report": {
-    "indoor": false,
-    "roof": "open",
-    "hours": [
-     {
-      "utc": "2026-11-29T18:00Z",
-      "temp": 78,
-      "feels": 83,
-      "humidity": 77,
-      "rain": 1,
-      "precip_in": 0.0,
-      "wind": 9,
-      "gust": 13,
-      "dir": 130,
-      "dir_txt": "SE",
-      "cloud": 100,
-      "cond": "Overcast"
-     },
-     {
-      "utc": "2026-11-29T19:00Z",
-      "temp": 78,
-      "feels": 82,
-      "humidity": 80,
-      "rain": 1,
-      "precip_in": 0.0,
-      "wind": 10,
-      "gust": 15,
-      "dir": 131,
-      "dir_txt": "SE",
-      "cloud": 100,
-      "cond": "Overcast"
-     },
-     {
-      "utc": "2026-11-29T20:00Z",
-      "temp": 77,
-      "feels": 84,
-      "humidity": 87,
-      "rain": 2,
-      "precip_in": 0.0,
-      "wind": 6,
-      "gust": 11,
-      "dir": 127,
-      "dir_txt": "SE",
-      "cloud": 100,
-      "cond": "Overcast"
-     },
-     {
-      "utc": "2026-11-29T21:00Z",
-      "temp": 76,
-      "feels": 84,
-      "humidity": 87,
-      "rain": 3,
-      "precip_in": 0.0,
-      "wind": 4,
-      "gust": 11,
-      "dir": 120,
-      "dir_txt": "ESE",
-      "cloud": 100,
-      "cond": "Overcast"
-     }
-    ],
-    "effects": [
-     "Breezy (9 mph). A small trim is applied to passing and receiving projections."
-    ],
-    "impact": {
-     "pct": 2,
-     "level": "minor",
-     "drivers": [
-      "wind up to 10 mph"
-     ]
-    }
-   }
-  },
-  {
-   "id": "401873085",
-   "date": "2026-11-29",
-   "away": "BAL",
-   "home": "HOU",
-   "away_logo": "img/nfl/teams/BAL.png",
-   "home_logo": "img/nfl/teams/HOU.png",
-   "tip": "1:00 PM ET",
-   "tip_utc": "2026-11-29T18:00:00+00:00",
-   "arena": "Reliant Stadium",
-   "location": "Houston, TX",
-   "report": {
-    "indoor": false,
-    "roof": "retractable",
-    "hours": [
-     {
-      "utc": "2026-11-29T18:00Z",
-      "temp": 67,
-      "feels": 60,
-      "humidity": 41,
-      "rain": 0,
-      "precip_in": 0.0,
-      "wind": 13,
-      "gust": 22,
-      "dir": 322,
-      "dir_txt": "NW",
-      "cloud": 6,
-      "cond": "Clear"
-     },
-     {
-      "utc": "2026-11-29T19:00Z",
-      "temp": 68,
-      "feels": 59,
-      "humidity": 35,
-      "rain": 0,
-      "precip_in": 0.0,
-      "wind": 16,
-      "gust": 24,
-      "dir": 326,
-      "dir_txt": "NW",
-      "cloud": 3,
-      "cond": "Clear"
-     },
-     {
-      "utc": "2026-11-29T20:00Z",
-      "temp": 67,
-      "feels": 58,
-      "humidity": 35,
-      "rain": 0,
-      "precip_in": 0.0,
-      "wind": 16,
-      "gust": 26,
-      "dir": 333,
-      "dir_txt": "NNW",
-      "cloud": 2,
-      "cond": "Clear"
-     },
-     {
-      "utc": "2026-11-29T21:00Z",
-      "temp": 67,
-      "feels": 57,
-      "humidity": 32,
-      "rain": 0,
-      "precip_in": 0.0,
-      "wind": 16,
-      "gust": 27,
-      "dir": 334,
-      "dir_txt": "NNW",
-      "cloud": 53,
-      "cond": "Partly cloudy"
-     }
-    ],
-    "effects": [
-     "Retractable roof. The home team decides whether to open it close to kickoff, and it is not announced ahead of time. These readings are what the weather is outside; nothing is adjusted in the projections."
-    ],
-    "impact": {
-     "pct": 0,
-     "level": "roof",
-     "drivers": []
-    },
-    "if_open": {
-     "pct": 10,
-     "level": "moderate",
-     "drivers": [
-      "wind up to 16 mph"
-     ]
-    }
-   }
-  },
   {
    "id": "401873093",
    "date": "2026-11-29",
@@ -195,6 +22,177 @@
      "pct": 0,
      "level": "none",
      "drivers": []
+    }
+   }
+  },
+  {
+   "id": "401873092",
+   "date": "2026-11-29",
+   "away": "WSH",
+   "home": "ARI",
+   "away_logo": "img/nfl/teams/WSH.png",
+   "home_logo": "img/nfl/teams/ARI.png",
+   "tip": "4:25 PM ET",
+   "tip_utc": "2026-11-29T21:25:00+00:00",
+   "arena": "State Farm Stadium",
+   "location": "Glendale, AZ",
+   "report": {
+    "indoor": false,
+    "roof": "retractable",
+    "hours": [
+     {
+      "utc": "2026-11-29T21:00Z",
+      "temp": 74,
+      "feels": 69,
+      "humidity": 28,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 4,
+      "gust": 6,
+      "dir": 95,
+      "dir_txt": "E",
+      "cloud": 99,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-11-29T22:00Z",
+      "temp": 75,
+      "feels": 71,
+      "humidity": 25,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 2,
+      "gust": 6,
+      "dir": 86,
+      "dir_txt": "E",
+      "cloud": 100,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-11-29T23:00Z",
+      "temp": 75,
+      "feels": 71,
+      "humidity": 24,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 3,
+      "gust": 4,
+      "dir": 133,
+      "dir_txt": "SE",
+      "cloud": 100,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-11-30T00:00Z",
+      "temp": 70,
+      "feels": 65,
+      "humidity": 25,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 3,
+      "gust": 4,
+      "dir": 185,
+      "dir_txt": "S",
+      "cloud": 100,
+      "cond": "Overcast"
+     }
+    ],
+    "effects": [
+     "Retractable roof. The home team decides whether to open it close to kickoff, and it is not announced ahead of time. These readings are what the weather is outside; nothing is adjusted in the projections."
+    ],
+    "impact": {
+     "pct": 0,
+     "level": "roof",
+     "drivers": []
+    },
+    "if_open": {
+     "pct": 0,
+     "level": "none",
+     "drivers": []
+    }
+   }
+  },
+  {
+   "id": "401873091",
+   "date": "2026-11-29",
+   "away": "SEA",
+   "home": "SF",
+   "away_logo": "img/nfl/teams/SEA.png",
+   "home_logo": "img/nfl/teams/SF.png",
+   "tip": "4:25 PM ET",
+   "tip_utc": "2026-11-29T21:25:00+00:00",
+   "arena": "Levi's Stadium",
+   "location": "Santa Clara, CA",
+   "report": {
+    "indoor": false,
+    "roof": "open",
+    "hours": [
+     {
+      "utc": "2026-11-29T21:00Z",
+      "temp": 66,
+      "feels": 63,
+      "humidity": 73,
+      "rain": 4,
+      "precip_in": 0.0,
+      "wind": 11,
+      "gust": 18,
+      "dir": 150,
+      "dir_txt": "SSE",
+      "cloud": 77,
+      "cond": "Partly cloudy"
+     },
+     {
+      "utc": "2026-11-29T22:00Z",
+      "temp": 67,
+      "feels": 63,
+      "humidity": 70,
+      "rain": 12,
+      "precip_in": 0.02,
+      "wind": 15,
+      "gust": 23,
+      "dir": 184,
+      "dir_txt": "S",
+      "cloud": 100,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-11-29T23:00Z",
+      "temp": 64,
+      "feels": 61,
+      "humidity": 80,
+      "rain": 23,
+      "precip_in": 0.0,
+      "wind": 13,
+      "gust": 27,
+      "dir": 155,
+      "dir_txt": "SSE",
+      "cloud": 91,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-11-30T00:00Z",
+      "temp": 62,
+      "feels": 62,
+      "humidity": 90,
+      "rain": 37,
+      "precip_in": 0.0,
+      "wind": 8,
+      "gust": 21,
+      "dir": 163,
+      "dir_txt": "SSE",
+      "cloud": 86,
+      "cond": "Overcast"
+     }
+    ],
+    "effects": [
+     "Breezy (11 mph). A small trim is applied to passing and receiving projections."
+    ],
+    "impact": {
+     "pct": 5,
+     "level": "moderate",
+     "drivers": [
+      "wind up to 15 mph"
+     ]
     }
    }
   },
@@ -244,28 +242,28 @@
      {
       "utc": "2026-11-29T20:00Z",
       "temp": 48,
-      "feels": 45,
-      "humidity": 94,
+      "feels": 43,
+      "humidity": 90,
       "rain": 81,
       "precip_in": 0.07,
-      "wind": 5,
-      "gust": 22,
-      "dir": 175,
-      "dir_txt": "S",
+      "wind": 9,
+      "gust": 30,
+      "dir": 160,
+      "dir_txt": "SSE",
       "cloud": 100,
       "cond": "Light rain"
      },
      {
       "utc": "2026-11-29T21:00Z",
-      "temp": 48,
-      "feels": 45,
-      "humidity": 92,
+      "temp": 49,
+      "feels": 44,
+      "humidity": 89,
       "rain": 52,
       "precip_in": 0.0,
-      "wind": 7,
-      "gust": 20,
-      "dir": 146,
-      "dir_txt": "SE",
+      "wind": 10,
+      "gust": 30,
+      "dir": 157,
+      "dir_txt": "SSE",
       "cloud": 100,
       "cond": "Overcast"
      }
@@ -275,7 +273,7 @@
      "Wet conditions likely. This is not factored into projections: we found no reliable effect to measure."
     ],
     "impact": {
-     "pct": 2,
+     "pct": 3,
      "level": "minor",
      "drivers": [
       "wind up to 11 mph",
@@ -330,28 +328,28 @@
      {
       "utc": "2026-11-29T20:00Z",
       "temp": 48,
-      "feels": 44,
-      "humidity": 96,
+      "feels": 45,
+      "humidity": 97,
       "rain": 79,
       "precip_in": 0.0,
-      "wind": 8,
-      "gust": 17,
-      "dir": 143,
-      "dir_txt": "SE",
+      "wind": 4,
+      "gust": 13,
+      "dir": 97,
+      "dir_txt": "E",
       "cloud": 100,
-      "cond": "Overcast"
+      "cond": "Fog"
      },
      {
       "utc": "2026-11-29T21:00Z",
       "temp": 48,
-      "feels": 45,
-      "humidity": 97,
+      "feels": 44,
+      "humidity": 94,
       "rain": 100,
-      "precip_in": 0.26,
-      "wind": 6,
-      "gust": 13,
-      "dir": 134,
-      "dir_txt": "SE",
+      "precip_in": 0.2,
+      "wind": 7,
+      "gust": 14,
+      "dir": 147,
+      "dir_txt": "SSE",
       "cloud": 100,
       "cond": "Rain"
      }
@@ -365,11 +363,94 @@
      "drivers": []
     },
     "if_open": {
-     "pct": 1,
+     "pct": 0,
+     "level": "none",
+     "drivers": [
+      "100% chance of precipitation (not scored)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "401873089",
+   "date": "2026-11-29",
+   "away": "NYJ",
+   "home": "MIA",
+   "away_logo": "img/nfl/teams/NYJ.png",
+   "home_logo": "img/nfl/teams/MIA.png",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2026-11-29T18:00:00+00:00",
+   "arena": "Hard Rock Stadium",
+   "location": "Miami Gardens, FL",
+   "report": {
+    "indoor": false,
+    "roof": "open",
+    "hours": [
+     {
+      "utc": "2026-11-29T18:00Z",
+      "temp": 78,
+      "feels": 83,
+      "humidity": 77,
+      "rain": 1,
+      "precip_in": 0.0,
+      "wind": 9,
+      "gust": 13,
+      "dir": 130,
+      "dir_txt": "SE",
+      "cloud": 100,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-11-29T19:00Z",
+      "temp": 78,
+      "feels": 82,
+      "humidity": 80,
+      "rain": 1,
+      "precip_in": 0.0,
+      "wind": 10,
+      "gust": 15,
+      "dir": 131,
+      "dir_txt": "SE",
+      "cloud": 100,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-11-29T20:00Z",
+      "temp": 78,
+      "feels": 84,
+      "humidity": 82,
+      "rain": 2,
+      "precip_in": 0.0,
+      "wind": 8,
+      "gust": 14,
+      "dir": 129,
+      "dir_txt": "SE",
+      "cloud": 100,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-11-29T21:00Z",
+      "temp": 77,
+      "feels": 82,
+      "humidity": 82,
+      "rain": 3,
+      "precip_in": 0.0,
+      "wind": 8,
+      "gust": 13,
+      "dir": 130,
+      "dir_txt": "SE",
+      "cloud": 88,
+      "cond": "Overcast"
+     }
+    ],
+    "effects": [
+     "Breezy (9 mph). A small trim is applied to passing and receiving projections."
+    ],
+    "impact": {
+     "pct": 3,
      "level": "minor",
      "drivers": [
-      "wind up to 8 mph",
-      "100% chance of precipitation (not scored)"
+      "wind up to 10 mph"
      ]
     }
    }
@@ -444,28 +525,28 @@
       "utc": "2026-11-29T20:00Z",
       "temp": 67,
       "feels": 69,
-      "humidity": 82,
+      "humidity": 77,
       "rain": 0,
       "precip_in": 0.0,
       "wind": 3,
-      "gust": 13,
-      "dir": 125,
-      "dir_txt": "SE",
+      "gust": 11,
+      "dir": 104,
+      "dir_txt": "ESE",
       "cloud": 100,
       "cond": "Overcast"
      },
      {
       "utc": "2026-11-29T21:00Z",
       "temp": 67,
-      "feels": 70,
-      "humidity": 89,
+      "feels": 69,
+      "humidity": 82,
       "rain": 1,
       "precip_in": 0.0,
-      "wind": 3,
-      "gust": 11,
-      "dir": 148,
-      "dir_txt": "SSE",
-      "cloud": 100,
+      "wind": 4,
+      "gust": 10,
+      "dir": 94,
+      "dir_txt": "E",
+      "cloud": 98,
       "cond": "Overcast"
      }
     ],
@@ -480,75 +561,75 @@
    }
   },
   {
-   "id": "401873092",
+   "id": "401873085",
    "date": "2026-11-29",
-   "away": "WSH",
-   "home": "ARI",
-   "away_logo": "img/nfl/teams/WSH.png",
-   "home_logo": "img/nfl/teams/ARI.png",
-   "tip": "4:25 PM ET",
-   "tip_utc": "2026-11-29T21:25:00+00:00",
-   "arena": "State Farm Stadium",
-   "location": "Glendale, AZ",
+   "away": "BAL",
+   "home": "HOU",
+   "away_logo": "img/nfl/teams/BAL.png",
+   "home_logo": "img/nfl/teams/HOU.png",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2026-11-29T18:00:00+00:00",
+   "arena": "Reliant Stadium",
+   "location": "Houston, TX",
    "report": {
     "indoor": false,
     "roof": "retractable",
     "hours": [
      {
+      "utc": "2026-11-29T18:00Z",
+      "temp": 67,
+      "feels": 60,
+      "humidity": 41,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 13,
+      "gust": 22,
+      "dir": 322,
+      "dir_txt": "NW",
+      "cloud": 6,
+      "cond": "Clear"
+     },
+     {
+      "utc": "2026-11-29T19:00Z",
+      "temp": 68,
+      "feels": 59,
+      "humidity": 35,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 16,
+      "gust": 24,
+      "dir": 326,
+      "dir_txt": "NW",
+      "cloud": 3,
+      "cond": "Clear"
+     },
+     {
+      "utc": "2026-11-29T20:00Z",
+      "temp": 68,
+      "feels": 60,
+      "humidity": 36,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 16,
+      "gust": 28,
+      "dir": 329,
+      "dir_txt": "NNW",
+      "cloud": 2,
+      "cond": "Clear"
+     },
+     {
       "utc": "2026-11-29T21:00Z",
-      "temp": 74,
-      "feels": 70,
-      "humidity": 24,
+      "temp": 68,
+      "feels": 58,
+      "humidity": 30,
       "rain": 0,
       "precip_in": 0.0,
-      "wind": 3,
-      "gust": 11,
-      "dir": 112,
-      "dir_txt": "ESE",
-      "cloud": 100,
-      "cond": "Overcast"
-     },
-     {
-      "utc": "2026-11-29T22:00Z",
-      "temp": 76,
-      "feels": 71,
-      "humidity": 21,
-      "rain": 0,
-      "precip_in": 0.0,
-      "wind": 2,
-      "gust": 8,
-      "dir": 105,
-      "dir_txt": "ESE",
-      "cloud": 100,
-      "cond": "Overcast"
-     },
-     {
-      "utc": "2026-11-29T23:00Z",
-      "temp": 75,
-      "feels": 71,
-      "humidity": 21,
-      "rain": 0,
-      "precip_in": 0.0,
-      "wind": 2,
-      "gust": 6,
-      "dir": 137,
-      "dir_txt": "SE",
-      "cloud": 100,
-      "cond": "Overcast"
-     },
-     {
-      "utc": "2026-11-30T00:00Z",
-      "temp": 71,
-      "feels": 66,
-      "humidity": 21,
-      "rain": 0,
-      "precip_in": 0.0,
-      "wind": 2,
-      "gust": 4,
-      "dir": 231,
-      "dir_txt": "SW",
-      "cloud": 100,
-      "cond": "Overcast"
+      "wind": 14,
+      "gust": 23,
+      "dir": 332,
+      "dir_txt": "NNW",
+      "cloud": 7,
+      "cond": "Clear"
      }
     ],
     "effects": [
@@ -560,92 +641,10 @@
      "drivers": []
     },
     "if_open": {
-     "pct": 0,
-     "level": "none",
-     "drivers": []
-    }
-   }
-  },
-  {
-   "id": "401873091",
-   "date": "2026-11-29",
-   "away": "SEA",
-   "home": "SF",
-   "away_logo": "img/nfl/teams/SEA.png",
-   "home_logo": "img/nfl/teams/SF.png",
-   "tip": "4:25 PM ET",
-   "tip_utc": "2026-11-29T21:25:00+00:00",
-   "arena": "Levi's Stadium",
-   "location": "Santa Clara, CA",
-   "report": {
-    "indoor": false,
-    "roof": "open",
-    "hours": [
-     {
-      "utc": "2026-11-29T21:00Z",
-      "temp": 64,
-      "feels": 61,
-      "humidity": 80,
-      "rain": 4,
-      "precip_in": 0.0,
-      "wind": 13,
-      "gust": 25,
-      "dir": 169,
-      "dir_txt": "S",
-      "cloud": 69,
-      "cond": "Partly cloudy"
-     },
-     {
-      "utc": "2026-11-29T22:00Z",
-      "temp": 65,
-      "feels": 62,
-      "humidity": 79,
-      "rain": 12,
-      "precip_in": 0.0,
-      "wind": 13,
-      "gust": 24,
-      "dir": 179,
-      "dir_txt": "S",
-      "cloud": 100,
-      "cond": "Overcast"
-     },
-     {
-      "utc": "2026-11-29T23:00Z",
-      "temp": 64,
-      "feels": 61,
-      "humidity": 84,
-      "rain": 25,
-      "precip_in": 0.0,
-      "wind": 12,
-      "gust": 27,
-      "dir": 166,
-      "dir_txt": "SSE",
-      "cloud": 100,
-      "cond": "Overcast"
-     },
-     {
-      "utc": "2026-11-30T00:00Z",
-      "temp": 63,
-      "feels": 63,
-      "humidity": 89,
-      "rain": 33,
-      "precip_in": 0.0,
-      "wind": 8,
-      "gust": 18,
-      "dir": 139,
-      "dir_txt": "SE",
-      "cloud": 100,
-      "cond": "Overcast"
-     }
-    ],
-    "effects": [
-     "Breezy (13 mph). A small trim is applied to passing and receiving projections."
-    ],
-    "impact": {
-     "pct": 3,
-     "level": "minor",
+     "pct": 7,
+     "level": "moderate",
      "drivers": [
-      "wind up to 13 mph"
+      "wind up to 16 mph"
      ]
     }
    }
@@ -669,69 +668,69 @@
       "utc": "2026-11-30T01:00Z",
       "temp": 47,
       "feels": 40,
-      "humidity": 89,
-      "rain": 87,
+      "humidity": 86,
+      "rain": 62,
       "precip_in": 0.0,
-      "wind": 14,
-      "gust": 28,
-      "dir": 162,
+      "wind": 12,
+      "gust": 27,
+      "dir": 163,
       "dir_txt": "SSE",
       "cloud": 100,
       "cond": "Overcast"
      },
      {
       "utc": "2026-11-30T02:00Z",
-      "temp": 47,
-      "feels": 40,
+      "temp": 48,
+      "feels": 41,
       "humidity": 91,
-      "rain": 78,
-      "precip_in": 0.04,
+      "rain": 79,
+      "precip_in": 0.09,
       "wind": 13,
-      "gust": 26,
-      "dir": 165,
-      "dir_txt": "SSE",
+      "gust": 27,
+      "dir": 170,
+      "dir_txt": "S",
       "cloud": 100,
-      "cond": "Heavy drizzle"
+      "cond": "Light rain"
      },
      {
       "utc": "2026-11-30T03:00Z",
       "temp": 47,
-      "feels": 40,
-      "humidity": 90,
-      "rain": 94,
-      "precip_in": 0.11,
-      "wind": 14,
-      "gust": 27,
-      "dir": 173,
+      "feels": 42,
+      "humidity": 92,
+      "rain": 88,
+      "precip_in": 0.04,
+      "wind": 9,
+      "gust": 24,
+      "dir": 169,
       "dir_txt": "S",
       "cloud": 100,
-      "cond": "Rain"
+      "cond": "Heavy drizzle"
      },
      {
       "utc": "2026-11-30T04:00Z",
       "temp": 48,
       "feels": 41,
-      "humidity": 90,
-      "rain": 94,
+      "humidity": 91,
+      "rain": 96,
       "precip_in": 0.02,
-      "wind": 13,
-      "gust": 26,
-      "dir": 174,
+      "wind": 12,
+      "gust": 24,
+      "dir": 169,
       "dir_txt": "S",
       "cloud": 100,
       "cond": "Light drizzle"
      }
     ],
     "effects": [
-     "Breezy (14 mph). A small trim is applied to passing and receiving projections.",
+     "Breezy (12 mph). A small trim is applied to passing and receiving projections.",
      "Wet conditions likely. This is not factored into projections: we found no reliable effect to measure."
     ],
     "impact": {
      "pct": 3,
      "level": "minor",
      "drivers": [
-      "wind up to 14 mph",
-      "94% chance of precipitation (not scored)"
+      "wind up to 13 mph",
+      "96% chance of precipitation (not scored)"
      ]
     }
    }
