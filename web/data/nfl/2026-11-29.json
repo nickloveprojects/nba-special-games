@@ -23,12 +23,12 @@
    "tip_utc": "2026-11-29T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 76,
-    "wind": 6,
-    "gust": 9,
-    "rain": 2
+    "temp": 78,
+    "wind": 9,
+    "gust": 13,
+    "rain": 1
    },
-   "weather_text": "76\u00b0F, wind 6 mph",
+   "weather_text": "78\u00b0F, wind 9 mph",
    "arena": "Hard Rock Stadium",
    "location": "Miami Gardens, FL",
    "categories": [
@@ -162,12 +162,12 @@
    "tip_utc": "2026-11-29T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 76,
-    "wind": 6,
-    "gust": 9,
-    "rain": 2
+    "temp": 78,
+    "wind": 9,
+    "gust": 13,
+    "rain": 1
    },
-   "weather_text": "76\u00b0F, wind 6 mph",
+   "weather_text": "78\u00b0F, wind 9 mph",
    "arena": "Hard Rock Stadium",
    "location": "Miami Gardens, FL",
    "categories": [
@@ -349,7 +349,7 @@
     "sims": 1000,
     "weather_factor": 1.0,
     "opp_factor": 0.95,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -547,7 +547,7 @@
     "sims": 1000,
     "weather_factor": 1.0,
     "opp_factor": 0.91,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -587,12 +587,12 @@
    "tip_utc": "2026-11-29T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 76,
-    "wind": 6,
-    "gust": 9,
-    "rain": 2
+    "temp": 78,
+    "wind": 9,
+    "gust": 13,
+    "rain": 1
    },
-   "weather_text": "76\u00b0F, wind 6 mph",
+   "weather_text": "78\u00b0F, wind 9 mph",
    "arena": "Hard Rock Stadium",
    "location": "Miami Gardens, FL",
    "categories": [
@@ -778,7 +778,7 @@
     "sims": 1000,
     "weather_factor": 1.0,
     "opp_factor": 0.97,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -819,11 +819,11 @@
    "weather": {
     "indoor": false,
     "temp": 66,
-    "wind": 6,
-    "gust": 13,
-    "rain": 2
+    "wind": 4,
+    "gust": 11,
+    "rain": 1
    },
-   "weather_text": "66\u00b0F, wind 6 mph",
+   "weather_text": "66\u00b0F, wind 4 mph",
    "arena": "EverBank Stadium",
    "location": "Jacksonville, FL",
    "categories": [
@@ -843,8 +843,20 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 1.6 rec, 22.2 yds, 0.2 TD",
+     "text": "avg 1.4 rec, 17.4 yds, 0.2 TD",
      "games": [
+      {
+       "date": "2026-11-29",
+       "home": false,
+       "opp": "JAX",
+       "result": "L",
+       "cells": [
+        "1",
+        "1",
+        "9",
+        "0"
+       ]
+      },
       {
        "date": "2026-11-22",
        "home": false,
@@ -892,26 +904,26 @@
         "0",
         "0"
        ]
-      },
-      {
-       "date": "2026-10-11",
-       "home": true,
-       "opp": "HOU",
-       "result": "L",
-       "cells": [
-        "2",
-        "3",
-        "33",
-        "0"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "JAX",
-     "n": 3,
-     "text": "avg 4 rec, 47.7 yds, 0 TD",
+     "n": 4,
+     "text": "avg 3.2 rec, 38 yds, 0 TD",
      "games": [
+      {
+       "date": "2026-11-29",
+       "home": false,
+       "opp": "JAX",
+       "result": "L",
+       "cells": [
+        "1",
+        "1",
+        "9",
+        "0"
+       ]
+      },
       {
        "date": "2026-11-15",
        "home": true,
@@ -1003,7 +1015,7 @@
     "sims": 1000,
     "weather_factor": 1.0,
     "opp_factor": 1.04,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -1227,12 +1239,12 @@
    "tip_utc": "2026-11-29T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 66,
-    "wind": 15,
-    "gust": 28,
-    "rain": 6
+    "temp": 64,
+    "wind": 13,
+    "gust": 25,
+    "rain": 4
    },
-   "weather_text": "66\u00b0F, wind 15 mph",
+   "weather_text": "64\u00b0F, wind 13 mph",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "categories": [
@@ -1647,7 +1659,7 @@
     "sims": 1000,
     "weather_factor": 1.0,
     "opp_factor": 0.97,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -1707,8 +1719,21 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 240 pass yds, 1.6 TD, 1 INT",
+     "text": "avg 218.2 pass yds, 1.4 TD, 1.2 INT",
      "games": [
+      {
+       "date": "2026-11-29",
+       "home": true,
+       "opp": "ATL",
+       "result": "W",
+       "cells": [
+        "19/29",
+        "186",
+        "1",
+        "1",
+        "-2"
+       ]
+      },
       {
        "date": "2026-11-22",
        "home": true,
@@ -1760,27 +1785,27 @@
         "0",
         "3"
        ]
-      },
-      {
-       "date": "2026-10-25",
-       "home": true,
-       "opp": "LAR",
-       "result": "L",
-       "cells": [
-        "26/44",
-        "295",
-        "2",
-        "0",
-        "6"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "ATL",
-     "n": 2,
-     "text": "avg 220.5 pass yds, 2 TD, 1.5 INT",
+     "n": 3,
+     "text": "avg 209 pass yds, 1.7 TD, 1.3 INT",
      "games": [
+      {
+       "date": "2026-11-29",
+       "home": true,
+       "opp": "ATL",
+       "result": "W",
+       "cells": [
+        "19/29",
+        "186",
+        "1",
+        "1",
+        "-2"
+       ]
+      },
       {
        "date": "2020-10-18",
        "home": true,
@@ -2041,12 +2066,12 @@
    "tip_utc": "2026-11-29T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 50,
+    "temp": 46,
     "wind": 9,
-    "gust": 22,
-    "rain": 96
+    "gust": 21,
+    "rain": 100
    },
-   "weather_text": "50\u00b0F, wind 9 mph, 96% rain",
+   "weather_text": "46\u00b0F, wind 9 mph, 100% rain",
    "arena": "Paycor Stadium",
    "location": "Cincinnati, OH",
    "categories": [
@@ -2055,7 +2080,7 @@
    "summary": "Faces the Bengals, his former team.",
    "score": 2.0,
    "stats": {},
-   "status_note": "Questionable",
+   "status_note": "",
    "espn_url": "https://www.espn.com/nfl/player/_/id/4036131",
    "recent": {
     "cols": [
@@ -2066,8 +2091,20 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 1 rec, 8.4 yds, 0 TD",
+     "text": "avg 1.2 rec, 10.2 yds, 0 TD",
      "games": [
+      {
+       "date": "2026-11-29",
+       "home": false,
+       "opp": "CIN",
+       "result": "L",
+       "cells": [
+        "1",
+        "4",
+        "9",
+        "0"
+       ]
+      },
       {
        "date": "2026-11-22",
        "home": false,
@@ -2115,26 +2152,26 @@
         "11",
         "0"
        ]
-      },
-      {
-       "date": "2026-10-18",
-       "home": false,
-       "opp": "NYG",
-       "result": "W",
-       "cells": [
-        "0",
-        "1",
-        "0",
-        "0"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "CIN",
-     "n": 2,
-     "text": "avg 3 rec, 33 yds, 0 TD",
+     "n": 3,
+     "text": "avg 2.3 rec, 25 yds, 0 TD",
      "games": [
+      {
+       "date": "2026-11-29",
+       "home": false,
+       "opp": "CIN",
+       "result": "L",
+       "cells": [
+        "1",
+        "4",
+        "9",
+        "0"
+       ]
+      },
       {
        "date": "2023-10-15",
        "home": false,
@@ -2214,7 +2251,7 @@
     "sims": 1000,
     "weather_factor": 0.97,
     "opp_factor": 1.09,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -2251,12 +2288,12 @@
    "tip_utc": "2026-11-29T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 66,
-    "wind": 15,
-    "gust": 28,
-    "rain": 6
+    "temp": 64,
+    "wind": 13,
+    "gust": 25,
+    "rain": 4
    },
-   "weather_text": "66\u00b0F, wind 15 mph",
+   "weather_text": "64\u00b0F, wind 13 mph",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "categories": [
@@ -2456,15 +2493,15 @@
     "lines": [
      {
       "label": "Pass yds",
-      "proj": 199,
-      "lo": 92,
-      "hi": 346
+      "proj": 219,
+      "lo": 101,
+      "hi": 381
      },
      {
       "label": "Pass TD",
-      "proj": 1.4,
+      "proj": 1.5,
       "lo": 0.0,
-      "hi": 2.8
+      "hi": 3.1
      },
      {
       "label": "Rush yds",
@@ -2475,7 +2512,7 @@
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.88,
+    "weather_factor": 0.97,
     "opp_factor": 1.04,
     "locked": false
    },
@@ -2708,7 +2745,7 @@
     "sims": 1000,
     "weather_factor": 1.0,
     "opp_factor": 1.07,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -2942,12 +2979,12 @@
    "tip_utc": "2026-11-29T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 66,
-    "wind": 15,
-    "gust": 28,
-    "rain": 6
+    "temp": 64,
+    "wind": 13,
+    "gust": 25,
+    "rain": 4
    },
-   "weather_text": "66\u00b0F, wind 15 mph",
+   "weather_text": "64\u00b0F, wind 13 mph",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "categories": [
@@ -3100,20 +3137,20 @@
     "lines": [
      {
       "label": "Rec",
-      "proj": 1.2,
+      "proj": 1.3,
       "lo": 0.0,
-      "hi": 2.8
+      "hi": 3.1
      },
      {
       "label": "Rec yds",
-      "proj": 13,
+      "proj": 15,
       "lo": 0,
-      "hi": 53
+      "hi": 59
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.88,
+    "weather_factor": 0.97,
     "opp_factor": 0.99,
     "locked": false
    },
@@ -3134,39 +3171,11 @@
  ],
  "matchups": [
   {
-   "away": "NO",
-   "home": "CIN",
-   "tip": "1:00 PM ET",
-   "away_logo": "img/nfl/teams/NO.png",
-   "home_logo": "img/nfl/teams/CIN.png"
-  },
-  {
-   "away": "NYG",
-   "home": "IND",
-   "tip": "1:00 PM ET",
-   "away_logo": "img/nfl/teams/NYG.png",
-   "home_logo": "img/nfl/teams/IND.png"
-  },
-  {
    "away": "NYJ",
    "home": "MIA",
    "tip": "1:00 PM ET",
    "away_logo": "img/nfl/teams/NYJ.png",
    "home_logo": "img/nfl/teams/MIA.png"
-  },
-  {
-   "away": "ATL",
-   "home": "MIN",
-   "tip": "1:00 PM ET",
-   "away_logo": "img/nfl/teams/ATL.png",
-   "home_logo": "img/nfl/teams/MIN.png"
-  },
-  {
-   "away": "TEN",
-   "home": "JAX",
-   "tip": "1:00 PM ET",
-   "away_logo": "img/nfl/teams/TEN.png",
-   "home_logo": "img/nfl/teams/JAX.png"
   },
   {
    "away": "BAL",
@@ -3181,6 +3190,34 @@
    "tip": "4:05 PM ET",
    "away_logo": "img/nfl/teams/NE.png",
    "home_logo": "img/nfl/teams/LAC.png"
+  },
+  {
+   "away": "NO",
+   "home": "CIN",
+   "tip": "1:00 PM ET",
+   "away_logo": "img/nfl/teams/NO.png",
+   "home_logo": "img/nfl/teams/CIN.png"
+  },
+  {
+   "away": "NYG",
+   "home": "IND",
+   "tip": "1:00 PM ET",
+   "away_logo": "img/nfl/teams/NYG.png",
+   "home_logo": "img/nfl/teams/IND.png"
+  },
+  {
+   "away": "ATL",
+   "home": "MIN",
+   "tip": "1:00 PM ET",
+   "away_logo": "img/nfl/teams/ATL.png",
+   "home_logo": "img/nfl/teams/MIN.png"
+  },
+  {
+   "away": "TEN",
+   "home": "JAX",
+   "tip": "1:00 PM ET",
+   "away_logo": "img/nfl/teams/TEN.png",
+   "home_logo": "img/nfl/teams/JAX.png"
   },
   {
    "away": "WSH",
@@ -3205,5 +3242,5 @@
   }
  ],
  "warnings": [],
- "generated_at": "2026-11-29T16:20:00+00:00"
+ "generated_at": "2026-11-29T21:18:39+00:00"
 }
