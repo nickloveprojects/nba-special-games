@@ -23,12 +23,12 @@
    "tip_utc": "2026-12-01T01:15:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 64,
+    "temp": 70,
     "wind": 5,
-    "gust": 14,
-    "rain": 7
+    "gust": 10,
+    "rain": 16
    },
-   "weather_text": "64\u00b0F, wind 5 mph",
+   "weather_text": "70\u00b0F, wind 5 mph",
    "arena": "Raymond James Stadium",
    "location": "Tampa, FL",
    "categories": [
@@ -194,7 +194,7 @@
    },
    "matchup": {
     "notes": {
-     "pass_yds": "CAR gives up the 12th-most passing yards to quarterbacks (215.1 a game, 10 games).",
+     "pass_yds": "CAR gives up the 16th-most passing yards to quarterbacks (215.1 a game, 10 games).",
      "pass_td": "CAR gives up the 15th-most passing touchdowns to quarterbacks (1.4 a game, 10 games)."
     },
     "group": "QB",
@@ -202,7 +202,7 @@
     "stats": {
      "pass_yds": {
       "value": 215.1,
-      "rank": 12,
+      "rank": 16,
       "of": 32,
       "color": "yellow"
      },
@@ -217,20 +217,20 @@
      "pass_yds": "PASS YDS",
      "pass_td": "PASS TD"
     },
-    "score": 60,
-    "grade": "B",
+    "score": 53,
+    "grade": "C",
     "color": "yellow",
-    "best": "pass_yds",
-    "note": "CAR gives up the 12th-most passing yards to quarterbacks (215.1 a game, 10 games)."
+    "best": "pass_td",
+    "note": "CAR gives up the 15th-most passing touchdowns to quarterbacks (1.4 a game, 10 games)."
    },
    "career": [],
    "projection": {
     "lines": [
      {
       "label": "Pass yds",
-      "proj": 179,
+      "proj": 176,
       "lo": 0,
-      "hi": 269
+      "hi": 265
      },
      {
       "label": "Pass TD",
@@ -248,7 +248,7 @@
     "games_used": 10,
     "sims": 1000,
     "weather_factor": 1.0,
-    "opp_factor": 1.03,
+    "opp_factor": 1.01,
     "locked": false
    },
    "tags": [
@@ -283,5 +283,5 @@
   }
  ],
  "warnings": [],
- "generated_at": "2026-11-30T03:03:08+00:00"
+ "generated_at": "2026-11-30T23:33:06+00:00"
 }
