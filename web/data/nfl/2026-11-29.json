@@ -23,12 +23,12 @@
    "tip_utc": "2026-11-29T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 78,
-    "wind": 9,
-    "gust": 13,
-    "rain": 1
+    "temp": 75,
+    "wind": 3,
+    "gust": 10,
+    "rain": 2
    },
-   "weather_text": "78\u00b0F, wind 9 mph",
+   "weather_text": "75\u00b0F, wind 3 mph",
    "arena": "Hard Rock Stadium",
    "location": "Miami Gardens, FL",
    "categories": [
@@ -172,12 +172,12 @@
    "tip_utc": "2026-11-29T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 78,
-    "wind": 9,
-    "gust": 13,
-    "rain": 1
+    "temp": 75,
+    "wind": 3,
+    "gust": 10,
+    "rain": 2
    },
-   "weather_text": "78\u00b0F, wind 9 mph",
+   "weather_text": "75\u00b0F, wind 3 mph",
    "arena": "Hard Rock Stadium",
    "location": "Miami Gardens, FL",
    "categories": [
@@ -610,12 +610,12 @@
    "tip_utc": "2026-11-29T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 78,
-    "wind": 9,
-    "gust": 13,
-    "rain": 1
+    "temp": 75,
+    "wind": 3,
+    "gust": 10,
+    "rain": 2
    },
-   "weather_text": "78\u00b0F, wind 9 mph",
+   "weather_text": "75\u00b0F, wind 3 mph",
    "arena": "Hard Rock Stadium",
    "location": "Miami Gardens, FL",
    "categories": [
@@ -853,12 +853,12 @@
    "tip_utc": "2026-11-29T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 66,
-    "wind": 4,
-    "gust": 11,
-    "rain": 1
+    "temp": 63,
+    "wind": 3,
+    "gust": 10,
+    "rain": 2
    },
-   "weather_text": "66\u00b0F, wind 4 mph",
+   "weather_text": "63\u00b0F, wind 3 mph",
    "arena": "EverBank Stadium",
    "location": "Jacksonville, FL",
    "categories": [
@@ -1274,12 +1274,12 @@
    "tip_utc": "2026-11-29T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 66,
-    "wind": 11,
-    "gust": 18,
-    "rain": 4
+    "temp": 64,
+    "wind": 10,
+    "gust": 24,
+    "rain": 33
    },
-   "weather_text": "66\u00b0F, wind 11 mph",
+   "weather_text": "64\u00b0F, wind 10 mph, 33% rain",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "categories": [
@@ -2114,12 +2114,12 @@
    "tip_utc": "2026-11-29T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 46,
-    "wind": 9,
-    "gust": 21,
-    "rain": 100
+    "temp": 51,
+    "wind": 7,
+    "gust": 28,
+    "rain": 86
    },
-   "weather_text": "46\u00b0F, wind 9 mph, 100% rain",
+   "weather_text": "51\u00b0F, wind 7 mph, 86% rain",
    "arena": "Paycor Stadium",
    "location": "Cincinnati, OH",
    "categories": [
@@ -2336,12 +2336,12 @@
    "tip_utc": "2026-11-29T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 66,
-    "wind": 11,
-    "gust": 18,
-    "rain": 4
+    "temp": 64,
+    "wind": 10,
+    "gust": 24,
+    "rain": 33
    },
-   "weather_text": "66\u00b0F, wind 11 mph",
+   "weather_text": "64\u00b0F, wind 10 mph, 33% rain",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "categories": [
@@ -3039,12 +3039,12 @@
    "tip_utc": "2026-11-29T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 66,
-    "wind": 11,
-    "gust": 18,
-    "rain": 4
+    "temp": 64,
+    "wind": 10,
+    "gust": 24,
+    "rain": 33
    },
-   "weather_text": "66\u00b0F, wind 11 mph",
+   "weather_text": "64\u00b0F, wind 10 mph, 33% rain",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "categories": [
@@ -3231,25 +3231,11 @@
  ],
  "matchups": [
   {
-   "away": "NE",
-   "home": "LAC",
-   "tip": "4:05 PM ET",
-   "away_logo": "img/nfl/teams/NE.png",
-   "home_logo": "img/nfl/teams/LAC.png"
-  },
-  {
-   "away": "WSH",
-   "home": "ARI",
-   "tip": "4:25 PM ET",
-   "away_logo": "img/nfl/teams/WSH.png",
-   "home_logo": "img/nfl/teams/ARI.png"
-  },
-  {
-   "away": "SEA",
-   "home": "SF",
-   "tip": "4:25 PM ET",
-   "away_logo": "img/nfl/teams/SEA.png",
-   "home_logo": "img/nfl/teams/SF.png"
+   "away": "LV",
+   "home": "CLE",
+   "tip": "8:20 PM ET",
+   "away_logo": "img/nfl/teams/LV.png",
+   "home_logo": "img/nfl/teams/CLE.png"
   },
   {
    "away": "NO",
@@ -3294,13 +3280,27 @@
    "home_logo": "img/nfl/teams/HOU.png"
   },
   {
-   "away": "LV",
-   "home": "CLE",
-   "tip": "8:20 PM ET",
-   "away_logo": "img/nfl/teams/LV.png",
-   "home_logo": "img/nfl/teams/CLE.png"
+   "away": "NE",
+   "home": "LAC",
+   "tip": "4:05 PM ET",
+   "away_logo": "img/nfl/teams/NE.png",
+   "home_logo": "img/nfl/teams/LAC.png"
+  },
+  {
+   "away": "WSH",
+   "home": "ARI",
+   "tip": "4:25 PM ET",
+   "away_logo": "img/nfl/teams/WSH.png",
+   "home_logo": "img/nfl/teams/ARI.png"
+  },
+  {
+   "away": "SEA",
+   "home": "SF",
+   "tip": "4:25 PM ET",
+   "away_logo": "img/nfl/teams/SEA.png",
+   "home_logo": "img/nfl/teams/SF.png"
   }
  ],
  "warnings": [],
- "generated_at": "2026-11-29T23:21:10+00:00"
+ "generated_at": "2026-11-30T03:03:08+00:00"
 }
