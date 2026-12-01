@@ -1,29 +1,16 @@
-# Beef candidates (run of 2026-11-30)
+# Beef candidates (run of 2026-12-01)
 
-Games checked: NBA on 2026-12-01 UTC slate (DEN@DET, HOU/LAL, SAC/NOP, CHA/WAS, SAS/MIL, DAL@BOS) and NFL CAR@TB (Nov 30 night). Pairs already in rivalries.yaml / rivalries_nfl.yaml were skipped.
+Games reviewed: NBA 2026-12-01 (8 games) and 2026-12-02 (11 games); NFL 2026-12-03 (KC at LAR).
 
-## 1. Kyrie Irving vs. Payton Pritchard — Mavericks at Celtics, Dec 1, 2026 (tip 7:00 PM ET window per slate file)
+## No new candidates
 
-- Kind: Backstory
-- Reason (checkable): Irving said in a July 2025 livestream with Jaylen Brown that he thought about swinging at Pritchard in the locker room after Pritchard's buzzer-beating halfcourt shots in the 2024 NBA Finals ("I thought about swinging one time"); Brown laughed it off.
-- Source: Dallas Mavericks On SI (Sports Illustrated), Dustin Lewis, Jul 16, 2025: https://www.si.com/nba/mavericks/news/mavericks-kyrie-irving-almost-swung-on-boston-celtics-star-payton-pritchard
-- Caveat: it was a joke/comment, not an on-court altercation. Wording below says only what the article says. Rosters: the local DB lists Irving on DAL and Pritchard on BOS (last seen 2026-10-30), but this was not confirmed against ESPN rosters or injury status this run.
+No pair met the bar (two named players, named outlet, dated, article fetched and confirmed, both players in an upcoming game).
 
-```yaml
-  - players: ["Kyrie Irving", "Payton Pritchard"]
-    kind: Backstory
-    date: "2025-07"
-    reason: "Irving said in July 2025 that he thought about swinging at Pritchard in the locker room after Pritchard's halfcourt buzzer-beaters in the 2024 NBA Finals."
-    sources:
-      - {label: "Sports Illustrated (Mavericks On SI)", url: "https://www.si.com/nba/mavericks/news/mavericks-kyrie-irving-almost-swung-on-boston-celtics-star-payton-pritchard"}
-```
+## Claims I could not verify (not proposed)
 
-## Dropped or unverified (not recommended)
-
-- Deandre Ayton / Alperen Sengun (Flagrant 2 ejection, Game 4, Apr 2026; Bleacher Report Apr 26, 2026, SI Apr 28, 2026): confirmed article facts, but the local DB shows Ayton now on WAS, not LAL, so they are not facing each other in the HOU/LAL game. Marcus Smart (now HOU) and Luke Kennard (now PHX per DB) were fined separately for comments about officials, not against each other.
-- Jonas Valanciunas vs. Isaiah Stewart / Jalen Duren (Nuggets-Pistons scuffle, Feb 3, 2026, EssentiallySports): the page shows no publication date, and DB shows Stewart on MEM and has no Valanciunas record, so I could not confirm either is in the DEN@DET game.
-- Sam Franklin Jr. / Jose Ramirez (Panthers-Bucs, SI, Dec 5, 2024): confirmed push, penalty and post-game confrontation, but I could not verify either is on the current CAR or TB roster.
-- Jaylen Brown / Jayson Tatum and other Celtics items: no named-pair beef found with a confirmed dated article.
-- Kyrie vs. Boston fans/Tatum/Brown (SI): article date not shown, and it describes no two-player beef.
-- No qualifying, confirmed items found for SAC/NOP, CHA/WAS, SAS/MIL, or CAR@TB (Mayfield search results were old/unrelated incidents with other teams).
-- ESPN roster pages could not be fetched this run (permission prompt unanswered), so all roster checks used the local DB.
+- **Luka Doncic / Jeremiah Fears** (LAL at NOP, 2026-12-02): An EssentiallySports page says both got technical fouls after a "hostile act" review in a Lakers win over the Pelicans, with no ejections. I could fetch it, but it shows no byline, no publication date and no game date, and it contradicts itself on the score. A second source (an AOL/Redick piece) failed to load. Not listed until a dated, confirmable source is found.
+- **De'Andre Hunter / Bennedict Mathurin** (2025 playoff shove and ejection, Cavs-Pacers): the search results showed it, but the search snippets only. I did not fetch it, and Hunter now appears on SAC in the data, so the two do not face each other this week.
+- **Jonathan Kuminga / Jordan Clarkson** (2022 Warriors-Jazz scuffle): snippets only, not fetched, and I could not confirm either player's current team.
+- **Jamal Shead / Dejounte Murray** (March 2026), **Lu Dort / Jeremiah Fears**, **Scotty Pippen Jr. / Myron Gardner**, **Naz Reid / Mouhamed Gueye**: snippets only, and the teams are not facing each other in this window.
+- NFL (KC at LAR): searches returned only general Puka Nacua / Chiefs commentary. No two-player item found.
+- Searches were run only for a subset of the 19 NBA games (IND-CLE, MEM-PHI, ATL-MIA, NYK-CHI, TOR-HOU, LAC-PHX, UTA-GSW, MIN-POR, LAL-NOP) plus the NFL game. The remaining Dec 2 games were not searched.
