@@ -116,20 +116,20 @@
    },
    "matchup": {
     "notes": {
-     "rec_yds": "MIA gives up the 23rd-most receiving yards to receivers (113.9 a game, 11 games).",
-     "rec": "MIA gives up the 24th-most catches to receivers (8.2 a game, 11 games)."
+     "rec_yds": "MIA gives up the 23rd-most receiving yards to receivers (113.2 a game, 11 games).",
+     "rec": "MIA gives up the 24th-most catches to receivers (8.1 a game, 11 games)."
     },
     "group": "WR",
     "games": 11,
     "stats": {
      "rec_yds": {
-      "value": 113.9,
+      "value": 113.2,
       "rank": 23,
       "of": 32,
       "color": "red"
      },
      "rec": {
-      "value": 8.2,
+      "value": 8.1,
       "rank": 24,
       "of": 32,
       "color": "red"
@@ -143,7 +143,7 @@
     "grade": "D",
     "color": "red",
     "best": "rec_yds",
-    "note": "MIA gives up the 23rd-most receiving yards to receivers (113.9 a game, 11 games)."
+    "note": "MIA gives up the 23rd-most receiving yards to receivers (113.2 a game, 11 games)."
    },
    "career": [],
    "projection": {
@@ -333,21 +333,21 @@
    },
    "matchup": {
     "notes": {
-     "pass_yds": "CLE gives up the 31st-most passing yards to quarterbacks (157.4 a game, 11 games).",
-     "pass_td": "CLE gives up the 25th-most passing touchdowns to quarterbacks (1.1 a game, 11 games)."
+     "pass_yds": "CLE gives up the 30th-most passing yards to quarterbacks (157.4 a game, 11 games).",
+     "pass_td": "CLE gives up the 23rd-most passing touchdowns to quarterbacks (1.1 a game, 11 games)."
     },
     "group": "QB",
     "games": 11,
     "stats": {
      "pass_yds": {
       "value": 157.4,
-      "rank": 31,
+      "rank": 30,
       "of": 32,
       "color": "red"
      },
      "pass_td": {
       "value": 1.1,
-      "rank": 25,
+      "rank": 23,
       "of": 32,
       "color": "red"
      }
@@ -356,11 +356,11 @@
      "pass_yds": "PASS YDS",
      "pass_td": "PASS TD"
     },
-    "score": 13,
+    "score": 18,
     "grade": "F",
     "color": "red",
     "best": "pass_td",
-    "note": "CLE gives up the 25th-most passing touchdowns to quarterbacks (1.1 a game, 11 games)."
+    "note": "CLE gives up the 23rd-most passing touchdowns to quarterbacks (1.1 a game, 11 games)."
    },
    "career": [],
    "projection": null,
@@ -800,7 +800,7 @@
    "summary": "Faces the Titans, who released him.",
    "score": 4.0,
    "stats": {},
-   "status_note": "",
+   "status_note": "Questionable",
    "espn_url": "https://www.espn.com/nfl/player/_/id/4567156",
    "recent": {
     "cols": [
@@ -1400,7 +1400,7 @@
    },
    "matchup": {
     "notes": {
-     "pass_yds": "ATL gives up the 21st-most passing yards to quarterbacks (207.5 a game, 11 games).",
+     "pass_yds": "ATL gives up the 12th-most passing yards to quarterbacks (207.5 a game, 11 games).",
      "pass_td": "ATL gives up the 8th-most passing touchdowns to quarterbacks (1.5 a game, 11 games)."
     },
     "group": "QB",
@@ -1408,7 +1408,7 @@
     "stats": {
      "pass_yds": {
       "value": 207.5,
-      "rank": 21,
+      "rank": 12,
       "of": 32,
       "color": "yellow"
      },
@@ -1423,9 +1423,9 @@
      "pass_yds": "PASS YDS",
      "pass_td": "PASS TD"
     },
-    "score": 56,
-    "grade": "C",
-    "color": "yellow",
+    "score": 71,
+    "grade": "B",
+    "color": "green",
     "best": "pass_td",
     "note": "ATL gives up the 8th-most passing touchdowns to quarterbacks (1.5 a game, 11 games)."
    },
@@ -1915,7 +1915,7 @@
    },
    "matchup": {
     "notes": {
-     "pass_yds": "LAC gives up the 9th-most passing yards to quarterbacks (231.7 a game, 11 games).",
+     "pass_yds": "LAC gives up the 4th-most passing yards to quarterbacks (231.7 a game, 11 games).",
      "pass_td": "LAC gives up the 4th-most passing touchdowns to quarterbacks (1.6 a game, 11 games)."
     },
     "group": "QB",
@@ -1923,7 +1923,7 @@
     "stats": {
      "pass_yds": {
       "value": 231.7,
-      "rank": 9,
+      "rank": 4,
       "of": 32,
       "color": "green"
      },
@@ -1938,11 +1938,11 @@
      "pass_yds": "PASS YDS",
      "pass_td": "PASS TD"
     },
-    "score": 82,
+    "score": 90,
     "grade": "A",
     "color": "green",
-    "best": "pass_td",
-    "note": "LAC gives up the 4th-most passing touchdowns to quarterbacks (1.6 a game, 11 games)."
+    "best": "pass_yds",
+    "note": "LAC gives up the 4th-most passing yards to quarterbacks (231.7 a game, 11 games)."
    },
    "career": [],
    "projection": null,
@@ -2273,21 +2273,21 @@
    },
    "matchup": {
     "notes": {
-     "rec_yds": "BUF gives up the 27th-most receiving yards to receivers (106.5 a game, 11 games).",
-     "rec": "BUF gives up the 28th-most catches to receivers (7.6 a game, 11 games)."
+     "rec_yds": "BUF gives up the 27th-most receiving yards to receivers (103.8 a game, 11 games).",
+     "rec": "BUF gives up the 30th-most catches to receivers (7.4 a game, 11 games)."
     },
     "group": "WR",
     "games": 11,
     "stats": {
      "rec_yds": {
-      "value": 106.5,
+      "value": 103.8,
       "rank": 27,
       "of": 32,
       "color": "red"
      },
      "rec": {
-      "value": 7.6,
-      "rank": 28,
+      "value": 7.4,
+      "rank": 30,
       "of": 32,
       "color": "red"
      }
@@ -2296,11 +2296,11 @@
      "rec_yds": "REC YDS",
      "rec": "REC"
     },
-    "score": 15,
+    "score": 11,
     "grade": "F",
     "color": "red",
     "best": "rec_yds",
-    "note": "BUF gives up the 27th-most receiving yards to receivers (106.5 a game, 11 games)."
+    "note": "BUF gives up the 27th-most receiving yards to receivers (103.8 a game, 11 games)."
    },
    "career": [],
    "projection": {
@@ -2309,13 +2309,13 @@
       "label": "Rec",
       "proj": 3.3,
       "lo": 1.7,
-      "hi": 5.1
+      "hi": 5.0
      },
      {
       "label": "Rec yds",
       "proj": 43,
-      "lo": 24,
-      "hi": 83
+      "lo": 23,
+      "hi": 82
      }
     ],
     "games_used": 10,
@@ -2458,20 +2458,20 @@
    },
    "matchup": {
     "notes": {
-     "pass_yds": "TEN gives up the 8th-most passing yards to quarterbacks (233.5 a game, 11 games).",
-     "pass_td": "TEN gives up the 18th-most passing touchdowns to quarterbacks (1.3 a game, 11 games)."
+     "pass_yds": "TEN gives up the 23rd-most passing yards to quarterbacks (181 a game, 11 games).",
+     "pass_td": "TEN gives up the 18th-most passing touchdowns to quarterbacks (1.2 a game, 11 games)."
     },
     "group": "QB",
     "games": 11,
     "stats": {
      "pass_yds": {
-      "value": 233.5,
-      "rank": 8,
+      "value": 181.0,
+      "rank": 23,
       "of": 32,
-      "color": "green"
+      "color": "red"
      },
      "pass_td": {
-      "value": 1.3,
+      "value": 1.2,
       "rank": 18,
       "of": 32,
       "color": "yellow"
@@ -2481,26 +2481,26 @@
      "pass_yds": "PASS YDS",
      "pass_td": "PASS TD"
     },
-    "score": 61,
-    "grade": "B",
+    "score": 37,
+    "grade": "D",
     "color": "yellow",
-    "best": "pass_yds",
-    "note": "TEN gives up the 8th-most passing yards to quarterbacks (233.5 a game, 11 games)."
+    "best": "pass_td",
+    "note": "TEN gives up the 18th-most passing touchdowns to quarterbacks (1.2 a game, 11 games)."
    },
    "career": [],
    "projection": {
     "lines": [
      {
       "label": "Pass yds",
-      "proj": 123,
+      "proj": 112,
       "lo": 0,
-      "hi": 248
+      "hi": 227
      },
      {
       "label": "Pass TD",
       "proj": 0.8,
       "lo": 0.0,
-      "hi": 2.9
+      "hi": 2.8
      },
      {
       "label": "Rush yds",
@@ -2512,7 +2512,7 @@
     "games_used": 10,
     "sims": 1000,
     "weather_factor": 1.0,
-    "opp_factor": 1.05,
+    "opp_factor": 0.96,
     "locked": false
    },
    "tags": [
@@ -2737,7 +2737,7 @@
    "summary": "Birthday game.",
    "score": 1.0,
    "stats": {},
-   "status_note": "Out",
+   "status_note": "Questionable",
    "espn_url": "https://www.espn.com/nfl/player/_/id/4832800",
    "recent": {
     "cols": [
@@ -2822,21 +2822,21 @@
    },
    "matchup": {
     "notes": {
-     "rec_yds": "CIN gives up the 18th-most receiving yards to receivers (127.7 a game, 11 games).",
-     "rec": "CIN gives up the 16th-most catches to receivers (9.7 a game, 11 games)."
+     "rec_yds": "CIN gives up the 19th-most receiving yards to receivers (123.8 a game, 11 games).",
+     "rec": "CIN gives up the 19th-most catches to receivers (9.2 a game, 11 games)."
     },
     "group": "WR",
     "games": 11,
     "stats": {
      "rec_yds": {
-      "value": 127.7,
-      "rank": 18,
+      "value": 123.8,
+      "rank": 19,
       "of": 32,
       "color": "yellow"
      },
      "rec": {
-      "value": 9.7,
-      "rank": 16,
+      "value": 9.2,
+      "rank": 19,
       "of": 32,
       "color": "yellow"
      }
@@ -2845,14 +2845,34 @@
      "rec_yds": "REC YDS",
      "rec": "REC"
     },
-    "score": 48,
+    "score": 42,
     "grade": "C",
     "color": "yellow",
-    "best": "rec",
-    "note": "CIN gives up the 16th-most catches to receivers (9.7 a game, 11 games)."
+    "best": "rec_yds",
+    "note": "CIN gives up the 19th-most receiving yards to receivers (123.8 a game, 11 games)."
    },
    "career": [],
-   "projection": null,
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 3.4,
+      "lo": 1.0,
+      "hi": 6.1
+     },
+     {
+      "label": "Rec yds",
+      "proj": 47,
+      "lo": 7,
+      "hi": 109
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 0.97,
+    "locked": false
+   },
    "tags": [
     {
      "category": "Birthday",
@@ -3149,5 +3169,5 @@
   }
  ],
  "warnings": [],
- "generated_at": "2026-12-01T10:24:21+00:00"
+ "generated_at": "2026-12-02T07:10:09+00:00"
 }
