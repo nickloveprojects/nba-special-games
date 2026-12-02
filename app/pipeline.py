@@ -6,7 +6,7 @@ from datetime import date, datetime, timezone
 
 import yaml
 
-from . import career, config, db, matchups, milestones, nba_projection, output, projection, rules
+from . import career, config, db, leaders, matchups, milestones, nba_projection, output, projection, rules
 from .net import SourceError
 from .sources import bbref, espn, geocode, media, transactions
 from .teams_geo import NICK, TEAMS, abbr, nick, team_id
@@ -245,6 +245,23 @@ def recent_games(conn, player_id, opp_abbr, slate_date, warn):
     return out
 
 
+def player_milestones(conn, pl, tid, opp, alltime, extra_lists, boards):
+    """Career and franchise milestone tags (own team and the opponent he faces) for one player."""
+    tot = milestones.totals(pl["player_id"])
+    if not tot:
+        return []
+    teams = milestones.team_totals(pl["player_id"])
+    franchises = []
+    for team, current in ((tid, True), (opp, False)):
+        if team not in teams:
+            continue
+        a = abbr(team)
+        if a not in boards:
+            boards[a] = leaders.franchise(conn, a)
+        franchises.append((teams[team], boards[a], nick(team), current))
+    return milestones.tags_for(pl["name"], tot, alltime, extra=extra_lists, franchises=franchises)
+
+
 def load_roster(conn, tid, season, warn):
     try:
         roster = espn.roster(tid, season)
@@ -347,6 +364,8 @@ def run(target: date | None = None, include_preseason=False, notify=False) -> di
 
     rivalries = load_rivalries()
     alltime = milestones.load_lists()
+    extra_lists = {st: leaders.alltime(conn, st) for st in milestones.STATS if st not in alltime}
+    boards = {}   # team abbr -> franchise leaders, fetched once per team per run
     entries, meta = [], {}
     for g in games:
         conn.execute("INSERT OR REPLACE INTO games VALUES(?,?,?,?,?,?)",
@@ -371,8 +390,8 @@ def run(target: date | None = None, include_preseason=False, notify=False) -> di
                     continue
                 tags, avg = player_tags(conn, pl, tid, opp, is_home, g, slate_date, season, ov, warn)
                 tags += hist.get(pl["player_id"], [])
-                if alltime and avg and (avg.get("min") or 0) >= 10:
-                    tags += milestones.tags_for(pl["name"], milestones.totals(pl["player_id"]), alltime)
+                if avg:
+                    tags += player_milestones(conn, pl, tid, opp, alltime, extra_lists, boards)
                 if career.holiday_name(slate_date) and avg and (avg.get("min") or 0) >= 12:
                     ht = career.holiday_tag(player_logs(conn, pl["player_id"], slate_date, warn), slate_date, abbr(opp), nick(opp))
                     if ht:

@@ -28,6 +28,7 @@ CREATE TABLE IF NOT EXISTS bbref_index(        -- Basketball-Reference player in
 CREATE TABLE IF NOT EXISTS bbref_letters(letter TEXT PRIMARY KEY, fetched TEXT);
 CREATE TABLE IF NOT EXISTS bbref_profiles(      -- high schools + transaction log per player
   player_id INTEGER PRIMARY KEY, slug TEXT, hs_json TEXT, tx_json TEXT, fetched TEXT, found INTEGER);
+CREATE TABLE IF NOT EXISTS leaders_cache(key TEXT PRIMARY KEY, fetched TEXT, json TEXT);   -- bbref all-time + franchise leader lists
 CREATE TABLE IF NOT EXISTS gamelog(             -- compact per-season game logs
   player_id INTEGER, end_year INTEGER, fetched TEXT, json TEXT, PRIMARY KEY(player_id, end_year));
 CREATE TABLE IF NOT EXISTS box(game_id TEXT PRIMARY KEY, date TEXT, json TEXT);   -- per-game production by position

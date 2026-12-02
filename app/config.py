@@ -39,5 +39,6 @@ def current_season(today: date | None = None) -> str:
 # Basketball-Reference (high schools + full transaction logs). Their robots.txt asks for >=3s between requests.
 BBREF_ENABLED = os.getenv("BBREF_ENABLED", "1") != "0"
 BBREF_MAX_PAGES = int(os.getenv("BBREF_MAX_PAGES", "700"))   # per run; the rest is picked up on the next run
+LEADERS_TTL_DAYS = float(os.getenv("LEADERS_TTL_DAYS", "1"))
 BBREF_TX_TTL_DAYS = int(os.getenv("BBREF_TX_TTL_DAYS", "3"))
 GAMELOG_TTL_HOURS = int(os.getenv("GAMELOG_TTL_HOURS", "6"))
