@@ -67,3 +67,283 @@ fgm:
     - {name: "Moses Malone", total: 9435}
     - {name: "Vince Carter", total: 9293}
     - {name: "Stephen Curry", total: 9101, espn_id: 3975}
+
+# --- Added 2026-12-04: assists, rebounds, steals, blocks, threes, free throws, triple-doubles, games played ---
+# Source for retired players: Wikipedia's all-time lists (which cite NBA.com and Basketball-Reference). 26 retired rows were
+# also compared against ESPN career totals on 2026-12-04 and all 26 matched exactly. Players on a current roster carry an espn_id
+# and are refreshed from ESPN every build.
+ast:
+  label: assists
+  short: AST
+  source: {label: "Wikipedia, all-time assists leaders (cites NBA.com and Basketball-Reference)", url: "https://en.wikipedia.org/wiki/List_of_NBA_career_assists_leaders", checked: "2026-12-04"}
+  rows:
+    - {name: "John Stockton", total: 15806}
+    - {name: "Chris Paul", total: 12552}
+    - {name: "LeBron James", total: 12125, espn_id: 1966}
+    - {name: "Jason Kidd", total: 12091}
+    - {name: "Russell Westbrook", total: 10351}
+    - {name: "Steve Nash", total: 10335}
+    - {name: "Mark Jackson", total: 10334}
+    - {name: "Magic Johnson", total: 10141}
+    - {name: "Oscar Robertson", total: 9887}
+    - {name: "Isiah Thomas", total: 9061}
+    - {name: "James Harden", total: 8983, espn_id: 3992}
+    - {name: "Gary Payton", total: 8966}
+    - {name: "Andre Miller", total: 8524}
+    - {name: "Rod Strickland", total: 7987}
+    - {name: "Rajon Rondo", total: 7584}
+    - {name: "Maurice Cheeks", total: 7392}
+    - {name: "Lenny Wilkens", total: 7211}
+    - {name: "Terry Porter", total: 7160}
+    - {name: "Kyle Lowry", total: 7110}
+    - {name: "Tim Hardaway", total: 7095}
+    - {name: "Tony Parker", total: 7036}
+    - {name: "Bob Cousy", total: 6955}
+    - {name: "Guy Rodgers", total: 6917}
+    - {name: "Jrue Holiday", total: 6851, espn_id: 3995}
+    - {name: "Deron Williams", total: 6819}
+    - {name: "Mike Conley", total: 6790, espn_id: 3195}
+    - {name: "Stephen Curry", total: 6782, espn_id: 3975}
+    - {name: "Muggsy Bogues", total: 6726}
+    - {name: "Kevin Johnson", total: 6711}
+    - {name: "Derek Harper", total: 6577}
+reb:
+  label: rebounds
+  short: REB
+  source: {label: "Wikipedia, all-time rebounds leaders (cites NBA.com and Basketball-Reference)", url: "https://en.wikipedia.org/wiki/List_of_NBA_career_rebounding_leaders", checked: "2026-12-04"}
+  rows:
+    - {name: "Wilt Chamberlain", total: 23924}
+    - {name: "Bill Russell", total: 21620}
+    - {name: "Kareem Abdul-Jabbar", total: 17440}
+    - {name: "Elvin Hayes", total: 16279}
+    - {name: "Moses Malone", total: 16212}
+    - {name: "Tim Duncan", total: 15091}
+    - {name: "Karl Malone", total: 14968}
+    - {name: "Robert Parish", total: 14715}
+    - {name: "Kevin Garnett", total: 14662}
+    - {name: "Dwight Howard", total: 14627}
+    - {name: "Nate Thurmond", total: 14464}
+    - {name: "Walt Bellamy", total: 14241}
+    - {name: "Wes Unseld", total: 13769}
+    - {name: "Hakeem Olajuwon", total: 13748}
+    - {name: "Shaquille O'Neal", total: 13099}
+    - {name: "Buck Williams", total: 13017}
+    - {name: "Jerry Lucas", total: 12942}
+    - {name: "Bob Pettit", total: 12849}
+    - {name: "Charles Barkley", total: 12546}
+    - {name: "Dikembe Mutombo", total: 12359}
+    - {name: "Paul Silas", total: 12357}
+    - {name: "LeBron James", total: 12213, espn_id: 1966}
+    - {name: "Charles Oakley", total: 12205}
+    - {name: "Dennis Rodman", total: 11954}
+    - {name: "Kevin Willis", total: 11901}
+    - {name: "Andre Drummond", total: 11647, espn_id: 6585}
+    - {name: "Patrick Ewing", total: 11607}
+    - {name: "Dirk Nowitzki", total: 11489}
+    - {name: "Elgin Baylor", total: 11463}
+    - {name: "Pau Gasol", total: 11305}
+stl:
+  label: steals
+  short: STL
+  source: {label: "Wikipedia, all-time steals leaders (cites NBA.com and Basketball-Reference)", url: "https://en.wikipedia.org/wiki/List_of_NBA_career_steals_leaders", checked: "2026-12-04"}
+  rows:
+    - {name: "John Stockton", total: 3265}
+    - {name: "Chris Paul", total: 2728}
+    - {name: "Jason Kidd", total: 2684}
+    - {name: "Michael Jordan", total: 2514}
+    - {name: "Gary Payton", total: 2445}
+    - {name: "LeBron James", total: 2435, espn_id: 1966}
+    - {name: "Maurice Cheeks", total: 2310}
+    - {name: "Scottie Pippen", total: 2307}
+    - {name: "Clyde Drexler", total: 2207}
+    - {name: "Hakeem Olajuwon", total: 2162}
+    - {name: "Alvin Robertson", total: 2112}
+    - {name: "Karl Malone", total: 2085}
+    - {name: "Mookie Blaylock", total: 2075}
+    - {name: "Russell Westbrook", total: 2038}
+    - {name: "Allen Iverson", total: 1983}
+    - {name: "Derek Harper", total: 1957}
+    - {name: "Kobe Bryant", total: 1944}
+    - {name: "Isiah Thomas", total: 1861}
+    - {name: "Kevin Garnett", total: 1859}
+    - {name: "James Harden", total: 1809, espn_id: 3992}
+    - {name: "Andre Iguodala", total: 1765}
+    - {name: "Shawn Marion", total: 1759}
+    - {name: "Paul Pierce", total: 1752}
+    - {name: "Magic Johnson", total: 1724}
+    - {name: "Metta Sandiford-Artest", total: 1721}
+    - {name: "Ron Harper", total: 1716}
+    - {name: "Fat Lever", total: 1666}
+    - {name: "Charles Barkley", total: 1648}
+    - {name: "Mike Conley", total: 1646, espn_id: 3195}
+    - {name: "Gus Williams", total: 1638}
+blk:
+  label: blocks
+  short: BLK
+  source: {label: "Wikipedia, all-time blocks leaders (cites NBA.com and Basketball-Reference)", url: "https://en.wikipedia.org/wiki/List_of_NBA_career_blocks_leaders", checked: "2026-12-04"}
+  rows:
+    - {name: "Hakeem Olajuwon", total: 3830}
+    - {name: "Dikembe Mutombo", total: 3289}
+    - {name: "Kareem Abdul-Jabbar", total: 3189}
+    - {name: "Mark Eaton", total: 3064}
+    - {name: "Tim Duncan", total: 3020}
+    - {name: "David Robinson", total: 2954}
+    - {name: "Patrick Ewing", total: 2894}
+    - {name: "Shaquille O'Neal", total: 2732}
+    - {name: "Tree Rollins", total: 2542}
+    - {name: "Robert Parish", total: 2361}
+    - {name: "Alonzo Mourning", total: 2356}
+    - {name: "Marcus Camby", total: 2331}
+    - {name: "Dwight Howard", total: 2228}
+    - {name: "Brook Lopez", total: 2164, espn_id: 3448}
+    - {name: "Ben Wallace", total: 2137}
+    - {name: "Shawn Bradley", total: 2119}
+    - {name: "Manute Bol", total: 2086}
+    - {name: "George T. Johnson", total: 2082}
+    - {name: "Kevin Garnett", total: 2037}
+    - {name: "Larry Nance", total: 2027}
+    - {name: "Theo Ratliff", total: 1968}
+    - {name: "Pau Gasol", total: 1941}
+    - {name: "Anthony Davis", total: 1870, espn_id: 6583}
+    - {name: "Rudy Gobert", total: 1863, espn_id: 3032976}
+    - {name: "Elton Brand", total: 1828}
+    - {name: "Jermaine O'Neal", total: 1820}
+    - {name: "Elvin Hayes", total: 1771}
+    - {name: "Serge Ibaka", total: 1759}
+    - {name: "Artis Gilmore", total: 1747}
+    - {name: "Moses Malone", total: 1733}
+tpm:
+  label: 3-pointers made
+  short: 3PM
+  source: {label: "Wikipedia, all-time 3-pointers made leaders (cites NBA.com and Basketball-Reference)", url: "https://en.wikipedia.org/wiki/List_of_NBA_career_3-point_scoring_leaders", checked: "2026-12-04"}
+  rows:
+    - {name: "Stephen Curry", total: 4291, espn_id: 3975}
+    - {name: "James Harden", total: 3442, espn_id: 3992}
+    - {name: "Ray Allen", total: 2973}
+    - {name: "Klay Thompson", total: 2972, espn_id: 6475}
+    - {name: "Damian Lillard", total: 2860, espn_id: 6606}
+    - {name: "LeBron James", total: 2659, espn_id: 1966}
+    - {name: "Reggie Miller", total: 2560}
+    - {name: "Paul George", total: 2507, espn_id: 4251}
+    - {name: "Kyle Korver", total: 2450}
+    - {name: "Kevin Durant", total: 2414, espn_id: 3202}
+    - {name: "Vince Carter", total: 2290}
+    - {name: "Jason Terry", total: 2282}
+    - {name: "Buddy Hield", total: 2245, espn_id: 2990984}
+    - {name: "Jamal Crawford", total: 2221}
+    - {name: "Kyle Lowry", total: 2209}
+    - {name: "CJ McCollum", total: 2205, espn_id: 2490149}
+    - {name: "Paul Pierce", total: 2143}
+    - {name: "Eric Gordon", total: 2092}
+    - {name: "Tim Hardaway Jr.", total: 2078, espn_id: 2528210}
+    - {name: "Mike Conley", total: 2000, espn_id: 3195}
+    - {name: "Jason Kidd", total: 1988}
+    - {name: "Dirk Nowitzki", total: 1982}
+    - {name: "Joe Johnson", total: 1978}
+    - {name: "JJ Redick", total: 1950}
+    - {name: "J. R. Smith", total: 1930}
+    - {name: "Kyrie Irving", total: 1925, espn_id: 6442}
+    - {name: "Donovan Mitchell", total: 1890, espn_id: 3908809}
+    - {name: "Chris Paul", total: 1870}
+    - {name: "Wesley Matthews", total: 1845}
+    - {name: "Nicolas Batum", total: 1842}
+ftm:
+  label: free throws made
+  short: FTM
+  source: {label: "Wikipedia, all-time free throws made leaders (cites NBA.com and Basketball-Reference)", url: "https://en.wikipedia.org/wiki/List_of_NBA_career_free_throw_scoring_leaders", checked: "2026-12-04"}
+  rows:
+    - {name: "Karl Malone", total: 9787}
+    - {name: "LeBron James", total: 8923, espn_id: 1966}
+    - {name: "James Harden", total: 8707, espn_id: 3992}
+    - {name: "Moses Malone", total: 8531}
+    - {name: "Kobe Bryant", total: 8378}
+    - {name: "Kevin Durant", total: 7811, espn_id: 3202}
+    - {name: "Oscar Robertson", total: 7694}
+    - {name: "Michael Jordan", total: 7327}
+    - {name: "Dirk Nowitzki", total: 7240}
+    - {name: "Jerry West", total: 7160}
+    - {name: "DeMar DeRozan", total: 6966, espn_id: 3978}
+    - {name: "Paul Pierce", total: 6918}
+    - {name: "Adrian Dantley", total: 6832}
+    - {name: "Kareem Abdul-Jabbar", total: 6712}
+    - {name: "Dolph Schayes", total: 6712}
+    - {name: "Allen Iverson", total: 6375}
+    - {name: "Charles Barkley", total: 6349}
+    - {name: "Carmelo Anthony", total: 6320}
+    - {name: "Reggie Miller", total: 6237}
+    - {name: "Bob Pettit", total: 6182}
+    - {name: "Russell Westbrook", total: 6109}
+    - {name: "Wilt Chamberlain", total: 6057}
+    - {name: "David Robinson", total: 6035}
+    - {name: "Dominique Wilkins", total: 6031}
+    - {name: "Shaquille O'Neal", total: 5935}
+    - {name: "Tim Duncan", total: 5896}
+    - {name: "Elgin Baylor", total: 5763}
+    - {name: "Dwyane Wade", total: 5708}
+    - {name: "Hakeem Olajuwon", total: 5423}
+    - {name: "Lenny Wilkens", total: 5394}
+td3:
+  label: triple-doubles
+  short: TD
+  source: {label: "Wikipedia, all-time triple-doubles leaders (cites NBA.com and Basketball-Reference)", url: "https://en.wikipedia.org/wiki/List_of_NBA_career_triple-double_leaders", checked: "2026-12-04"}
+  rows:
+    - {name: "Russell Westbrook", total: 209}
+    - {name: "Nikola Jokić", total: 203, espn_id: 3112335}
+    - {name: "Oscar Robertson", total: 181}
+    - {name: "Magic Johnson", total: 138}
+    - {name: "LeBron James", total: 126, espn_id: 1966}
+    - {name: "Jason Kidd", total: 107}
+    - {name: "Luka Dončić", total: 90, espn_id: 3945274}
+    - {name: "James Harden", total: 82, espn_id: 3992}
+    - {name: "Wilt Chamberlain", total: 78}
+    - {name: "Domantas Sabonis", total: 69, espn_id: 3155942}
+    - {name: "Larry Bird", total: 59}
+    - {name: "Giannis Antetokounmpo", total: 58, espn_id: 3032977}
+    - {name: "Fat Lever", total: 43}
+    - {name: "Bob Cousy", total: 33}
+    - {name: "Josh Giddey", total: 33, espn_id: 4871145}
+    - {name: "Draymond Green", total: 33, espn_id: 6589}
+    - {name: "Ben Simmons", total: 33, espn_id: 3907387}
+    - {name: "Rajon Rondo", total: 32}
+    - {name: "John Havlicek", total: 31}
+    - {name: "Grant Hill", total: 29}
+    - {name: "Michael Jordan", total: 28}
+    - {name: "Elgin Baylor", total: 26}
+    - {name: "Clyde Drexler", total: 25}
+    - {name: "Walt Frazier", total: 23}
+    - {name: "Kareem Abdul-Jabbar", total: 21}
+gp:
+  label: games played
+  short: GP
+  source: {label: "Wikipedia, all-time games played leaders (cites NBA.com and Basketball-Reference)", url: "https://en.wikipedia.org/wiki/List_of_NBA_career_games_played_leaders", checked: "2026-12-04"}
+  rows:
+    - {name: "LeBron James", total: 1639, espn_id: 1966}
+    - {name: "Robert Parish", total: 1611}
+    - {name: "Kareem Abdul-Jabbar", total: 1560}
+    - {name: "Vince Carter", total: 1541}
+    - {name: "Dirk Nowitzki", total: 1522}
+    - {name: "John Stockton", total: 1504}
+    - {name: "Karl Malone", total: 1476}
+    - {name: "Kevin Garnett", total: 1462}
+    - {name: "Kevin Willis", total: 1424}
+    - {name: "Jason Terry", total: 1410}
+    - {name: "Tim Duncan", total: 1392}
+    - {name: "Jason Kidd", total: 1391}
+    - {name: "Reggie Miller", total: 1389}
+    - {name: "Clifford Robinson", total: 1380}
+    - {name: "Chris Paul", total: 1370}
+    - {name: "Kobe Bryant", total: 1346}
+    - {name: "Paul Pierce", total: 1343}
+    - {name: "Gary Payton", total: 1335}
+    - {name: "Moses Malone", total: 1329}
+    - {name: "Jamal Crawford", total: 1327}
+    - {name: "Buck Williams", total: 1307}
+    - {name: "Andre Miller", total: 1304}
+    - {name: "Elvin Hayes", total: 1303}
+    - {name: "Russell Westbrook", total: 1301}
+    - {name: "Ray Allen", total: 1300}
+    - {name: "Mark Jackson", total: 1296}
+    - {name: "Derek Fisher", total: 1287}
+    - {name: "Sam Perkins", total: 1286}
+    - {name: "Charles Oakley", total: 1282}
+    - {name: "DeMar DeRozan", total: 1281, espn_id: 3978}

@@ -35,6 +35,8 @@ def main():
             target = date.fromisoformat(slate["date"]) + timedelta(days=1)
         if a.days > 1:   # the site only keeps today and the next game day
             output.finalize(built)
+        from . import milestones
+        milestones.recap()   # compares everyone's career totals with the last build; never stops the build
     elif a.cmd == "nfl":
         from . import nfl
         slates = nfl.run(date.fromisoformat(a.date) if a.date else None)
