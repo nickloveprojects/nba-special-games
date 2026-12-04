@@ -482,6 +482,7 @@ a.wx:hover{color:var(--ink)}
     <section id="hx-beef" hidden><h2 class="sec">Beef of the day</h2><div id="hx-bf"></div></section>
     <section id="hx-hero" hidden><h2 class="sec">Hometown hero</h2><div id="hx-hm"></div></section>
   </div>
+  <section id="hx-hit" hidden><h2 class="sec">Milestones just hit <small>last few days</small></h2><div class="mini" style="--c:var(--teal-line)" id="hx-hitl"></div></section>
   <section id="hx-bd" hidden><h2 class="sec">Birthdays <small id="hx-bdw"></small></h2><div class="mini" style="--c:var(--yellow-line)" id="hx-bdl"></div></section>
 </main>
 <main id="wxv" class="view" hidden>
@@ -936,6 +937,17 @@ async function homeInfo(){
     }catch(e){}
   }
   try{drawHome(S)}catch(e){}
+  try{await drawHits()}catch(e){}
+}
+const STATN={pts:"points",fgm:"field goals",ast:"assists",reb:"rebounds",stl:"steals",blk:"blocks",tpm:"threes",ftm:"free throws",td3:"triple-doubles",gp:"games"};
+async function drawHits(){
+  const d=await (await fetch("data/milestones.json")).json();
+  const cut=new Date(Date.now()-3*864e5).toLocaleDateString("en-CA",{timeZone:"America/New_York"});
+  const ev=(d.events||[]).filter(e=>e.date>=cut).slice(0,8);
+  if(!ev.length) return;
+  $("hx-hitl").innerHTML=ev.map(e=>{const src=(e.sources||[])[0],day=new Date(e.date+"T12:00").toLocaleDateString(undefined,{month:"short",day:"numeric"});
+    return `<div class="hrow"><img src="https://a.espncdn.com/i/headshots/nba/players/full/${esc(e.id)}.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span><b>${esc(e.name)}</b><em>${esc(e.headline)}</em><small>NBA \u00b7 ${esc(STATN[e.stat]||e.stat)} \u00b7 counted in our ${esc(day)} update${src?` \u00b7 Source: ${esc(src.label)}`:""}</small></span></div>`}).join("");
+  $("hx-hit").hidden=false;
 }
 let wxData=null,wxLoading=false;
 const etHour=u=>new Date(u).toLocaleTimeString("en-US",{hour:"numeric",timeZone:"America/New_York"});
