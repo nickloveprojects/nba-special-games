@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-03T21:15:58Z",
+ "generated_at": "2026-12-04T10:51:42Z",
  "season": "2026-27",
  "games": 2,
  "entries": [
@@ -516,7 +516,7 @@
    "matchup": {
     "notes": {
      "pts": "DAL gives up the 20th-most points to forwards (40.0 a game, 21 games).",
-     "reb": "DAL gives up the 20th-most rebounds to forwards (17.2 a game, 21 games).",
+     "reb": "DAL gives up the 21st-most rebounds to forwards (17.2 a game, 21 games).",
      "ast": "DAL gives up the 16th-most assists to forwards (7.9 a game, 21 games)."
     },
     "group": "F",
@@ -530,9 +530,9 @@
      },
      "reb": {
       "value": 17.2,
-      "rank": 20,
+      "rank": 21,
       "of": 30,
-      "color": "yellow"
+      "color": "red"
      },
      "ast": {
       "value": 7.9,
@@ -541,7 +541,7 @@
       "color": "yellow"
      }
     },
-    "score": 39,
+    "score": 38,
     "grade": "D",
     "color": "yellow",
     "best": "ast",
@@ -629,11 +629,11 @@
    ],
    "score": 13.77,
    "stats": {
-    "gp": 4,
-    "min": 15.3,
-    "pts": 9.8,
-    "reb": 5.5,
-    "ast": 0.5
+    "gp": 5,
+    "min": 18.2,
+    "pts": 11.0,
+    "reb": 6.2,
+    "ast": 0.6
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4870562",
    "recent": {
@@ -799,8 +799,8 @@
    "matchup": {
     "notes": {
      "pts": "ATL gives up the 14th-most points to forwards (42.1 a game, 21 games).",
-     "reb": "ATL gives up the 12th-most rebounds to forwards (18.4 a game, 21 games).",
-     "ast": "ATL gives up the 24th-most assists to forwards (7.5 a game, 21 games)."
+     "reb": "ATL gives up the 11th-most rebounds to forwards (18.4 a game, 21 games).",
+     "ast": "ATL gives up the 25th-most assists to forwards (7.5 a game, 21 games)."
     },
     "group": "F",
     "games": 21,
@@ -813,13 +813,13 @@
      },
      "reb": {
       "value": 18.4,
-      "rank": 12,
+      "rank": 11,
       "of": 30,
       "color": "yellow"
      },
      "ast": {
       "value": 7.5,
-      "rank": 24,
+      "rank": 25,
       "of": 30,
       "color": "red"
      }
@@ -828,14 +828,10 @@
     "grade": "C",
     "color": "yellow",
     "best": "reb",
-    "note": "ATL gives up the 12th-most rebounds to forwards (18.4 a game, 21 games)."
+    "note": "ATL gives up the 11th-most rebounds to forwards (18.4 a game, 21 games)."
    },
-   "injury": {
-    "status": "Day-To-Day",
-    "note": "Barlow (back) is out for Wednesday's game against the Nuggets, Austin Krell of Vertical 76 reports.",
-    "date": "2026-12-03T05:37Z"
-   },
-   "status_note": "Day-To-Day",
+   "injury": null,
+   "status_note": null,
    "career": [
     {
      "kind": "revenge",
@@ -1137,8 +1133,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "Brown (hamstring) has been ruled out for Wednesday's game against Denver,",
-    "date": "2026-12-02T18:09Z"
+    "note": "Brown (hamstring) is out for Friday's game against Atlanta.",
+    "date": "2026-12-03T22:04Z"
    },
    "status_note": "Out",
    "career": [
@@ -1198,11 +1194,11 @@
    ],
    "score": 10,
    "stats": {
-    "gp": 12,
-    "min": 14.8,
-    "pts": 5.1,
-    "reb": 1.2,
-    "ast": 1.7
+    "gp": 13,
+    "min": 13.8,
+    "pts": 4.7,
+    "reb": 1.1,
+    "ast": 1.5
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4432107",
    "recent": {
@@ -1416,8 +1412,8 @@
    },
    "injury": {
     "status": "Day-To-Day",
-    "note": "Sasser is out for Wednesday's game against the Magic due to left tibialis posterior tendinopathy.",
-    "date": "2026-12-03T05:53Z"
+    "note": "Sasser (leg) is listed as doubtful for Friday's game against the Spurs.",
+    "date": "2026-12-03T22:51Z"
    },
    "status_note": "Day-To-Day",
    "career": [
@@ -1601,37 +1597,37 @@
    "opponent_logo": "img/teams/SAS.png",
    "matchup": {
     "notes": {
-     "pts": "SAS gives up the 29th-most points to forwards (36.7 a game, 23 games).",
-     "reb": "SAS gives up the 22nd-most rebounds to forwards (17.0 a game, 23 games).",
-     "ast": "SAS gives up the 13th-most assists to forwards (8.2 a game, 23 games)."
+     "pts": "SAS gives up the 28th-most points to forwards (36.7 a game, 23 games).",
+     "reb": "SAS gives up the 23rd-most rebounds to forwards (17.0 a game, 23 games).",
+     "ast": "SAS gives up the 12th-most assists to forwards (8.2 a game, 23 games)."
     },
     "group": "F",
     "games": 23,
     "stats": {
      "pts": {
       "value": 36.7,
-      "rank": 29,
+      "rank": 28,
       "of": 30,
       "color": "red"
      },
      "reb": {
       "value": 17.0,
-      "rank": 22,
+      "rank": 23,
       "of": 30,
       "color": "red"
      },
      "ast": {
       "value": 8.2,
-      "rank": 13,
+      "rank": 12,
       "of": 30,
       "color": "yellow"
      }
     },
-    "score": 30,
+    "score": 31,
     "grade": "D",
     "color": "red",
     "best": "ast",
-    "note": "SAS gives up the 13th-most assists to forwards (8.2 a game, 23 games)."
+    "note": "SAS gives up the 12th-most assists to forwards (8.2 a game, 23 games)."
    },
    "injury": {
     "status": "Out",
