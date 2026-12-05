@@ -1,36 +1,34 @@
-# Beef candidates (run 2026-12-04)
+# Beef candidates (run 2026-12-05)
 
-Games checked: NBA 2026-12-04 (PHI@ATL, SAS@DAL) and 2026-12-05 (BOS@DET, MEM@POR); NFL Sunday 2026-12-06 (12 games). Monday's DAL@SEA (12-07) is outside the 2-day window.
+Games checked: NBA 2026-12-05 (BOS@DET, MEM@POR); NFL 2026-12-06 (12 games) and 2026-12-07 (DAL@SEA). web/data has no NBA slate for 12-06 or 12-07, so no NBA games on those days were checked.
 Nothing here has been added to config/rivalries*.yaml. Say yes/no.
 
+**No new candidates.** The one below was also listed on 12-04 and is not in the config yet.
+
 ## 1. Kayvon Thibodeaux vs. Kyle Juszczyk: SF @ NYG, 2026-12-06 (1:00 PM ET)
-- Kind: Backstory (pregame comments from Thibodeaux only; I found no reply from Juszczyk to him)
-- Reason (checkable): Before the Dec. 6 game, Thibodeaux said Juszczyk "put a target on his back" by speaking publicly about trash talk he heard from a Seahawks player.
-- Sources: ESPN (Dec 3, 2026); Giants Wire via Yahoo (Dec 4, 2026).
+- Kind: Backstory (comments from Thibodeaux only; I found no reply from Juszczyk to him)
+- Reason (checkable): Before the Dec. 6, 2026 game, Thibodeaux said Juszczyk "put a target on his back" by talking publicly about what gets to him with trash talk.
+- Sources: [amNewYork, Dec 3, 2026](https://www.amny.com/sports/giants-kayvon-thibodeaux-juszczyk-12-3-26/); [NBC Sports, Dec 3, 2026](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kayvon-thibodeaux-kyle-juszczyk-put-on-a-target-on-his-back-with-recent-complaints) (both fetched this run)
 - Goes in config/rivalries_nfl.yaml if approved.
-- Note: Juszczyk is a fullback and has no entry in the 12-06 data. The config says cards are shown for QB/RB/WR/TE/K, so this may not display.
+- Note: Juszczyk is a fullback, and the config says cards are shown for QB/RB/WR/TE/K, so check that this will display.
 
 ```yaml
   - players: ["Kayvon Thibodeaux", "Kyle Juszczyk"]
     kind: Backstory
     date: "2026-12-03"
-    reason: "Before their Dec. 6, 2026 game, Thibodeaux said Juszczyk \"put a target on his back\" by speaking publicly about trash talk he heard from a Seahawks player."
+    reason: "Before their Dec. 6, 2026 game, Thibodeaux said Juszczyk \"put a target on his back\" by talking publicly about what gets to him with trash talk."
     sources:
-      - {label: "ESPN", url: "https://www.espn.com/nfl/story/_/id/50675017/giants-thibodeaux-juszczyk-broke-code-airing-trash-talk"}
-      - {label: "Giants Wire via Yahoo", url: "https://sports.yahoo.com/nfl/articles/giants-thibodeaux-calls-kyle-juszczyk-115536069.html"}
+      - {label: "amNewYork", url: "https://www.amny.com/sports/giants-kayvon-thibodeaux-juszczyk-12-3-26/"}
+      - {label: "NBC Sports", url: "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kayvon-thibodeaux-kyle-juszczyk-put-on-a-target-on-his-back-with-recent-complaints"}
 ```
 
-## No new NBA candidates
+## Checked and not listed
+- Rhamondre Stevenson / Matt Milano (BUF@NE): [ClutchPoints, Dec 15, 2025](https://clutchpoints.com/nfl/patriots-news-rhamondre-stevenson-calls-scuffle-matt-milano-dumb-decision) confirms a brief scuffle, but I could not confirm Milano is on a 2026 roster.
+- C.J. Gardner-Johnson / Efton Chism III (BUF@NE): Oct. 2026 jab confirmed ([WFMD](https://www.wfmd.com/2026/10/05/the-bills-and-patriots-are-talking-trash-about-each-other-and-the-verbal-joust-is-very-entertaining/)); the 12-04 run found Gardner-Johnson was reportedly cut by the Bills (not rechecked).
+- Jeffery Simmons / Sam Cosmi (WSH@TEN): 2024 scuffle ([Fox News, Dec 1, 2024](https://www.foxnews.com/sports/commanders-titans-players-get-heated-kerfuffle-amid-early-domination)); the 12-04 run found Simmons was traded to the Bears (not rechecked).
+- Cameron Jordan / Tristan Wirfs: Jan. 2026 exchange ([SI](https://www.si.com/nfl/buccaneers/onsi/news/buccaneers-tristan-wirfs-saints-cam-jordan-trade-blows-over-podcast-comments-2026)), but the Saints and Buccaneers do not play each other in this window.
+- Ja Morant vs. Grizzlies (MEM@POR): search headlines say he holds no grudge; no Grizzlies player named in anything confirmed.
 
-## Checked and rejected
-- Jeffery Simmons / Sam Cosmi (WSH@TEN): they were in a 2024 scuffle (Fox News), but Simmons was traded to the Bears in Oct 2026 (search headlines from NFL.com and NBC Sports).
-- C.J. Gardner-Johnson / Efton Chism III (BUF@NE): jab on Oct 4, 2026 (Boston.com), but the Bills reportedly cut Gardner-Johnson in early November.
-- Dyson Daniels / Trendon Watford (PHI@ATL): March 2026 confrontation (Roundtable), but Watford signed with the Pelicans (Hoops Rumors headline).
-- Ja Morant vs. Grizzlies (MEM@POR): he said he has no hard feelings (Bleacher Report, Oct 28); no Grizzlies player named.
-- Jaylen Waddle vs. Dolphins (MIA@DEN): the article fetched had no player quotes about each other.
-
-## Could not verify
-- Rhamondre Stevenson / Matt Milano scuffle, 2025 (BUF@NE): I could not confirm Milano's current team, and did not fetch the incident articles.
-- SF Chronicle piece on other Giants players' replies to Juszczyk: page could not be fetched.
+## Limits of this run
+- Searches were not exhaustive; several NFL matchups got only a shared two-game search.
 - Names are spelled as in the articles; ESPN rosters were not checked directly.
-- Searches were not exhaustive, especially for the smaller NFL matchups.
