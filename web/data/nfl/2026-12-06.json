@@ -23,12 +23,12 @@
    "tip_utc": "2026-12-06T21:05:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 30,
-    "wind": 8,
-    "gust": 15,
-    "rain": 62
+    "temp": 28,
+    "wind": 5,
+    "gust": 9,
+    "rain": 34
    },
-   "weather_text": "30\u00b0F, wind 8 mph, 62% rain",
+   "weather_text": "28\u00b0F, wind 5 mph, 34% rain",
    "arena": "Empower Field at Mile High",
    "location": "Denver, CO",
    "categories": [
@@ -156,20 +156,20 @@
     "lines": [
      {
       "label": "Rec",
-      "proj": 3.1,
+      "proj": 3.2,
       "lo": 0.9,
-      "hi": 4.3
+      "hi": 4.5
      },
      {
       "label": "Rec yds",
-      "proj": 40,
-      "lo": 11,
-      "hi": 58
+      "proj": 41,
+      "lo": 12,
+      "hi": 60
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.92,
+    "weather_factor": 0.95,
     "opp_factor": 0.92,
     "locked": false
    },
@@ -213,12 +213,12 @@
    "tip_utc": "2026-12-06T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 58,
-    "wind": 11,
-    "gust": 23,
-    "rain": 16
+    "temp": 60,
+    "wind": 7,
+    "gust": 17,
+    "rain": 97
    },
-   "weather_text": "58\u00b0F, wind 11 mph",
+   "weather_text": "60\u00b0F, wind 7 mph, 97% rain",
    "arena": "Huntington Bank Field",
    "location": "Cleveland, OH",
    "categories": [
@@ -417,11 +417,11 @@
    "weather": {
     "indoor": false,
     "temp": 70,
-    "wind": 14,
-    "gust": 35,
-    "rain": 95
+    "wind": 10,
+    "gust": 28,
+    "rain": 90
    },
-   "weather_text": "70\u00b0F, wind 14 mph, 95% rain",
+   "weather_text": "70\u00b0F, wind 10 mph, 90% rain",
    "arena": "Nissan Stadium",
    "location": "Nashville, TN",
    "categories": [
@@ -626,12 +626,12 @@
    "tip_utc": "2026-12-06T21:05:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 30,
-    "wind": 8,
-    "gust": 15,
-    "rain": 62
+    "temp": 28,
+    "wind": 5,
+    "gust": 9,
+    "rain": 34
    },
-   "weather_text": "30\u00b0F, wind 8 mph, 62% rain",
+   "weather_text": "28\u00b0F, wind 5 mph, 34% rain",
    "arena": "Empower Field at Mile High",
    "location": "Denver, CO",
    "categories": [
@@ -759,20 +759,20 @@
     "lines": [
      {
       "label": "Rec",
-      "proj": 3.3,
+      "proj": 3.4,
       "lo": 0.0,
-      "hi": 7.3
+      "hi": 7.5
      },
      {
       "label": "Rec yds",
-      "proj": 32,
+      "proj": 33,
       "lo": 0,
-      "hi": 67
+      "hi": 69
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.92,
+    "weather_factor": 0.95,
     "opp_factor": 1.08,
     "locked": false
    },
@@ -817,11 +817,11 @@
    "weather": {
     "indoor": false,
     "temp": 70,
-    "wind": 14,
-    "gust": 35,
-    "rain": 95
+    "wind": 10,
+    "gust": 28,
+    "rain": 90
    },
-   "weather_text": "70\u00b0F, wind 14 mph, 95% rain",
+   "weather_text": "70\u00b0F, wind 10 mph, 90% rain",
    "arena": "Nissan Stadium",
    "location": "Nashville, TN",
    "categories": [
@@ -1198,12 +1198,12 @@
    "tip_utc": "2026-12-07T01:20:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 60,
-    "wind": 15,
-    "gust": 42,
-    "rain": 97
+    "temp": 57,
+    "wind": 11,
+    "gust": 29,
+    "rain": 79
    },
-   "weather_text": "60\u00b0F, wind 15 mph, 97% rain",
+   "weather_text": "57\u00b0F, wind 11 mph, 79% rain",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "categories": [
@@ -1511,12 +1511,12 @@
    "tip_utc": "2026-12-06T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 50,
-    "wind": 8,
-    "gust": 17,
-    "rain": 99
+    "temp": 49,
+    "wind": 13,
+    "gust": 24,
+    "rain": 87
    },
-   "weather_text": "50\u00b0F, wind 8 mph, 99% rain",
+   "weather_text": "49\u00b0F, wind 13 mph, 87% rain",
    "arena": "Soldier Field",
    "location": "Chicago, IL",
    "categories": [
@@ -1680,11 +1680,11 @@
    "weather": {
     "indoor": false,
     "temp": 70,
-    "wind": 14,
-    "gust": 35,
-    "rain": 95
+    "wind": 10,
+    "gust": 28,
+    "rain": 90
    },
-   "weather_text": "70\u00b0F, wind 14 mph, 95% rain",
+   "weather_text": "70\u00b0F, wind 10 mph, 90% rain",
    "arena": "Nissan Stadium",
    "location": "Nashville, TN",
    "categories": [
@@ -1864,12 +1864,12 @@
    "tip_utc": "2026-12-06T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 80,
-    "wind": 9,
+    "temp": 79,
+    "wind": 8,
     "gust": 14,
-    "rain": 0
+    "rain": 1
    },
-   "weather_text": "80\u00b0F, wind 9 mph",
+   "weather_text": "79\u00b0F, wind 8 mph",
    "arena": "Raymond James Stadium",
    "location": "Tampa, FL",
    "categories": [
@@ -2036,11 +2036,11 @@
    "weather": {
     "indoor": false,
     "temp": 70,
-    "wind": 14,
-    "gust": 35,
-    "rain": 95
+    "wind": 10,
+    "gust": 28,
+    "rain": 90
    },
-   "weather_text": "70\u00b0F, wind 14 mph, 95% rain",
+   "weather_text": "70\u00b0F, wind 10 mph, 90% rain",
    "arena": "Nissan Stadium",
    "location": "Nashville, TN",
    "categories": [
@@ -2180,11 +2180,11 @@
    "weather": {
     "indoor": false,
     "temp": 40,
-    "wind": 5,
-    "gust": 15,
+    "wind": 6,
+    "gust": 13,
     "rain": 0
    },
-   "weather_text": "40\u00b0F, wind 5 mph",
+   "weather_text": "40\u00b0F, wind 6 mph",
    "arena": "Gillette Stadium",
    "location": "Foxborough, MA",
    "categories": [
@@ -2387,7 +2387,7 @@
     "games_used": 10,
     "sims": 1000,
     "weather_factor": 1.0,
-    "opp_factor": 0.87,
+    "opp_factor": 0.88,
     "locked": false
    },
    "tags": [
@@ -2426,11 +2426,11 @@
    "weather": {
     "indoor": false,
     "temp": 70,
-    "wind": 14,
-    "gust": 35,
-    "rain": 95
+    "wind": 10,
+    "gust": 28,
+    "rain": 90
    },
-   "weather_text": "70\u00b0F, wind 14 mph, 95% rain",
+   "weather_text": "70\u00b0F, wind 10 mph, 90% rain",
    "arena": "Nissan Stadium",
    "location": "Nashville, TN",
    "categories": [
@@ -2623,11 +2623,11 @@
    "weather": {
     "indoor": false,
     "temp": 40,
-    "wind": 5,
-    "gust": 15,
+    "wind": 6,
+    "gust": 13,
     "rain": 0
    },
-   "weather_text": "40\u00b0F, wind 5 mph",
+   "weather_text": "40\u00b0F, wind 6 mph",
    "arena": "Gillette Stadium",
    "location": "Foxborough, MA",
    "categories": [
@@ -2807,12 +2807,12 @@
    "tip_utc": "2026-12-06T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 58,
-    "wind": 11,
-    "gust": 23,
-    "rain": 16
+    "temp": 60,
+    "wind": 7,
+    "gust": 17,
+    "rain": 97
    },
-   "weather_text": "58\u00b0F, wind 11 mph",
+   "weather_text": "60\u00b0F, wind 7 mph, 97% rain",
    "arena": "Huntington Bank Field",
    "location": "Cleveland, OH",
    "categories": [
@@ -2906,20 +2906,20 @@
    },
    "matchup": {
     "notes": {
-     "rec_yds": "CIN gives up the 19th-most receiving yards to receivers (123.8 a game, 11 games).",
-     "rec": "CIN gives up the 19th-most catches to receivers (9.2 a game, 11 games)."
+     "rec_yds": "CIN gives up the 19th-most receiving yards to receivers (117.4 a game, 11 games).",
+     "rec": "CIN gives up the 19th-most catches to receivers (8.7 a game, 11 games)."
     },
     "group": "WR",
     "games": 11,
     "stats": {
      "rec_yds": {
-      "value": 123.8,
+      "value": 117.4,
       "rank": 19,
       "of": 32,
       "color": "yellow"
      },
      "rec": {
-      "value": 9.2,
+      "value": 8.7,
       "rank": 19,
       "of": 32,
       "color": "yellow"
@@ -2933,7 +2933,7 @@
     "grade": "C",
     "color": "yellow",
     "best": "rec_yds",
-    "note": "CIN gives up the 19th-most receiving yards to receivers (123.8 a game, 11 games)."
+    "note": "CIN gives up the 19th-most receiving yards to receivers (117.4 a game, 11 games)."
    },
    "career": [],
    "projection": {
@@ -2948,13 +2948,13 @@
       "label": "Rec yds",
       "proj": 46,
       "lo": 7,
-      "hi": 106
+      "hi": 107
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.97,
-    "opp_factor": 0.97,
+    "weather_factor": 1.0,
+    "opp_factor": 0.95,
     "locked": false
    },
    "tags": [
@@ -2991,11 +2991,11 @@
    "weather": {
     "indoor": false,
     "temp": 40,
-    "wind": 5,
-    "gust": 15,
+    "wind": 6,
+    "gust": 13,
     "rain": 0
    },
-   "weather_text": "40\u00b0F, wind 5 mph",
+   "weather_text": "40\u00b0F, wind 6 mph",
    "arena": "Gillette Stadium",
    "location": "Foxborough, MA",
    "categories": [
@@ -3259,5 +3259,5 @@
   }
  ],
  "warnings": [],
- "generated_at": "2026-12-05T03:13:35+00:00"
+ "generated_at": "2026-12-05T21:19:33+00:00"
 }
