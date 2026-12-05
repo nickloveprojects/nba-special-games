@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T21:26:47Z",
+ "generated_at": "2026-12-05T03:12:21Z",
  "season": "2026-27",
  "games": 2,
  "entries": [
@@ -316,7 +316,7 @@
     "minutes": 14,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -872,7 +872,7 @@
     "minutes": 29,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -1155,7 +1155,7 @@
     "minutes": 19,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -1697,11 +1697,11 @@
     "note": "SAS gives up the 2nd-most rebounds to guards (17.6 a game, 23 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "Sasser (leg) is listed as doubtful for Friday's game against the Spurs.",
-    "date": "2026-12-03T22:51Z"
+    "status": "Out",
+    "note": "Sasser (leg) won't play Friday against the Spurs.",
+    "date": "2026-12-05T01:44Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [
     {
      "kind": "hometown",
@@ -1714,33 +1714,7 @@
      "scope": ""
     }
    ],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 4,
-      "lo": 0,
-      "hi": 13
-     },
-     {
-      "label": "Reb",
-      "proj": 1.0,
-      "lo": 0,
-      "hi": 2
-     },
-     {
-      "label": "Ast",
-      "proj": 1.3,
-      "lo": 0,
-      "hi": 4
-     }
-    ],
-    "games_used": 13,
-    "minutes": 12,
-    "sims": 1000,
-    "opp_factor": 0.99,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 5279129,
