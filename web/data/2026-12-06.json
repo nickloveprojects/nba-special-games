@@ -1,0 +1,5278 @@
+{
+ "date": "2026-12-06",
+ "generated_at": "2026-12-05T21:18:31Z",
+ "season": "2026-27",
+ "games": 7,
+ "entries": [
+  {
+   "player_id": 2991235,
+   "name": "Steven Adams",
+   "team": "HOU",
+   "team_name": "Rockets",
+   "opponent": "PHX",
+   "opponent_name": "Suns",
+   "position": "C",
+   "jersey": "12",
+   "home_away": "home",
+   "game_id": "401937096",
+   "game_kind": "Regular season",
+   "tip": "3:30 PM ET",
+   "tip_utc": "2026-12-06T20:30:00+00:00",
+   "arena": "Toyota Center (Houston)",
+   "location": "Houston, TX",
+   "categories": [
+    "Milestone"
+   ],
+   "summary": "Needs 43 PTS to reach 7,000 career points.",
+   "tags": [
+    {
+     "category": "Milestone",
+     "kind": "round",
+     "stat": "pts",
+     "confidence": "high",
+     "headline": "Needs 43 PTS to reach 7,000 career points.",
+     "needed": 43,
+     "current": 6957,
+     "detail": "Steven Adams has 6,957 career regular-season points. Totals are through the last finished game.",
+     "sources": [
+      {
+       "label": "ESPN career totals",
+       "url": "https://www.espn.com/nba/"
+      }
+     ]
+    }
+   ],
+   "score": 30,
+   "stats": {
+    "gp": 7,
+    "min": 13.7,
+    "pts": 3.9,
+    "reb": 4.6,
+    "ast": 1.1
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/2991235",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401910072",
+       "date": "2026-12-01",
+       "venue": "HOU",
+       "opp": "TOR",
+       "tm": "HOU",
+       "home": true,
+       "result": "W",
+       "score": "119-114",
+       "min": 16,
+       "pts": 1,
+       "reb": 3,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401909323",
+       "date": "2026-11-25",
+       "venue": "HOU",
+       "opp": "PHX",
+       "tm": "HOU",
+       "home": true,
+       "result": "W",
+       "score": "116-104",
+       "min": 16,
+       "pts": 6,
+       "reb": 7,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401910043",
+       "date": "2026-11-23",
+       "venue": "HOU",
+       "opp": "LAC",
+       "tm": "HOU",
+       "home": true,
+       "result": "W",
+       "score": "116-104",
+       "min": 16,
+       "pts": 4,
+       "reb": 6,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401909312",
+       "date": "2026-11-20",
+       "venue": "DEN",
+       "opp": "DEN",
+       "tm": "HOU",
+       "home": false,
+       "result": "L",
+       "score": "133-124",
+       "min": 12,
+       "pts": 2,
+       "reb": 2,
+       "ast": 2,
+       "playoff": false
+      },
+      {
+       "gid": "401910008",
+       "date": "2026-11-18",
+       "venue": "IND",
+       "opp": "IND",
+       "tm": "HOU",
+       "home": false,
+       "result": "W",
+       "score": "119-104",
+       "min": 16,
+       "pts": 4,
+       "reb": 5,
+       "ast": 2,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 3.4,
+     "reb": 4.6,
+     "ast": 1.2,
+     "min": 15.2
+    },
+    "vs": {
+     "opp": "PHX",
+     "games": [
+      {
+       "gid": "401909323",
+       "date": "2026-11-25",
+       "venue": "HOU",
+       "opp": "PHX",
+       "tm": "HOU",
+       "home": true,
+       "result": "W",
+       "score": "116-104",
+       "min": 16,
+       "pts": 6,
+       "reb": 7,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401810360",
+       "date": "2026-01-05",
+       "venue": "HOU",
+       "opp": "PHX",
+       "tm": "HOU",
+       "home": true,
+       "result": "W",
+       "score": "100-97",
+       "min": 31,
+       "pts": 8,
+       "reb": 11,
+       "ast": 2,
+       "playoff": false
+      },
+      {
+       "gid": "401810201",
+       "date": "2025-12-05",
+       "venue": "HOU",
+       "opp": "PHX",
+       "tm": "HOU",
+       "home": true,
+       "result": "W",
+       "score": "117-98",
+       "min": 30,
+       "pts": 4,
+       "reb": 8,
+       "ast": 3,
+       "playoff": false
+      },
+      {
+       "gid": "401810145",
+       "date": "2025-11-24",
+       "venue": "PHX",
+       "opp": "PHX",
+       "tm": "HOU",
+       "home": false,
+       "result": "W",
+       "score": "114-92",
+       "min": 16,
+       "pts": 6,
+       "reb": 7,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401705654",
+       "date": "2025-03-30",
+       "venue": "PHX",
+       "opp": "PHX",
+       "tm": "HOU",
+       "home": false,
+       "result": "W",
+       "score": "148-109",
+       "min": 12,
+       "pts": 6,
+       "reb": 3,
+       "ast": 0,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 6.0,
+     "reb": 7.2,
+     "ast": 1.2,
+     "min": 21.0,
+     "note": "No games vs PHX in the last 3 seasons."
+    }
+   },
+   "headshot": "img/players/2991235.png",
+   "team_logo": "img/teams/HOU.png",
+   "opponent_logo": "img/teams/PHX.png",
+   "matchup": {
+    "notes": {
+     "pts": "PHX gives up the 3rd-most points to centers (16.7 a game, 21 games).",
+     "reb": "PHX gives up the 5th-most rebounds to centers (11.9 a game, 21 games).",
+     "ast": "PHX gives up the 2nd-most assists to centers (3.8 a game, 21 games)."
+    },
+    "group": "C",
+    "games": 21,
+    "stats": {
+     "pts": {
+      "value": 16.7,
+      "rank": 3,
+      "of": 30,
+      "color": "green"
+     },
+     "reb": {
+      "value": 11.9,
+      "rank": 5,
+      "of": 30,
+      "color": "green"
+     },
+     "ast": {
+      "value": 3.8,
+      "rank": 2,
+      "of": 30,
+      "color": "green"
+     }
+    },
+    "score": 92,
+    "grade": "A",
+    "color": "green",
+    "best": "ast",
+    "note": "PHX gives up the 2nd-most assists to centers (3.8 a game, 21 games)."
+   },
+   "injury": null,
+   "status_note": null,
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Pts",
+      "proj": 5,
+      "lo": 1,
+      "hi": 7
+     },
+     {
+      "label": "Reb",
+      "proj": 5.8,
+      "lo": 2,
+      "hi": 10
+     },
+     {
+      "label": "Ast",
+      "proj": 1.2,
+      "lo": 0,
+      "hi": 2
+     }
+    ],
+    "games_used": 7,
+    "minutes": 16,
+    "sims": 1000,
+    "opp_factor": 1.03,
+    "locked": false
+   }
+  },
+  {
+   "player_id": 4594268,
+   "name": "Anthony Edwards",
+   "team": "MIN",
+   "team_name": "Timberwolves",
+   "opponent": "LAC",
+   "opponent_name": "Clippers",
+   "position": "G",
+   "jersey": "5",
+   "home_away": "home",
+   "game_id": "401937100",
+   "game_kind": "Regular season",
+   "tip": "7:00 PM ET",
+   "tip_utc": "2026-12-07T00:00:00+00:00",
+   "arena": "Target Center",
+   "location": "Minneapolis, MN",
+   "categories": [
+    "Milestone"
+   ],
+   "summary": "Needs 13 PTS to reach 11,000 career points.",
+   "tags": [
+    {
+     "category": "Milestone",
+     "kind": "round",
+     "stat": "pts",
+     "confidence": "high",
+     "headline": "Needs 13 PTS to reach 11,000 career points.",
+     "needed": 13,
+     "current": 10987,
+     "detail": "Anthony Edwards has 10,987 career regular-season points. Totals are through the last finished game.",
+     "sources": [
+      {
+       "label": "ESPN career totals",
+       "url": "https://www.espn.com/nba/"
+      }
+     ]
+    }
+   ],
+   "score": 30,
+   "stats": {
+    "gp": 4,
+    "min": 33.8,
+    "pts": 33.3,
+    "reb": 4.8,
+    "ast": 3.5
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/4594268",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401909869",
+       "date": "2026-10-26",
+       "venue": "CLE",
+       "opp": "CLE",
+       "tm": "MIN",
+       "home": false,
+       "result": "L",
+       "score": "127-125 OT",
+       "min": 41,
+       "pts": 47,
+       "reb": 4,
+       "ast": 4,
+       "playoff": false
+      },
+      {
+       "gid": "401909864",
+       "date": "2026-10-25",
+       "venue": "MIN",
+       "opp": "TOR",
+       "tm": "MIN",
+       "home": true,
+       "result": "W",
+       "score": "117-94",
+       "min": 28,
+       "pts": 26,
+       "reb": 1,
+       "ast": 3,
+       "playoff": false
+      },
+      {
+       "gid": "401909845",
+       "date": "2026-10-23",
+       "venue": "ORL",
+       "opp": "ORL",
+       "tm": "MIN",
+       "home": false,
+       "result": "W",
+       "score": "115-93",
+       "min": 33,
+       "pts": 15,
+       "reb": 4,
+       "ast": 4,
+       "playoff": false
+      },
+      {
+       "gid": "401909091",
+       "date": "2026-10-21",
+       "venue": "MIA",
+       "opp": "MIA",
+       "tm": "MIN",
+       "home": false,
+       "result": "W",
+       "score": "131-106",
+       "min": 33,
+       "pts": 45,
+       "reb": 10,
+       "ast": 3,
+       "playoff": false
+      },
+      {
+       "gid": "401871157",
+       "date": "2026-05-15",
+       "venue": "MIN",
+       "opp": "SAS",
+       "tm": "MIN",
+       "home": true,
+       "result": "L",
+       "score": "139-109",
+       "min": 36,
+       "pts": 24,
+       "reb": 2,
+       "ast": 2,
+       "playoff": true
+      }
+     ],
+     "n": 5,
+     "pts": 31.4,
+     "reb": 4.2,
+     "ast": 3.2,
+     "min": 34.2
+    },
+    "vs": {
+     "opp": "LAC",
+     "games": [
+      {
+       "gid": "401810807",
+       "date": "2026-03-11",
+       "venue": "LAC",
+       "opp": "LAC",
+       "tm": "MIN",
+       "home": false,
+       "result": "L",
+       "score": "153-128",
+       "min": 35,
+       "pts": 36,
+       "reb": 2,
+       "ast": 5,
+       "playoff": false
+      },
+      {
+       "gid": "401810712",
+       "date": "2026-02-26",
+       "venue": "LAC",
+       "opp": "LAC",
+       "tm": "MIN",
+       "home": false,
+       "result": "W",
+       "score": "94-88",
+       "min": 36,
+       "pts": 31,
+       "reb": 3,
+       "ast": 5,
+       "playoff": false
+      },
+      {
+       "gid": "401810615",
+       "date": "2026-02-08",
+       "venue": "MIN",
+       "opp": "LAC",
+       "tm": "MIN",
+       "home": true,
+       "result": "L",
+       "score": "115-96",
+       "min": 35,
+       "pts": 23,
+       "reb": 4,
+       "ast": 2,
+       "playoff": false
+      },
+      {
+       "gid": "401810210",
+       "date": "2025-12-06",
+       "venue": "MIN",
+       "opp": "LAC",
+       "tm": "MIN",
+       "home": true,
+       "result": "W",
+       "score": "109-106",
+       "min": 37,
+       "pts": 15,
+       "reb": 6,
+       "ast": 4,
+       "playoff": false
+      },
+      {
+       "gid": "401705066",
+       "date": "2025-01-06",
+       "venue": "MIN",
+       "opp": "LAC",
+       "tm": "MIN",
+       "home": true,
+       "result": "W",
+       "score": "108-106",
+       "min": 37,
+       "pts": 37,
+       "reb": 7,
+       "ast": 8,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 28.4,
+     "reb": 4.4,
+     "ast": 4.8,
+     "min": 36.0,
+     "note": "No games vs LAC in the last 3 seasons."
+    }
+   },
+   "headshot": "img/players/4594268.png",
+   "team_logo": "img/teams/MIN.png",
+   "opponent_logo": "img/teams/LAC.png",
+   "matchup": {
+    "notes": {
+     "pts": "LAC gives up the 11th-most points to guards (58.0 a game, 21 games).",
+     "reb": "LAC gives up the 22nd-most rebounds to guards (14.4 a game, 21 games).",
+     "ast": "LAC gives up the 12th-most assists to guards (15.9 a game, 21 games)."
+    },
+    "group": "G",
+    "games": 21,
+    "stats": {
+     "pts": {
+      "value": 58.0,
+      "rank": 11,
+      "of": 30,
+      "color": "yellow"
+     },
+     "reb": {
+      "value": 14.4,
+      "rank": 22,
+      "of": 30,
+      "color": "red"
+     },
+     "ast": {
+      "value": 15.9,
+      "rank": 12,
+      "of": 30,
+      "color": "yellow"
+     }
+    },
+    "score": 52,
+    "grade": "C",
+    "color": "yellow",
+    "best": "pts",
+    "note": "LAC gives up the 11th-most points to guards (58.0 a game, 21 games)."
+   },
+   "injury": {
+    "status": "Out",
+    "note": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
+    "date": "2026-10-29T18:33Z"
+   },
+   "status_note": "Out",
+   "career": [],
+   "projection": null
+  },
+  {
+   "player_id": 3978,
+   "name": "DeMar DeRozan",
+   "team": "DEN",
+   "team_name": "Nuggets",
+   "opponent": "SAC",
+   "opponent_name": "Kings",
+   "position": "G",
+   "jersey": "10",
+   "home_away": "home",
+   "game_id": "401937102",
+   "game_kind": "Regular season",
+   "tip": "9:00 PM ET",
+   "tip_utc": "2026-12-07T02:00:00+00:00",
+   "arena": "Ball Arena",
+   "location": "Denver, CO",
+   "categories": [
+    "Revenge"
+   ],
+   "summary": "Faces the Kings, who waived him on Jul 6, 2026.",
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "waived",
+     "confidence": "high",
+     "headline": "Faces the Kings, who waived him on Jul 6, 2026.",
+     "how_left": "Waived (Jul 6, 2026).",
+     "detail": "Faces the Kings, who waived him on Jul 6, 2026. Waived (Jul 6, 2026).",
+     "games_with_team": "154 games with the Kings",
+     "when": "2026-07-06",
+     "sources": [
+      {
+       "label": "Basketball-Reference transactions",
+       "url": "https://www.basketball-reference.com/players/d/derozde01.html#all_transactions"
+      }
+     ]
+    }
+   ],
+   "score": 15.77,
+   "stats": {
+    "gp": 18,
+    "min": 21.4,
+    "pts": 9.4,
+    "reb": 1.9,
+    "ast": 2.1
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/3978",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401910077",
+       "date": "2026-12-02",
+       "venue": "PHI",
+       "opp": "PHI",
+       "tm": "DEN",
+       "home": false,
+       "result": "L",
+       "score": "119-103",
+       "min": 10,
+       "pts": 6,
+       "reb": 0,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401910057",
+       "date": "2026-11-29",
+       "venue": "TOR",
+       "opp": "TOR",
+       "tm": "DEN",
+       "home": false,
+       "result": "L",
+       "score": "118-105",
+       "min": 21,
+       "pts": 6,
+       "reb": 2,
+       "ast": 2,
+       "playoff": false
+      },
+      {
+       "gid": "401909334",
+       "date": "2026-11-27",
+       "venue": "UTA",
+       "opp": "UTA",
+       "tm": "DEN",
+       "home": false,
+       "result": "W",
+       "score": "120-107",
+       "min": 22,
+       "pts": 10,
+       "reb": 2,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401909316",
+       "date": "2026-11-24",
+       "venue": "DEN",
+       "opp": "DAL",
+       "tm": "DEN",
+       "home": true,
+       "result": "L",
+       "score": "120-101",
+       "min": 17,
+       "pts": 9,
+       "reb": 5,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401910032",
+       "date": "2026-11-22",
+       "venue": "CHI",
+       "opp": "CHI",
+       "tm": "DEN",
+       "home": false,
+       "result": "W",
+       "score": "151-145 OT",
+       "min": 18,
+       "pts": 4,
+       "reb": 0,
+       "ast": 1,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 7.0,
+     "reb": 1.8,
+     "ast": 0.8,
+     "min": 17.6
+    },
+    "vs": {
+     "opp": "SAC",
+     "games": [],
+     "n": 0,
+     "pts": 0,
+     "reb": 0,
+     "ast": 0,
+     "min": 0,
+     "note": "First meeting with the Kings since he left."
+    }
+   },
+   "headshot": "img/players/3978.png",
+   "team_logo": "img/teams/DEN.png",
+   "opponent_logo": "img/teams/SAC.png",
+   "matchup": {
+    "notes": {
+     "pts": "SAC gives up the 13th-most points to guards (57.2 a game, 21 games).",
+     "reb": "SAC gives up the 19th-most rebounds to guards (14.6 a game, 21 games).",
+     "ast": "SAC gives up the 9th-most assists to guards (16.2 a game, 21 games)."
+    },
+    "group": "G",
+    "games": 21,
+    "stats": {
+     "pts": {
+      "value": 57.2,
+      "rank": 13,
+      "of": 30,
+      "color": "yellow"
+     },
+     "reb": {
+      "value": 14.6,
+      "rank": 19,
+      "of": 30,
+      "color": "yellow"
+     },
+     "ast": {
+      "value": 16.2,
+      "rank": 9,
+      "of": 30,
+      "color": "green"
+     }
+    },
+    "score": 56,
+    "grade": "C",
+    "color": "yellow",
+    "best": "ast",
+    "note": "SAC gives up the 9th-most assists to guards (16.2 a game, 21 games)."
+   },
+   "injury": null,
+   "status_note": null,
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Pts",
+      "proj": 9,
+      "lo": 3,
+      "hi": 15
+     },
+     {
+      "label": "Reb",
+      "proj": 1.9,
+      "lo": 0,
+      "hi": 4
+     },
+     {
+      "label": "Ast",
+      "proj": 1.9,
+      "lo": 0,
+      "hi": 5
+     }
+    ],
+    "games_used": 18,
+    "minutes": 20,
+    "sims": 1000,
+    "opp_factor": 1.01,
+    "locked": false
+   }
+  },
+  {
+   "player_id": 3155526,
+   "name": "Dillon Brooks",
+   "team": "PHX",
+   "team_name": "Suns",
+   "opponent": "HOU",
+   "opponent_name": "Rockets",
+   "position": "F",
+   "jersey": "3",
+   "home_away": "away",
+   "game_id": "401937096",
+   "game_kind": "Regular season",
+   "tip": "3:30 PM ET",
+   "tip_utc": "2026-12-06T20:30:00+00:00",
+   "arena": "Toyota Center (Houston)",
+   "location": "Houston, TX",
+   "categories": [
+    "Revenge"
+   ],
+   "summary": "Faces the Rockets, who traded him on Jul 6, 2025.",
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "trade",
+     "confidence": "high",
+     "headline": "Faces the Rockets, who traded him on Jul 6, 2025.",
+     "how_left": "Traded to the Suns (Jul 6, 2025).",
+     "detail": "Faces the Rockets, who traded him on Jul 6, 2025. Traded to the Suns (Jul 6, 2025).",
+     "games_with_team": "147 games with the Rockets",
+     "when": "2025-07-06",
+     "sources": [
+      {
+       "label": "Basketball-Reference transactions",
+       "url": "https://www.basketball-reference.com/players/b/brookdi01.html#all_transactions"
+      }
+     ]
+    }
+   ],
+   "score": 15.33,
+   "stats": {
+    "gp": 21,
+    "min": 29.1,
+    "pts": 15.5,
+    "reb": 3.7,
+    "ast": 2.5
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/3155526",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401910083",
+       "date": "2026-12-02",
+       "venue": "PHX",
+       "opp": "SAC",
+       "tm": "PHX",
+       "home": true,
+       "result": "W",
+       "score": "116-101",
+       "min": 27,
+       "pts": 20,
+       "reb": 3,
+       "ast": 2,
+       "playoff": false
+      },
+      {
+       "gid": "401910073",
+       "date": "2026-12-01",
+       "venue": "PHX",
+       "opp": "LAC",
+       "tm": "PHX",
+       "home": true,
+       "result": "L",
+       "score": "104-94",
+       "min": 31,
+       "pts": 25,
+       "reb": 4,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401910053",
+       "date": "2026-11-29",
+       "venue": "UTA",
+       "opp": "UTA",
+       "tm": "PHX",
+       "home": false,
+       "result": "L",
+       "score": "112-105",
+       "min": 28,
+       "pts": 13,
+       "reb": 2,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401909332",
+       "date": "2026-11-27",
+       "venue": "PHX",
+       "opp": "DAL",
+       "tm": "PHX",
+       "home": true,
+       "result": "L",
+       "score": "113-109",
+       "min": 28,
+       "pts": 12,
+       "reb": 3,
+       "ast": 3,
+       "playoff": false
+      },
+      {
+       "gid": "401909323",
+       "date": "2026-11-25",
+       "venue": "HOU",
+       "opp": "HOU",
+       "tm": "PHX",
+       "home": false,
+       "result": "L",
+       "score": "116-104",
+       "min": 31,
+       "pts": 12,
+       "reb": 6,
+       "ast": 4,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 16.4,
+     "reb": 3.6,
+     "ast": 2.0,
+     "min": 29.0
+    },
+    "vs": {
+     "opp": "HOU",
+     "games": [
+      {
+       "gid": "401909323",
+       "date": "2026-11-25",
+       "venue": "HOU",
+       "opp": "HOU",
+       "tm": "PHX",
+       "home": false,
+       "result": "L",
+       "score": "116-104",
+       "min": 31,
+       "pts": 12,
+       "reb": 6,
+       "ast": 4,
+       "playoff": false
+      },
+      {
+       "gid": "401909943",
+       "date": "2026-11-07",
+       "venue": "PHX",
+       "opp": "HOU",
+       "tm": "PHX",
+       "home": true,
+       "result": "W",
+       "score": "102-99",
+       "min": 37,
+       "pts": 11,
+       "reb": 4,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401811012",
+       "date": "2026-04-07",
+       "venue": "PHX",
+       "opp": "HOU",
+       "tm": "PHX",
+       "home": true,
+       "result": "L",
+       "score": "119-105",
+       "min": 33,
+       "pts": 10,
+       "reb": 3,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401810360",
+       "date": "2026-01-05",
+       "venue": "HOU",
+       "opp": "HOU",
+       "tm": "PHX",
+       "home": false,
+       "result": "L",
+       "score": "100-97",
+       "min": 34,
+       "pts": 15,
+       "reb": 4,
+       "ast": 2,
+       "playoff": false
+      },
+      {
+       "gid": "401810201",
+       "date": "2025-12-05",
+       "venue": "HOU",
+       "opp": "HOU",
+       "tm": "PHX",
+       "home": false,
+       "result": "L",
+       "score": "117-98",
+       "min": 31,
+       "pts": 23,
+       "reb": 4,
+       "ast": 4,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 14.2,
+     "reb": 4.2,
+     "ast": 2.4,
+     "min": 33.2,
+     "note": "No games vs HOU in the last 3 seasons."
+    }
+   },
+   "headshot": "img/players/3155526.png",
+   "team_logo": "img/teams/PHX.png",
+   "opponent_logo": "img/teams/HOU.png",
+   "matchup": {
+    "notes": {
+     "pts": "HOU gives up the 22nd-most points to forwards (39.8 a game, 22 games).",
+     "reb": "HOU gives up the 11th-most rebounds to forwards (18.3 a game, 22 games).",
+     "ast": "HOU gives up the 12th-most assists to forwards (8.3 a game, 22 games)."
+    },
+    "group": "F",
+    "games": 22,
+    "stats": {
+     "pts": {
+      "value": 39.8,
+      "rank": 22,
+      "of": 30,
+      "color": "red"
+     },
+     "reb": {
+      "value": 18.3,
+      "rank": 11,
+      "of": 30,
+      "color": "yellow"
+     },
+     "ast": {
+      "value": 8.3,
+      "rank": 12,
+      "of": 30,
+      "color": "yellow"
+     }
+    },
+    "score": 52,
+    "grade": "C",
+    "color": "yellow",
+    "best": "reb",
+    "note": "HOU gives up the 11th-most rebounds to forwards (18.3 a game, 22 games)."
+   },
+   "injury": null,
+   "status_note": null,
+   "career": [
+    {
+     "kind": "revenge",
+     "label": "Revenge",
+     "text": "Has faced the Rockets 6 times since leaving them (avg 16.7 pts, 4.0 reb, 2.0 ast).",
+     "n": 6,
+     "pts": 16.7,
+     "reb": 4.0,
+     "ast": 2.0,
+     "scope": ""
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Pts",
+      "proj": 16,
+      "lo": 8,
+      "hi": 25
+     },
+     {
+      "label": "Reb",
+      "proj": 3.6,
+      "lo": 2,
+      "hi": 6
+     },
+     {
+      "label": "Ast",
+      "proj": 2.4,
+      "lo": 0,
+      "hi": 5
+     }
+    ],
+    "games_used": 20,
+    "minutes": 29,
+    "sims": 1000,
+    "opp_factor": 0.98,
+    "locked": false
+   }
+  },
+  {
+   "player_id": 3202,
+   "name": "Kevin Durant",
+   "team": "HOU",
+   "team_name": "Rockets",
+   "opponent": "PHX",
+   "opponent_name": "Suns",
+   "position": "F",
+   "jersey": "7",
+   "home_away": "home",
+   "game_id": "401937096",
+   "game_kind": "Regular season",
+   "tip": "3:30 PM ET",
+   "tip_utc": "2026-12-06T20:30:00+00:00",
+   "arena": "Toyota Center (Houston)",
+   "location": "Houston, TX",
+   "categories": [
+    "Revenge"
+   ],
+   "summary": "Faces the Suns, who traded him on Jul 6, 2025.",
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "trade",
+     "confidence": "high",
+     "headline": "Faces the Suns, who traded him on Jul 6, 2025.",
+     "how_left": "Traded to the Rockets (Jul 6, 2025).",
+     "detail": "Faces the Suns, who traded him on Jul 6, 2025. Traded to the Rockets (Jul 6, 2025).",
+     "games_with_team": "145 games with the Suns",
+     "when": "2025-07-06",
+     "sources": [
+      {
+       "label": "Basketball-Reference transactions",
+       "url": "https://www.basketball-reference.com/players/d/duranke01.html#all_transactions"
+      }
+     ]
+    }
+   ],
+   "score": 15.32,
+   "stats": {
+    "gp": 22,
+    "min": 33.2,
+    "pts": 21.0,
+    "reb": 5.4,
+    "ast": 3.8
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/3202",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401910072",
+       "date": "2026-12-01",
+       "venue": "HOU",
+       "opp": "TOR",
+       "tm": "HOU",
+       "home": true,
+       "result": "W",
+       "score": "119-114",
+       "min": 39,
+       "pts": 23,
+       "reb": 6,
+       "ast": 9,
+       "playoff": false
+      },
+      {
+       "gid": "401910064",
+       "date": "2026-11-30",
+       "venue": "HOU",
+       "opp": "LAL",
+       "tm": "HOU",
+       "home": true,
+       "result": "W",
+       "score": "110-105",
+       "min": 32,
+       "pts": 15,
+       "reb": 4,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401910050",
+       "date": "2026-11-28",
+       "venue": "HOU",
+       "opp": "PHI",
+       "tm": "HOU",
+       "home": true,
+       "result": "W",
+       "score": "131-93",
+       "min": 25,
+       "pts": 16,
+       "reb": 2,
+       "ast": 4,
+       "playoff": false
+      },
+      {
+       "gid": "401909323",
+       "date": "2026-11-25",
+       "venue": "HOU",
+       "opp": "PHX",
+       "tm": "HOU",
+       "home": true,
+       "result": "W",
+       "score": "116-104",
+       "min": 33,
+       "pts": 20,
+       "reb": 10,
+       "ast": 2,
+       "playoff": false
+      },
+      {
+       "gid": "401910043",
+       "date": "2026-11-23",
+       "venue": "HOU",
+       "opp": "LAC",
+       "tm": "HOU",
+       "home": true,
+       "result": "W",
+       "score": "116-104",
+       "min": 33,
+       "pts": 32,
+       "reb": 9,
+       "ast": 4,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 21.2,
+     "reb": 6.2,
+     "ast": 3.8,
+     "min": 32.4
+    },
+    "vs": {
+     "opp": "PHX",
+     "games": [
+      {
+       "gid": "401909323",
+       "date": "2026-11-25",
+       "venue": "HOU",
+       "opp": "PHX",
+       "tm": "HOU",
+       "home": true,
+       "result": "W",
+       "score": "116-104",
+       "min": 33,
+       "pts": 20,
+       "reb": 10,
+       "ast": 2,
+       "playoff": false
+      },
+      {
+       "gid": "401909943",
+       "date": "2026-11-07",
+       "venue": "PHX",
+       "opp": "PHX",
+       "tm": "HOU",
+       "home": false,
+       "result": "L",
+       "score": "102-99",
+       "min": 38,
+       "pts": 21,
+       "reb": 10,
+       "ast": 3,
+       "playoff": false
+      },
+      {
+       "gid": "401811012",
+       "date": "2026-04-07",
+       "venue": "PHX",
+       "opp": "PHX",
+       "tm": "HOU",
+       "home": false,
+       "result": "W",
+       "score": "119-105",
+       "min": 36,
+       "pts": 24,
+       "reb": 4,
+       "ast": 3,
+       "playoff": false
+      },
+      {
+       "gid": "401810360",
+       "date": "2026-01-05",
+       "venue": "HOU",
+       "opp": "PHX",
+       "tm": "HOU",
+       "home": true,
+       "result": "W",
+       "score": "100-97",
+       "min": 39,
+       "pts": 26,
+       "reb": 10,
+       "ast": 4,
+       "playoff": false
+      },
+      {
+       "gid": "401810201",
+       "date": "2025-12-05",
+       "venue": "HOU",
+       "opp": "PHX",
+       "tm": "HOU",
+       "home": true,
+       "result": "W",
+       "score": "117-98",
+       "min": 32,
+       "pts": 28,
+       "reb": 4,
+       "ast": 8,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 23.8,
+     "reb": 7.6,
+     "ast": 4.0,
+     "min": 35.6,
+     "note": "No games vs PHX in the last 3 seasons."
+    }
+   },
+   "headshot": "img/players/3202.png",
+   "team_logo": "img/teams/HOU.png",
+   "opponent_logo": "img/teams/PHX.png",
+   "matchup": {
+    "notes": {
+     "pts": "PHX gives up the 24th-most points to forwards (39.7 a game, 21 games).",
+     "reb": "PHX gives up the 21st-most rebounds to forwards (17.6 a game, 21 games).",
+     "ast": "PHX gives up the 5th-most assists to forwards (9.1 a game, 21 games)."
+    },
+    "group": "F",
+    "games": 21,
+    "stats": {
+     "pts": {
+      "value": 39.7,
+      "rank": 24,
+      "of": 30,
+      "color": "red"
+     },
+     "reb": {
+      "value": 17.6,
+      "rank": 21,
+      "of": 30,
+      "color": "red"
+     },
+     "ast": {
+      "value": 9.1,
+      "rank": 5,
+      "of": 30,
+      "color": "green"
+     }
+    },
+    "score": 46,
+    "grade": "C",
+    "color": "yellow",
+    "best": "ast",
+    "note": "PHX gives up the 5th-most assists to forwards (9.1 a game, 21 games)."
+   },
+   "injury": null,
+   "status_note": null,
+   "career": [
+    {
+     "kind": "revenge",
+     "label": "Revenge",
+     "text": "Has faced the Suns 5 times since leaving them (avg 23.8 pts, 7.6 reb, 4.0 ast).",
+     "n": 5,
+     "pts": 23.8,
+     "reb": 7.6,
+     "ast": 4.0,
+     "scope": ""
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Pts",
+      "proj": 20,
+      "lo": 15,
+      "hi": 25
+     },
+     {
+      "label": "Reb",
+      "proj": 5.2,
+      "lo": 2,
+      "hi": 10
+     },
+     {
+      "label": "Ast",
+      "proj": 4.0,
+      "lo": 1,
+      "hi": 8
+     }
+    ],
+    "games_used": 20,
+    "minutes": 33,
+    "sims": 1000,
+    "opp_factor": 0.99,
+    "locked": false
+   }
+  },
+  {
+   "player_id": 4432174,
+   "name": "Cam Thomas",
+   "team": "UTA",
+   "team_name": "Jazz",
+   "opponent": "MIL",
+   "opponent_name": "Bucks",
+   "position": "G",
+   "jersey": "24",
+   "home_away": "home",
+   "game_id": "401937097",
+   "game_kind": "Regular season",
+   "tip": "5:00 PM ET",
+   "tip_utc": "2026-12-06T22:00:00+00:00",
+   "arena": "Delta Center",
+   "location": "Salt Lake City, UT",
+   "categories": [
+    "Revenge"
+   ],
+   "summary": "Faces the Bucks, who waived him on Mar 23, 2026.",
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "waived",
+     "confidence": "high",
+     "headline": "Faces the Bucks, who waived him on Mar 23, 2026.",
+     "how_left": "Waived (Mar 23, 2026).",
+     "detail": "Faces the Bucks, who waived him on Mar 23, 2026. Waived (Mar 23, 2026).",
+     "games_with_team": "18 games with the Bucks",
+     "when": "2026-03-23",
+     "sources": [
+      {
+       "label": "Basketball-Reference transactions",
+       "url": "https://www.basketball-reference.com/players/t/thomaca02.html#all_transactions"
+      }
+     ]
+    }
+   ],
+   "score": 15.09,
+   "stats": {
+    "gp": 2,
+    "min": 18.0,
+    "pts": 11.0,
+    "reb": 0.5,
+    "ast": 2.0
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/4432174",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401910089",
+       "date": "2026-12-03",
+       "venue": "POR",
+       "opp": "POR",
+       "tm": "UTA",
+       "home": false,
+       "result": "L",
+       "score": "118-109",
+       "min": 19,
+       "pts": 17,
+       "reb": 0,
+       "ast": 2,
+       "playoff": false
+      },
+      {
+       "gid": "401910075",
+       "date": "2026-12-01",
+       "venue": "GSW",
+       "opp": "GSW",
+       "tm": "UTA",
+       "home": false,
+       "result": "W",
+       "score": "114-110",
+       "min": 16,
+       "pts": 5,
+       "reb": 1,
+       "ast": 2,
+       "playoff": false
+      },
+      {
+       "gid": "401810886",
+       "date": "2026-03-21",
+       "venue": "PHX",
+       "opp": "PHX",
+       "tm": "MIL",
+       "home": false,
+       "result": "W",
+       "score": "108-105",
+       "min": 16,
+       "pts": 7,
+       "reb": 1,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401810869",
+       "date": "2026-03-19",
+       "venue": "UTA",
+       "opp": "UTA",
+       "tm": "MIL",
+       "home": false,
+       "result": "L",
+       "score": "128-96",
+       "min": 23,
+       "pts": 14,
+       "reb": 2,
+       "ast": 4,
+       "playoff": false
+      },
+      {
+       "gid": "401810825",
+       "date": "2026-03-14",
+       "venue": "ATL",
+       "opp": "ATL",
+       "tm": "MIL",
+       "home": false,
+       "result": "L",
+       "score": "122-99",
+       "min": 3,
+       "pts": 0,
+       "reb": 0,
+       "ast": 0,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 8.6,
+     "reb": 0.8,
+     "ast": 1.8,
+     "min": 15.4
+    },
+    "vs": {
+     "opp": "MIL",
+     "games": [
+      {
+       "gid": "401705031",
+       "date": "2025-01-02",
+       "venue": "MIL",
+       "opp": "MIL",
+       "tm": "BKN",
+       "home": false,
+       "result": "W",
+       "score": "113-110",
+       "min": 22,
+       "pts": 24,
+       "reb": 7,
+       "ast": 2,
+       "playoff": false
+      },
+      {
+       "gid": "401704664",
+       "date": "2024-10-27",
+       "venue": "BKN",
+       "opp": "MIL",
+       "tm": "BKN",
+       "home": true,
+       "result": "W",
+       "score": "115-102",
+       "min": 35,
+       "pts": 32,
+       "reb": 5,
+       "ast": 2,
+       "playoff": false
+      }
+     ],
+     "n": 2,
+     "pts": 28.0,
+     "reb": 6.0,
+     "ast": 2.0,
+     "min": 28.5,
+     "note": "No games vs MIL in the last 3 seasons."
+    }
+   },
+   "headshot": "img/players/4432174.png",
+   "team_logo": "img/teams/UTA.png",
+   "opponent_logo": "img/teams/MIL.png",
+   "matchup": {
+    "notes": {
+     "pts": "MIL gives up the 4th-most points to guards (61.0 a game, 23 games).",
+     "reb": "MIL gives up the 6th-most rebounds to guards (16.9 a game, 23 games).",
+     "ast": "MIL gives up the 7th-most assists to guards (16.6 a game, 23 games)."
+    },
+    "group": "G",
+    "games": 23,
+    "stats": {
+     "pts": {
+      "value": 61.0,
+      "rank": 4,
+      "of": 30,
+      "color": "green"
+     },
+     "reb": {
+      "value": 16.9,
+      "rank": 6,
+      "of": 30,
+      "color": "green"
+     },
+     "ast": {
+      "value": 16.6,
+      "rank": 7,
+      "of": 30,
+      "color": "green"
+     }
+    },
+    "score": 84,
+    "grade": "A",
+    "color": "green",
+    "best": "pts",
+    "note": "MIL gives up the 4th-most points to guards (61.0 a game, 23 games)."
+   },
+   "injury": null,
+   "status_note": null,
+   "career": [],
+   "projection": null
+  },
+  {
+   "player_id": 4592492,
+   "name": "Bones Hyland",
+   "team": "MIN",
+   "team_name": "Timberwolves",
+   "opponent": "LAC",
+   "opponent_name": "Clippers",
+   "position": "G",
+   "jersey": "8",
+   "home_away": "home",
+   "game_id": "401937100",
+   "game_kind": "Regular season",
+   "tip": "7:00 PM ET",
+   "tip_utc": "2026-12-07T00:00:00+00:00",
+   "arena": "Target Center",
+   "location": "Minneapolis, MN",
+   "categories": [
+    "Revenge"
+   ],
+   "summary": "Faces the Clippers, who traded him on Feb 6, 2025.",
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "trade",
+     "confidence": "high",
+     "headline": "Faces the Clippers, who traded him on Feb 6, 2025.",
+     "how_left": "Traded to the Hawks for Bogdan Bogdanovic, a 2025 2nd round draft pick, a 2026 2nd round draft pick and a 2027 2nd round draft pick. 2025 2nd-d pick... (Feb 6, 2025).",
+     "detail": "Faces the Clippers, who traded him on Feb 6, 2025. Traded to the Hawks for Bogdan Bogdanovic, a 2025 2nd round draft pick, a 2026 2nd round draft pick and a 2027 2nd round draft pick. 2025 2nd-d pick... (Feb 6, 2025).",
+     "games_with_team": "71 games with the Clippers",
+     "when": "2025-02-06",
+     "sources": [
+      {
+       "label": "Basketball-Reference transactions",
+       "url": "https://www.basketball-reference.com/players/h/hylanbo01.html#all_transactions"
+      }
+     ]
+    }
+   ],
+   "score": 14.96,
+   "stats": {
+    "gp": 23,
+    "min": 16.1,
+    "pts": 11.4,
+    "reb": 1.7,
+    "ast": 3.3
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/4592492",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401910084",
+       "date": "2026-12-02",
+       "venue": "LAC",
+       "opp": "LAC",
+       "tm": "MIN",
+       "home": false,
+       "result": "W",
+       "score": "124-122",
+       "min": 25,
+       "pts": 32,
+       "reb": 2,
+       "ast": 3,
+       "playoff": false
+      },
+      {
+       "gid": "401910074",
+       "date": "2026-12-01",
+       "venue": "POR",
+       "opp": "POR",
+       "tm": "MIN",
+       "home": false,
+       "result": "W",
+       "score": "113-104",
+       "min": 22,
+       "pts": 16,
+       "reb": 5,
+       "ast": 8,
+       "playoff": false
+      },
+      {
+       "gid": "401910060",
+       "date": "2026-11-29",
+       "venue": "SAC",
+       "opp": "SAC",
+       "tm": "MIN",
+       "home": false,
+       "result": "W",
+       "score": "116-98",
+       "min": 24,
+       "pts": 15,
+       "reb": 4,
+       "ast": 4,
+       "playoff": false
+      },
+      {
+       "gid": "401909331",
+       "date": "2026-11-27",
+       "venue": "MIN",
+       "opp": "MEM",
+       "tm": "MIN",
+       "home": true,
+       "result": "L",
+       "score": "114-109",
+       "min": 28,
+       "pts": 16,
+       "reb": 4,
+       "ast": 4,
+       "playoff": false
+      },
+      {
+       "gid": "401909320",
+       "date": "2026-11-25",
+       "venue": "OKC",
+       "opp": "OKC",
+       "tm": "MIN",
+       "home": false,
+       "result": "W",
+       "score": "113-106",
+       "min": 17,
+       "pts": 9,
+       "reb": 1,
+       "ast": 2,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 17.6,
+     "reb": 3.2,
+     "ast": 4.2,
+     "min": 23.2
+    },
+    "vs": {
+     "opp": "LAC",
+     "games": [
+      {
+       "gid": "401910084",
+       "date": "2026-12-02",
+       "venue": "LAC",
+       "opp": "LAC",
+       "tm": "MIN",
+       "home": false,
+       "result": "W",
+       "score": "124-122",
+       "min": 25,
+       "pts": 32,
+       "reb": 2,
+       "ast": 3,
+       "playoff": false
+      },
+      {
+       "gid": "401909284",
+       "date": "2026-10-30",
+       "venue": "MIN",
+       "opp": "LAC",
+       "tm": "MIN",
+       "home": true,
+       "result": "W",
+       "score": "127-101",
+       "min": 20,
+       "pts": 19,
+       "reb": 0,
+       "ast": 8,
+       "playoff": false
+      },
+      {
+       "gid": "401810807",
+       "date": "2026-03-11",
+       "venue": "LAC",
+       "opp": "LAC",
+       "tm": "MIN",
+       "home": false,
+       "result": "L",
+       "score": "153-128",
+       "min": 16,
+       "pts": 10,
+       "reb": 0,
+       "ast": 4,
+       "playoff": false
+      },
+      {
+       "gid": "401810712",
+       "date": "2026-02-26",
+       "venue": "LAC",
+       "opp": "LAC",
+       "tm": "MIN",
+       "home": false,
+       "result": "W",
+       "score": "94-88",
+       "min": 15,
+       "pts": 3,
+       "reb": 2,
+       "ast": 4,
+       "playoff": false
+      },
+      {
+       "gid": "401810615",
+       "date": "2026-02-08",
+       "venue": "MIN",
+       "opp": "LAC",
+       "tm": "MIN",
+       "home": true,
+       "result": "L",
+       "score": "115-96",
+       "min": 19,
+       "pts": 10,
+       "reb": 1,
+       "ast": 2,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 14.8,
+     "reb": 1.0,
+     "ast": 4.2,
+     "min": 19.0,
+     "note": "No games vs LAC in the last 3 seasons."
+    }
+   },
+   "headshot": "img/players/4592492.png",
+   "team_logo": "img/teams/MIN.png",
+   "opponent_logo": "img/teams/LAC.png",
+   "matchup": {
+    "notes": {
+     "pts": "LAC gives up the 11th-most points to guards (58.0 a game, 21 games).",
+     "reb": "LAC gives up the 22nd-most rebounds to guards (14.4 a game, 21 games).",
+     "ast": "LAC gives up the 12th-most assists to guards (15.9 a game, 21 games)."
+    },
+    "group": "G",
+    "games": 21,
+    "stats": {
+     "pts": {
+      "value": 58.0,
+      "rank": 11,
+      "of": 30,
+      "color": "yellow"
+     },
+     "reb": {
+      "value": 14.4,
+      "rank": 22,
+      "of": 30,
+      "color": "red"
+     },
+     "ast": {
+      "value": 15.9,
+      "rank": 12,
+      "of": 30,
+      "color": "yellow"
+     }
+    },
+    "score": 52,
+    "grade": "C",
+    "color": "yellow",
+    "best": "pts",
+    "note": "LAC gives up the 11th-most points to guards (58.0 a game, 21 games)."
+   },
+   "injury": null,
+   "status_note": null,
+   "career": [
+    {
+     "kind": "revenge",
+     "label": "Revenge",
+     "text": "Has faced the Clippers 5 times since leaving them (avg 14.8 pts, 1.0 reb, 4.2 ast).",
+     "n": 5,
+     "pts": 14.8,
+     "reb": 1.0,
+     "ast": 4.2,
+     "scope": ""
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Pts",
+      "proj": 13,
+      "lo": 6,
+      "hi": 23
+     },
+     {
+      "label": "Reb",
+      "proj": 2.1,
+      "lo": 0,
+      "hi": 4
+     },
+     {
+      "label": "Ast",
+      "proj": 3.6,
+      "lo": 1,
+      "hi": 8
+     }
+    ],
+    "games_used": 20,
+    "minutes": 19,
+    "sims": 1000,
+    "opp_factor": 1.01,
+    "locked": false
+   }
+  },
+  {
+   "player_id": 3914044,
+   "name": "Landry Shamet",
+   "team": "NYK",
+   "team_name": "Knicks",
+   "opponent": "WAS",
+   "opponent_name": "Wizards",
+   "position": "G",
+   "jersey": "44",
+   "home_away": "home",
+   "game_id": "401937099",
+   "game_kind": "Regular season",
+   "tip": "6:00 PM ET",
+   "tip_utc": "2026-12-06T23:00:00+00:00",
+   "arena": "Madison Square Garden",
+   "location": "New York, NY",
+   "categories": [
+    "Revenge"
+   ],
+   "summary": "Faces the Wizards, who waived him on Jul 6, 2024.",
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "waived",
+     "confidence": "high",
+     "headline": "Faces the Wizards, who waived him on Jul 6, 2024.",
+     "how_left": "Waived (Jul 6, 2024).",
+     "detail": "Faces the Wizards, who waived him on Jul 6, 2024. Waived (Jul 6, 2024).",
+     "games_with_team": "46 games with the Wizards",
+     "when": "2024-07-06",
+     "sources": [
+      {
+       "label": "Basketball-Reference transactions",
+       "url": "https://www.basketball-reference.com/players/s/shamela01.html#all_transactions"
+      }
+     ]
+    }
+   ],
+   "score": 14.43,
+   "stats": {
+    "gp": 22,
+    "min": 27.7,
+    "pts": 11.1,
+    "reb": 2.0,
+    "ast": 2.0
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/3914044",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401910080",
+       "date": "2026-12-02",
+       "venue": "MIL",
+       "opp": "MIL",
+       "tm": "NYK",
+       "home": false,
+       "result": "L",
+       "score": "114-103",
+       "min": 28,
+       "pts": 11,
+       "reb": 3,
+       "ast": 3,
+       "playoff": false
+      },
+      {
+       "gid": "401910071",
+       "date": "2026-12-01",
+       "venue": "CHI",
+       "opp": "CHI",
+       "tm": "NYK",
+       "home": false,
+       "result": "L",
+       "score": "123-117",
+       "min": 28,
+       "pts": 7,
+       "reb": 5,
+       "ast": 5,
+       "playoff": false
+      },
+      {
+       "gid": "401910056",
+       "date": "2026-11-29",
+       "venue": "NYK",
+       "opp": "ATL",
+       "tm": "NYK",
+       "home": true,
+       "result": "L",
+       "score": "132-108",
+       "min": 28,
+       "pts": 9,
+       "reb": 0,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401909326",
+       "date": "2026-11-27",
+       "venue": "NYK",
+       "opp": "MIA",
+       "tm": "NYK",
+       "home": true,
+       "result": "L",
+       "score": "108-105",
+       "min": 38,
+       "pts": 13,
+       "reb": 7,
+       "ast": 3,
+       "playoff": false
+      },
+      {
+       "gid": "401909319",
+       "date": "2026-11-25",
+       "venue": "NYK",
+       "opp": "CLE",
+       "tm": "NYK",
+       "home": true,
+       "result": "W",
+       "score": "121-102",
+       "min": 30,
+       "pts": 11,
+       "reb": 2,
+       "ast": 0,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 10.2,
+     "reb": 3.4,
+     "ast": 2.2,
+     "min": 30.4
+    },
+    "vs": {
+     "opp": "WAS",
+     "games": [
+      {
+       "gid": "401810573",
+       "date": "2026-02-03",
+       "venue": "WAS",
+       "opp": "WAS",
+       "tm": "NYK",
+       "home": false,
+       "result": "W",
+       "score": "132-101",
+       "min": 21,
+       "pts": 14,
+       "reb": 0,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401810014",
+       "date": "2025-11-03",
+       "venue": "NYK",
+       "opp": "WAS",
+       "tm": "NYK",
+       "home": true,
+       "result": "W",
+       "score": "119-102",
+       "min": 25,
+       "pts": 11,
+       "reb": 5,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401705592",
+       "date": "2025-03-22",
+       "venue": "NYK",
+       "opp": "WAS",
+       "tm": "NYK",
+       "home": true,
+       "result": "W",
+       "score": "122-103",
+       "min": 15,
+       "pts": 3,
+       "reb": 1,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401705009",
+       "date": "2024-12-30",
+       "venue": "WAS",
+       "opp": "WAS",
+       "tm": "NYK",
+       "home": false,
+       "result": "W",
+       "score": "126-106",
+       "min": 11,
+       "pts": 6,
+       "reb": 1,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401704995",
+       "date": "2024-12-28",
+       "venue": "WAS",
+       "opp": "WAS",
+       "tm": "NYK",
+       "home": false,
+       "result": "W",
+       "score": "136-132 OT",
+       "min": 6,
+       "pts": 0,
+       "reb": 0,
+       "ast": 1,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 6.8,
+     "reb": 1.4,
+     "ast": 0.8,
+     "min": 15.6,
+     "note": "No games vs WAS in the last 3 seasons."
+    }
+   },
+   "headshot": "img/players/3914044.png",
+   "team_logo": "img/teams/NYK.png",
+   "opponent_logo": "img/teams/WAS.png",
+   "matchup": {
+    "notes": {
+     "pts": "WAS gives up the 20th-most points to guards (54.3 a game, 22 games).",
+     "reb": "WAS gives up the 9th-most rebounds to guards (16.1 a game, 22 games).",
+     "ast": "WAS gives up the 2nd-most assists to guards (17.9 a game, 22 games)."
+    },
+    "group": "G",
+    "games": 22,
+    "stats": {
+     "pts": {
+      "value": 54.3,
+      "rank": 20,
+      "of": 30,
+      "color": "yellow"
+     },
+     "reb": {
+      "value": 16.1,
+      "rank": 9,
+      "of": 30,
+      "color": "green"
+     },
+     "ast": {
+      "value": 17.9,
+      "rank": 2,
+      "of": 30,
+      "color": "green"
+     }
+    },
+    "score": 68,
+    "grade": "B",
+    "color": "green",
+    "best": "ast",
+    "note": "WAS gives up the 2nd-most assists to guards (17.9 a game, 22 games)."
+   },
+   "injury": null,
+   "status_note": null,
+   "career": [
+    {
+     "kind": "revenge",
+     "label": "Revenge",
+     "text": "Has faced the Wizards 5 times since leaving them (avg 6.8 pts, 1.4 reb, 0.8 ast).",
+     "n": 5,
+     "pts": 6.8,
+     "reb": 1.4,
+     "ast": 0.8,
+     "scope": ""
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Pts",
+      "proj": 12,
+      "lo": 6,
+      "hi": 20
+     },
+     {
+      "label": "Reb",
+      "proj": 2.3,
+      "lo": 0,
+      "hi": 5
+     },
+     {
+      "label": "Ast",
+      "proj": 2.2,
+      "lo": 0,
+      "hi": 5
+     }
+    ],
+    "games_used": 20,
+    "minutes": 29,
+    "sims": 1000,
+    "opp_factor": 1.0,
+    "locked": false
+   }
+  },
+  {
+   "player_id": 4277848,
+   "name": "Marvin Bagley III",
+   "team": "DEN",
+   "team_name": "Nuggets",
+   "opponent": "SAC",
+   "opponent_name": "Kings",
+   "position": "F",
+   "jersey": "3",
+   "home_away": "home",
+   "game_id": "401937102",
+   "game_kind": "Regular season",
+   "tip": "9:00 PM ET",
+   "tip_utc": "2026-12-07T02:00:00+00:00",
+   "arena": "Ball Arena",
+   "location": "Denver, CO",
+   "categories": [
+    "Revenge"
+   ],
+   "summary": "Faces the Kings, who traded him on Feb 10, 2022.",
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "trade",
+     "confidence": "high",
+     "headline": "Faces the Kings, who traded him on Feb 10, 2022.",
+     "how_left": "Traded to the Pistons (Feb 10, 2022).",
+     "detail": "Faces the Kings, who traded him on Feb 10, 2022. Traded to the Pistons (Feb 10, 2022).",
+     "games_with_team": "148 games with the Kings",
+     "when": "2022-02-10",
+     "sources": [
+      {
+       "label": "Basketball-Reference transactions",
+       "url": "https://www.basketball-reference.com/players/b/baglema01.html#all_transactions"
+      }
+     ]
+    }
+   ],
+   "score": 14.14,
+   "stats": {
+    "gp": 20,
+    "min": 12.3,
+    "pts": 5.7,
+    "reb": 3.7,
+    "ast": 0.5
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/4277848",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401910077",
+       "date": "2026-12-02",
+       "venue": "PHI",
+       "opp": "PHI",
+       "tm": "DEN",
+       "home": false,
+       "result": "L",
+       "score": "119-103",
+       "min": 8,
+       "pts": 2,
+       "reb": 2,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401910062",
+       "date": "2026-11-30",
+       "venue": "DET",
+       "opp": "DET",
+       "tm": "DEN",
+       "home": false,
+       "result": "L",
+       "score": "112-99",
+       "min": 27,
+       "pts": 5,
+       "reb": 7,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401910057",
+       "date": "2026-11-29",
+       "venue": "TOR",
+       "opp": "TOR",
+       "tm": "DEN",
+       "home": false,
+       "result": "L",
+       "score": "118-105",
+       "min": 9,
+       "pts": 7,
+       "reb": 3,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401909334",
+       "date": "2026-11-27",
+       "venue": "UTA",
+       "opp": "UTA",
+       "tm": "DEN",
+       "home": false,
+       "result": "W",
+       "score": "120-107",
+       "min": 12,
+       "pts": 6,
+       "reb": 5,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401909316",
+       "date": "2026-11-24",
+       "venue": "DEN",
+       "opp": "DAL",
+       "tm": "DEN",
+       "home": true,
+       "result": "L",
+       "score": "120-101",
+       "min": 12,
+       "pts": 9,
+       "reb": 3,
+       "ast": 0,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 5.8,
+     "reb": 4.0,
+     "ast": 0.8,
+     "min": 13.6
+    },
+    "vs": {
+     "opp": "SAC",
+     "games": [
+      {
+       "gid": "401810709",
+       "date": "2026-02-26",
+       "venue": "DAL",
+       "opp": "SAC",
+       "tm": "DAL",
+       "home": true,
+       "result": "L",
+       "score": "130-121",
+       "min": 29,
+       "pts": 10,
+       "reb": 9,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401810562",
+       "date": "2026-02-01",
+       "venue": "WAS",
+       "opp": "SAC",
+       "tm": "WAS",
+       "home": true,
+       "result": "W",
+       "score": "116-112",
+       "min": 19,
+       "pts": 15,
+       "reb": 6,
+       "ast": 2,
+       "playoff": false
+      },
+      {
+       "gid": "401810447",
+       "date": "2026-01-16",
+       "venue": "SAC",
+       "opp": "SAC",
+       "tm": "WAS",
+       "home": false,
+       "result": "L",
+       "score": "128-115",
+       "min": 19,
+       "pts": 8,
+       "reb": 4,
+       "ast": 0,
+       "playoff": false
+      }
+     ],
+     "n": 3,
+     "pts": 11.0,
+     "reb": 6.3,
+     "ast": 0.7,
+     "min": 22.3,
+     "note": "No games vs SAC in the last 3 seasons."
+    }
+   },
+   "headshot": "img/players/4277848.png",
+   "team_logo": "img/teams/DEN.png",
+   "opponent_logo": "img/teams/SAC.png",
+   "matchup": {
+    "notes": {
+     "pts": "SAC gives up the 4th-most points to forwards (47.3 a game, 21 games).",
+     "reb": "SAC gives up the 9th-most rebounds to forwards (18.7 a game, 21 games).",
+     "ast": "SAC gives up the 10th-most assists to forwards (8.6 a game, 21 games)."
+    },
+    "group": "F",
+    "games": 21,
+    "stats": {
+     "pts": {
+      "value": 47.3,
+      "rank": 4,
+      "of": 30,
+      "color": "green"
+     },
+     "reb": {
+      "value": 18.7,
+      "rank": 9,
+      "of": 30,
+      "color": "green"
+     },
+     "ast": {
+      "value": 8.6,
+      "rank": 10,
+      "of": 30,
+      "color": "green"
+     }
+    },
+    "score": 77,
+    "grade": "B",
+    "color": "green",
+    "best": "pts",
+    "note": "SAC gives up the 4th-most points to forwards (47.3 a game, 21 games)."
+   },
+   "injury": null,
+   "status_note": null,
+   "career": [
+    {
+     "kind": "revenge",
+     "label": "Revenge",
+     "text": "Has faced the Kings 5 times since leaving them (avg 12.2 pts, 6.2 reb, 0.6 ast).",
+     "n": 5,
+     "pts": 12.2,
+     "reb": 6.2,
+     "ast": 0.6,
+     "scope": ""
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Pts",
+      "proj": 6,
+      "lo": 2,
+      "hi": 11
+     },
+     {
+      "label": "Reb",
+      "proj": 3.7,
+      "lo": 2,
+      "hi": 7
+     },
+     {
+      "label": "Ast",
+      "proj": 0.5,
+      "lo": 0,
+      "hi": 1
+     }
+    ],
+    "games_used": 20,
+    "minutes": 12,
+    "sims": 1000,
+    "opp_factor": 1.03,
+    "locked": false
+   }
+  },
+  {
+   "player_id": 2991139,
+   "name": "Kris Dunn",
+   "team": "LAC",
+   "team_name": "Clippers",
+   "opponent": "MIN",
+   "opponent_name": "Timberwolves",
+   "position": "G",
+   "jersey": "8",
+   "home_away": "away",
+   "game_id": "401937100",
+   "game_kind": "Regular season",
+   "tip": "7:00 PM ET",
+   "tip_utc": "2026-12-07T00:00:00+00:00",
+   "arena": "Target Center",
+   "location": "Minneapolis, MN",
+   "categories": [
+    "Revenge"
+   ],
+   "summary": "Faces the Timberwolves, who traded him on Jun 22, 2017.",
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "trade",
+     "confidence": "high",
+     "headline": "Faces the Timberwolves, who traded him on Jun 22, 2017.",
+     "how_left": "Traded to the Bulls for Jimmy Butler and Justin Patton (Jun 22, 2017).",
+     "detail": "Faces the Timberwolves, who traded him on Jun 22, 2017. Traded to the Bulls for Jimmy Butler and Justin Patton (Jun 22, 2017).",
+     "games_with_team": "78 games with the Timberwolves",
+     "when": "2017-06-22",
+     "sources": [
+      {
+       "label": "Basketball-Reference transactions",
+       "url": "https://www.basketball-reference.com/players/d/dunnkr01.html#all_transactions"
+      }
+     ]
+    }
+   ],
+   "score": 13.39,
+   "stats": {
+    "gp": 21,
+    "min": 25.1,
+    "pts": 6.9,
+    "reb": 4.0,
+    "ast": 3.9
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/2991139",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401910084",
+       "date": "2026-12-02",
+       "venue": "LAC",
+       "opp": "MIN",
+       "tm": "LAC",
+       "home": true,
+       "result": "L",
+       "score": "124-122",
+       "min": 28,
+       "pts": 5,
+       "reb": 2,
+       "ast": 4,
+       "playoff": false
+      },
+      {
+       "gid": "401910073",
+       "date": "2026-12-01",
+       "venue": "PHX",
+       "opp": "PHX",
+       "tm": "LAC",
+       "home": false,
+       "result": "W",
+       "score": "104-94",
+       "min": 24,
+       "pts": 2,
+       "reb": 7,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401910059",
+       "date": "2026-11-29",
+       "venue": "GSW",
+       "opp": "GSW",
+       "tm": "LAC",
+       "home": false,
+       "result": "L",
+       "score": "105-103",
+       "min": 21,
+       "pts": 9,
+       "reb": 2,
+       "ast": 3,
+       "playoff": false
+      },
+      {
+       "gid": "401909335",
+       "date": "2026-11-27",
+       "venue": "LAC",
+       "opp": "NOP",
+       "tm": "LAC",
+       "home": true,
+       "result": "L",
+       "score": "105-104",
+       "min": 22,
+       "pts": 2,
+       "reb": 7,
+       "ast": 4,
+       "playoff": false
+      },
+      {
+       "gid": "401909321",
+       "date": "2026-11-25",
+       "venue": "MEM",
+       "opp": "MEM",
+       "tm": "LAC",
+       "home": false,
+       "result": "L",
+       "score": "115-97",
+       "min": 22,
+       "pts": 12,
+       "reb": 6,
+       "ast": 4,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 6.0,
+     "reb": 4.8,
+     "ast": 3.2,
+     "min": 23.4
+    },
+    "vs": {
+     "opp": "MIN",
+     "games": [
+      {
+       "gid": "401910084",
+       "date": "2026-12-02",
+       "venue": "LAC",
+       "opp": "MIN",
+       "tm": "LAC",
+       "home": true,
+       "result": "L",
+       "score": "124-122",
+       "min": 28,
+       "pts": 5,
+       "reb": 2,
+       "ast": 4,
+       "playoff": false
+      },
+      {
+       "gid": "401909284",
+       "date": "2026-10-30",
+       "venue": "MIN",
+       "opp": "MIN",
+       "tm": "LAC",
+       "home": false,
+       "result": "L",
+       "score": "127-101",
+       "min": 31,
+       "pts": 5,
+       "reb": 5,
+       "ast": 7,
+       "playoff": false
+      },
+      {
+       "gid": "401810807",
+       "date": "2026-03-11",
+       "venue": "LAC",
+       "opp": "MIN",
+       "tm": "LAC",
+       "home": true,
+       "result": "W",
+       "score": "153-128",
+       "min": 24,
+       "pts": 5,
+       "reb": 2,
+       "ast": 6,
+       "playoff": false
+      },
+      {
+       "gid": "401810712",
+       "date": "2026-02-26",
+       "venue": "LAC",
+       "opp": "MIN",
+       "tm": "LAC",
+       "home": true,
+       "result": "L",
+       "score": "94-88",
+       "min": 32,
+       "pts": 11,
+       "reb": 6,
+       "ast": 7,
+       "playoff": false
+      },
+      {
+       "gid": "401810615",
+       "date": "2026-02-08",
+       "venue": "MIN",
+       "opp": "MIN",
+       "tm": "LAC",
+       "home": false,
+       "result": "W",
+       "score": "115-96",
+       "min": 28,
+       "pts": 9,
+       "reb": 5,
+       "ast": 6,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 7.0,
+     "reb": 4.0,
+     "ast": 6.0,
+     "min": 28.6,
+     "note": "No games vs MIN in the last 3 seasons."
+    }
+   },
+   "headshot": "img/players/2991139.png",
+   "team_logo": "img/teams/LAC.png",
+   "opponent_logo": "img/teams/MIN.png",
+   "matchup": {
+    "notes": {
+     "pts": "MIN gives up the 23rd-most points to guards (53.0 a game, 23 games).",
+     "reb": "MIN gives up the 13th-most rebounds to guards (15.7 a game, 23 games).",
+     "ast": "MIN gives up the 23rd-most assists to guards (13.7 a game, 23 games)."
+    },
+    "group": "G",
+    "games": 23,
+    "stats": {
+     "pts": {
+      "value": 53.0,
+      "rank": 23,
+      "of": 30,
+      "color": "red"
+     },
+     "reb": {
+      "value": 15.7,
+      "rank": 13,
+      "of": 30,
+      "color": "yellow"
+     },
+     "ast": {
+      "value": 13.7,
+      "rank": 23,
+      "of": 30,
+      "color": "red"
+     }
+    },
+    "score": 36,
+    "grade": "D",
+    "color": "yellow",
+    "best": "reb",
+    "note": "MIN gives up the 13th-most rebounds to guards (15.7 a game, 23 games)."
+   },
+   "injury": null,
+   "status_note": null,
+   "career": [
+    {
+     "kind": "revenge",
+     "label": "Revenge",
+     "text": "Has faced the Timberwolves 13 times since leaving them (avg 6.5 pts, 4.7 reb, 4.1 ast).",
+     "n": 13,
+     "pts": 6.5,
+     "reb": 4.7,
+     "ast": 4.1,
+     "scope": ""
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Pts",
+      "proj": 6,
+      "lo": 2,
+      "hi": 12
+     },
+     {
+      "label": "Reb",
+      "proj": 4.0,
+      "lo": 2,
+      "hi": 7
+     },
+     {
+      "label": "Ast",
+      "proj": 3.5,
+      "lo": 1,
+      "hi": 5
+     }
+    ],
+    "games_used": 20,
+    "minutes": 24,
+    "sims": 1000,
+    "opp_factor": 0.98,
+    "locked": false
+   }
+  },
+  {
+   "player_id": 4397140,
+   "name": "Kevin Porter Jr.",
+   "team": "ORL",
+   "team_name": "Magic",
+   "opponent": "CLE",
+   "opponent_name": "Cavaliers",
+   "position": "G",
+   "jersey": "7",
+   "home_away": "away",
+   "game_id": "401937098",
+   "game_kind": "Regular season",
+   "tip": "6:00 PM ET",
+   "tip_utc": "2026-12-06T23:00:00+00:00",
+   "arena": "Rocket Arena",
+   "location": "Cleveland, OH",
+   "categories": [
+    "Revenge"
+   ],
+   "summary": "Faces the Cavaliers, who traded him on Jan 22, 2021.",
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "trade",
+     "confidence": "high",
+     "headline": "Faces the Cavaliers, who traded him on Jan 22, 2021.",
+     "how_left": "Traded to the Rockets for a 2024 2nd round draft pick. 2024 2nd-rd pick was GSW own (Jan 22, 2021).",
+     "detail": "Faces the Cavaliers, who traded him on Jan 22, 2021. Traded to the Rockets for a 2024 2nd round draft pick. 2024 2nd-rd pick was GSW own (Jan 22, 2021).",
+     "games_with_team": "50 games with the Cavaliers",
+     "when": "2021-01-22",
+     "sources": [
+      {
+       "label": "Basketball-Reference transactions",
+       "url": "https://www.basketball-reference.com/players/p/porteke02.html#all_transactions"
+      }
+     ]
+    }
+   ],
+   "score": 13.25,
+   "stats": {
+    "gp": 1,
+    "min": 13.0,
+    "pts": 0.0,
+    "reb": 5.0,
+    "ast": 3.0
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/4397140",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401910079",
+       "date": "2026-12-02",
+       "venue": "DAL",
+       "opp": "DAL",
+       "tm": "ORL",
+       "home": false,
+       "result": "W",
+       "score": "104-96",
+       "min": 13,
+       "pts": 0,
+       "reb": 5,
+       "ast": 3,
+       "playoff": false
+      },
+      {
+       "gid": "401810850",
+       "date": "2026-03-17",
+       "venue": "MIL",
+       "opp": "CLE",
+       "tm": "MIL",
+       "home": true,
+       "result": "L",
+       "score": "123-116",
+       "min": 33,
+       "pts": 25,
+       "reb": 3,
+       "ast": 10,
+       "playoff": false
+      },
+      {
+       "gid": "401810825",
+       "date": "2026-03-14",
+       "venue": "ATL",
+       "opp": "ATL",
+       "tm": "MIL",
+       "home": false,
+       "result": "L",
+       "score": "122-99",
+       "min": 30,
+       "pts": 18,
+       "reb": 7,
+       "ast": 7,
+       "playoff": false
+      },
+      {
+       "gid": "401810812",
+       "date": "2026-03-12",
+       "venue": "MIA",
+       "opp": "MIA",
+       "tm": "MIL",
+       "home": false,
+       "result": "L",
+       "score": "112-105",
+       "min": 28,
+       "pts": 6,
+       "reb": 7,
+       "ast": 5,
+       "playoff": false
+      },
+      {
+       "gid": "401810735",
+       "date": "2026-03-02",
+       "venue": "MIL",
+       "opp": "BOS",
+       "tm": "MIL",
+       "home": true,
+       "result": "L",
+       "score": "108-81",
+       "min": 31,
+       "pts": 8,
+       "reb": 4,
+       "ast": 2,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 11.4,
+     "reb": 5.2,
+     "ast": 5.4,
+     "min": 27.0
+    },
+    "vs": {
+     "opp": "CLE",
+     "games": [
+      {
+       "gid": "401810850",
+       "date": "2026-03-17",
+       "venue": "MIL",
+       "opp": "CLE",
+       "tm": "MIL",
+       "home": true,
+       "result": "L",
+       "score": "123-116",
+       "min": 33,
+       "pts": 25,
+       "reb": 3,
+       "ast": 10,
+       "playoff": false
+      },
+      {
+       "gid": "401810701",
+       "date": "2026-02-25",
+       "venue": "MIL",
+       "opp": "CLE",
+       "tm": "MIL",
+       "home": true,
+       "result": "W",
+       "score": "118-116",
+       "min": 38,
+       "pts": 20,
+       "reb": 8,
+       "ast": 5,
+       "playoff": false
+      },
+      {
+       "gid": "401705488",
+       "date": "2025-03-09",
+       "venue": "MIL",
+       "opp": "CLE",
+       "tm": "MIL",
+       "home": true,
+       "result": "L",
+       "score": "112-100",
+       "min": 10,
+       "pts": 2,
+       "reb": 2,
+       "ast": 2,
+       "playoff": false
+      }
+     ],
+     "n": 3,
+     "pts": 15.7,
+     "reb": 4.3,
+     "ast": 5.7,
+     "min": 27.0,
+     "note": "No games vs CLE in the last 3 seasons."
+    }
+   },
+   "headshot": "img/players/4397140.png",
+   "team_logo": "img/teams/ORL.png",
+   "opponent_logo": "img/teams/CLE.png",
+   "matchup": {
+    "notes": {
+     "pts": "CLE gives up the 5th-most points to guards (60.0 a game, 22 games).",
+     "reb": "CLE gives up the 7th-most rebounds to guards (16.3 a game, 22 games).",
+     "ast": "CLE gives up the 3rd-most assists to guards (17.7 a game, 22 games)."
+    },
+    "group": "G",
+    "games": 22,
+    "stats": {
+     "pts": {
+      "value": 60.0,
+      "rank": 5,
+      "of": 30,
+      "color": "green"
+     },
+     "reb": {
+      "value": 16.3,
+      "rank": 7,
+      "of": 30,
+      "color": "green"
+     },
+     "ast": {
+      "value": 17.7,
+      "rank": 3,
+      "of": 30,
+      "color": "green"
+     }
+    },
+    "score": 86,
+    "grade": "A",
+    "color": "green",
+    "best": "ast",
+    "note": "CLE gives up the 3rd-most assists to guards (17.7 a game, 22 games)."
+   },
+   "injury": null,
+   "status_note": null,
+   "career": [
+    {
+     "kind": "revenge",
+     "label": "Revenge",
+     "text": "Has faced the Cavaliers 5 times since leaving them (avg 13.8 pts, 3.4 reb, 5.6 ast).",
+     "n": 5,
+     "pts": 13.8,
+     "reb": 3.4,
+     "ast": 5.6,
+     "scope": ""
+    }
+   ],
+   "projection": null
+  },
+  {
+   "player_id": 2995706,
+   "name": "Mario Hezonja",
+   "team": "CLE",
+   "team_name": "Cavaliers",
+   "opponent": "ORL",
+   "opponent_name": "Magic",
+   "position": "F",
+   "jersey": "33",
+   "home_away": "home",
+   "game_id": "401937098",
+   "game_kind": "Regular season",
+   "tip": "6:00 PM ET",
+   "tip_utc": "2026-12-06T23:00:00+00:00",
+   "arena": "Rocket Arena",
+   "location": "Cleveland, OH",
+   "categories": [
+    "Revenge"
+   ],
+   "summary": "Faces his former team, the Magic. He left in free agency in 2018.",
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "free_agency",
+     "confidence": "medium",
+     "headline": "Faces his former team, the Magic. He left in free agency in 2018.",
+     "how_left": "Contract ended; signed with the Knicks as a free agent (Jul 6, 2018).",
+     "detail": "Faces his former team, the Magic. He left in free agency in 2018. Contract ended; signed with the Knicks as a free agent (Jul 6, 2018).",
+     "games_with_team": "219 games with the Magic",
+     "when": "2018-07-06",
+     "sources": [
+      {
+       "label": "Basketball-Reference transactions",
+       "url": "https://www.basketball-reference.com/players/h/hezonma01.html#all_transactions"
+      }
+     ]
+    }
+   ],
+   "score": 13.0,
+   "stats": {
+    "gp": 21,
+    "min": 18.2,
+    "pts": 8.0,
+    "reb": 5.3,
+    "ast": 1.7
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/2995706",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401910068",
+       "date": "2026-12-01",
+       "venue": "CLE",
+       "opp": "IND",
+       "tm": "CLE",
+       "home": true,
+       "result": "L",
+       "score": "124-107",
+       "min": 15,
+       "pts": 7,
+       "reb": 4,
+       "ast": 2,
+       "playoff": false
+      },
+      {
+       "gid": "401910054",
+       "date": "2026-11-29",
+       "venue": "CLE",
+       "opp": "MIA",
+       "tm": "CLE",
+       "home": true,
+       "result": "L",
+       "score": "124-119",
+       "min": 11,
+       "pts": 3,
+       "reb": 2,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401909319",
+       "date": "2026-11-25",
+       "venue": "NYK",
+       "opp": "NYK",
+       "tm": "CLE",
+       "home": false,
+       "result": "L",
+       "score": "121-102",
+       "min": 10,
+       "pts": 0,
+       "reb": 3,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401910041",
+       "date": "2026-11-23",
+       "venue": "CHI",
+       "opp": "CHI",
+       "tm": "CLE",
+       "home": false,
+       "result": "L",
+       "score": "122-108",
+       "min": 12,
+       "pts": 4,
+       "reb": 5,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401909307",
+       "date": "2026-11-20",
+       "venue": "CLE",
+       "opp": "IND",
+       "tm": "CLE",
+       "home": true,
+       "result": "W",
+       "score": "128-119",
+       "min": 20,
+       "pts": 10,
+       "reb": 10,
+       "ast": 3,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 4.8,
+     "reb": 4.8,
+     "ast": 1.2,
+     "min": 13.6
+    },
+    "vs": {
+     "opp": "ORL",
+     "games": [],
+     "n": 0,
+     "pts": 0,
+     "reb": 0,
+     "ast": 0,
+     "min": 0,
+     "note": "No games vs ORL in the last 3 seasons."
+    }
+   },
+   "headshot": "img/players/2995706.png",
+   "team_logo": "img/teams/CLE.png",
+   "opponent_logo": "img/teams/ORL.png",
+   "matchup": {
+    "notes": {
+     "pts": "ORL gives up the 2nd-most points to forwards (47.9 a game, 20 games).",
+     "reb": "ORL gives up the 22nd-most rebounds to forwards (17.1 a game, 20 games).",
+     "ast": "ORL gives up the 1st-most assists to forwards (9.7 a game, 20 games)."
+    },
+    "group": "F",
+    "games": 20,
+    "stats": {
+     "pts": {
+      "value": 47.9,
+      "rank": 2,
+      "of": 30,
+      "color": "green"
+     },
+     "reb": {
+      "value": 17.1,
+      "rank": 22,
+      "of": 30,
+      "color": "red"
+     },
+     "ast": {
+      "value": 9.7,
+      "rank": 1,
+      "of": 30,
+      "color": "green"
+     }
+    },
+    "score": 75,
+    "grade": "B",
+    "color": "green",
+    "best": "ast",
+    "note": "ORL gives up the 1st-most assists to forwards (9.7 a game, 20 games)."
+   },
+   "injury": null,
+   "status_note": null,
+   "career": [
+    {
+     "kind": "revenge",
+     "label": "Revenge",
+     "text": "Has faced the Magic 4 times since leaving them (avg 12.8 pts, 6.2 reb, 2.5 ast).",
+     "n": 4,
+     "pts": 12.8,
+     "reb": 6.2,
+     "ast": 2.5,
+     "scope": ""
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Pts",
+      "proj": 8,
+      "lo": 0,
+      "hi": 16
+     },
+     {
+      "label": "Reb",
+      "proj": 5.0,
+      "lo": 2,
+      "hi": 10
+     },
+     {
+      "label": "Ast",
+      "proj": 1.7,
+      "lo": 0,
+      "hi": 4
+     }
+    ],
+    "games_used": 20,
+    "minutes": 17,
+    "sims": 1000,
+    "opp_factor": 1.02,
+    "locked": false
+   }
+  },
+  {
+   "player_id": 2488653,
+   "name": "Mason Plumlee",
+   "team": "SAC",
+   "team_name": "Kings",
+   "opponent": "DEN",
+   "opponent_name": "Nuggets",
+   "position": "C",
+   "jersey": "24",
+   "home_away": "away",
+   "game_id": "401937102",
+   "game_kind": "Regular season",
+   "tip": "9:00 PM ET",
+   "tip_utc": "2026-12-07T02:00:00+00:00",
+   "arena": "Ball Arena",
+   "location": "Denver, CO",
+   "categories": [
+    "Revenge"
+   ],
+   "summary": "Faces his former team, the Nuggets. He left in free agency in 2020.",
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "free_agency",
+     "confidence": "medium",
+     "headline": "Faces his former team, the Nuggets. He left in free agency in 2020.",
+     "how_left": "Contract ended; signed with the Pistons as a free agent (Dec 1, 2020).",
+     "detail": "Faces his former team, the Nuggets. He left in free agency in 2020. Contract ended; signed with the Pistons as a free agent (Dec 1, 2020).",
+     "games_with_team": "244 games with the Nuggets",
+     "when": "2020-12-01",
+     "sources": [
+      {
+       "label": "Basketball-Reference transactions",
+       "url": "https://www.basketball-reference.com/players/p/plumlma01.html#all_transactions"
+      }
+     ]
+    }
+   ],
+   "score": 13.0,
+   "stats": {
+    "gp": 2,
+    "min": 4.5,
+    "pts": 1.0,
+    "reb": 1.0,
+    "ast": 0.5
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/2488653",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401910018",
+       "date": "2026-11-18",
+       "venue": "SAC",
+       "opp": "PHX",
+       "tm": "SAC",
+       "home": true,
+       "result": "L",
+       "score": "128-107",
+       "min": 4,
+       "pts": 0,
+       "reb": 2,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401909993",
+       "date": "2026-11-15",
+       "venue": "SAC",
+       "opp": "OKC",
+       "tm": "SAC",
+       "home": true,
+       "result": "L",
+       "score": "125-103",
+       "min": 5,
+       "pts": 2,
+       "reb": 0,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401873202",
+       "date": "2026-05-28",
+       "venue": "SAS",
+       "opp": "OKC",
+       "tm": "SAS",
+       "home": true,
+       "result": "W",
+       "score": "118-91",
+       "min": 5,
+       "pts": 0,
+       "reb": 1,
+       "ast": 0,
+       "playoff": true
+      },
+      {
+       "gid": "401873201",
+       "date": "2026-05-26",
+       "venue": "OKC",
+       "opp": "OKC",
+       "tm": "SAS",
+       "home": false,
+       "result": "L",
+       "score": "127-114",
+       "min": 2,
+       "pts": 0,
+       "reb": 1,
+       "ast": 0,
+       "playoff": true
+      },
+      {
+       "gid": "401873199",
+       "date": "2026-05-22",
+       "venue": "SAS",
+       "opp": "OKC",
+       "tm": "SAS",
+       "home": true,
+       "result": "L",
+       "score": "123-108",
+       "min": 2,
+       "pts": 2,
+       "reb": 0,
+       "ast": 1,
+       "playoff": true
+      }
+     ],
+     "n": 5,
+     "pts": 0.8,
+     "reb": 0.8,
+     "ast": 0.4,
+     "min": 3.6
+    },
+    "vs": {
+     "opp": "DEN",
+     "games": [
+      {
+       "gid": "401811052",
+       "date": "2026-04-12",
+       "venue": "SAS",
+       "opp": "DEN",
+       "tm": "SAS",
+       "home": true,
+       "result": "L",
+       "score": "128-118",
+       "min": 16,
+       "pts": 2,
+       "reb": 3,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401810813",
+       "date": "2026-03-12",
+       "venue": "SAS",
+       "opp": "DEN",
+       "tm": "SAS",
+       "home": true,
+       "result": "L",
+       "score": "136-131",
+       "min": 8,
+       "pts": 0,
+       "reb": 2,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401810214",
+       "date": "2025-12-07",
+       "venue": "CHA",
+       "opp": "DEN",
+       "tm": "CHA",
+       "home": true,
+       "result": "L",
+       "score": "115-106",
+       "min": 22,
+       "pts": 4,
+       "reb": 6,
+       "ast": 2,
+       "playoff": false
+      },
+      {
+       "gid": "401705475",
+       "date": "2025-03-07",
+       "venue": "DEN",
+       "opp": "DEN",
+       "tm": "PHX",
+       "home": false,
+       "result": "L",
+       "score": "149-141 OT",
+       "min": 27,
+       "pts": 18,
+       "reb": 11,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401705315",
+       "date": "2025-02-08",
+       "venue": "PHX",
+       "opp": "DEN",
+       "tm": "PHX",
+       "home": true,
+       "result": "L",
+       "score": "122-105",
+       "min": 16,
+       "pts": 2,
+       "reb": 5,
+       "ast": 3,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 5.2,
+     "reb": 5.4,
+     "ast": 1.4,
+     "min": 17.8,
+     "note": "No games vs DEN in the last 3 seasons."
+    }
+   },
+   "headshot": "img/players/2488653.png",
+   "team_logo": "img/teams/SAC.png",
+   "opponent_logo": "img/teams/DEN.png",
+   "matchup": {
+    "notes": {
+     "pts": "DEN gives up the 21st-most points to centers (12.8 a game, 20 games).",
+     "reb": "DEN gives up the 10th-most rebounds to centers (10.8 a game, 20 games).",
+     "ast": "DEN gives up the 4th-most assists to centers (3.5 a game, 20 games)."
+    },
+    "group": "C",
+    "games": 20,
+    "stats": {
+     "pts": {
+      "value": 12.8,
+      "rank": 21,
+      "of": 30,
+      "color": "red"
+     },
+     "reb": {
+      "value": 10.8,
+      "rank": 10,
+      "of": 30,
+      "color": "green"
+     },
+     "ast": {
+      "value": 3.5,
+      "rank": 4,
+      "of": 30,
+      "color": "green"
+     }
+    },
+    "score": 63,
+    "grade": "B",
+    "color": "yellow",
+    "best": "ast",
+    "note": "DEN gives up the 4th-most assists to centers (3.5 a game, 20 games)."
+   },
+   "injury": null,
+   "status_note": null,
+   "career": [
+    {
+     "kind": "revenge",
+     "label": "Revenge",
+     "text": "Has faced the Nuggets 13 times since leaving them (avg 5.2 pts, 5.1 reb, 1.6 ast).",
+     "n": 13,
+     "pts": 5.2,
+     "reb": 5.1,
+     "ast": 1.6,
+     "scope": ""
+    }
+   ],
+   "projection": null
+  },
+  {
+   "player_id": 2991350,
+   "name": "Alex Caruso",
+   "team": "OKC",
+   "team_name": "Thunder",
+   "opponent": "LAL",
+   "opponent_name": "Lakers",
+   "position": "G",
+   "jersey": "9",
+   "home_away": "home",
+   "game_id": "401937101",
+   "game_kind": "Regular season",
+   "tip": "7:00 PM ET",
+   "tip_utc": "2026-12-07T00:00:00+00:00",
+   "arena": "Paycom Center",
+   "location": "Oklahoma City, OK",
+   "categories": [
+    "Revenge"
+   ],
+   "summary": "Faces his former team, the Lakers. He left in free agency in 2021.",
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "free_agency",
+     "confidence": "medium",
+     "headline": "Faces his former team, the Lakers. He left in free agency in 2021.",
+     "how_left": "Contract ended; signed with the Bulls as a free agent (Aug 10, 2021).",
+     "detail": "Faces his former team, the Lakers. He left in free agency in 2021. Contract ended; signed with the Bulls as a free agent (Aug 10, 2021).",
+     "games_with_team": "184 games with the Lakers",
+     "when": "2021-08-10",
+     "sources": [
+      {
+       "label": "Basketball-Reference transactions",
+       "url": "https://www.basketball-reference.com/players/c/carusal01.html#all_transactions"
+      }
+     ]
+    }
+   ],
+   "score": 12.92,
+   "stats": {
+    "gp": 16,
+    "min": 20.9,
+    "pts": 9.3,
+    "reb": 3.5,
+    "ast": 2.8
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/2991350",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401910082",
+       "date": "2026-12-02",
+       "venue": "OKC",
+       "opp": "BKN",
+       "tm": "OKC",
+       "home": true,
+       "result": "L",
+       "score": "119-111",
+       "min": 27,
+       "pts": 19,
+       "reb": 4,
+       "ast": 4,
+       "playoff": false
+      },
+      {
+       "gid": "401910063",
+       "date": "2026-11-30",
+       "venue": "BKN",
+       "opp": "BKN",
+       "tm": "OKC",
+       "home": false,
+       "result": "W",
+       "score": "109-101",
+       "min": 25,
+       "pts": 16,
+       "reb": 3,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401910049",
+       "date": "2026-11-28",
+       "venue": "MIL",
+       "opp": "MIL",
+       "tm": "OKC",
+       "home": false,
+       "result": "L",
+       "score": "119-111",
+       "min": 24,
+       "pts": 13,
+       "reb": 3,
+       "ast": 4,
+       "playoff": false
+      },
+      {
+       "gid": "401909320",
+       "date": "2026-11-25",
+       "venue": "OKC",
+       "opp": "MIN",
+       "tm": "OKC",
+       "home": true,
+       "result": "L",
+       "score": "113-106",
+       "min": 26,
+       "pts": 11,
+       "reb": 2,
+       "ast": 2,
+       "playoff": false
+      },
+      {
+       "gid": "401910014",
+       "date": "2026-11-18",
+       "venue": "OKC",
+       "opp": "ATL",
+       "tm": "OKC",
+       "home": true,
+       "result": "L",
+       "score": "117-112",
+       "min": 9,
+       "pts": 5,
+       "reb": 0,
+       "ast": 1,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 12.8,
+     "reb": 2.4,
+     "ast": 2.2,
+     "min": 22.2
+    },
+    "vs": {
+     "opp": "LAL",
+     "games": [
+      {
+       "gid": "401871329",
+       "date": "2026-05-11",
+       "venue": "LAL",
+       "opp": "LAL",
+       "tm": "OKC",
+       "home": false,
+       "result": "W",
+       "score": "115-110",
+       "min": 22,
+       "pts": 9,
+       "reb": 4,
+       "ast": 1,
+       "playoff": true
+      },
+      {
+       "gid": "401871328",
+       "date": "2026-05-09",
+       "venue": "LAL",
+       "opp": "LAL",
+       "tm": "OKC",
+       "home": false,
+       "result": "W",
+       "score": "131-108",
+       "min": 20,
+       "pts": 6,
+       "reb": 2,
+       "ast": 2,
+       "playoff": true
+      },
+      {
+       "gid": "401871327",
+       "date": "2026-05-07",
+       "venue": "OKC",
+       "opp": "LAL",
+       "tm": "OKC",
+       "home": true,
+       "result": "W",
+       "score": "125-107",
+       "min": 22,
+       "pts": 5,
+       "reb": 4,
+       "ast": 4,
+       "playoff": true
+      },
+      {
+       "gid": "401871326",
+       "date": "2026-05-05",
+       "venue": "OKC",
+       "opp": "LAL",
+       "tm": "OKC",
+       "home": true,
+       "result": "W",
+       "score": "108-90",
+       "min": 20,
+       "pts": 5,
+       "reb": 2,
+       "ast": 2,
+       "playoff": true
+      },
+      {
+       "gid": "401811010",
+       "date": "2026-04-07",
+       "venue": "LAL",
+       "opp": "LAL",
+       "tm": "OKC",
+       "home": false,
+       "result": "W",
+       "score": "123-87",
+       "min": 10,
+       "pts": 6,
+       "reb": 1,
+       "ast": 2,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 6.2,
+     "reb": 2.6,
+     "ast": 2.2,
+     "min": 18.8,
+     "note": "No games vs LAL in the last 3 seasons."
+    }
+   },
+   "headshot": "img/players/2991350.png",
+   "team_logo": "img/teams/OKC.png",
+   "opponent_logo": "img/teams/LAL.png",
+   "matchup": {
+    "notes": {
+     "pts": "LAL gives up the 8th-most points to guards (59.2 a game, 22 games).",
+     "reb": "LAL gives up the 11th-most rebounds to guards (15.9 a game, 22 games).",
+     "ast": "LAL gives up the 4th-most assists to guards (17.4 a game, 22 games)."
+    },
+    "group": "G",
+    "games": 22,
+    "stats": {
+     "pts": {
+      "value": 59.2,
+      "rank": 8,
+      "of": 30,
+      "color": "green"
+     },
+     "reb": {
+      "value": 15.9,
+      "rank": 11,
+      "of": 30,
+      "color": "yellow"
+     },
+     "ast": {
+      "value": 17.4,
+      "rank": 4,
+      "of": 30,
+      "color": "green"
+     }
+    },
+    "score": 77,
+    "grade": "B",
+    "color": "green",
+    "best": "ast",
+    "note": "LAL gives up the 4th-most assists to guards (17.4 a game, 22 games)."
+   },
+   "injury": null,
+   "status_note": null,
+   "career": [
+    {
+     "kind": "revenge",
+     "label": "Revenge",
+     "text": "Has faced the Lakers 15 times since leaving them (avg 9.0 pts, 3.8 reb, 2.7 ast).",
+     "n": 15,
+     "pts": 9.0,
+     "reb": 3.8,
+     "ast": 2.7,
+     "scope": ""
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Pts",
+      "proj": 10,
+      "lo": 5,
+      "hi": 18
+     },
+     {
+      "label": "Reb",
+      "proj": 3.3,
+      "lo": 1,
+      "hi": 6
+     },
+     {
+      "label": "Ast",
+      "proj": 2.6,
+      "lo": 1,
+      "hi": 4
+     }
+    ],
+    "games_used": 16,
+    "minutes": 21,
+    "sims": 1000,
+    "opp_factor": 1.01,
+    "locked": false
+   }
+  },
+  {
+   "player_id": 5106261,
+   "name": "Ernest Udeh Jr.",
+   "team": "CLE",
+   "team_name": "Cavaliers",
+   "opponent": "ORL",
+   "opponent_name": "Magic",
+   "position": "C",
+   "jersey": "88",
+   "home_away": "home",
+   "game_id": "401937098",
+   "game_kind": "Regular season",
+   "tip": "6:00 PM ET",
+   "tip_utc": "2026-12-06T23:00:00+00:00",
+   "arena": "Rocket Arena",
+   "location": "Cleveland, OH",
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Born near here; couldn't confirm he grew up here.",
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "birthplace",
+     "confidence": "low",
+     "headline": "Born near here; couldn't confirm he grew up here.",
+     "detail": "Born in Orlando, FL (high school not found).",
+     "miles": 0,
+     "where": "opponent",
+     "sources": [
+      {
+       "label": "Place on Wikidata",
+       "url": "https://www.wikidata.org/wiki/Q49233"
+      }
+     ]
+    }
+   ],
+   "score": 10,
+   "stats": null,
+   "espn_url": "https://www.espn.com/nba/player/_/id/5106261",
+   "recent": {
+    "form": {
+     "games": [],
+     "n": 0,
+     "pts": 0,
+     "reb": 0,
+     "ast": 0,
+     "min": 0
+    },
+    "vs": {
+     "opp": "ORL",
+     "games": [],
+     "n": 0,
+     "pts": 0,
+     "reb": 0,
+     "ast": 0,
+     "min": 0,
+     "note": "No games vs ORL in the last 3 seasons."
+    }
+   },
+   "headshot": "img/players/5106261.png",
+   "team_logo": "img/teams/CLE.png",
+   "opponent_logo": "img/teams/ORL.png",
+   "matchup": {
+    "notes": {
+     "pts": "ORL gives up the 28th-most points to centers (11.2 a game, 20 games).",
+     "reb": "ORL gives up the 25th-most rebounds to centers (8.3 a game, 20 games).",
+     "ast": "ORL gives up the 20th-most assists to centers (2.7 a game, 20 games)."
+    },
+    "group": "C",
+    "games": 20,
+    "stats": {
+     "pts": {
+      "value": 11.2,
+      "rank": 28,
+      "of": 30,
+      "color": "red"
+     },
+     "reb": {
+      "value": 8.3,
+      "rank": 25,
+      "of": 30,
+      "color": "red"
+     },
+     "ast": {
+      "value": 2.7,
+      "rank": 20,
+      "of": 30,
+      "color": "yellow"
+     }
+    },
+    "score": 20,
+    "grade": "D",
+    "color": "red",
+    "best": "ast",
+    "note": "ORL gives up the 20th-most assists to centers (2.7 a game, 20 games)."
+   },
+   "injury": null,
+   "status_note": null,
+   "career": [],
+   "projection": null
+  },
+  {
+   "player_id": 4277869,
+   "name": "Jose Alvarado",
+   "team": "NYK",
+   "team_name": "Knicks",
+   "opponent": "WAS",
+   "opponent_name": "Wizards",
+   "position": "G",
+   "jersey": "5",
+   "home_away": "home",
+   "game_id": "401937099",
+   "game_kind": "Regular season",
+   "tip": "6:00 PM ET",
+   "tip_utc": "2026-12-06T23:00:00+00:00",
+   "arena": "Madison Square Garden",
+   "location": "New York, NY",
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays near where he grew up.",
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "high_school",
+     "confidence": "high",
+     "headline": "Plays near where he grew up.",
+     "detail": "Went to Christ the King in Queens, New York (about 9 mi away). Born in Brooklyn, NY.",
+     "miles": 9,
+     "where": "here",
+     "sources": [
+      {
+       "label": "Basketball-Reference",
+       "url": "https://www.basketball-reference.com/players/a/alvarjo01.html"
+      },
+      {
+       "label": "Place on Wikidata",
+       "url": "https://www.wikidata.org/wiki/Q18424"
+      }
+     ]
+    }
+   ],
+   "score": 10,
+   "stats": {
+    "gp": 15,
+    "min": 12.1,
+    "pts": 4.7,
+    "reb": 1.3,
+    "ast": 2.0
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/4277869",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401910080",
+       "date": "2026-12-02",
+       "venue": "MIL",
+       "opp": "MIL",
+       "tm": "NYK",
+       "home": false,
+       "result": "L",
+       "score": "114-103",
+       "min": 10,
+       "pts": 0,
+       "reb": 1,
+       "ast": 2,
+       "playoff": false
+      },
+      {
+       "gid": "401910071",
+       "date": "2026-12-01",
+       "venue": "CHI",
+       "opp": "CHI",
+       "tm": "NYK",
+       "home": false,
+       "result": "L",
+       "score": "123-117",
+       "min": 12,
+       "pts": 7,
+       "reb": 2,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401910056",
+       "date": "2026-11-29",
+       "venue": "NYK",
+       "opp": "ATL",
+       "tm": "NYK",
+       "home": true,
+       "result": "L",
+       "score": "132-108",
+       "min": 15,
+       "pts": 3,
+       "reb": 2,
+       "ast": 3,
+       "playoff": false
+      },
+      {
+       "gid": "401909326",
+       "date": "2026-11-27",
+       "venue": "NYK",
+       "opp": "MIA",
+       "tm": "NYK",
+       "home": true,
+       "result": "L",
+       "score": "108-105",
+       "min": 15,
+       "pts": 7,
+       "reb": 2,
+       "ast": 2,
+       "playoff": false
+      },
+      {
+       "gid": "401909319",
+       "date": "2026-11-25",
+       "venue": "NYK",
+       "opp": "CLE",
+       "tm": "NYK",
+       "home": true,
+       "result": "W",
+       "score": "121-102",
+       "min": 19,
+       "pts": 21,
+       "reb": 1,
+       "ast": 3,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 7.6,
+     "reb": 1.6,
+     "ast": 2.2,
+     "min": 14.2
+    },
+    "vs": {
+     "opp": "WAS",
+     "games": [
+      {
+       "gid": "401810889",
+       "date": "2026-03-22",
+       "venue": "NYK",
+       "opp": "WAS",
+       "tm": "NYK",
+       "home": true,
+       "result": "W",
+       "score": "145-113",
+       "min": 16,
+       "pts": 8,
+       "reb": 2,
+       "ast": 8,
+       "playoff": false
+      },
+      {
+       "gid": "401705055",
+       "date": "2025-01-05",
+       "venue": "WAS",
+       "opp": "WAS",
+       "tm": "NOP",
+       "home": false,
+       "result": "W",
+       "score": "110-98",
+       "min": 12,
+       "pts": 3,
+       "reb": 0,
+       "ast": 3,
+       "playoff": false
+      },
+      {
+       "gid": "401705038",
+       "date": "2025-01-03",
+       "venue": "NOP",
+       "opp": "WAS",
+       "tm": "NOP",
+       "home": true,
+       "result": "W",
+       "score": "132-120",
+       "min": 20,
+       "pts": 5,
+       "reb": 2,
+       "ast": 3,
+       "playoff": false
+      }
+     ],
+     "n": 3,
+     "pts": 5.3,
+     "reb": 1.3,
+     "ast": 4.7,
+     "min": 16.0,
+     "note": "No games vs WAS in the last 3 seasons."
+    }
+   },
+   "headshot": "img/players/4277869.png",
+   "team_logo": "img/teams/NYK.png",
+   "opponent_logo": "img/teams/WAS.png",
+   "matchup": {
+    "notes": {
+     "pts": "WAS gives up the 20th-most points to guards (54.3 a game, 22 games).",
+     "reb": "WAS gives up the 9th-most rebounds to guards (16.1 a game, 22 games).",
+     "ast": "WAS gives up the 2nd-most assists to guards (17.9 a game, 22 games)."
+    },
+    "group": "G",
+    "games": 22,
+    "stats": {
+     "pts": {
+      "value": 54.3,
+      "rank": 20,
+      "of": 30,
+      "color": "yellow"
+     },
+     "reb": {
+      "value": 16.1,
+      "rank": 9,
+      "of": 30,
+      "color": "green"
+     },
+     "ast": {
+      "value": 17.9,
+      "rank": 2,
+      "of": 30,
+      "color": "green"
+     }
+    },
+    "score": 68,
+    "grade": "B",
+    "color": "green",
+    "best": "ast",
+    "note": "WAS gives up the 2nd-most assists to guards (17.9 a game, 22 games)."
+   },
+   "injury": null,
+   "status_note": null,
+   "career": [
+    {
+     "kind": "hometown",
+     "label": "Hometown",
+     "text": "Has played in his hometown area 37 times (avg 6.5 pts, 1.6 reb, 3.0 ast).",
+     "n": 37,
+     "pts": 6.5,
+     "reb": 1.6,
+     "ast": 3.0,
+     "scope": ""
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Pts",
+      "proj": 6,
+      "lo": 0,
+      "hi": 12
+     },
+     {
+      "label": "Reb",
+      "proj": 1.5,
+      "lo": 0,
+      "hi": 2
+     },
+     {
+      "label": "Ast",
+      "proj": 2.4,
+      "lo": 1,
+      "hi": 3
+     }
+    ],
+    "games_used": 15,
+    "minutes": 13,
+    "sims": 1000,
+    "opp_factor": 1.0,
+    "locked": false
+   }
+  },
+  {
+   "player_id": 3062679,
+   "name": "Josh Hart",
+   "team": "NYK",
+   "team_name": "Knicks",
+   "opponent": "WAS",
+   "opponent_name": "Wizards",
+   "position": "G",
+   "jersey": "3",
+   "home_away": "home",
+   "game_id": "401937099",
+   "game_kind": "Regular season",
+   "tip": "6:00 PM ET",
+   "tip_utc": "2026-12-06T23:00:00+00:00",
+   "arena": "Madison Square Garden",
+   "location": "New York, NY",
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Born near here; couldn't confirm he grew up here.",
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "birthplace",
+     "confidence": "low",
+     "headline": "Born near here; couldn't confirm he grew up here.",
+     "detail": "Born in Silver Spring, MD (high school location not found).",
+     "miles": 7,
+     "where": "opponent",
+     "sources": [
+      {
+       "label": "Place on Wikidata",
+       "url": "https://www.wikidata.org/wiki/Q755741"
+      }
+     ]
+    }
+   ],
+   "score": 10,
+   "stats": {
+    "gp": 17,
+    "min": 31.4,
+    "pts": 7.6,
+    "reb": 6.8,
+    "ast": 4.6
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/3062679",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401910080",
+       "date": "2026-12-02",
+       "venue": "MIL",
+       "opp": "MIL",
+       "tm": "NYK",
+       "home": false,
+       "result": "L",
+       "score": "114-103",
+       "min": 35,
+       "pts": 17,
+       "reb": 5,
+       "ast": 3,
+       "playoff": false
+      },
+      {
+       "gid": "401909326",
+       "date": "2026-11-27",
+       "venue": "NYK",
+       "opp": "MIA",
+       "tm": "NYK",
+       "home": true,
+       "result": "L",
+       "score": "108-105",
+       "min": 32,
+       "pts": 6,
+       "reb": 9,
+       "ast": 8,
+       "playoff": false
+      },
+      {
+       "gid": "401909319",
+       "date": "2026-11-25",
+       "venue": "NYK",
+       "opp": "CLE",
+       "tm": "NYK",
+       "home": true,
+       "result": "W",
+       "score": "121-102",
+       "min": 36,
+       "pts": 15,
+       "reb": 7,
+       "ast": 11,
+       "playoff": false
+      },
+      {
+       "gid": "401910034",
+       "date": "2026-11-22",
+       "venue": "NYK",
+       "opp": "IND",
+       "tm": "NYK",
+       "home": true,
+       "result": "W",
+       "score": "113-106",
+       "min": 39,
+       "pts": 10,
+       "reb": 11,
+       "ast": 10,
+       "playoff": false
+      },
+      {
+       "gid": "401910024",
+       "date": "2026-11-21",
+       "venue": "NYK",
+       "opp": "POR",
+       "tm": "NYK",
+       "home": true,
+       "result": "W",
+       "score": "97-96",
+       "min": 35,
+       "pts": 0,
+       "reb": 8,
+       "ast": 6,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 9.6,
+     "reb": 8.0,
+     "ast": 7.6,
+     "min": 35.4
+    },
+    "vs": {
+     "opp": "WAS",
+     "games": [
+      {
+       "gid": "401810889",
+       "date": "2026-03-22",
+       "venue": "NYK",
+       "opp": "WAS",
+       "tm": "NYK",
+       "home": true,
+       "result": "W",
+       "score": "145-113",
+       "min": 28,
+       "pts": 16,
+       "reb": 6,
+       "ast": 4,
+       "playoff": false
+      },
+      {
+       "gid": "401810573",
+       "date": "2026-02-03",
+       "venue": "WAS",
+       "opp": "WAS",
+       "tm": "NYK",
+       "home": false,
+       "result": "W",
+       "score": "132-101",
+       "min": 22,
+       "pts": 4,
+       "reb": 7,
+       "ast": 7,
+       "playoff": false
+      },
+      {
+       "gid": "401810014",
+       "date": "2025-11-03",
+       "venue": "NYK",
+       "opp": "WAS",
+       "tm": "NYK",
+       "home": true,
+       "result": "W",
+       "score": "119-102",
+       "min": 26,
+       "pts": 12,
+       "reb": 10,
+       "ast": 5,
+       "playoff": false
+      },
+      {
+       "gid": "401705592",
+       "date": "2025-03-22",
+       "venue": "NYK",
+       "opp": "WAS",
+       "tm": "NYK",
+       "home": true,
+       "result": "W",
+       "score": "122-103",
+       "min": 38,
+       "pts": 9,
+       "reb": 12,
+       "ast": 2,
+       "playoff": false
+      },
+      {
+       "gid": "401705009",
+       "date": "2024-12-30",
+       "venue": "WAS",
+       "opp": "WAS",
+       "tm": "NYK",
+       "home": false,
+       "result": "W",
+       "score": "126-106",
+       "min": 41,
+       "pts": 23,
+       "reb": 15,
+       "ast": 10,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 12.8,
+     "reb": 10.0,
+     "ast": 5.6,
+     "min": 31.0,
+     "note": "No games vs WAS in the last 3 seasons."
+    }
+   },
+   "headshot": "img/players/3062679.png",
+   "team_logo": "img/teams/NYK.png",
+   "opponent_logo": "img/teams/WAS.png",
+   "matchup": {
+    "notes": {
+     "pts": "WAS gives up the 20th-most points to guards (54.3 a game, 22 games).",
+     "reb": "WAS gives up the 9th-most rebounds to guards (16.1 a game, 22 games).",
+     "ast": "WAS gives up the 2nd-most assists to guards (17.9 a game, 22 games)."
+    },
+    "group": "G",
+    "games": 22,
+    "stats": {
+     "pts": {
+      "value": 54.3,
+      "rank": 20,
+      "of": 30,
+      "color": "yellow"
+     },
+     "reb": {
+      "value": 16.1,
+      "rank": 9,
+      "of": 30,
+      "color": "green"
+     },
+     "ast": {
+      "value": 17.9,
+      "rank": 2,
+      "of": 30,
+      "color": "green"
+     }
+    },
+    "score": 68,
+    "grade": "B",
+    "color": "green",
+    "best": "ast",
+    "note": "WAS gives up the 2nd-most assists to guards (17.9 a game, 22 games)."
+   },
+   "injury": null,
+   "status_note": null,
+   "career": [
+    {
+     "kind": "hometown",
+     "label": "Hometown",
+     "text": "Has played in his hometown area 10 times (avg 10.1 pts, 7.1 reb, 3.9 ast).",
+     "n": 10,
+     "pts": 10.1,
+     "reb": 7.1,
+     "ast": 3.9,
+     "scope": ""
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Pts",
+      "proj": 9,
+      "lo": 0,
+      "hi": 18
+     },
+     {
+      "label": "Reb",
+      "proj": 7.0,
+      "lo": 4,
+      "hi": 9
+     },
+     {
+      "label": "Ast",
+      "proj": 5.2,
+      "lo": 2,
+      "hi": 10
+     }
+    ],
+    "games_used": 17,
+    "minutes": 32,
+    "sims": 1000,
+    "opp_factor": 1.0,
+    "locked": false
+   }
+  },
+  {
+   "player_id": 4432907,
+   "name": "Justin Champagnie",
+   "team": "WAS",
+   "team_name": "Wizards",
+   "opponent": "NYK",
+   "opponent_name": "Knicks",
+   "position": "F",
+   "jersey": "9",
+   "home_away": "away",
+   "game_id": "401937099",
+   "game_kind": "Regular season",
+   "tip": "6:00 PM ET",
+   "tip_utc": "2026-12-06T23:00:00+00:00",
+   "arena": "Madison Square Garden",
+   "location": "New York, NY",
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays near where he grew up.",
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "high_school",
+     "confidence": "high",
+     "headline": "Plays near where he grew up.",
+     "detail": "Went to Bishop Loughlin Memorial in Brooklyn, New York (about 7 mi away). Born in Brooklyn, NY.",
+     "miles": 7,
+     "where": "here",
+     "sources": [
+      {
+       "label": "Basketball-Reference",
+       "url": "https://www.basketball-reference.com/players/c/champju01.html"
+      },
+      {
+       "label": "Place on Wikidata",
+       "url": "https://www.wikidata.org/wiki/Q18419"
+      }
+     ]
+    }
+   ],
+   "score": 10,
+   "stats": {
+    "gp": 4,
+    "min": 18.3,
+    "pts": 7.3,
+    "reb": 7.5,
+    "ast": 1.3
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/4432907",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401909868",
+       "date": "2026-10-26",
+       "venue": "CHA",
+       "opp": "CHA",
+       "tm": "WAS",
+       "home": false,
+       "result": "L",
+       "score": "110-103",
+       "min": 4,
+       "pts": 2,
+       "reb": 2,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401909857",
+       "date": "2026-10-24",
+       "venue": "CHI",
+       "opp": "CHI",
+       "tm": "WAS",
+       "home": false,
+       "result": "W",
+       "score": "124-120",
+       "min": 26,
+       "pts": 11,
+       "reb": 14,
+       "ast": 4,
+       "playoff": false
+      },
+      {
+       "gid": "401909846",
+       "date": "2026-10-23",
+       "venue": "WAS",
+       "opp": "TOR",
+       "tm": "WAS",
+       "home": true,
+       "result": "L",
+       "score": "112-102",
+       "min": 23,
+       "pts": 8,
+       "reb": 6,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401909835",
+       "date": "2026-10-21",
+       "venue": "WAS",
+       "opp": "MIL",
+       "tm": "WAS",
+       "home": true,
+       "result": "W",
+       "score": "128-116",
+       "min": 21,
+       "pts": 8,
+       "reb": 8,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401811042",
+       "date": "2026-04-12",
+       "venue": "CLE",
+       "opp": "CLE",
+       "tm": "WAS",
+       "home": false,
+       "result": "L",
+       "score": "130-117",
+       "min": 32,
+       "pts": 13,
+       "reb": 6,
+       "ast": 3,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 8.4,
+     "reb": 7.2,
+     "ast": 1.6,
+     "min": 21.2
+    },
+    "vs": {
+     "opp": "NYK",
+     "games": [
+      {
+       "gid": "401810573",
+       "date": "2026-02-03",
+       "venue": "WAS",
+       "opp": "NYK",
+       "tm": "WAS",
+       "home": true,
+       "result": "L",
+       "score": "132-101",
+       "min": 20,
+       "pts": 2,
+       "reb": 4,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401810014",
+       "date": "2025-11-03",
+       "venue": "NYK",
+       "opp": "NYK",
+       "tm": "WAS",
+       "home": false,
+       "result": "L",
+       "score": "119-102",
+       "min": 17,
+       "pts": 4,
+       "reb": 1,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401705592",
+       "date": "2025-03-22",
+       "venue": "NYK",
+       "opp": "NYK",
+       "tm": "WAS",
+       "home": false,
+       "result": "L",
+       "score": "122-103",
+       "min": 22,
+       "pts": 7,
+       "reb": 2,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401705009",
+       "date": "2024-12-30",
+       "venue": "WAS",
+       "opp": "NYK",
+       "tm": "WAS",
+       "home": true,
+       "result": "L",
+       "score": "126-106",
+       "min": 25,
+       "pts": 3,
+       "reb": 8,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401704995",
+       "date": "2024-12-28",
+       "venue": "WAS",
+       "opp": "NYK",
+       "tm": "WAS",
+       "home": true,
+       "result": "L",
+       "score": "136-132 OT",
+       "min": 45,
+       "pts": 31,
+       "reb": 10,
+       "ast": 1,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 9.4,
+     "reb": 5.0,
+     "ast": 0.4,
+     "min": 25.8,
+     "note": "No games vs NYK in the last 3 seasons."
+    }
+   },
+   "headshot": "img/players/4432907.png",
+   "team_logo": "img/teams/WAS.png",
+   "opponent_logo": "img/teams/NYK.png",
+   "matchup": {
+    "notes": {
+     "pts": "NYK gives up the 25th-most points to forwards (39.6 a game, 22 games).",
+     "reb": "NYK gives up the 17th-most rebounds to forwards (18.0 a game, 22 games).",
+     "ast": "NYK gives up the 15th-most assists to forwards (8.0 a game, 22 games)."
+    },
+    "group": "F",
+    "games": 22,
+    "stats": {
+     "pts": {
+      "value": 39.6,
+      "rank": 25,
+      "of": 30,
+      "color": "red"
+     },
+     "reb": {
+      "value": 18.0,
+      "rank": 17,
+      "of": 30,
+      "color": "yellow"
+     },
+     "ast": {
+      "value": 8.0,
+      "rank": 15,
+      "of": 30,
+      "color": "yellow"
+     }
+    },
+    "score": 38,
+    "grade": "D",
+    "color": "yellow",
+    "best": "ast",
+    "note": "NYK gives up the 15th-most assists to forwards (8.0 a game, 22 games)."
+   },
+   "injury": {
+    "status": "Out",
+    "note": "Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",
+    "date": "2026-10-28T18:38Z"
+   },
+   "status_note": "Out",
+   "career": [
+    {
+     "kind": "hometown",
+     "label": "Hometown",
+     "text": "Has played in his hometown area 7 times (avg 7.6 pts, 3.7 reb, 0.9 ast).",
+     "n": 7,
+     "pts": 7.6,
+     "reb": 3.7,
+     "ast": 0.9,
+     "scope": ""
+    }
+   ],
+   "projection": null
+  },
+  {
+   "player_id": 3136195,
+   "name": "Karl-Anthony Towns",
+   "team": "NYK",
+   "team_name": "Knicks",
+   "opponent": "WAS",
+   "opponent_name": "Wizards",
+   "position": "C",
+   "jersey": "32",
+   "home_away": "home",
+   "game_id": "401937099",
+   "game_kind": "Regular season",
+   "tip": "6:00 PM ET",
+   "tip_utc": "2026-12-06T23:00:00+00:00",
+   "arena": "Madison Square Garden",
+   "location": "New York, NY",
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays near where he grew up.",
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "high_school",
+     "confidence": "high",
+     "headline": "Plays near where he grew up.",
+     "detail": "Went to St. Joseph in Metuchen, New Jersey (about 24 mi away). Born in Edison, NJ.",
+     "miles": 24,
+     "where": "here",
+     "sources": [
+      {
+       "label": "Basketball-Reference",
+       "url": "https://www.basketball-reference.com/players/t/townska01.html"
+      },
+      {
+       "label": "Place on Wikidata",
+       "url": "https://www.wikidata.org/wiki/Q1021527"
+      }
+     ]
+    }
+   ],
+   "score": 10,
+   "stats": {
+    "gp": 20,
+    "min": 32.7,
+    "pts": 21.5,
+    "reb": 13.3,
+    "ast": 4.3
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/3136195",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401910071",
+       "date": "2026-12-01",
+       "venue": "CHI",
+       "opp": "CHI",
+       "tm": "NYK",
+       "home": false,
+       "result": "L",
+       "score": "123-117",
+       "min": 32,
+       "pts": 23,
+       "reb": 13,
+       "ast": 7,
+       "playoff": false
+      },
+      {
+       "gid": "401910056",
+       "date": "2026-11-29",
+       "venue": "NYK",
+       "opp": "ATL",
+       "tm": "NYK",
+       "home": true,
+       "result": "L",
+       "score": "132-108",
+       "min": 33,
+       "pts": 27,
+       "reb": 11,
+       "ast": 4,
+       "playoff": false
+      },
+      {
+       "gid": "401909326",
+       "date": "2026-11-27",
+       "venue": "NYK",
+       "opp": "MIA",
+       "tm": "NYK",
+       "home": true,
+       "result": "L",
+       "score": "108-105",
+       "min": 34,
+       "pts": 19,
+       "reb": 10,
+       "ast": 4,
+       "playoff": false
+      },
+      {
+       "gid": "401909319",
+       "date": "2026-11-25",
+       "venue": "NYK",
+       "opp": "CLE",
+       "tm": "NYK",
+       "home": true,
+       "result": "W",
+       "score": "121-102",
+       "min": 33,
+       "pts": 12,
+       "reb": 10,
+       "ast": 7,
+       "playoff": false
+      },
+      {
+       "gid": "401910034",
+       "date": "2026-11-22",
+       "venue": "NYK",
+       "opp": "IND",
+       "tm": "NYK",
+       "home": true,
+       "result": "W",
+       "score": "113-106",
+       "min": 29,
+       "pts": 30,
+       "reb": 13,
+       "ast": 5,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 22.2,
+     "reb": 11.4,
+     "ast": 5.4,
+     "min": 32.2
+    },
+    "vs": {
+     "opp": "WAS",
+     "games": [
+      {
+       "gid": "401810889",
+       "date": "2026-03-22",
+       "venue": "NYK",
+       "opp": "WAS",
+       "tm": "NYK",
+       "home": true,
+       "result": "W",
+       "score": "145-113",
+       "min": 26,
+       "pts": 26,
+       "reb": 16,
+       "ast": 3,
+       "playoff": false
+      },
+      {
+       "gid": "401810573",
+       "date": "2026-02-03",
+       "venue": "WAS",
+       "opp": "WAS",
+       "tm": "NYK",
+       "home": false,
+       "result": "W",
+       "score": "132-101",
+       "min": 26,
+       "pts": 19,
+       "reb": 15,
+       "ast": 3,
+       "playoff": false
+      },
+      {
+       "gid": "401810014",
+       "date": "2025-11-03",
+       "venue": "NYK",
+       "opp": "WAS",
+       "tm": "NYK",
+       "home": true,
+       "result": "W",
+       "score": "119-102",
+       "min": 30,
+       "pts": 33,
+       "reb": 13,
+       "ast": 5,
+       "playoff": false
+      },
+      {
+       "gid": "401705592",
+       "date": "2025-03-22",
+       "venue": "NYK",
+       "opp": "WAS",
+       "tm": "NYK",
+       "home": true,
+       "result": "W",
+       "score": "122-103",
+       "min": 37,
+       "pts": 31,
+       "reb": 11,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401705009",
+       "date": "2024-12-30",
+       "venue": "WAS",
+       "opp": "WAS",
+       "tm": "NYK",
+       "home": false,
+       "result": "W",
+       "score": "126-106",
+       "min": 32,
+       "pts": 32,
+       "reb": 13,
+       "ast": 1,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 28.2,
+     "reb": 13.6,
+     "ast": 2.6,
+     "min": 30.2,
+     "note": "No games vs WAS in the last 3 seasons."
+    }
+   },
+   "headshot": "img/players/3136195.png",
+   "team_logo": "img/teams/NYK.png",
+   "opponent_logo": "img/teams/WAS.png",
+   "matchup": {
+    "notes": {
+     "pts": "WAS gives up the 7th-most points to centers (16.0 a game, 22 games).",
+     "reb": "WAS gives up the 7th-most rebounds to centers (11.6 a game, 22 games).",
+     "ast": "WAS gives up the 5th-most assists to centers (3.4 a game, 22 games)."
+    },
+    "group": "C",
+    "games": 22,
+    "stats": {
+     "pts": {
+      "value": 16.0,
+      "rank": 7,
+      "of": 30,
+      "color": "green"
+     },
+     "reb": {
+      "value": 11.6,
+      "rank": 7,
+      "of": 30,
+      "color": "green"
+     },
+     "ast": {
+      "value": 3.4,
+      "rank": 5,
+      "of": 30,
+      "color": "green"
+     }
+    },
+    "score": 82,
+    "grade": "A",
+    "color": "green",
+    "best": "ast",
+    "note": "WAS gives up the 5th-most assists to centers (3.4 a game, 22 games)."
+   },
+   "injury": {
+    "status": "Day-To-Day",
+    "note": "Towns (Achilles) participated in Saturday's practice, Jared Schwartz of the New York Post reports.",
+    "date": "2026-12-05T18:36Z"
+   },
+   "status_note": "Day-To-Day",
+   "career": [
+    {
+     "kind": "hometown",
+     "label": "Hometown",
+     "text": "Has played in his hometown area 116 times (avg 21.9 pts, 12.0 reb, 3.0 ast).",
+     "n": 116,
+     "pts": 21.9,
+     "reb": 12.0,
+     "ast": 3.0,
+     "scope": ""
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Pts",
+      "proj": 22,
+      "lo": 16,
+      "hi": 29
+     },
+     {
+      "label": "Reb",
+      "proj": 13.6,
+      "lo": 10,
+      "hi": 17
+     },
+     {
+      "label": "Ast",
+      "proj": 4.7,
+      "lo": 3,
+      "hi": 8
+     }
+    ],
+    "games_used": 20,
+    "minutes": 33,
+    "sims": 1000,
+    "opp_factor": 1.03,
+    "locked": false
+   }
+  },
+  {
+   "player_id": 5061585,
+   "name": "Isaiah Evans",
+   "team": "MIN",
+   "team_name": "Timberwolves",
+   "opponent": "LAC",
+   "opponent_name": "Clippers",
+   "position": "F",
+   "jersey": "33",
+   "home_away": "home",
+   "game_id": "401937100",
+   "game_kind": "Regular season",
+   "tip": "7:00 PM ET",
+   "tip_utc": "2026-12-07T00:00:00+00:00",
+   "arena": "Target Center",
+   "location": "Minneapolis, MN",
+   "categories": [
+    "Birthday"
+   ],
+   "summary": "Turns 21 today.",
+   "tags": [
+    {
+     "category": "Birthday",
+     "kind": "birthday",
+     "confidence": "high",
+     "headline": "Turns 21 today.",
+     "detail": "Turns 21 today",
+     "sources": []
+    }
+   ],
+   "score": 10,
+   "stats": {
+    "gp": 8,
+    "min": 3.1,
+    "pts": 0.5,
+    "reb": 0.3,
+    "ast": 0.3
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/5061585",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401910040",
+       "date": "2026-11-23",
+       "venue": "MIN",
+       "opp": "BKN",
+       "tm": "MIN",
+       "home": true,
+       "result": "W",
+       "score": "142-116",
+       "min": 2,
+       "pts": 2,
+       "reb": 0,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401909999",
+       "date": "2026-11-16",
+       "venue": "MIN",
+       "opp": "POR",
+       "tm": "MIN",
+       "home": true,
+       "result": "W",
+       "score": "106-98",
+       "min": 4,
+       "pts": 0,
+       "reb": 0,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401909978",
+       "date": "2026-11-12",
+       "venue": "MIN",
+       "opp": "DAL",
+       "tm": "MIN",
+       "home": true,
+       "result": "W",
+       "score": "133-94",
+       "min": 8,
+       "pts": 2,
+       "reb": 1,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401909947",
+       "date": "2026-11-08",
+       "venue": "MIN",
+       "opp": "UTA",
+       "tm": "MIN",
+       "home": true,
+       "result": "W",
+       "score": "115-100",
+       "min": 2,
+       "pts": 0,
+       "reb": 0,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401909284",
+       "date": "2026-10-30",
+       "venue": "MIN",
+       "opp": "LAC",
+       "tm": "MIN",
+       "home": true,
+       "result": "W",
+       "score": "127-101",
+       "min": 2,
+       "pts": 0,
+       "reb": 0,
+       "ast": 0,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 0.8,
+     "reb": 0.2,
+     "ast": 0.0,
+     "min": 3.6
+    },
+    "vs": {
+     "opp": "LAC",
+     "games": [
+      {
+       "gid": "401909284",
+       "date": "2026-10-30",
+       "venue": "MIN",
+       "opp": "LAC",
+       "tm": "MIN",
+       "home": true,
+       "result": "W",
+       "score": "127-101",
+       "min": 2,
+       "pts": 0,
+       "reb": 0,
+       "ast": 0,
+       "playoff": false
+      }
+     ],
+     "n": 1,
+     "pts": 0.0,
+     "reb": 0.0,
+     "ast": 0.0,
+     "min": 2.0,
+     "note": "No games vs LAC in his NBA career so far."
+    }
+   },
+   "headshot": "img/players/5061585.png",
+   "team_logo": "img/teams/MIN.png",
+   "opponent_logo": "img/teams/LAC.png",
+   "matchup": {
+    "notes": {
+     "pts": "LAC gives up the 11th-most points to forwards (43.7 a game, 21 games).",
+     "reb": "LAC gives up the 5th-most rebounds to forwards (20.8 a game, 21 games).",
+     "ast": "LAC gives up the 8th-most assists to forwards (8.7 a game, 21 games)."
+    },
+    "group": "F",
+    "games": 21,
+    "stats": {
+     "pts": {
+      "value": 43.7,
+      "rank": 11,
+      "of": 30,
+      "color": "yellow"
+     },
+     "reb": {
+      "value": 20.8,
+      "rank": 5,
+      "of": 30,
+      "color": "green"
+     },
+     "ast": {
+      "value": 8.7,
+      "rank": 8,
+      "of": 30,
+      "color": "green"
+     }
+    },
+    "score": 76,
+    "grade": "B",
+    "color": "green",
+    "best": "reb",
+    "note": "LAC gives up the 5th-most rebounds to forwards (20.8 a game, 21 games)."
+   },
+   "injury": null,
+   "status_note": null,
+   "career": [],
+   "projection": null
+  }
+ ],
+ "warnings": [],
+ "matchups": [
+  {
+   "away": "PHX",
+   "home": "HOU",
+   "tip": "3:30 PM ET",
+   "away_logo": "img/teams/PHX.png",
+   "home_logo": "img/teams/HOU.png"
+  },
+  {
+   "away": "MIL",
+   "home": "UTA",
+   "tip": "5:00 PM ET",
+   "away_logo": "img/teams/MIL.png",
+   "home_logo": "img/teams/UTA.png"
+  },
+  {
+   "away": "ORL",
+   "home": "CLE",
+   "tip": "6:00 PM ET",
+   "away_logo": "img/teams/ORL.png",
+   "home_logo": "img/teams/CLE.png"
+  },
+  {
+   "away": "WAS",
+   "home": "NYK",
+   "tip": "6:00 PM ET",
+   "away_logo": "img/teams/WAS.png",
+   "home_logo": "img/teams/NYK.png"
+  },
+  {
+   "away": "LAC",
+   "home": "MIN",
+   "tip": "7:00 PM ET",
+   "away_logo": "img/teams/LAC.png",
+   "home_logo": "img/teams/MIN.png"
+  },
+  {
+   "away": "LAL",
+   "home": "OKC",
+   "tip": "7:00 PM ET",
+   "away_logo": "img/teams/LAL.png",
+   "home_logo": "img/teams/OKC.png"
+  },
+  {
+   "away": "SAC",
+   "home": "DEN",
+   "tip": "9:00 PM ET",
+   "away_logo": "img/teams/SAC.png",
+   "home_logo": "img/teams/DEN.png"
+  }
+ ]
+}
