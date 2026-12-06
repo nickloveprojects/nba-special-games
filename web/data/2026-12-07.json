@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "generated_at": "2026-12-06T21:14:39Z",
+ "generated_at": "2026-12-06T22:27:10Z",
  "season": "2026-27",
  "games": 4,
  "entries": [
@@ -827,12 +827,8 @@
     "best": "pts",
     "note": "MIA gives up the 1st-most points to guards (69.7 a game, 21 games)."
    },
-   "injury": {
-    "status": "Day-To-Day",
-    "note": "McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports.",
-    "date": "2026-12-03T05:38Z"
-   },
-   "status_note": "Day-To-Day",
+   "injury": null,
+   "status_note": null,
    "career": [],
    "projection": {
     "lines": [
@@ -2176,12 +2172,8 @@
     "best": "pts",
     "note": "TOR gives up the 13th-most points to guards (57.2 a game, 21 games)."
    },
-   "injury": {
-    "status": "Out",
-    "note": "Schroder (hamstring) is out for Wednesday's game the Bulls.",
-    "date": "2026-11-24T22:32Z"
-   },
-   "status_note": "Out",
+   "injury": null,
+   "status_note": null,
    "career": [
     {
      "kind": "revenge",
@@ -2194,7 +2186,33 @@
      "scope": ""
     }
    ],
-   "projection": null
+   "projection": {
+    "lines": [
+     {
+      "label": "Pts",
+      "proj": 10,
+      "lo": 4,
+      "hi": 26
+     },
+     {
+      "label": "Reb",
+      "proj": 3.4,
+      "lo": 2,
+      "hi": 6
+     },
+     {
+      "label": "Ast",
+      "proj": 4.8,
+      "lo": 1,
+      "hi": 8
+     }
+    ],
+    "games_used": 9,
+    "minutes": 29,
+    "sims": 1000,
+    "opp_factor": 1.0,
+    "locked": false
+   }
   },
   {
    "player_id": 5105854,
@@ -2664,8 +2682,12 @@
     "best": "pts",
     "note": "MIA gives up the 1st-most points to guards (69.7 a game, 21 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Out",
+    "note": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Tuesday.",
+    "date": "2026-12-06T22:12Z"
+   },
+   "status_note": "Out",
    "career": [],
    "projection": null
   },

@@ -25,7 +25,7 @@
     "indoor": false,
     "temp": 34,
     "wind": 3,
-    "gust": 4,
+    "gust": 7,
     "rain": 0
    },
    "weather_text": "34\u00b0F, wind 3 mph",
@@ -640,7 +640,7 @@
     "indoor": false,
     "temp": 34,
     "wind": 3,
-    "gust": 4,
+    "gust": 7,
     "rain": 0
    },
    "weather_text": "34\u00b0F, wind 3 mph",
@@ -1223,12 +1223,12 @@
    "tip_utc": "2026-12-07T01:20:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 57,
-    "wind": 14,
-    "gust": 33,
-    "rain": 93
+    "temp": 56,
+    "wind": 13,
+    "gust": 30,
+    "rain": 94
    },
-   "weather_text": "57\u00b0F, wind 14 mph, 93% rain",
+   "weather_text": "56\u00b0F, wind 13 mph, 94% rain",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "categories": [
@@ -2227,12 +2227,12 @@
    "tip_utc": "2026-12-06T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 39,
-    "wind": 5,
-    "gust": 12,
+    "temp": 40,
+    "wind": 6,
+    "gust": 10,
     "rain": 0
    },
-   "weather_text": "39\u00b0F, wind 5 mph",
+   "weather_text": "40\u00b0F, wind 6 mph",
    "arena": "Gillette Stadium",
    "location": "Foxborough, MA",
    "categories": [
@@ -2436,7 +2436,7 @@
     "sims": 1000,
     "weather_factor": 0.95,
     "opp_factor": 0.9,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -2684,12 +2684,12 @@
    "tip_utc": "2026-12-06T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 39,
-    "wind": 5,
-    "gust": 12,
+    "temp": 40,
+    "wind": 6,
+    "gust": 10,
     "rain": 0
    },
-   "weather_text": "39\u00b0F, wind 5 mph",
+   "weather_text": "40\u00b0F, wind 6 mph",
    "arena": "Gillette Stadium",
    "location": "Foxborough, MA",
    "categories": [
@@ -3052,12 +3052,12 @@
    "tip_utc": "2026-12-06T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 39,
-    "wind": 5,
-    "gust": 12,
+    "temp": 40,
+    "wind": 6,
+    "gust": 10,
     "rain": 0
    },
-   "weather_text": "39\u00b0F, wind 5 mph",
+   "weather_text": "40\u00b0F, wind 6 mph",
    "arena": "Gillette Stadium",
    "location": "Foxborough, MA",
    "categories": [
@@ -3236,55 +3236,6 @@
  ],
  "matchups": [
   {
-   "away": "DET",
-   "home": "ATL",
-   "tip": "1:00 PM ET",
-   "away_logo": "img/nfl/teams/DET.png",
-   "home_logo": "img/nfl/teams/ATL.png"
-  },
-  {
-   "away": "JAX",
-   "home": "CHI",
-   "tip": "1:00 PM ET",
-   "away_logo": "img/nfl/teams/JAX.png",
-   "home_logo": "img/nfl/teams/CHI.png"
-  },
-  {
-   "away": "CIN",
-   "home": "CLE",
-   "tip": "1:00 PM ET",
-   "away_logo": "img/nfl/teams/CIN.png",
-   "home_logo": "img/nfl/teams/CLE.png"
-  },
-  {
-   "away": "GB",
-   "home": "NO",
-   "tip": "1:00 PM ET",
-   "away_logo": "img/nfl/teams/GB.png",
-   "home_logo": "img/nfl/teams/NO.png"
-  },
-  {
-   "away": "SF",
-   "home": "NYG",
-   "tip": "1:00 PM ET",
-   "away_logo": "img/nfl/teams/SF.png",
-   "home_logo": "img/nfl/teams/NYG.png"
-  },
-  {
-   "away": "WSH",
-   "home": "TEN",
-   "tip": "1:00 PM ET",
-   "away_logo": "img/nfl/teams/WSH.png",
-   "home_logo": "img/nfl/teams/TEN.png"
-  },
-  {
-   "away": "LAC",
-   "home": "TB",
-   "tip": "1:00 PM ET",
-   "away_logo": "img/nfl/teams/LAC.png",
-   "home_logo": "img/nfl/teams/TB.png"
-  },
-  {
    "away": "MIA",
    "home": "DEN",
    "tip": "4:05 PM ET",
@@ -3313,6 +3264,55 @@
    "home_logo": "img/nfl/teams/NE.png"
   },
   {
+   "away": "DET",
+   "home": "ATL",
+   "tip": "1:00 PM ET",
+   "away_logo": "img/nfl/teams/DET.png",
+   "home_logo": "img/nfl/teams/ATL.png"
+  },
+  {
+   "away": "JAX",
+   "home": "CHI",
+   "tip": "1:00 PM ET",
+   "away_logo": "img/nfl/teams/JAX.png",
+   "home_logo": "img/nfl/teams/CHI.png"
+  },
+  {
+   "away": "CIN",
+   "home": "CLE",
+   "tip": "1:00 PM ET",
+   "away_logo": "img/nfl/teams/CIN.png",
+   "home_logo": "img/nfl/teams/CLE.png"
+  },
+  {
+   "away": "WSH",
+   "home": "TEN",
+   "tip": "1:00 PM ET",
+   "away_logo": "img/nfl/teams/WSH.png",
+   "home_logo": "img/nfl/teams/TEN.png"
+  },
+  {
+   "away": "GB",
+   "home": "NO",
+   "tip": "1:00 PM ET",
+   "away_logo": "img/nfl/teams/GB.png",
+   "home_logo": "img/nfl/teams/NO.png"
+  },
+  {
+   "away": "SF",
+   "home": "NYG",
+   "tip": "1:00 PM ET",
+   "away_logo": "img/nfl/teams/SF.png",
+   "home_logo": "img/nfl/teams/NYG.png"
+  },
+  {
+   "away": "LAC",
+   "home": "TB",
+   "tip": "1:00 PM ET",
+   "away_logo": "img/nfl/teams/LAC.png",
+   "home_logo": "img/nfl/teams/TB.png"
+  },
+  {
    "away": "HOU",
    "home": "PIT",
    "tip": "8:20 PM ET",
@@ -3321,5 +3321,5 @@
   }
  ],
  "warnings": [],
- "generated_at": "2026-12-06T21:15:42+00:00"
+ "generated_at": "2026-12-06T22:27:39+00:00"
 }

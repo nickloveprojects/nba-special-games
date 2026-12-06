@@ -1,7 +1,285 @@
 {
  "week": 13,
- "generated_at": "2026-12-06T21:15:44+00:00",
+ "generated_at": "2026-12-06T22:27:39+00:00",
  "games": [
+  {
+   "id": "401873103",
+   "date": "2026-12-06",
+   "away": "MIA",
+   "home": "DEN",
+   "away_logo": "img/nfl/teams/MIA.png",
+   "home_logo": "img/nfl/teams/DEN.png",
+   "tip": "4:05 PM ET",
+   "tip_utc": "2026-12-06T21:05:00+00:00",
+   "arena": "Empower Field at Mile High",
+   "location": "Denver, CO",
+   "report": {
+    "indoor": false,
+    "roof": "open",
+    "hours": [
+     {
+      "utc": "2026-12-06T21:00Z",
+      "temp": 34,
+      "feels": 28,
+      "humidity": 78,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 3,
+      "gust": 7,
+      "dir": 206,
+      "dir_txt": "SSW",
+      "cloud": 100,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-12-06T22:00Z",
+      "temp": 34,
+      "feels": 28,
+      "humidity": 76,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 3,
+      "gust": 4,
+      "dir": 217,
+      "dir_txt": "SW",
+      "cloud": 100,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-12-06T23:00Z",
+      "temp": 33,
+      "feels": 27,
+      "humidity": 82,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 3,
+      "gust": 5,
+      "dir": 209,
+      "dir_txt": "SSW",
+      "cloud": 100,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-12-07T00:00Z",
+      "temp": 32,
+      "feels": 26,
+      "humidity": 87,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 3,
+      "gust": 4,
+      "dir": 204,
+      "dir_txt": "SSW",
+      "cloud": 87,
+      "cond": "Overcast"
+     }
+    ],
+    "effects": [
+     "Cold (34\u00b0F). Passing projections are trimmed slightly."
+    ],
+    "impact": {
+     "pct": 5,
+     "level": "moderate",
+     "drivers": [
+      "cold, down to 32\u00b0F"
+     ]
+    }
+   }
+  },
+  {
+   "id": "401873104",
+   "date": "2026-12-06",
+   "away": "PHI",
+   "home": "ARI",
+   "away_logo": "img/nfl/teams/PHI.png",
+   "home_logo": "img/nfl/teams/ARI.png",
+   "tip": "4:05 PM ET",
+   "tip_utc": "2026-12-06T21:05:00+00:00",
+   "arena": "State Farm Stadium",
+   "location": "Glendale, AZ",
+   "report": {
+    "indoor": false,
+    "roof": "retractable",
+    "hours": [
+     {
+      "utc": "2026-12-06T21:00Z",
+      "temp": 63,
+      "feels": 59,
+      "humidity": 35,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 2,
+      "gust": 6,
+      "dir": 64,
+      "dir_txt": "ENE",
+      "cloud": 1,
+      "cond": "Clear"
+     },
+     {
+      "utc": "2026-12-06T22:00Z",
+      "temp": 64,
+      "feels": 59,
+      "humidity": 31,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 3,
+      "gust": 8,
+      "dir": 89,
+      "dir_txt": "E",
+      "cloud": 0,
+      "cond": "Clear"
+     },
+     {
+      "utc": "2026-12-06T23:00Z",
+      "temp": 64,
+      "feels": 58,
+      "humidity": 28,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 4,
+      "gust": 9,
+      "dir": 84,
+      "dir_txt": "E",
+      "cloud": 0,
+      "cond": "Clear"
+     },
+     {
+      "utc": "2026-12-07T00:00Z",
+      "temp": 61,
+      "feels": 55,
+      "humidity": 30,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 3,
+      "gust": 5,
+      "dir": 309,
+      "dir_txt": "NW",
+      "cloud": 0,
+      "cond": "Clear"
+     }
+    ],
+    "effects": [
+     "Retractable roof. The home team decides whether to open it close to kickoff, and it is not announced ahead of time. These readings are what the weather is outside; nothing is adjusted in the projections."
+    ],
+    "impact": {
+     "pct": 0,
+     "level": "roof",
+     "drivers": []
+    },
+    "if_open": {
+     "pct": 0,
+     "level": "none",
+     "drivers": []
+    }
+   }
+  },
+  {
+   "id": "401873106",
+   "date": "2026-12-06",
+   "away": "CAR",
+   "home": "MIN",
+   "away_logo": "img/nfl/teams/CAR.png",
+   "home_logo": "img/nfl/teams/MIN.png",
+   "tip": "4:25 PM ET",
+   "tip_utc": "2026-12-06T21:25:00+00:00",
+   "arena": "U.S. Bank Stadium",
+   "location": "Minneapolis, MN",
+   "report": {
+    "indoor": true,
+    "roof": "fixed",
+    "hours": [],
+    "effects": [],
+    "impact": {
+     "pct": 0,
+     "level": "none",
+     "drivers": []
+    }
+   }
+  },
+  {
+   "id": "401873105",
+   "date": "2026-12-06",
+   "away": "BUF",
+   "home": "NE",
+   "away_logo": "img/nfl/teams/BUF.png",
+   "home_logo": "img/nfl/teams/NE.png",
+   "tip": "4:25 PM ET",
+   "tip_utc": "2026-12-06T21:25:00+00:00",
+   "arena": "Gillette Stadium",
+   "location": "Foxborough, MA",
+   "report": {
+    "indoor": false,
+    "roof": "open",
+    "hours": [
+     {
+      "utc": "2026-12-06T21:00Z",
+      "temp": 40,
+      "feels": 34,
+      "humidity": 78,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 6,
+      "gust": 10,
+      "dir": 111,
+      "dir_txt": "ESE",
+      "cloud": 100,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-12-06T22:00Z",
+      "temp": 39,
+      "feels": 33,
+      "humidity": 81,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 6,
+      "gust": 12,
+      "dir": 115,
+      "dir_txt": "ESE",
+      "cloud": 100,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-12-06T23:00Z",
+      "temp": 39,
+      "feels": 34,
+      "humidity": 82,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 4,
+      "gust": 12,
+      "dir": 133,
+      "dir_txt": "SE",
+      "cloud": 100,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-12-07T00:00Z",
+      "temp": 39,
+      "feels": 34,
+      "humidity": 85,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 5,
+      "gust": 15,
+      "dir": 122,
+      "dir_txt": "ESE",
+      "cloud": 100,
+      "cond": "Overcast"
+     }
+    ],
+    "effects": [
+     "No weather concerns. Nothing is adjusted in the projections."
+    ],
+    "impact": {
+     "pct": 4,
+     "level": "minor",
+     "drivers": [
+      "cold, down to 39\u00b0F"
+     ]
+    }
+   }
+  },
   {
    "id": "401873098",
    "date": "2026-12-06",
@@ -47,31 +325,31 @@
      },
      {
       "utc": "2026-12-06T20:00Z",
-      "temp": 69,
-      "feels": 70,
-      "humidity": 92,
+      "temp": 70,
+      "feels": 71,
+      "humidity": 89,
       "rain": 27,
       "precip_in": 0.0,
       "wind": 12,
-      "gust": 31,
-      "dir": 187,
+      "gust": 33,
+      "dir": 188,
       "dir_txt": "S",
       "cloud": 100,
       "cond": "Overcast"
      },
      {
       "utc": "2026-12-06T21:00Z",
-      "temp": 69,
+      "temp": 70,
       "feels": 70,
-      "humidity": 92,
+      "humidity": 93,
       "rain": 59,
-      "precip_in": 0.03,
-      "wind": 12,
-      "gust": 31,
-      "dir": 176,
-      "dir_txt": "S",
-      "cloud": 95,
-      "cond": "Drizzle"
+      "precip_in": 0.02,
+      "wind": 16,
+      "gust": 33,
+      "dir": 157,
+      "dir_txt": "SSE",
+      "cloud": 100,
+      "cond": "Light drizzle"
      }
     ],
     "effects": [
@@ -83,10 +361,10 @@
      "drivers": []
     },
     "if_open": {
-     "pct": 3,
-     "level": "minor",
+     "pct": 5,
+     "level": "moderate",
      "drivers": [
-      "wind up to 12 mph",
+      "wind up to 16 mph",
       "59% chance of precipitation (not scored)"
      ]
     }
@@ -139,12 +417,12 @@
       "utc": "2026-12-06T20:00Z",
       "temp": 48,
       "feels": 41,
-      "humidity": 95,
+      "humidity": 97,
       "rain": 78,
       "precip_in": 0.06,
-      "wind": 13,
-      "gust": 28,
-      "dir": 348,
+      "wind": 12,
+      "gust": 24,
+      "dir": 345,
       "dir_txt": "NNW",
       "cloud": 100,
       "cond": "Light rain"
@@ -152,12 +430,12 @@
      {
       "utc": "2026-12-06T21:00Z",
       "temp": 47,
-      "feels": 40,
+      "feels": 41,
       "humidity": 94,
       "rain": 57,
       "precip_in": 0.0,
-      "wind": 13,
-      "gust": 27,
+      "wind": 11,
+      "gust": 26,
       "dir": 336,
       "dir_txt": "NNW",
       "cloud": 100,
@@ -223,41 +501,126 @@
      },
      {
       "utc": "2026-12-06T20:00Z",
-      "temp": 59,
-      "feels": 53,
-      "humidity": 87,
+      "temp": 58,
+      "feels": 54,
+      "humidity": 88,
       "rain": 74,
       "precip_in": 0.03,
-      "wind": 18,
-      "gust": 36,
-      "dir": 155,
-      "dir_txt": "SSE",
+      "wind": 13,
+      "gust": 31,
+      "dir": 146,
+      "dir_txt": "SE",
       "cloud": 100,
       "cond": "Drizzle"
      },
      {
       "utc": "2026-12-06T21:00Z",
-      "temp": 59,
-      "feels": 52,
-      "humidity": 84,
+      "temp": 58,
+      "feels": 51,
+      "humidity": 85,
       "rain": 73,
-      "precip_in": 0.0,
-      "wind": 19,
+      "precip_in": 0.13,
+      "wind": 20,
       "gust": 40,
       "dir": 159,
       "dir_txt": "SSE",
       "cloud": 100,
-      "cond": "Overcast"
+      "cond": "Rain"
      }
     ],
     "effects": [
      "Breezy (11 mph). A small trim is applied to passing and receiving projections."
     ],
     "impact": {
-     "pct": 7,
+     "pct": 5,
      "level": "moderate",
      "drivers": [
-      "wind up to 19 mph",
+      "wind up to 20 mph",
+      "74% chance of precipitation (not scored)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "401873102",
+   "date": "2026-12-06",
+   "away": "WSH",
+   "home": "TEN",
+   "away_logo": "img/nfl/teams/WSH.png",
+   "home_logo": "img/nfl/teams/TEN.png",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2026-12-06T18:00:00+00:00",
+   "arena": "Nissan Stadium",
+   "location": "Nashville, TN",
+   "report": {
+    "indoor": false,
+    "roof": "open",
+    "hours": [
+     {
+      "utc": "2026-12-06T18:00Z",
+      "temp": 68,
+      "feels": 73,
+      "humidity": 95,
+      "rain": 74,
+      "precip_in": 0.0,
+      "wind": 6,
+      "gust": 23,
+      "dir": 207,
+      "dir_txt": "SSW",
+      "cloud": 100,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-12-06T19:00Z",
+      "temp": 69,
+      "feels": 71,
+      "humidity": 92,
+      "rain": 65,
+      "precip_in": 0.0,
+      "wind": 9,
+      "gust": 20,
+      "dir": 237,
+      "dir_txt": "WSW",
+      "cloud": 100,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-12-06T20:00Z",
+      "temp": 63,
+      "feels": 67,
+      "humidity": 97,
+      "rain": 67,
+      "precip_in": 0.0,
+      "wind": 0,
+      "gust": 10,
+      "dir": 7,
+      "dir_txt": "N",
+      "cloud": 100,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-12-06T21:00Z",
+      "temp": 63,
+      "feels": 66,
+      "humidity": 94,
+      "rain": 40,
+      "precip_in": 0.0,
+      "wind": 4,
+      "gust": 7,
+      "dir": 165,
+      "dir_txt": "SSE",
+      "cloud": 100,
+      "cond": "Overcast"
+     }
+    ],
+    "effects": [
+     "Wet conditions likely. This is not factored into projections: we found no reliable effect to measure."
+    ],
+    "impact": {
+     "pct": 1,
+     "level": "minor",
+     "drivers": [
+      "wind up to 9 mph",
       "74% chance of precipitation (not scored)"
      ]
     }
@@ -332,14 +695,14 @@
      {
       "utc": "2026-12-06T20:00Z",
       "temp": 47,
-      "feels": 41,
-      "humidity": 74,
+      "feels": 42,
+      "humidity": 79,
       "rain": 1,
       "precip_in": 0.0,
-      "wind": 8,
-      "gust": 17,
-      "dir": 82,
-      "dir_txt": "E",
+      "wind": 6,
+      "gust": 15,
+      "dir": 78,
+      "dir_txt": "ENE",
       "cloud": 100,
       "cond": "Overcast"
      },
@@ -347,14 +710,14 @@
       "utc": "2026-12-06T21:00Z",
       "temp": 47,
       "feels": 42,
-      "humidity": 76,
+      "humidity": 74,
       "rain": 1,
       "precip_in": 0.0,
       "wind": 6,
-      "gust": 18,
-      "dir": 96,
+      "gust": 16,
+      "dir": 100,
       "dir_txt": "E",
-      "cloud": 100,
+      "cloud": 98,
       "cond": "Overcast"
      }
     ],
@@ -362,96 +725,9 @@
      "No weather concerns. Nothing is adjusted in the projections."
     ],
     "impact": {
-     "pct": 1,
-     "level": "minor",
-     "drivers": [
-      "wind up to 8 mph"
-     ]
-    }
-   }
-  },
-  {
-   "id": "401873102",
-   "date": "2026-12-06",
-   "away": "WSH",
-   "home": "TEN",
-   "away_logo": "img/nfl/teams/WSH.png",
-   "home_logo": "img/nfl/teams/TEN.png",
-   "tip": "1:00 PM ET",
-   "tip_utc": "2026-12-06T18:00:00+00:00",
-   "arena": "Nissan Stadium",
-   "location": "Nashville, TN",
-   "report": {
-    "indoor": false,
-    "roof": "open",
-    "hours": [
-     {
-      "utc": "2026-12-06T18:00Z",
-      "temp": 68,
-      "feels": 73,
-      "humidity": 95,
-      "rain": 74,
-      "precip_in": 0.0,
-      "wind": 6,
-      "gust": 23,
-      "dir": 207,
-      "dir_txt": "SSW",
-      "cloud": 100,
-      "cond": "Overcast"
-     },
-     {
-      "utc": "2026-12-06T19:00Z",
-      "temp": 69,
-      "feels": 71,
-      "humidity": 92,
-      "rain": 65,
-      "precip_in": 0.0,
-      "wind": 9,
-      "gust": 20,
-      "dir": 237,
-      "dir_txt": "WSW",
-      "cloud": 100,
-      "cond": "Overcast"
-     },
-     {
-      "utc": "2026-12-06T20:00Z",
-      "temp": 64,
-      "feels": 66,
-      "humidity": 93,
-      "rain": 67,
-      "precip_in": 0.0,
-      "wind": 8,
-      "gust": 18,
-      "dir": 273,
-      "dir_txt": "W",
-      "cloud": 100,
-      "cond": "Overcast"
-     },
-     {
-      "utc": "2026-12-06T21:00Z",
-      "temp": 65,
-      "feels": 67,
-      "humidity": 90,
-      "rain": 40,
-      "precip_in": 0.0,
-      "wind": 3,
-      "gust": 10,
-      "dir": 234,
-      "dir_txt": "SW",
-      "cloud": 100,
-      "cond": "Overcast"
-     }
-    ],
-    "effects": [
-     "Wet conditions likely. This is not factored into projections: we found no reliable effect to measure."
-    ],
-    "impact": {
-     "pct": 2,
-     "level": "minor",
-     "drivers": [
-      "wind up to 9 mph",
-      "74% chance of precipitation (not scored)"
-     ]
+     "pct": 0,
+     "level": "none",
+     "drivers": []
     }
    }
   },
@@ -501,27 +777,27 @@
      {
       "utc": "2026-12-06T20:00Z",
       "temp": 82,
-      "feels": 85,
-      "humidity": 59,
+      "feels": 87,
+      "humidity": 65,
       "rain": 0,
       "precip_in": 0.0,
-      "wind": 7,
-      "gust": 12,
-      "dir": 184,
-      "dir_txt": "S",
-      "cloud": 3,
+      "wind": 8,
+      "gust": 13,
+      "dir": 202,
+      "dir_txt": "SSW",
+      "cloud": 15,
       "cond": "Clear"
      },
      {
       "utc": "2026-12-06T21:00Z",
       "temp": 80,
-      "feels": 85,
-      "humidity": 67,
+      "feels": 86,
+      "humidity": 69,
       "rain": 0,
       "precip_in": 0.0,
       "wind": 6,
       "gust": 12,
-      "dir": 206,
+      "dir": 199,
       "dir_txt": "SSW",
       "cloud": 0,
       "cond": "Clear"
@@ -531,288 +807,10 @@
      "Breezy (9 mph). A small trim is applied to passing and receiving projections."
     ],
     "impact": {
-     "pct": 1,
+     "pct": 2,
      "level": "minor",
      "drivers": [
       "wind up to 9 mph"
-     ]
-    }
-   }
-  },
-  {
-   "id": "401873103",
-   "date": "2026-12-06",
-   "away": "MIA",
-   "home": "DEN",
-   "away_logo": "img/nfl/teams/MIA.png",
-   "home_logo": "img/nfl/teams/DEN.png",
-   "tip": "4:05 PM ET",
-   "tip_utc": "2026-12-06T21:05:00+00:00",
-   "arena": "Empower Field at Mile High",
-   "location": "Denver, CO",
-   "report": {
-    "indoor": false,
-    "roof": "open",
-    "hours": [
-     {
-      "utc": "2026-12-06T21:00Z",
-      "temp": 34,
-      "feels": 29,
-      "humidity": 73,
-      "rain": 0,
-      "precip_in": 0.0,
-      "wind": 3,
-      "gust": 4,
-      "dir": 155,
-      "dir_txt": "SSE",
-      "cloud": 100,
-      "cond": "Overcast"
-     },
-     {
-      "utc": "2026-12-06T22:00Z",
-      "temp": 34,
-      "feels": 28,
-      "humidity": 78,
-      "rain": 0,
-      "precip_in": 0.0,
-      "wind": 4,
-      "gust": 5,
-      "dir": 227,
-      "dir_txt": "SW",
-      "cloud": 100,
-      "cond": "Overcast"
-     },
-     {
-      "utc": "2026-12-06T23:00Z",
-      "temp": 33,
-      "feels": 28,
-      "humidity": 83,
-      "rain": 0,
-      "precip_in": 0.0,
-      "wind": 3,
-      "gust": 4,
-      "dir": 210,
-      "dir_txt": "SSW",
-      "cloud": 75,
-      "cond": "Partly cloudy"
-     },
-     {
-      "utc": "2026-12-07T00:00Z",
-      "temp": 32,
-      "feels": 26,
-      "humidity": 88,
-      "rain": 0,
-      "precip_in": 0.0,
-      "wind": 4,
-      "gust": 7,
-      "dir": 189,
-      "dir_txt": "S",
-      "cloud": 79,
-      "cond": "Partly cloudy"
-     }
-    ],
-    "effects": [
-     "Cold (34\u00b0F). Passing projections are trimmed slightly."
-    ],
-    "impact": {
-     "pct": 5,
-     "level": "moderate",
-     "drivers": [
-      "cold, down to 32\u00b0F"
-     ]
-    }
-   }
-  },
-  {
-   "id": "401873104",
-   "date": "2026-12-06",
-   "away": "PHI",
-   "home": "ARI",
-   "away_logo": "img/nfl/teams/PHI.png",
-   "home_logo": "img/nfl/teams/ARI.png",
-   "tip": "4:05 PM ET",
-   "tip_utc": "2026-12-06T21:05:00+00:00",
-   "arena": "State Farm Stadium",
-   "location": "Glendale, AZ",
-   "report": {
-    "indoor": false,
-    "roof": "retractable",
-    "hours": [
-     {
-      "utc": "2026-12-06T21:00Z",
-      "temp": 63,
-      "feels": 58,
-      "humidity": 34,
-      "rain": 0,
-      "precip_in": 0.0,
-      "wind": 3,
-      "gust": 7,
-      "dir": 42,
-      "dir_txt": "NE",
-      "cloud": 0,
-      "cond": "Clear"
-     },
-     {
-      "utc": "2026-12-06T22:00Z",
-      "temp": 64,
-      "feels": 59,
-      "humidity": 31,
-      "rain": 0,
-      "precip_in": 0.0,
-      "wind": 2,
-      "gust": 8,
-      "dir": 57,
-      "dir_txt": "ENE",
-      "cloud": 0,
-      "cond": "Clear"
-     },
-     {
-      "utc": "2026-12-06T23:00Z",
-      "temp": 64,
-      "feels": 59,
-      "humidity": 29,
-      "rain": 0,
-      "precip_in": 0.0,
-      "wind": 2,
-      "gust": 8,
-      "dir": 64,
-      "dir_txt": "ENE",
-      "cloud": 0,
-      "cond": "Clear"
-     },
-     {
-      "utc": "2026-12-07T00:00Z",
-      "temp": 60,
-      "feels": 54,
-      "humidity": 34,
-      "rain": 0,
-      "precip_in": 0.0,
-      "wind": 5,
-      "gust": 7,
-      "dir": 311,
-      "dir_txt": "NW",
-      "cloud": 0,
-      "cond": "Clear"
-     }
-    ],
-    "effects": [
-     "Retractable roof. The home team decides whether to open it close to kickoff, and it is not announced ahead of time. These readings are what the weather is outside; nothing is adjusted in the projections."
-    ],
-    "impact": {
-     "pct": 0,
-     "level": "roof",
-     "drivers": []
-    },
-    "if_open": {
-     "pct": 0,
-     "level": "none",
-     "drivers": []
-    }
-   }
-  },
-  {
-   "id": "401873106",
-   "date": "2026-12-06",
-   "away": "CAR",
-   "home": "MIN",
-   "away_logo": "img/nfl/teams/CAR.png",
-   "home_logo": "img/nfl/teams/MIN.png",
-   "tip": "4:25 PM ET",
-   "tip_utc": "2026-12-06T21:25:00+00:00",
-   "arena": "U.S. Bank Stadium",
-   "location": "Minneapolis, MN",
-   "report": {
-    "indoor": true,
-    "roof": "fixed",
-    "hours": [],
-    "effects": [],
-    "impact": {
-     "pct": 0,
-     "level": "none",
-     "drivers": []
-    }
-   }
-  },
-  {
-   "id": "401873105",
-   "date": "2026-12-06",
-   "away": "BUF",
-   "home": "NE",
-   "away_logo": "img/nfl/teams/BUF.png",
-   "home_logo": "img/nfl/teams/NE.png",
-   "tip": "4:25 PM ET",
-   "tip_utc": "2026-12-06T21:25:00+00:00",
-   "arena": "Gillette Stadium",
-   "location": "Foxborough, MA",
-   "report": {
-    "indoor": false,
-    "roof": "open",
-    "hours": [
-     {
-      "utc": "2026-12-06T21:00Z",
-      "temp": 39,
-      "feels": 34,
-      "humidity": 83,
-      "rain": 0,
-      "precip_in": 0.0,
-      "wind": 5,
-      "gust": 12,
-      "dir": 122,
-      "dir_txt": "ESE",
-      "cloud": 100,
-      "cond": "Overcast"
-     },
-     {
-      "utc": "2026-12-06T22:00Z",
-      "temp": 39,
-      "feels": 34,
-      "humidity": 83,
-      "rain": 0,
-      "precip_in": 0.0,
-      "wind": 4,
-      "gust": 12,
-      "dir": 115,
-      "dir_txt": "ESE",
-      "cloud": 100,
-      "cond": "Overcast"
-     },
-     {
-      "utc": "2026-12-06T23:00Z",
-      "temp": 39,
-      "feels": 34,
-      "humidity": 85,
-      "rain": 0,
-      "precip_in": 0.0,
-      "wind": 4,
-      "gust": 13,
-      "dir": 106,
-      "dir_txt": "ESE",
-      "cloud": 100,
-      "cond": "Overcast"
-     },
-     {
-      "utc": "2026-12-07T00:00Z",
-      "temp": 40,
-      "feels": 34,
-      "humidity": 84,
-      "rain": 0,
-      "precip_in": 0.0,
-      "wind": 5,
-      "gust": 14,
-      "dir": 134,
-      "dir_txt": "SE",
-      "cloud": 100,
-      "cond": "Overcast"
-     }
-    ],
-    "effects": [
-     "Cold (39\u00b0F). Passing projections are trimmed slightly."
-    ],
-    "impact": {
-     "pct": 4,
-     "level": "minor",
-     "drivers": [
-      "cold, down to 39\u00b0F"
      ]
     }
    }
@@ -834,71 +832,71 @@
     "hours": [
      {
       "utc": "2026-12-07T01:00Z",
-      "temp": 57,
+      "temp": 56,
       "feels": 52,
       "humidity": 90,
-      "rain": 93,
-      "precip_in": 0.14,
-      "wind": 14,
-      "gust": 33,
-      "dir": 181,
+      "rain": 94,
+      "precip_in": 0.03,
+      "wind": 13,
+      "gust": 30,
+      "dir": 172,
       "dir_txt": "S",
       "cloud": 100,
-      "cond": "Rain"
+      "cond": "Drizzle"
      },
      {
       "utc": "2026-12-07T02:00Z",
       "temp": 58,
       "feels": 54,
-      "humidity": 92,
-      "rain": 81,
-      "precip_in": 0.17,
+      "humidity": 91,
+      "rain": 82,
+      "precip_in": 0.14,
       "wind": 12,
       "gust": 30,
-      "dir": 177,
-      "dir_txt": "S",
+      "dir": 195,
+      "dir_txt": "SSW",
       "cloud": 100,
       "cond": "Rain"
      },
      {
       "utc": "2026-12-07T03:00Z",
-      "temp": 59,
-      "feels": 54,
-      "humidity": 87,
-      "rain": 39,
+      "temp": 58,
+      "feels": 52,
+      "humidity": 88,
+      "rain": 42,
       "precip_in": 0.0,
-      "wind": 15,
-      "gust": 38,
-      "dir": 181,
+      "wind": 18,
+      "gust": 40,
+      "dir": 178,
       "dir_txt": "S",
       "cloud": 100,
       "cond": "Overcast"
      },
      {
       "utc": "2026-12-07T04:00Z",
-      "temp": 60,
+      "temp": 59,
       "feels": 54,
-      "humidity": 81,
+      "humidity": 87,
       "rain": 29,
       "precip_in": 0.0,
-      "wind": 17,
-      "gust": 32,
-      "dir": 191,
-      "dir_txt": "S",
+      "wind": 15,
+      "gust": 35,
+      "dir": 192,
+      "dir_txt": "SSW",
       "cloud": 100,
       "cond": "Overcast"
      }
     ],
     "effects": [
-     "Breezy (14 mph). A small trim is applied to passing and receiving projections.",
+     "Breezy (13 mph). A small trim is applied to passing and receiving projections.",
      "Wet conditions likely. This is not factored into projections: we found no reliable effect to measure."
     ],
     "impact": {
      "pct": 7,
      "level": "moderate",
      "drivers": [
-      "wind up to 17 mph",
-      "93% chance of precipitation (not scored)"
+      "wind up to 18 mph",
+      "94% chance of precipitation (not scored)"
      ]
     }
    }
