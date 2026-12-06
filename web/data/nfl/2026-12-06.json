@@ -23,12 +23,12 @@
    "tip_utc": "2026-12-06T21:05:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 31,
+    "temp": 34,
     "wind": 3,
-    "gust": 8,
-    "rain": 28
+    "gust": 4,
+    "rain": 0
    },
-   "weather_text": "31\u00b0F, wind 3 mph",
+   "weather_text": "34\u00b0F, wind 3 mph",
    "arena": "Empower Field at Mile High",
    "location": "Denver, CO",
    "categories": [
@@ -122,7 +122,7 @@
    },
    "matchup": {
     "notes": {
-     "rec_yds": "MIA gives up the 23rd-most receiving yards to receivers (113.2 a game, 11 games).",
+     "rec_yds": "MIA gives up the 24th-most receiving yards to receivers (113.2 a game, 11 games).",
      "rec": "MIA gives up the 24th-most catches to receivers (8.1 a game, 11 games)."
     },
     "group": "WR",
@@ -130,7 +130,7 @@
     "stats": {
      "rec_yds": {
       "value": 113.2,
-      "rank": 23,
+      "rank": 24,
       "of": 32,
       "color": "red"
      },
@@ -145,11 +145,11 @@
      "rec_yds": "REC YDS",
      "rec": "REC"
     },
-    "score": 27,
+    "score": 26,
     "grade": "D",
     "color": "red",
     "best": "rec_yds",
-    "note": "MIA gives up the 23rd-most receiving yards to receivers (113.2 a game, 11 games)."
+    "note": "MIA gives up the 24th-most receiving yards to receivers (113.2 a game, 11 games)."
    },
    "career": [],
    "projection": {
@@ -171,7 +171,7 @@
     "sims": 1000,
     "weather_factor": 0.95,
     "opp_factor": 0.92,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -213,12 +213,12 @@
    "tip_utc": "2026-12-06T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 60,
+    "temp": 59,
     "wind": 11,
-    "gust": 23,
-    "rain": 66
+    "gust": 25,
+    "rain": 38
    },
-   "weather_text": "60\u00b0F, wind 11 mph, 66% rain",
+   "weather_text": "59\u00b0F, wind 11 mph, 38% rain",
    "arena": "Huntington Bank Field",
    "location": "Cleveland, OH",
    "categories": [
@@ -416,12 +416,12 @@
    "tip_utc": "2026-12-06T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 72,
-    "wind": 14,
-    "gust": 37,
-    "rain": 88
+    "temp": 68,
+    "wind": 6,
+    "gust": 23,
+    "rain": 74
    },
-   "weather_text": "72\u00b0F, wind 14 mph, 88% rain",
+   "weather_text": "68\u00b0F, wind 6 mph, 74% rain",
    "arena": "Nissan Stadium",
    "location": "Nashville, TN",
    "categories": [
@@ -442,8 +442,20 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 1 rec, 11.6 yds, 0.2 TD",
+     "text": "avg 1.2 rec, 17 yds, 0.2 TD",
      "games": [
+      {
+       "date": "2026-12-06",
+       "home": false,
+       "opp": "TEN",
+       "result": "L",
+       "cells": [
+        "1",
+        "4",
+        "27",
+        "0"
+       ]
+      },
       {
        "date": "2026-11-29",
        "home": false,
@@ -491,26 +503,26 @@
         "58",
         "1"
        ]
-      },
-      {
-       "date": "2026-11-01",
-       "home": true,
-       "opp": "PHI",
-       "result": "W",
-       "cells": [
-        "0",
-        "1",
-        "0",
-        "0"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "TEN",
-     "n": 2,
-     "text": "avg 3 rec, 32.5 yds, 0 TD",
+     "n": 3,
+     "text": "avg 2.3 rec, 30.7 yds, 0 TD",
      "games": [
+      {
+       "date": "2026-12-06",
+       "home": false,
+       "opp": "TEN",
+       "result": "L",
+       "cells": [
+        "1",
+        "4",
+        "27",
+        "0"
+       ]
+      },
       {
        "date": "2023-10-29",
        "home": false,
@@ -626,12 +638,12 @@
    "tip_utc": "2026-12-06T21:05:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 31,
+    "temp": 34,
     "wind": 3,
-    "gust": 8,
-    "rain": 28
+    "gust": 4,
+    "rain": 0
    },
-   "weather_text": "31\u00b0F, wind 3 mph",
+   "weather_text": "34\u00b0F, wind 3 mph",
    "arena": "Empower Field at Mile High",
    "location": "Denver, CO",
    "categories": [
@@ -774,7 +786,7 @@
     "sims": 1000,
     "weather_factor": 0.95,
     "opp_factor": 1.08,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -816,12 +828,12 @@
    "tip_utc": "2026-12-06T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 72,
-    "wind": 14,
-    "gust": 37,
-    "rain": 88
+    "temp": 68,
+    "wind": 6,
+    "gust": 23,
+    "rain": 74
    },
-   "weather_text": "72\u00b0F, wind 14 mph, 88% rain",
+   "weather_text": "68\u00b0F, wind 6 mph, 74% rain",
    "arena": "Nissan Stadium",
    "location": "Nashville, TN",
    "categories": [
@@ -841,8 +853,20 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 2.4 rec, 44.4 yds, 0 TD",
+     "text": "avg 2 rec, 46.4 yds, 0 TD",
      "games": [
+      {
+       "date": "2026-12-06",
+       "home": false,
+       "opp": "TEN",
+       "result": "L",
+       "cells": [
+        "2",
+        "3",
+        "76",
+        "0"
+       ]
+      },
       {
        "date": "2026-11-29",
        "home": false,
@@ -890,26 +914,27 @@
         "81",
         "0"
        ]
-      },
-      {
-       "date": "2026-10-19",
-       "home": false,
-       "opp": "SF",
-       "result": "L",
-       "cells": [
-        "4",
-        "6",
-        "66",
-        "0"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "TEN",
-     "n": 0,
-     "text": "",
-     "games": [],
+     "n": 1,
+     "text": "avg 2 rec, 76 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-12-06",
+       "home": false,
+       "opp": "TEN",
+       "result": "L",
+       "cells": [
+        "2",
+        "3",
+        "76",
+        "0"
+       ]
+      }
+     ],
      "note": "No games vs TEN in his NFL career so far."
     }
    },
@@ -964,7 +989,7 @@
     "sims": 1000,
     "weather_factor": 0.97,
     "opp_factor": 1.15,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -1199,11 +1224,11 @@
    "weather": {
     "indoor": false,
     "temp": 57,
-    "wind": 11,
-    "gust": 26,
-    "rain": 80
+    "wind": 14,
+    "gust": 33,
+    "rain": 93
    },
-   "weather_text": "57\u00b0F, wind 11 mph, 80% rain",
+   "weather_text": "57\u00b0F, wind 14 mph, 93% rain",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "categories": [
@@ -1251,21 +1276,21 @@
    },
    "matchup": {
     "notes": {
-     "rush_yds": "HOU gives up the 19th-most rushing yards to running backs (84.5 a game, 11 games).",
-     "rec_yds": "HOU gives up the 26th-most receiving yards to running backs (24.1 a game, 11 games)."
+     "rush_yds": "HOU gives up the 20th-most rushing yards to running backs (84.5 a game, 11 games).",
+     "rec_yds": "HOU gives up the 27th-most receiving yards to running backs (24.1 a game, 11 games)."
     },
     "group": "RB",
     "games": 11,
     "stats": {
      "rush_yds": {
       "value": 84.5,
-      "rank": 19,
+      "rank": 20,
       "of": 32,
       "color": "yellow"
      },
      "rec_yds": {
       "value": 24.1,
-      "rank": 26,
+      "rank": 27,
       "of": 32,
       "color": "red"
      }
@@ -1274,11 +1299,11 @@
      "rush_yds": "RUSH YDS",
      "rec_yds": "REC YDS"
     },
-    "score": 31,
+    "score": 27,
     "grade": "D",
     "color": "red",
     "best": "rush_yds",
-    "note": "HOU gives up the 19th-most rushing yards to running backs (84.5 a game, 11 games)."
+    "note": "HOU gives up the 20th-most rushing yards to running backs (84.5 a game, 11 games)."
    },
    "career": [],
    "projection": null,
@@ -1512,11 +1537,11 @@
    "weather": {
     "indoor": false,
     "temp": 49,
-    "wind": 17,
-    "gust": 28,
-    "rain": 87
+    "wind": 10,
+    "gust": 14,
+    "rain": 96
    },
-   "weather_text": "49\u00b0F, wind 17 mph, 87% rain",
+   "weather_text": "49\u00b0F, wind 10 mph, 96% rain",
    "arena": "Soldier Field",
    "location": "Chicago, IL",
    "categories": [
@@ -1679,12 +1704,12 @@
    "tip_utc": "2026-12-06T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 72,
-    "wind": 14,
-    "gust": 37,
-    "rain": 88
+    "temp": 68,
+    "wind": 6,
+    "gust": 23,
+    "rain": 74
    },
-   "weather_text": "72\u00b0F, wind 14 mph, 88% rain",
+   "weather_text": "68\u00b0F, wind 6 mph, 74% rain",
    "arena": "Nissan Stadium",
    "location": "Nashville, TN",
    "categories": [
@@ -1704,8 +1729,20 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 4 rec, 41.4 yds, 0 TD",
+     "text": "avg 4 rec, 37.4 yds, 0 TD",
      "games": [
+      {
+       "date": "2026-12-06",
+       "home": false,
+       "opp": "TEN",
+       "result": "L",
+       "cells": [
+        "2",
+        "6",
+        "12",
+        "0"
+       ]
+      },
       {
        "date": "2026-11-29",
        "home": false,
@@ -1753,26 +1790,27 @@
         "57",
         "0"
        ]
-      },
-      {
-       "date": "2026-11-01",
-       "home": true,
-       "opp": "PHI",
-       "result": "W",
-       "cells": [
-        "2",
-        "4",
-        "32",
-        "0"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "TEN",
-     "n": 0,
-     "text": "",
-     "games": [],
+     "n": 1,
+     "text": "avg 2 rec, 12 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-12-06",
+       "home": false,
+       "opp": "TEN",
+       "result": "L",
+       "cells": [
+        "2",
+        "6",
+        "12",
+        "0"
+       ]
+      }
+     ],
      "note": "No games vs TEN in his NFL career so far."
     }
    },
@@ -1827,7 +1865,7 @@
     "sims": 1000,
     "weather_factor": 0.97,
     "opp_factor": 0.97,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -1864,12 +1902,12 @@
    "tip_utc": "2026-12-06T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 80,
-    "wind": 7,
+    "temp": 82,
+    "wind": 9,
     "gust": 13,
-    "rain": 1
+    "rain": 0
    },
-   "weather_text": "80\u00b0F, wind 7 mph",
+   "weather_text": "82\u00b0F, wind 9 mph",
    "arena": "Raymond James Stadium",
    "location": "Tampa, FL",
    "categories": [
@@ -1878,7 +1916,7 @@
    "summary": "Faces the Chargers, his former team.",
    "score": 2.0,
    "stats": {},
-   "status_note": "",
+   "status_note": "Out",
    "espn_url": "https://www.espn.com/nfl/player/_/id/3120590",
    "recent": {
     "cols": [
@@ -2035,12 +2073,12 @@
    "tip_utc": "2026-12-06T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 72,
-    "wind": 14,
-    "gust": 37,
-    "rain": 88
+    "temp": 68,
+    "wind": 6,
+    "gust": 23,
+    "rain": 74
    },
-   "weather_text": "72\u00b0F, wind 14 mph, 88% rain",
+   "weather_text": "68\u00b0F, wind 6 mph, 74% rain",
    "arena": "Nissan Stadium",
    "location": "Nashville, TN",
    "categories": [
@@ -2058,8 +2096,18 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 2.2 FG, 2.4 XP",
+     "text": "avg 2.4 FG, 2.4 XP",
      "games": [
+      {
+       "date": "2026-12-06",
+       "home": true,
+       "opp": "WSH",
+       "result": "W",
+       "cells": [
+        "2/2",
+        "3/3"
+       ]
+      },
       {
        "date": "2026-11-29",
        "home": false,
@@ -2099,24 +2147,24 @@
         "2/2",
         "2/2"
        ]
-      },
-      {
-       "date": "2026-10-25",
-       "home": true,
-       "opp": "CLE",
-       "result": "L",
-       "cells": [
-        "1/1",
-        "3/3"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "WSH",
-     "n": 2,
-     "text": "avg 0 FG, 2.5 XP",
+     "n": 3,
+     "text": "avg 0.7 FG, 2.7 XP",
      "games": [
+      {
+       "date": "2026-12-06",
+       "home": true,
+       "opp": "WSH",
+       "result": "W",
+       "cells": [
+        "2/2",
+        "3/3"
+       ]
+      },
       {
        "date": "2020-12-27",
        "home": false,
@@ -2179,12 +2227,12 @@
    "tip_utc": "2026-12-06T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 40,
-    "wind": 7,
-    "gust": 14,
+    "temp": 39,
+    "wind": 5,
+    "gust": 12,
     "rain": 0
    },
-   "weather_text": "40\u00b0F, wind 7 mph",
+   "weather_text": "39\u00b0F, wind 5 mph",
    "arena": "Gillette Stadium",
    "location": "Foxborough, MA",
    "categories": [
@@ -2339,21 +2387,21 @@
    },
    "matchup": {
     "notes": {
-     "rec_yds": "BUF gives up the 27th-most receiving yards to receivers (103.4 a game, 11 games).",
-     "rec": "BUF gives up the 30th-most catches to receivers (7.3 a game, 11 games)."
+     "rec_yds": "BUF gives up the 26th-most receiving yards to receivers (108.6 a game, 11 games).",
+     "rec": "BUF gives up the 27th-most catches to receivers (7.8 a game, 11 games)."
     },
     "group": "WR",
     "games": 11,
     "stats": {
      "rec_yds": {
-      "value": 103.4,
-      "rank": 27,
+      "value": 108.6,
+      "rank": 26,
       "of": 32,
       "color": "red"
      },
      "rec": {
-      "value": 7.3,
-      "rank": 30,
+      "value": 7.8,
+      "rank": 27,
       "of": 32,
       "color": "red"
      }
@@ -2362,32 +2410,32 @@
      "rec_yds": "REC YDS",
      "rec": "REC"
     },
-    "score": 11,
+    "score": 18,
     "grade": "F",
     "color": "red",
     "best": "rec_yds",
-    "note": "BUF gives up the 27th-most receiving yards to receivers (103.4 a game, 11 games)."
+    "note": "BUF gives up the 26th-most receiving yards to receivers (108.6 a game, 11 games)."
    },
    "career": [],
    "projection": {
     "lines": [
      {
       "label": "Rec",
-      "proj": 3.3,
-      "lo": 1.7,
-      "hi": 5.0
+      "proj": 3.2,
+      "lo": 1.6,
+      "hi": 4.9
      },
      {
       "label": "Rec yds",
-      "proj": 43,
+      "proj": 42,
       "lo": 23,
-      "hi": 82
+      "hi": 79
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 1.0,
-    "opp_factor": 0.88,
+    "weather_factor": 0.95,
+    "opp_factor": 0.9,
     "locked": false
    },
    "tags": [
@@ -2425,12 +2473,12 @@
    "tip_utc": "2026-12-06T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 72,
-    "wind": 14,
-    "gust": 37,
-    "rain": 88
+    "temp": 68,
+    "wind": 6,
+    "gust": 23,
+    "rain": 74
    },
-   "weather_text": "72\u00b0F, wind 14 mph, 88% rain",
+   "weather_text": "68\u00b0F, wind 6 mph, 74% rain",
    "arena": "Nissan Stadium",
    "location": "Nashville, TN",
    "categories": [
@@ -2451,8 +2499,21 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 87 pass yds, 0.8 TD, 0 INT",
+     "text": "avg 116 pass yds, 0.8 TD, 0 INT",
      "games": [
+      {
+       "date": "2026-12-06",
+       "home": false,
+       "opp": "TEN",
+       "result": "L",
+       "cells": [
+        "14/24",
+        "240",
+        "0",
+        "0",
+        "59"
+       ]
+      },
       {
        "date": "2026-11-29",
        "home": false,
@@ -2504,27 +2565,28 @@
         "0",
         "3"
        ]
-      },
-      {
-       "date": "2025-12-20",
-       "home": true,
-       "opp": "PHI",
-       "result": "L",
-       "cells": [
-        "7/14",
-        "95",
-        "0",
-        "0",
-        "-1"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "TEN",
-     "n": 0,
-     "text": "",
-     "games": [],
+     "n": 1,
+     "text": "avg 240 pass yds, 0 TD, 0 INT",
+     "games": [
+      {
+       "date": "2026-12-06",
+       "home": false,
+       "opp": "TEN",
+       "result": "L",
+       "cells": [
+        "14/24",
+        "240",
+        "0",
+        "0",
+        "59"
+       ]
+      }
+     ],
      "note": "No games vs TEN in the last 8 seasons."
     }
    },
@@ -2585,7 +2647,7 @@
     "sims": 1000,
     "weather_factor": 0.97,
     "opp_factor": 0.96,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -2622,12 +2684,12 @@
    "tip_utc": "2026-12-06T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 40,
-    "wind": 7,
-    "gust": 14,
+    "temp": 39,
+    "wind": 5,
+    "gust": 12,
     "rain": 0
    },
-   "weather_text": "40\u00b0F, wind 7 mph",
+   "weather_text": "39\u00b0F, wind 5 mph",
    "arena": "Gillette Stadium",
    "location": "Foxborough, MA",
    "categories": [
@@ -2807,12 +2869,12 @@
    "tip_utc": "2026-12-06T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 60,
+    "temp": 59,
     "wind": 11,
-    "gust": 23,
-    "rain": 66
+    "gust": 25,
+    "rain": 38
    },
-   "weather_text": "60\u00b0F, wind 11 mph, 66% rain",
+   "weather_text": "59\u00b0F, wind 11 mph, 38% rain",
    "arena": "Huntington Bank Field",
    "location": "Cleveland, OH",
    "categories": [
@@ -2821,7 +2883,7 @@
    "summary": "Birthday game.",
    "score": 1.0,
    "stats": {},
-   "status_note": "Questionable",
+   "status_note": "",
    "espn_url": "https://www.espn.com/nfl/player/_/id/4832800",
    "recent": {
     "cols": [
@@ -2955,7 +3017,7 @@
     "sims": 1000,
     "weather_factor": 0.97,
     "opp_factor": 0.95,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -2990,12 +3052,12 @@
    "tip_utc": "2026-12-06T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 40,
-    "wind": 7,
-    "gust": 14,
+    "temp": 39,
+    "wind": 5,
+    "gust": 12,
     "rain": 0
    },
-   "weather_text": "40\u00b0F, wind 7 mph",
+   "weather_text": "39\u00b0F, wind 5 mph",
    "arena": "Gillette Stadium",
    "location": "Foxborough, MA",
    "categories": [
@@ -3195,13 +3257,6 @@
    "home_logo": "img/nfl/teams/CLE.png"
   },
   {
-   "away": "WSH",
-   "home": "TEN",
-   "tip": "1:00 PM ET",
-   "away_logo": "img/nfl/teams/WSH.png",
-   "home_logo": "img/nfl/teams/TEN.png"
-  },
-  {
    "away": "GB",
    "home": "NO",
    "tip": "1:00 PM ET",
@@ -3214,6 +3269,13 @@
    "tip": "1:00 PM ET",
    "away_logo": "img/nfl/teams/SF.png",
    "home_logo": "img/nfl/teams/NYG.png"
+  },
+  {
+   "away": "WSH",
+   "home": "TEN",
+   "tip": "1:00 PM ET",
+   "away_logo": "img/nfl/teams/WSH.png",
+   "home_logo": "img/nfl/teams/TEN.png"
   },
   {
    "away": "LAC",
@@ -3259,5 +3321,5 @@
   }
  ],
  "warnings": [],
- "generated_at": "2026-12-06T02:53:47+00:00"
+ "generated_at": "2026-12-06T21:15:42+00:00"
 }
