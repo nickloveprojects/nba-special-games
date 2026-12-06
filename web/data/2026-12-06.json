@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "generated_at": "2026-12-06T02:53:08Z",
+ "generated_at": "2026-12-06T21:12:48Z",
  "season": "2026-27",
  "games": 7,
  "entries": [
@@ -288,7 +288,7 @@
     "minutes": 16,
     "sims": 1000,
     "opp_factor": 1.03,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -992,7 +992,7 @@
    "matchup": {
     "notes": {
      "pts": "HOU gives up the 22nd-most points to forwards (39.8 a game, 22 games).",
-     "reb": "HOU gives up the 11th-most rebounds to forwards (18.3 a game, 22 games).",
+     "reb": "HOU gives up the 12th-most rebounds to forwards (18.3 a game, 22 games).",
      "ast": "HOU gives up the 12th-most assists to forwards (8.3 a game, 22 games)."
     },
     "group": "F",
@@ -1006,7 +1006,7 @@
      },
      "reb": {
       "value": 18.3,
-      "rank": 11,
+      "rank": 12,
       "of": 30,
       "color": "yellow"
      },
@@ -1017,11 +1017,11 @@
       "color": "yellow"
      }
     },
-    "score": 52,
+    "score": 51,
     "grade": "C",
     "color": "yellow",
     "best": "reb",
-    "note": "HOU gives up the 11th-most rebounds to forwards (18.3 a game, 22 games)."
+    "note": "HOU gives up the 12th-most rebounds to forwards (18.3 a game, 22 games)."
    },
    "injury": null,
    "status_note": null,
@@ -1062,7 +1062,7 @@
     "minutes": 29,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -1360,7 +1360,7 @@
     "minutes": 33,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -3840,7 +3840,7 @@
    "opponent_logo": "img/teams/ORL.png",
    "matchup": {
     "notes": {
-     "pts": "ORL gives up the 28th-most points to centers (11.2 a game, 20 games).",
+     "pts": "ORL gives up the 27th-most points to centers (11.2 a game, 20 games).",
      "reb": "ORL gives up the 25th-most rebounds to centers (8.3 a game, 20 games).",
      "ast": "ORL gives up the 20th-most assists to centers (2.7 a game, 20 games)."
     },
@@ -3849,7 +3849,7 @@
     "stats": {
      "pts": {
       "value": 11.2,
-      "rank": 28,
+      "rank": 27,
       "of": 30,
       "color": "red"
      },
@@ -3866,7 +3866,7 @@
       "color": "yellow"
      }
     },
-    "score": 20,
+    "score": 21,
     "grade": "D",
     "color": "red",
     "best": "ast",
