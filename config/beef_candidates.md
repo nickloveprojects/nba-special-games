@@ -1,34 +1,51 @@
-# Beef candidates (run 2026-12-05)
+# Beef candidates (run of 2026-12-06)
 
-Games checked: NBA 2026-12-05 (BOS@DET, MEM@POR); NFL 2026-12-06 (12 games) and 2026-12-07 (DAL@SEA). web/data has no NBA slate for 12-06 or 12-07, so no NBA games on those days were checked.
-Nothing here has been added to config/rivalries*.yaml. Say yes/no.
+Games checked: NBA 2026-12-06 (7 games), NFL 2026-12-06 (12 games) and 2026-12-07 (DAL @ SEA).
+Nothing here has been added to config/rivalries.yaml or config/rivalries_nfl.yaml.
 
-**No new candidates.** The one below was also listed on 12-04 and is not in the config yet.
-
-## 1. Kayvon Thibodeaux vs. Kyle Juszczyk: SF @ NYG, 2026-12-06 (1:00 PM ET)
-- Kind: Backstory (comments from Thibodeaux only; I found no reply from Juszczyk to him)
-- Reason (checkable): Before the Dec. 6, 2026 game, Thibodeaux said Juszczyk "put a target on his back" by talking publicly about what gets to him with trash talk.
-- Sources: [amNewYork, Dec 3, 2026](https://www.amny.com/sports/giants-kayvon-thibodeaux-juszczyk-12-3-26/); [NBC Sports, Dec 3, 2026](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kayvon-thibodeaux-kyle-juszczyk-put-on-a-target-on-his-back-with-recent-complaints) (both fetched this run)
-- Goes in config/rivalries_nfl.yaml if approved.
-- Note: Juszczyk is a fullback, and the config says cards are shown for QB/RB/WR/TE/K, so check that this will display.
+## 1. Kevin Durant (HOU) vs Dillon Brooks (PHX)
+- **Game:** Suns at Rockets, 2026-12-06, 3:30 PM ET (both on current ESPN rosters)
+- **Kind:** Altercation
+- **Reason:** Durant and Brooks got into a face-to-face confrontation in the fourth quarter of the Suns-Rockets game on Nov. 25, 2026; both were given technical fouls and Brooks, who already had one, was ejected.
+- **Sources:**
+  - Arizona Sports, Nov. 26, 2026: https://arizonasports.com/nba/phoenix-suns/dillon-brooks-kevin-durant-face-to-face
+  - Yardbarker (Houston Rockets OnSI), Nov. 26, 2026: https://www.yardbarker.com/nba/articles/kevin_durant_discusses_heated_confrontation_with_dillon_brooks/s1_17031_44622882
 
 ```yaml
-  - players: ["Kayvon Thibodeaux", "Kyle Juszczyk"]
-    kind: Backstory
-    date: "2026-12-03"
-    reason: "Before their Dec. 6, 2026 game, Thibodeaux said Juszczyk \"put a target on his back\" by talking publicly about what gets to him with trash talk."
+  - players: ["Kevin Durant", "Dillon Brooks"]
+    kind: Altercation
+    date: "2026-11-25"
+    reason: "Durant and Brooks had a face-to-face confrontation in the fourth quarter of a Suns-Rockets game on Nov. 25, 2026; both received technical fouls and Brooks was ejected on his second."
     sources:
-      - {label: "amNewYork", url: "https://www.amny.com/sports/giants-kayvon-thibodeaux-juszczyk-12-3-26/"}
-      - {label: "NBC Sports", url: "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kayvon-thibodeaux-kyle-juszczyk-put-on-a-target-on-his-back-with-recent-complaints"}
+      - {label: "Arizona Sports", url: "https://arizonasports.com/nba/phoenix-suns/dillon-brooks-kevin-durant-face-to-face"}
+      - {label: "Yardbarker", url: "https://www.yardbarker.com/nba/articles/kevin_durant_discusses_heated_confrontation_with_dillon_brooks/s1_17031_44622882"}
 ```
 
-## Checked and not listed
-- Rhamondre Stevenson / Matt Milano (BUF@NE): [ClutchPoints, Dec 15, 2025](https://clutchpoints.com/nfl/patriots-news-rhamondre-stevenson-calls-scuffle-matt-milano-dumb-decision) confirms a brief scuffle, but I could not confirm Milano is on a 2026 roster.
-- C.J. Gardner-Johnson / Efton Chism III (BUF@NE): Oct. 2026 jab confirmed ([WFMD](https://www.wfmd.com/2026/10/05/the-bills-and-patriots-are-talking-trash-about-each-other-and-the-verbal-joust-is-very-entertaining/)); the 12-04 run found Gardner-Johnson was reportedly cut by the Bills (not rechecked).
-- Jeffery Simmons / Sam Cosmi (WSH@TEN): 2024 scuffle ([Fox News, Dec 1, 2024](https://www.foxnews.com/sports/commanders-titans-players-get-heated-kerfuffle-amid-early-domination)); the 12-04 run found Simmons was traded to the Bears (not rechecked).
-- Cameron Jordan / Tristan Wirfs: Jan. 2026 exchange ([SI](https://www.si.com/nfl/buccaneers/onsi/news/buccaneers-tristan-wirfs-saints-cam-jordan-trade-blows-over-podcast-comments-2026)), but the Saints and Buccaneers do not play each other in this window.
-- Ja Morant vs. Grizzlies (MEM@POR): search headlines say he holds no grudge; no Grizzlies player named in anything confirmed.
+## 2. Kris Dunn (LAC) vs Jaden McDaniels (MIN)
+- **Game:** Clippers at Timberwolves, 2026-12-06, 7:00 PM ET (both on current ESPN rosters)
+- **Kind:** Altercation
+- **Reason:** In the Feb. 26, 2026 Timberwolves-Clippers game, McDaniels was called for a Flagrant 1 and Dunn was assessed a technical foul after the play.
+- **Sources:**
+  - NBA Official (Player Altercation report), Feb. 26, 2026: https://official.nba.com/archive/player-altercation-timberwolves-clippers/
+  - EssentiallySports (describes Dunn shoving McDaniels, McDaniels pushing back; single secondary source): https://www.essentiallysports.com/nba-active-basketball-news-what-happened-between-jaden-mcdaniels-and-kris-dunn-technicals-fly-as-minnesota-timberwolves-los-angeles-clippers-heats-up
 
-## Limits of this run
-- Searches were not exhaustive; several NFL matchups got only a shared two-game search.
-- Names are spelled as in the articles; ESPN rosters were not checked directly.
+```yaml
+  - players: ["Jaden McDaniels", "Kris Dunn"]
+    kind: Altercation
+    date: "2026-02-26"
+    reason: "In a Feb. 26, 2026 Timberwolves-Clippers game, McDaniels was called for a Flagrant 1 and Kris Dunn was assessed a technical foul on the play, per the NBA's official altercation report."
+    sources:
+      - {label: "NBA Official", url: "https://official.nba.com/archive/player-altercation-timberwolves-clippers/"}
+      - {label: "EssentiallySports", url: "https://www.essentiallysports.com/nba-active-basketball-news-what-happened-between-jaden-mcdaniels-and-kris-dunn-technicals-fly-as-minnesota-timberwolves-los-angeles-clippers-heats-up"}
+```
+
+## NFL
+No new candidates. Searches did not surface a dated, named-outlet item naming two players for any of these games that I could confirm.
+
+## Claims I could not verify
+- Durant vs Brooks, April 7, 2026 (Phoenix): SI and Fadeaway World describe heated words and a Durant move that dropped Brooks. They rely on fan video and "reportedly" lip-reading, so I left them out of the reason.
+- Durant vs Brooks: earlier social-media exchange with Suns owner Mat Ishbia that references Brooks' March DUI arrest. Not confirmed here; left out.
+- Dunn vs McDaniels: the Star Tribune recap could not be fetched (robots blocked). The shove detail rests on EssentiallySports alone.
+- Naz Reid shoving Brandon Miller (EssentiallySports headline, Dec. 4, 2026): body not available, and Reid is not on the Clippers or Timberwolves in the pairs checked. Not listed.
+- Amen Thompson vs Jalen Green (April 2026): Green is not on the current Suns roster.
+- NBA games not yielding a confirmable new pair: MIL @ UTA, ORL @ CLE, WAS @ NYK, LAL @ OKC, SAC @ DEN.
