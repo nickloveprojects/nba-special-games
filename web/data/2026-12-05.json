@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T21:15:23Z",
+ "generated_at": "2026-12-06T02:51:54Z",
  "season": "2026-27",
  "games": 2,
  "entries": [
@@ -288,7 +288,7 @@
     "minutes": 29,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -1474,8 +1474,12 @@
     "best": "reb",
     "note": "BOS gives up the 27th-most rebounds to guards (13.5 a game, 22 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Out",
+    "note": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes.",
+    "date": "2026-12-06T02:03Z"
+   },
+   "status_note": "Out",
    "career": [
     {
      "kind": "revenge",
@@ -1488,33 +1492,7 @@
      "scope": ""
     }
    ],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 7,
-      "lo": 1,
-      "hi": 14
-     },
-     {
-      "label": "Reb",
-      "proj": 3.2,
-      "lo": 1,
-      "hi": 7
-     },
-     {
-      "label": "Ast",
-      "proj": 0.5,
-      "lo": 0,
-      "hi": 1
-     }
-    ],
-    "games_used": 20,
-    "minutes": 19,
-    "sims": 1000,
-    "opp_factor": 0.95,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 4277951,
@@ -1811,7 +1789,7 @@
     "minutes": 13,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   }
  ],
