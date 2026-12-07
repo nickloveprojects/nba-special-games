@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "generated_at": "2026-12-06T22:27:10Z",
+ "generated_at": "2026-12-07T02:57:54Z",
  "season": "2026-27",
  "games": 4,
  "entries": [
@@ -232,7 +232,7 @@
    "opponent_logo": "img/teams/NOP.png",
    "matchup": {
     "notes": {
-     "pts": "NOP gives up the 8th-most points to forwards (44.4 a game, 23 games).",
+     "pts": "NOP gives up the 7th-most points to forwards (44.4 a game, 23 games).",
      "reb": "NOP gives up the 2nd-most rebounds to forwards (22.2 a game, 23 games).",
      "ast": "NOP gives up the 11th-most assists to forwards (8.4 a game, 23 games)."
     },
@@ -241,7 +241,7 @@
     "stats": {
      "pts": {
       "value": 44.4,
-      "rank": 8,
+      "rank": 7,
       "of": 30,
       "color": "green"
      },
@@ -258,8 +258,8 @@
       "color": "yellow"
      }
     },
-    "score": 79,
-    "grade": "B",
+    "score": 80,
+    "grade": "A",
     "color": "green",
     "best": "reb",
     "note": "NOP gives up the 2nd-most rebounds to forwards (22.2 a game, 23 games)."
@@ -508,8 +508,8 @@
    "opponent_logo": "img/teams/BKN.png",
    "matchup": {
     "notes": {
-     "pts": "BKN gives up the 8th-most points to guards (59.2 a game, 21 games).",
-     "reb": "BKN gives up the 9th-most rebounds to guards (16.1 a game, 21 games).",
+     "pts": "BKN gives up the 9th-most points to guards (59.2 a game, 21 games).",
+     "reb": "BKN gives up the 10th-most rebounds to guards (16.1 a game, 21 games).",
      "ast": "BKN gives up the 6th-most assists to guards (17.0 a game, 21 games)."
     },
     "group": "G",
@@ -517,13 +517,13 @@
     "stats": {
      "pts": {
       "value": 59.2,
-      "rank": 8,
+      "rank": 9,
       "of": 30,
       "color": "green"
      },
      "reb": {
       "value": 16.1,
-      "rank": 9,
+      "rank": 10,
       "of": 30,
       "color": "green"
      },
@@ -534,7 +534,7 @@
       "color": "green"
      }
     },
-    "score": 77,
+    "score": 75,
     "grade": "B",
     "color": "green",
     "best": "ast",
@@ -1141,7 +1141,7 @@
     "games_used": 19,
     "minutes": 26,
     "sims": 1000,
-    "opp_factor": 0.96,
+    "opp_factor": 0.95,
     "locked": false
    }
   },
@@ -1339,37 +1339,37 @@
    "opponent_logo": "img/teams/CHA.png",
    "matchup": {
     "notes": {
-     "pts": "CHA gives up the 10th-most points to forwards (44.1 a game, 20 games).",
-     "reb": "CHA gives up the 26th-most rebounds to forwards (16.5 a game, 20 games).",
-     "ast": "CHA gives up the 22nd-most assists to forwards (7.6 a game, 20 games)."
+     "pts": "CHA gives up the 9th-most points to forwards (44.1 a game, 20 games).",
+     "reb": "CHA gives up the 25th-most rebounds to forwards (16.5 a game, 20 games).",
+     "ast": "CHA gives up the 21st-most assists to forwards (7.6 a game, 20 games)."
     },
     "group": "F",
     "games": 20,
     "stats": {
      "pts": {
       "value": 44.1,
-      "rank": 10,
+      "rank": 9,
       "of": 30,
       "color": "green"
      },
      "reb": {
       "value": 16.5,
-      "rank": 26,
+      "rank": 25,
       "of": 30,
       "color": "red"
      },
      "ast": {
       "value": 7.6,
-      "rank": 22,
+      "rank": 21,
       "of": 30,
       "color": "red"
      }
     },
-    "score": 37,
-    "grade": "D",
+    "score": 40,
+    "grade": "C",
     "color": "yellow",
     "best": "pts",
-    "note": "CHA gives up the 10th-most points to forwards (44.1 a game, 20 games)."
+    "note": "CHA gives up the 9th-most points to forwards (44.1 a game, 20 games)."
    },
    "injury": {
     "status": "Out",
@@ -1544,7 +1544,7 @@
    "opponent_logo": "img/teams/BKN.png",
    "matchup": {
     "notes": {
-     "pts": "BKN gives up the 5th-most points to centers (16.2 a game, 21 games).",
+     "pts": "BKN gives up the 7th-most points to centers (16.2 a game, 21 games).",
      "reb": "BKN gives up the 18th-most rebounds to centers (9.7 a game, 21 games).",
      "ast": "BKN gives up the 16th-most assists to centers (2.8 a game, 21 games)."
     },
@@ -1553,7 +1553,7 @@
     "stats": {
      "pts": {
       "value": 16.2,
-      "rank": 5,
+      "rank": 7,
       "of": 30,
       "color": "green"
      },
@@ -1570,11 +1570,11 @@
       "color": "yellow"
      }
     },
-    "score": 59,
+    "score": 56,
     "grade": "C",
     "color": "yellow",
     "best": "pts",
-    "note": "BKN gives up the 5th-most points to centers (16.2 a game, 21 games)."
+    "note": "BKN gives up the 7th-most points to centers (16.2 a game, 21 games)."
    },
    "injury": null,
    "status_note": null,
@@ -1843,8 +1843,8 @@
    "matchup": {
     "notes": {
      "pts": "GSW gives up the 28th-most points to guards (50.3 a game, 21 games).",
-     "reb": "GSW gives up the 24th-most rebounds to guards (14.0 a game, 21 games).",
-     "ast": "GSW gives up the 13th-most assists to guards (15.7 a game, 21 games)."
+     "reb": "GSW gives up the 25th-most rebounds to guards (14.0 a game, 21 games).",
+     "ast": "GSW gives up the 12th-most assists to guards (15.7 a game, 21 games)."
     },
     "group": "G",
     "games": 21,
@@ -1857,13 +1857,13 @@
      },
      "reb": {
       "value": 14.0,
-      "rank": 24,
+      "rank": 25,
       "of": 30,
       "color": "red"
      },
      "ast": {
       "value": 15.7,
-      "rank": 13,
+      "rank": 12,
       "of": 30,
       "color": "yellow"
      }
@@ -1872,7 +1872,7 @@
     "grade": "D",
     "color": "red",
     "best": "ast",
-    "note": "GSW gives up the 13th-most assists to guards (15.7 a game, 21 games)."
+    "note": "GSW gives up the 12th-most assists to guards (15.7 a game, 21 games)."
    },
    "injury": null,
    "status_note": null,
@@ -2684,8 +2684,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Tuesday.",
-    "date": "2026-12-06T22:12Z"
+    "note": "Furphy (reconditioning) has been ruled out for Monday's game against the Heat.",
+    "date": "2026-12-06T22:20Z"
    },
    "status_note": "Out",
    "career": [],
@@ -3144,16 +3144,16 @@
    "opponent_logo": "img/teams/CHI.png",
    "matchup": {
     "notes": {
-     "pts": "CHI gives up the 21st-most points to forwards (39.9 a game, 21 games).",
+     "pts": "CHI gives up the 23rd-most points to forwards (39.9 a game, 21 games).",
      "reb": "CHI gives up the 29th-most rebounds to forwards (16.0 a game, 21 games).",
-     "ast": "CHI gives up the 13th-most assists to forwards (8.2 a game, 21 games)."
+     "ast": "CHI gives up the 12th-most assists to forwards (8.2 a game, 21 games)."
     },
     "group": "F",
     "games": 21,
     "stats": {
      "pts": {
       "value": 39.9,
-      "rank": 21,
+      "rank": 23,
       "of": 30,
       "color": "red"
      },
@@ -3165,16 +3165,16 @@
      },
      "ast": {
       "value": 8.2,
-      "rank": 13,
+      "rank": 12,
       "of": 30,
       "color": "yellow"
      }
     },
-    "score": 31,
+    "score": 30,
     "grade": "D",
     "color": "red",
     "best": "ast",
-    "note": "CHI gives up the 13th-most assists to forwards (8.2 a game, 21 games)."
+    "note": "CHI gives up the 12th-most assists to forwards (8.2 a game, 21 games)."
    },
    "injury": null,
    "status_note": null,
@@ -3206,7 +3206,7 @@
      },
      {
       "label": "Ast",
-      "proj": 2.0,
+      "proj": 2.1,
       "lo": 1,
       "hi": 4
      }
@@ -3386,8 +3386,8 @@
    "matchup": {
     "notes": {
      "pts": "GSW gives up the 28th-most points to guards (50.3 a game, 21 games).",
-     "reb": "GSW gives up the 24th-most rebounds to guards (14.0 a game, 21 games).",
-     "ast": "GSW gives up the 13th-most assists to guards (15.7 a game, 21 games)."
+     "reb": "GSW gives up the 25th-most rebounds to guards (14.0 a game, 21 games).",
+     "ast": "GSW gives up the 12th-most assists to guards (15.7 a game, 21 games)."
     },
     "group": "G",
     "games": 21,
@@ -3400,13 +3400,13 @@
      },
      "reb": {
       "value": 14.0,
-      "rank": 24,
+      "rank": 25,
       "of": 30,
       "color": "red"
      },
      "ast": {
       "value": 15.7,
-      "rank": 13,
+      "rank": 12,
       "of": 30,
       "color": "yellow"
      }
@@ -3415,7 +3415,7 @@
     "grade": "D",
     "color": "red",
     "best": "ast",
-    "note": "GSW gives up the 13th-most assists to guards (15.7 a game, 21 games)."
+    "note": "GSW gives up the 12th-most assists to guards (15.7 a game, 21 games)."
    },
    "injury": null,
    "status_note": null,
