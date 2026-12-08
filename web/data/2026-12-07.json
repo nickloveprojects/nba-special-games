@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "generated_at": "2026-12-07T02:57:54Z",
+ "generated_at": "2026-12-08T02:54:17Z",
  "season": "2026-27",
  "games": 4,
  "entries": [
@@ -292,7 +292,7 @@
     "minutes": 26,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -540,36 +540,14 @@
     "best": "ast",
     "note": "BKN gives up the 6th-most assists to guards (17.0 a game, 21 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Out",
+    "note": "Giddey (hamstring) won't play in Monday's game against the Nets, Will Gottlieb reports.",
+    "date": "2026-12-07T23:30Z"
+   },
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 11,
-      "lo": 4,
-      "hi": 20
-     },
-     {
-      "label": "Reb",
-      "proj": 6.7,
-      "lo": 2,
-      "hi": 14
-     },
-     {
-      "label": "Ast",
-      "proj": 9.5,
-      "lo": 5,
-      "hi": 15
-     }
-    ],
-    "games_used": 20,
-    "minutes": 29,
-    "sims": 1000,
-    "opp_factor": 1.02,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 2530530,
@@ -855,7 +833,7 @@
     "minutes": 15,
     "sims": 1000,
     "opp_factor": 1.05,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -1142,7 +1120,7 @@
     "minutes": 26,
     "sims": 1000,
     "opp_factor": 0.95,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -1615,7 +1593,7 @@
     "minutes": 21,
     "sims": 1000,
     "opp_factor": 1.03,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -1842,16 +1820,16 @@
    "opponent_logo": "img/teams/GSW.png",
    "matchup": {
     "notes": {
-     "pts": "GSW gives up the 28th-most points to guards (50.3 a game, 21 games).",
+     "pts": "GSW gives up the 27th-most points to guards (50.3 a game, 21 games).",
      "reb": "GSW gives up the 25th-most rebounds to guards (14.0 a game, 21 games).",
-     "ast": "GSW gives up the 12th-most assists to guards (15.7 a game, 21 games)."
+     "ast": "GSW gives up the 11th-most assists to guards (15.7 a game, 21 games)."
     },
     "group": "G",
     "games": 21,
     "stats": {
      "pts": {
       "value": 50.3,
-      "rank": 28,
+      "rank": 27,
       "of": 30,
       "color": "red"
      },
@@ -1863,16 +1841,16 @@
      },
      "ast": {
       "value": 15.7,
-      "rank": 12,
+      "rank": 11,
       "of": 30,
       "color": "yellow"
      }
     },
-    "score": 29,
+    "score": 31,
     "grade": "D",
     "color": "red",
     "best": "ast",
-    "note": "GSW gives up the 12th-most assists to guards (15.7 a game, 21 games)."
+    "note": "GSW gives up the 11th-most assists to guards (15.7 a game, 21 games)."
    },
    "injury": null,
    "status_note": null,
@@ -1913,7 +1891,7 @@
     "minutes": 23,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -2140,7 +2118,7 @@
    "opponent_logo": "img/teams/TOR.png",
    "matchup": {
     "notes": {
-     "pts": "TOR gives up the 13th-most points to guards (57.2 a game, 21 games).",
+     "pts": "TOR gives up the 14th-most points to guards (57.2 a game, 21 games).",
      "reb": "TOR gives up the 19th-most rebounds to guards (14.6 a game, 21 games).",
      "ast": "TOR gives up the 15th-most assists to guards (15.2 a game, 21 games)."
     },
@@ -2149,7 +2127,7 @@
     "stats": {
      "pts": {
       "value": 57.2,
-      "rank": 13,
+      "rank": 14,
       "of": 30,
       "color": "yellow"
      },
@@ -2166,11 +2144,11 @@
       "color": "yellow"
      }
     },
-    "score": 49,
+    "score": 48,
     "grade": "C",
     "color": "yellow",
     "best": "pts",
-    "note": "TOR gives up the 13th-most points to guards (57.2 a game, 21 games)."
+    "note": "TOR gives up the 14th-most points to guards (57.2 a game, 21 games)."
    },
    "injury": null,
    "status_note": null,
@@ -2211,7 +2189,7 @@
     "minutes": 29,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -2452,7 +2430,7 @@
     "minutes": 18,
     "sims": 1000,
     "opp_factor": 1.05,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -2918,7 +2896,7 @@
     "minutes": 21,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -3215,7 +3193,7 @@
     "minutes": 24,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -3385,16 +3363,16 @@
    "opponent_logo": "img/teams/GSW.png",
    "matchup": {
     "notes": {
-     "pts": "GSW gives up the 28th-most points to guards (50.3 a game, 21 games).",
+     "pts": "GSW gives up the 27th-most points to guards (50.3 a game, 21 games).",
      "reb": "GSW gives up the 25th-most rebounds to guards (14.0 a game, 21 games).",
-     "ast": "GSW gives up the 12th-most assists to guards (15.7 a game, 21 games)."
+     "ast": "GSW gives up the 11th-most assists to guards (15.7 a game, 21 games)."
     },
     "group": "G",
     "games": 21,
     "stats": {
      "pts": {
       "value": 50.3,
-      "rank": 28,
+      "rank": 27,
       "of": 30,
       "color": "red"
      },
@@ -3406,16 +3384,16 @@
      },
      "ast": {
       "value": 15.7,
-      "rank": 12,
+      "rank": 11,
       "of": 30,
       "color": "yellow"
      }
     },
-    "score": 29,
+    "score": 31,
     "grade": "D",
     "color": "red",
     "best": "ast",
-    "note": "GSW gives up the 12th-most assists to guards (15.7 a game, 21 games)."
+    "note": "GSW gives up the 11th-most assists to guards (15.7 a game, 21 games)."
    },
    "injury": null,
    "status_note": null,
@@ -3456,7 +3434,7 @@
     "minutes": 15,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   }
  ],

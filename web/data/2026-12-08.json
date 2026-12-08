@@ -1,0 +1,1832 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T02:54:59Z",
+ "season": "2026-27",
+ "games": 2,
+ "entries": [
+  {
+   "player_id": 2490149,
+   "name": "CJ McCollum",
+   "team": "ATL",
+   "team_name": "Hawks",
+   "opponent": "BOS",
+   "opponent_name": "Celtics",
+   "position": "G",
+   "jersey": "3",
+   "home_away": "home",
+   "game_id": "401937079",
+   "game_kind": "Regular season",
+   "tip": "7:00 PM ET",
+   "tip_utc": "2026-12-09T00:00:00+00:00",
+   "arena": "State Farm Arena",
+   "location": "Atlanta, GA",
+   "categories": [
+    "Milestone"
+   ],
+   "summary": "Needs 5 3PM to pass Kyle Lowry for 15th on the all-time 3-pointers made list.",
+   "tags": [
+    {
+     "category": "Milestone",
+     "kind": "rank",
+     "stat": "tpm",
+     "confidence": "high",
+     "headline": "Needs 5 3PM to pass Kyle Lowry for 15th on the all-time 3-pointers made list.",
+     "needed": 5,
+     "current": 2205,
+     "detail": "CJ McCollum has 2,205 career regular-season 3-pointers made; Kyle Lowry has 2,209. Totals are through the last finished game.",
+     "sources": [
+      {
+       "label": "Wikipedia, all-time 3-pointers made leaders (cites NBA.com and Basketball-Reference)",
+       "url": "https://en.wikipedia.org/wiki/List_of_NBA_career_3-point_scoring_leaders"
+      },
+      {
+       "label": "ESPN career totals",
+       "url": "https://www.espn.com/nba/"
+      }
+     ]
+    }
+   ],
+   "score": 35,
+   "stats": {
+    "gp": 14,
+    "min": 26.4,
+    "pts": 14.5,
+    "reb": 3.1,
+    "ast": 3.9
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/2490149",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401909992",
+       "date": "2026-11-15",
+       "venue": "MIL",
+       "opp": "MIL",
+       "tm": "ATL",
+       "home": false,
+       "result": "W",
+       "score": "113-106",
+       "min": 30,
+       "pts": 20,
+       "reb": 4,
+       "ast": 2,
+       "playoff": false
+      },
+      {
+       "gid": "401909299",
+       "date": "2026-11-13",
+       "venue": "CHI",
+       "opp": "CHI",
+       "tm": "ATL",
+       "home": false,
+       "result": "L",
+       "score": "125-117 OT",
+       "min": 32,
+       "pts": 20,
+       "reb": 5,
+       "ast": 5,
+       "playoff": false
+      },
+      {
+       "gid": "401909952",
+       "date": "2026-11-09",
+       "venue": "ATL",
+       "opp": "LAL",
+       "tm": "ATL",
+       "home": true,
+       "result": "L",
+       "score": "124-114",
+       "min": 24,
+       "pts": 21,
+       "reb": 0,
+       "ast": 4,
+       "playoff": false
+      },
+      {
+       "gid": "401909939",
+       "date": "2026-11-07",
+       "venue": "ATL",
+       "opp": "BKN",
+       "tm": "ATL",
+       "home": true,
+       "result": "W",
+       "score": "124-121",
+       "min": 21,
+       "pts": 9,
+       "reb": 4,
+       "ast": 3,
+       "playoff": false
+      },
+      {
+       "gid": "401909287",
+       "date": "2026-11-06",
+       "venue": "ATL",
+       "opp": "WAS",
+       "tm": "ATL",
+       "home": true,
+       "result": "W",
+       "score": "139-132",
+       "min": 23,
+       "pts": 4,
+       "reb": 3,
+       "ast": 4,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 14.8,
+     "reb": 3.2,
+     "ast": 3.6,
+     "min": 26.0
+    },
+    "vs": {
+     "opp": "BOS",
+     "games": [
+      {
+       "gid": "401810947",
+       "date": "2026-03-30",
+       "venue": "ATL",
+       "opp": "BOS",
+       "tm": "ATL",
+       "home": true,
+       "result": "W",
+       "score": "112-102",
+       "min": 30,
+       "pts": 14,
+       "reb": 1,
+       "ast": 6,
+       "playoff": false
+      },
+      {
+       "gid": "401810922",
+       "date": "2026-03-27",
+       "venue": "BOS",
+       "opp": "BOS",
+       "tm": "ATL",
+       "home": false,
+       "result": "L",
+       "score": "109-102",
+       "min": 34,
+       "pts": 21,
+       "reb": 5,
+       "ast": 2,
+       "playoff": false
+      },
+      {
+       "gid": "401810528",
+       "date": "2026-01-28",
+       "venue": "BOS",
+       "opp": "BOS",
+       "tm": "ATL",
+       "home": false,
+       "result": "W",
+       "score": "117-106",
+       "min": 29,
+       "pts": 13,
+       "reb": 3,
+       "ast": 3,
+       "playoff": false
+      },
+      {
+       "gid": "401810449",
+       "date": "2026-01-17",
+       "venue": "ATL",
+       "opp": "BOS",
+       "tm": "ATL",
+       "home": true,
+       "result": "L",
+       "score": "132-106",
+       "min": 27,
+       "pts": 11,
+       "reb": 7,
+       "ast": 4,
+       "playoff": false
+      },
+      {
+       "gid": "401810189",
+       "date": "2025-12-04",
+       "venue": "WAS",
+       "opp": "BOS",
+       "tm": "WAS",
+       "home": true,
+       "result": "L",
+       "score": "146-101",
+       "min": 31,
+       "pts": 22,
+       "reb": 2,
+       "ast": 3,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 16.2,
+     "reb": 3.6,
+     "ast": 3.6,
+     "min": 30.2,
+     "note": "No games vs BOS in the last 3 seasons."
+    }
+   },
+   "headshot": "img/players/2490149.png",
+   "team_logo": "img/teams/ATL.png",
+   "opponent_logo": "img/teams/BOS.png",
+   "matchup": {
+    "notes": {
+     "pts": "BOS gives up the 30th-most points to guards (46.1 a game, 23 games).",
+     "reb": "BOS gives up the 26th-most rebounds to guards (13.9 a game, 23 games).",
+     "ast": "BOS gives up the 29th-most assists to guards (13.3 a game, 23 games)."
+    },
+    "group": "G",
+    "games": 23,
+    "stats": {
+     "pts": {
+      "value": 46.1,
+      "rank": 30,
+      "of": 30,
+      "color": "red"
+     },
+     "reb": {
+      "value": 13.9,
+      "rank": 26,
+      "of": 30,
+      "color": "red"
+     },
+     "ast": {
+      "value": 13.3,
+      "rank": 29,
+      "of": 30,
+      "color": "red"
+     }
+    },
+    "score": 6,
+    "grade": "F",
+    "color": "red",
+    "best": "reb",
+    "note": "BOS gives up the 26th-most rebounds to guards (13.9 a game, 23 games)."
+   },
+   "injury": {
+    "status": "Out",
+    "note": "McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network.",
+    "date": "2026-11-17T21:08Z"
+   },
+   "status_note": "Out",
+   "career": [],
+   "projection": null
+  },
+  {
+   "player_id": 4251,
+   "name": "Paul George",
+   "team": "BOS",
+   "team_name": "Celtics",
+   "opponent": "ATL",
+   "opponent_name": "Hawks",
+   "position": "F",
+   "jersey": "13",
+   "home_away": "away",
+   "game_id": "401937079",
+   "game_kind": "Regular season",
+   "tip": "7:00 PM ET",
+   "tip_utc": "2026-12-09T00:00:00+00:00",
+   "arena": "State Farm Arena",
+   "location": "Atlanta, GA",
+   "categories": [
+    "Milestone"
+   ],
+   "summary": "Needs 20 REB to reach 6,000 career rebounds.",
+   "tags": [
+    {
+     "category": "Milestone",
+     "kind": "round",
+     "stat": "reb",
+     "confidence": "high",
+     "headline": "Needs 20 REB to reach 6,000 career rebounds.",
+     "needed": 20,
+     "current": 5980,
+     "detail": "Paul George has 5,980 career regular-season rebounds. Totals are through the last finished game.",
+     "sources": [
+      {
+       "label": "ESPN career totals",
+       "url": "https://www.espn.com/nba/"
+      }
+     ]
+    }
+   ],
+   "score": 30,
+   "stats": {
+    "gp": 19,
+    "min": 30.3,
+    "pts": 19.1,
+    "reb": 5.3,
+    "ast": 3.9
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/4251",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401909452",
+       "date": "2026-12-05",
+       "venue": "DET",
+       "opp": "DET",
+       "tm": "BOS",
+       "home": false,
+       "result": "W",
+       "score": "117-103",
+       "min": 34,
+       "pts": 16,
+       "reb": 10,
+       "ast": 3,
+       "playoff": false
+      },
+      {
+       "gid": "401910078",
+       "date": "2026-12-02",
+       "venue": "BOS",
+       "opp": "CHA",
+       "tm": "BOS",
+       "home": true,
+       "result": "W",
+       "score": "105-99",
+       "min": 33,
+       "pts": 21,
+       "reb": 1,
+       "ast": 5,
+       "playoff": false
+      },
+      {
+       "gid": "401910052",
+       "date": "2026-11-29",
+       "venue": "SAS",
+       "opp": "SAS",
+       "tm": "BOS",
+       "home": false,
+       "result": "L",
+       "score": "126-105",
+       "min": 26,
+       "pts": 12,
+       "reb": 3,
+       "ast": 4,
+       "playoff": false
+      },
+      {
+       "gid": "401909330",
+       "date": "2026-11-27",
+       "venue": "BOS",
+       "opp": "ATL",
+       "tm": "BOS",
+       "home": true,
+       "result": "L",
+       "score": "87-86",
+       "min": 29,
+       "pts": 8,
+       "reb": 3,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401909315",
+       "date": "2026-11-24",
+       "venue": "WAS",
+       "opp": "WAS",
+       "tm": "BOS",
+       "home": false,
+       "result": "W",
+       "score": "131-116",
+       "min": 33,
+       "pts": 28,
+       "reb": 4,
+       "ast": 9,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 17.0,
+     "reb": 4.2,
+     "ast": 4.4,
+     "min": 31.0
+    },
+    "vs": {
+     "opp": "ATL",
+     "games": [
+      {
+       "gid": "401909330",
+       "date": "2026-11-27",
+       "venue": "BOS",
+       "opp": "ATL",
+       "tm": "BOS",
+       "home": true,
+       "result": "L",
+       "score": "87-86",
+       "min": 29,
+       "pts": 8,
+       "reb": 3,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401836798",
+       "date": "2025-12-14",
+       "venue": "ATL",
+       "opp": "ATL",
+       "tm": "PHI",
+       "home": false,
+       "result": "L",
+       "score": "120-117",
+       "min": 33,
+       "pts": 35,
+       "reb": 4,
+       "ast": 3,
+       "playoff": false
+      },
+      {
+       "gid": "401810159",
+       "date": "2025-11-30",
+       "venue": "PHI",
+       "opp": "ATL",
+       "tm": "PHI",
+       "home": true,
+       "result": "L",
+       "score": "142-134 2OT",
+       "min": 28,
+       "pts": 16,
+       "reb": 7,
+       "ast": 4,
+       "playoff": false
+      }
+     ],
+     "n": 3,
+     "pts": 19.7,
+     "reb": 4.7,
+     "ast": 2.7,
+     "min": 30.0,
+     "note": "No games vs ATL in the last 3 seasons."
+    }
+   },
+   "headshot": "img/players/4251.png",
+   "team_logo": "img/teams/BOS.png",
+   "opponent_logo": "img/teams/ATL.png",
+   "matchup": {
+    "notes": {
+     "pts": "ATL gives up the 14th-most points to forwards (42.0 a game, 22 games).",
+     "reb": "ATL gives up the 14th-most rebounds to forwards (18.1 a game, 22 games).",
+     "ast": "ATL gives up the 26th-most assists to forwards (7.3 a game, 22 games)."
+    },
+    "group": "F",
+    "games": 22,
+    "stats": {
+     "pts": {
+      "value": 42.0,
+      "rank": 14,
+      "of": 30,
+      "color": "yellow"
+     },
+     "reb": {
+      "value": 18.1,
+      "rank": 14,
+      "of": 30,
+      "color": "yellow"
+     },
+     "ast": {
+      "value": 7.3,
+      "rank": 26,
+      "of": 30,
+      "color": "red"
+     }
+    },
+    "score": 41,
+    "grade": "C",
+    "color": "yellow",
+    "best": "pts",
+    "note": "ATL gives up the 14th-most points to forwards (42.0 a game, 22 games)."
+   },
+   "injury": null,
+   "status_note": null,
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Pts",
+      "proj": 18,
+      "lo": 8,
+      "hi": 28
+     },
+     {
+      "label": "Reb",
+      "proj": 5.2,
+      "lo": 3,
+      "hi": 8
+     },
+     {
+      "label": "Ast",
+      "proj": 3.9,
+      "lo": 1,
+      "hi": 8
+     }
+    ],
+    "games_used": 19,
+    "minutes": 30,
+    "sims": 1000,
+    "opp_factor": 1.0,
+    "locked": false
+   }
+  },
+  {
+   "player_id": 6578,
+   "name": "Harrison Barnes",
+   "team": "SAS",
+   "team_name": "Spurs",
+   "opponent": "MEM",
+   "opponent_name": "Grizzlies",
+   "position": "F",
+   "jersey": "40",
+   "home_away": "away",
+   "game_id": "401937080",
+   "game_kind": "Regular season",
+   "tip": "9:30 PM ET",
+   "tip_utc": "2026-12-09T02:30:00+00:00",
+   "arena": "FedExForum",
+   "location": "Memphis, TN",
+   "categories": [
+    "Milestone"
+   ],
+   "summary": "Needs 20 REB to reach 5,000 career rebounds.",
+   "tags": [
+    {
+     "category": "Milestone",
+     "kind": "round",
+     "stat": "reb",
+     "confidence": "high",
+     "headline": "Needs 20 REB to reach 5,000 career rebounds.",
+     "needed": 20,
+     "current": 4980,
+     "detail": "Harrison Barnes has 4,980 career regular-season rebounds. Totals are through the last finished game.",
+     "sources": [
+      {
+       "label": "ESPN career totals",
+       "url": "https://www.espn.com/nba/"
+      }
+     ]
+    }
+   ],
+   "score": 30,
+   "stats": {
+    "gp": 21,
+    "min": 14.0,
+    "pts": 5.0,
+    "reb": 1.2,
+    "ast": 0.8
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/6578",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401910088",
+       "date": "2026-12-02",
+       "venue": "SAS",
+       "opp": "TOR",
+       "tm": "SAS",
+       "home": true,
+       "result": "W",
+       "score": "120-109",
+       "min": 13,
+       "pts": 4,
+       "reb": 0,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401910066",
+       "date": "2026-11-30",
+       "venue": "MIL",
+       "opp": "MIL",
+       "tm": "SAS",
+       "home": false,
+       "result": "L",
+       "score": "132-125",
+       "min": 12,
+       "pts": 4,
+       "reb": 3,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401910052",
+       "date": "2026-11-29",
+       "venue": "SAS",
+       "opp": "BOS",
+       "tm": "SAS",
+       "home": true,
+       "result": "W",
+       "score": "126-105",
+       "min": 5,
+       "pts": 6,
+       "reb": 0,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401909333",
+       "date": "2026-11-27",
+       "venue": "SAS",
+       "opp": "LAL",
+       "tm": "SAS",
+       "home": true,
+       "result": "W",
+       "score": "99-96",
+       "min": 3,
+       "pts": 0,
+       "reb": 0,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401909325",
+       "date": "2026-11-25",
+       "venue": "POR",
+       "opp": "POR",
+       "tm": "SAS",
+       "home": false,
+       "result": "L",
+       "score": "116-111",
+       "min": 15,
+       "pts": 5,
+       "reb": 0,
+       "ast": 1,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 3.8,
+     "reb": 0.6,
+     "ast": 0.8,
+     "min": 9.6
+    },
+    "vs": {
+     "opp": "MEM",
+     "games": [
+      {
+       "gid": "401810911",
+       "date": "2026-03-25",
+       "venue": "MEM",
+       "opp": "MEM",
+       "tm": "SAS",
+       "home": false,
+       "result": "W",
+       "score": "123-98",
+       "min": 22,
+       "pts": 11,
+       "reb": 2,
+       "ast": 2,
+       "playoff": false
+      },
+      {
+       "gid": "401810367",
+       "date": "2026-01-06",
+       "venue": "MEM",
+       "opp": "MEM",
+       "tm": "SAS",
+       "home": false,
+       "result": "L",
+       "score": "106-105",
+       "min": 20,
+       "pts": 2,
+       "reb": 3,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401810177",
+       "date": "2025-12-02",
+       "venue": "SAS",
+       "opp": "MEM",
+       "tm": "SAS",
+       "home": true,
+       "result": "W",
+       "score": "126-119",
+       "min": 36,
+       "pts": 31,
+       "reb": 5,
+       "ast": 5,
+       "playoff": false
+      },
+      {
+       "gid": "401810107",
+       "date": "2025-11-18",
+       "venue": "SAS",
+       "opp": "MEM",
+       "tm": "SAS",
+       "home": true,
+       "result": "W",
+       "score": "111-101",
+       "min": 32,
+       "pts": 23,
+       "reb": 5,
+       "ast": 3,
+       "playoff": false
+      },
+      {
+       "gid": "401705429",
+       "date": "2025-03-01",
+       "venue": "MEM",
+       "opp": "MEM",
+       "tm": "SAS",
+       "home": false,
+       "result": "W",
+       "score": "130-128",
+       "min": 18,
+       "pts": 5,
+       "reb": 0,
+       "ast": 1,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 14.4,
+     "reb": 3.0,
+     "ast": 2.4,
+     "min": 25.6,
+     "note": "No games vs MEM in the last 3 seasons."
+    }
+   },
+   "headshot": "img/players/6578.png",
+   "team_logo": "img/teams/SAS.png",
+   "opponent_logo": "img/teams/MEM.png",
+   "matchup": {
+    "notes": {
+     "pts": "MEM gives up the 20th-most points to forwards (40.5 a game, 24 games).",
+     "reb": "MEM gives up the 17th-most rebounds to forwards (17.9 a game, 24 games).",
+     "ast": "MEM gives up the 23rd-most assists to forwards (7.5 a game, 24 games)."
+    },
+    "group": "F",
+    "games": 24,
+    "stats": {
+     "pts": {
+      "value": 40.5,
+      "rank": 20,
+      "of": 30,
+      "color": "yellow"
+     },
+     "reb": {
+      "value": 17.9,
+      "rank": 17,
+      "of": 30,
+      "color": "yellow"
+     },
+     "ast": {
+      "value": 7.5,
+      "rank": 23,
+      "of": 30,
+      "color": "red"
+     }
+    },
+    "score": 34,
+    "grade": "D",
+    "color": "yellow",
+    "best": "reb",
+    "note": "MEM gives up the 17th-most rebounds to forwards (17.9 a game, 24 games)."
+   },
+   "injury": null,
+   "status_note": null,
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Pts",
+      "proj": 5,
+      "lo": 0,
+      "hi": 11
+     },
+     {
+      "label": "Reb",
+      "proj": 1.3,
+      "lo": 0,
+      "hi": 3
+     },
+     {
+      "label": "Ast",
+      "proj": 0.9,
+      "lo": 0,
+      "hi": 2
+     }
+    ],
+    "games_used": 20,
+    "minutes": 14,
+    "sims": 1000,
+    "opp_factor": 0.99,
+    "locked": false
+   }
+  },
+  {
+   "player_id": 4869342,
+   "name": "Dyson Daniels",
+   "team": "ATL",
+   "team_name": "Hawks",
+   "opponent": "BOS",
+   "opponent_name": "Celtics",
+   "position": "G",
+   "jersey": "5",
+   "home_away": "home",
+   "game_id": "401937079",
+   "game_kind": "Regular season",
+   "tip": "7:00 PM ET",
+   "tip_utc": "2026-12-09T00:00:00+00:00",
+   "arena": "State Farm Arena",
+   "location": "Atlanta, GA",
+   "categories": [
+    "History"
+   ],
+   "summary": "Altercation history with Mitchell Robinson.",
+   "tags": [
+    {
+     "category": "History",
+     "kind": "rivalry",
+     "label": "Altercation",
+     "confidence": "high",
+     "headline": "Altercation history with Mitchell Robinson.",
+     "reason": "Both were ejected in Game 6 of the 2026 first-round Knicks-Hawks series (April 30, 2026) after getting tangled during a free throw. The NBA fined Robinson $50,000 and Daniels $25,000.",
+     "detail": "Both were ejected in Game 6 of the 2026 first-round Knicks-Hawks series (April 30, 2026) after getting tangled during a free throw. The NBA fined Robinson $50,000 and Daniels $25,000.",
+     "when": "2026-04-30",
+     "with": "Mitchell Robinson",
+     "with_id": 4351852,
+     "with_team": "BOS",
+     "sources": [
+      {
+       "label": "AP via AJC",
+       "url": "https://images.ajc.com/news/2026/05/robinson-fined-50000-daniels-fined-25000-for-roles-in-knicks-hawks-altercation/"
+      }
+     ],
+     "h2h": {
+      "scope": "2017-18 to now, regular season and playoffs",
+      "games": 10,
+      "me": {
+       "n": 10,
+       "min": 26.8,
+       "pts": 7.0,
+       "reb": 6.1,
+       "ast": 4.7
+      },
+      "them": {
+       "n": 10,
+       "min": 17.9,
+       "pts": 7.0,
+       "reb": 8.1,
+       "ast": 0.4
+      },
+      "record": "3-7",
+      "recent": [
+       {
+        "date": "2026-04-30",
+        "me": 3,
+        "them": 6,
+        "playoff": true
+       },
+       {
+        "date": "2026-04-28",
+        "me": 17,
+        "them": 7,
+        "playoff": true
+       },
+       {
+        "date": "2026-04-25",
+        "me": 6,
+        "them": 6,
+        "playoff": true
+       },
+       {
+        "date": "2026-04-23",
+        "me": 8,
+        "them": 2,
+        "playoff": true
+       },
+       {
+        "date": "2026-04-20",
+        "me": 6,
+        "them": 13,
+        "playoff": true
+       }
+      ]
+     }
+    }
+   ],
+   "score": 18,
+   "stats": {
+    "gp": 22,
+    "min": 32.4,
+    "pts": 9.7,
+    "reb": 8.0,
+    "ast": 5.7
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/4869342",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401909450",
+       "date": "2026-12-04",
+       "venue": "ATL",
+       "opp": "PHI",
+       "tm": "ATL",
+       "home": true,
+       "result": "W",
+       "score": "107-98",
+       "min": 38,
+       "pts": 17,
+       "reb": 10,
+       "ast": 3,
+       "playoff": false
+      },
+      {
+       "gid": "401910085",
+       "date": "2026-12-02",
+       "venue": "ATL",
+       "opp": "IND",
+       "tm": "ATL",
+       "home": true,
+       "result": "L",
+       "score": "127-119",
+       "min": 36,
+       "pts": 16,
+       "reb": 7,
+       "ast": 6,
+       "playoff": false
+      },
+      {
+       "gid": "401910070",
+       "date": "2026-12-01",
+       "venue": "MIA",
+       "opp": "MIA",
+       "tm": "ATL",
+       "home": false,
+       "result": "L",
+       "score": "105-100",
+       "min": 35,
+       "pts": 0,
+       "reb": 9,
+       "ast": 5,
+       "playoff": false
+      },
+      {
+       "gid": "401910056",
+       "date": "2026-11-29",
+       "venue": "NYK",
+       "opp": "NYK",
+       "tm": "ATL",
+       "home": false,
+       "result": "W",
+       "score": "132-108",
+       "min": 29,
+       "pts": 17,
+       "reb": 9,
+       "ast": 6,
+       "playoff": false
+      },
+      {
+       "gid": "401909330",
+       "date": "2026-11-27",
+       "venue": "BOS",
+       "opp": "BOS",
+       "tm": "ATL",
+       "home": false,
+       "result": "W",
+       "score": "87-86",
+       "min": 37,
+       "pts": 5,
+       "reb": 6,
+       "ast": 5,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 11.0,
+     "reb": 8.2,
+     "ast": 5.0,
+     "min": 35.0
+    },
+    "vs": {
+     "opp": "BOS",
+     "games": [
+      {
+       "gid": "401909330",
+       "date": "2026-11-27",
+       "venue": "BOS",
+       "opp": "BOS",
+       "tm": "ATL",
+       "home": false,
+       "result": "W",
+       "score": "87-86",
+       "min": 37,
+       "pts": 5,
+       "reb": 6,
+       "ast": 5,
+       "playoff": false
+      },
+      {
+       "gid": "401810947",
+       "date": "2026-03-30",
+       "venue": "ATL",
+       "opp": "BOS",
+       "tm": "ATL",
+       "home": true,
+       "result": "W",
+       "score": "112-102",
+       "min": 38,
+       "pts": 18,
+       "reb": 5,
+       "ast": 5,
+       "playoff": false
+      },
+      {
+       "gid": "401810922",
+       "date": "2026-03-27",
+       "venue": "BOS",
+       "opp": "BOS",
+       "tm": "ATL",
+       "home": false,
+       "result": "L",
+       "score": "109-102",
+       "min": 32,
+       "pts": 6,
+       "reb": 6,
+       "ast": 5,
+       "playoff": false
+      },
+      {
+       "gid": "401810528",
+       "date": "2026-01-28",
+       "venue": "BOS",
+       "opp": "BOS",
+       "tm": "ATL",
+       "home": false,
+       "result": "W",
+       "score": "117-106",
+       "min": 35,
+       "pts": 15,
+       "reb": 6,
+       "ast": 9,
+       "playoff": false
+      },
+      {
+       "gid": "401705153",
+       "date": "2025-01-18",
+       "venue": "BOS",
+       "opp": "BOS",
+       "tm": "ATL",
+       "home": false,
+       "result": "W",
+       "score": "119-115 OT",
+       "min": 40,
+       "pts": 23,
+       "reb": 4,
+       "ast": 4,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 13.4,
+     "reb": 5.4,
+     "ast": 5.6,
+     "min": 36.4,
+     "note": "No games vs BOS in the last 3 seasons."
+    }
+   },
+   "headshot": "img/players/4869342.png",
+   "team_logo": "img/teams/ATL.png",
+   "opponent_logo": "img/teams/BOS.png",
+   "matchup": {
+    "notes": {
+     "pts": "BOS gives up the 30th-most points to guards (46.1 a game, 23 games).",
+     "reb": "BOS gives up the 26th-most rebounds to guards (13.9 a game, 23 games).",
+     "ast": "BOS gives up the 29th-most assists to guards (13.3 a game, 23 games)."
+    },
+    "group": "G",
+    "games": 23,
+    "stats": {
+     "pts": {
+      "value": 46.1,
+      "rank": 30,
+      "of": 30,
+      "color": "red"
+     },
+     "reb": {
+      "value": 13.9,
+      "rank": 26,
+      "of": 30,
+      "color": "red"
+     },
+     "ast": {
+      "value": 13.3,
+      "rank": 29,
+      "of": 30,
+      "color": "red"
+     }
+    },
+    "score": 6,
+    "grade": "F",
+    "color": "red",
+    "best": "reb",
+    "note": "BOS gives up the 26th-most rebounds to guards (13.9 a game, 23 games)."
+   },
+   "injury": null,
+   "status_note": null,
+   "career": [
+    {
+     "kind": "history",
+     "label": "Rivalry",
+     "n": 10,
+     "pts": 7.0,
+     "reb": 6.1,
+     "ast": 4.7,
+     "text": "Has faced Mitchell Robinson 10 times (avg 7.0 pts, 6.1 reb, 4.7 ast).",
+     "scope": "2017-18 to now, regular season and playoffs"
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Pts",
+      "proj": 10,
+      "lo": 4,
+      "hi": 17
+     },
+     {
+      "label": "Reb",
+      "proj": 8.3,
+      "lo": 6,
+      "hi": 10
+     },
+     {
+      "label": "Ast",
+      "proj": 5.7,
+      "lo": 3,
+      "hi": 10
+     }
+    ],
+    "games_used": 20,
+    "minutes": 34,
+    "sims": 1000,
+    "opp_factor": 0.95,
+    "locked": false
+   }
+  },
+  {
+   "player_id": 4351852,
+   "name": "Mitchell Robinson",
+   "team": "BOS",
+   "team_name": "Celtics",
+   "opponent": "ATL",
+   "opponent_name": "Hawks",
+   "position": "C",
+   "jersey": "4",
+   "home_away": "away",
+   "game_id": "401937079",
+   "game_kind": "Regular season",
+   "tip": "7:00 PM ET",
+   "tip_utc": "2026-12-09T00:00:00+00:00",
+   "arena": "State Farm Arena",
+   "location": "Atlanta, GA",
+   "categories": [
+    "History"
+   ],
+   "summary": "Altercation history with Dyson Daniels.",
+   "tags": [
+    {
+     "category": "History",
+     "kind": "rivalry",
+     "label": "Altercation",
+     "confidence": "high",
+     "headline": "Altercation history with Dyson Daniels.",
+     "reason": "Both were ejected in Game 6 of the 2026 first-round Knicks-Hawks series (April 30, 2026) after getting tangled during a free throw. The NBA fined Robinson $50,000 and Daniels $25,000.",
+     "detail": "Both were ejected in Game 6 of the 2026 first-round Knicks-Hawks series (April 30, 2026) after getting tangled during a free throw. The NBA fined Robinson $50,000 and Daniels $25,000.",
+     "when": "2026-04-30",
+     "with": "Dyson Daniels",
+     "with_id": 4869342,
+     "with_team": "ATL",
+     "sources": [
+      {
+       "label": "AP via AJC",
+       "url": "https://images.ajc.com/news/2026/05/robinson-fined-50000-daniels-fined-25000-for-roles-in-knicks-hawks-altercation/"
+      }
+     ],
+     "h2h": {
+      "scope": "2017-18 to now, regular season and playoffs",
+      "games": 10,
+      "me": {
+       "n": 10,
+       "min": 17.9,
+       "pts": 7.0,
+       "reb": 8.1,
+       "ast": 0.4
+      },
+      "them": {
+       "n": 10,
+       "min": 26.8,
+       "pts": 7.0,
+       "reb": 6.1,
+       "ast": 4.7
+      },
+      "record": "7-3",
+      "recent": [
+       {
+        "date": "2026-04-30",
+        "me": 6,
+        "them": 3,
+        "playoff": true
+       },
+       {
+        "date": "2026-04-28",
+        "me": 7,
+        "them": 17,
+        "playoff": true
+       },
+       {
+        "date": "2026-04-25",
+        "me": 6,
+        "them": 6,
+        "playoff": true
+       },
+       {
+        "date": "2026-04-23",
+        "me": 2,
+        "them": 8,
+        "playoff": true
+       },
+       {
+        "date": "2026-04-20",
+        "me": 13,
+        "them": 6,
+        "playoff": true
+       }
+      ]
+     }
+    }
+   ],
+   "score": 18,
+   "stats": {
+    "gp": 17,
+    "min": 18.0,
+    "pts": 4.9,
+    "reb": 5.5,
+    "ast": 0.8
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/4351852",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401909452",
+       "date": "2026-12-05",
+       "venue": "DET",
+       "opp": "DET",
+       "tm": "BOS",
+       "home": false,
+       "result": "W",
+       "score": "117-103",
+       "min": 22,
+       "pts": 4,
+       "reb": 5,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401910078",
+       "date": "2026-12-02",
+       "venue": "BOS",
+       "opp": "CHA",
+       "tm": "BOS",
+       "home": true,
+       "result": "W",
+       "score": "105-99",
+       "min": 18,
+       "pts": 2,
+       "reb": 5,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401910065",
+       "date": "2026-11-30",
+       "venue": "DAL",
+       "opp": "DAL",
+       "tm": "BOS",
+       "home": false,
+       "result": "W",
+       "score": "125-101",
+       "min": 20,
+       "pts": 5,
+       "reb": 8,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401910015",
+       "date": "2026-11-18",
+       "venue": "DEN",
+       "opp": "DEN",
+       "tm": "BOS",
+       "home": false,
+       "result": "L",
+       "score": "105-101",
+       "min": 16,
+       "pts": 6,
+       "reb": 4,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401909994",
+       "date": "2026-11-16",
+       "venue": "BOS",
+       "opp": "ORL",
+       "tm": "BOS",
+       "home": true,
+       "result": "L",
+       "score": "115-105",
+       "min": 18,
+       "pts": 4,
+       "reb": 5,
+       "ast": 2,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 4.2,
+     "reb": 5.4,
+     "ast": 0.8,
+     "min": 18.8
+    },
+    "vs": {
+     "opp": "ATL",
+     "games": [
+      {
+       "gid": "401869393",
+       "date": "2026-04-30",
+       "venue": "ATL",
+       "opp": "ATL",
+       "tm": "NYK",
+       "home": false,
+       "result": "W",
+       "score": "140-89",
+       "min": 9,
+       "pts": 6,
+       "reb": 3,
+       "ast": 0,
+       "playoff": true
+      },
+      {
+       "gid": "401869392",
+       "date": "2026-04-28",
+       "venue": "NYK",
+       "opp": "ATL",
+       "tm": "NYK",
+       "home": true,
+       "result": "W",
+       "score": "126-97",
+       "min": 16,
+       "pts": 7,
+       "reb": 6,
+       "ast": 0,
+       "playoff": true
+      },
+      {
+       "gid": "401869391",
+       "date": "2026-04-25",
+       "venue": "ATL",
+       "opp": "ATL",
+       "tm": "NYK",
+       "home": false,
+       "result": "W",
+       "score": "114-98",
+       "min": 15,
+       "pts": 6,
+       "reb": 8,
+       "ast": 1,
+       "playoff": true
+      },
+      {
+       "gid": "401869389",
+       "date": "2026-04-23",
+       "venue": "ATL",
+       "opp": "ATL",
+       "tm": "NYK",
+       "home": false,
+       "result": "L",
+       "score": "109-108",
+       "min": 11,
+       "pts": 2,
+       "reb": 4,
+       "ast": 0,
+       "playoff": true
+      },
+      {
+       "gid": "401869387",
+       "date": "2026-04-20",
+       "venue": "NYK",
+       "opp": "ATL",
+       "tm": "NYK",
+       "home": true,
+       "result": "L",
+       "score": "107-106",
+       "min": 18,
+       "pts": 13,
+       "reb": 7,
+       "ast": 0,
+       "playoff": true
+      }
+     ],
+     "n": 5,
+     "pts": 6.8,
+     "reb": 5.6,
+     "ast": 0.2,
+     "min": 13.8,
+     "note": "No games vs ATL in the last 3 seasons."
+    }
+   },
+   "headshot": "img/players/4351852.png",
+   "team_logo": "img/teams/BOS.png",
+   "opponent_logo": "img/teams/ATL.png",
+   "matchup": {
+    "notes": {
+     "pts": "ATL gives up the 1st-most points to centers (19.0 a game, 22 games).",
+     "reb": "ATL gives up the 3rd-most rebounds to centers (12.7 a game, 22 games).",
+     "ast": "ATL gives up the 1st-most assists to centers (5.1 a game, 22 games)."
+    },
+    "group": "C",
+    "games": 22,
+    "stats": {
+     "pts": {
+      "value": 19.0,
+      "rank": 1,
+      "of": 30,
+      "color": "green"
+     },
+     "reb": {
+      "value": 12.7,
+      "rank": 3,
+      "of": 30,
+      "color": "green"
+     },
+     "ast": {
+      "value": 5.1,
+      "rank": 1,
+      "of": 30,
+      "color": "green"
+     }
+    },
+    "score": 98,
+    "grade": "A",
+    "color": "green",
+    "best": "pts",
+    "note": "ATL gives up the 1st-most points to centers (19.0 a game, 22 games)."
+   },
+   "injury": null,
+   "status_note": null,
+   "career": [
+    {
+     "kind": "history",
+     "label": "Rivalry",
+     "n": 10,
+     "pts": 7.0,
+     "reb": 8.1,
+     "ast": 0.4,
+     "text": "Has faced Dyson Daniels 10 times (avg 7.0 pts, 8.1 reb, 0.4 ast).",
+     "scope": "2017-18 to now, regular season and playoffs"
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Pts",
+      "proj": 5,
+      "lo": 2,
+      "hi": 8
+     },
+     {
+      "label": "Reb",
+      "proj": 5.8,
+      "lo": 4,
+      "hi": 8
+     },
+     {
+      "label": "Ast",
+      "proj": 0.9,
+      "lo": 0,
+      "hi": 2
+     }
+    ],
+    "games_used": 17,
+    "minutes": 18,
+    "sims": 1000,
+    "opp_factor": 1.06,
+    "locked": false
+   }
+  },
+  {
+   "player_id": 4065804,
+   "name": "Sam Hauser",
+   "team": "BOS",
+   "team_name": "Celtics",
+   "opponent": "ATL",
+   "opponent_name": "Hawks",
+   "position": "F",
+   "jersey": "30",
+   "home_away": "away",
+   "game_id": "401937079",
+   "game_kind": "Regular season",
+   "tip": "7:00 PM ET",
+   "tip_utc": "2026-12-09T00:00:00+00:00",
+   "arena": "State Farm Arena",
+   "location": "Atlanta, GA",
+   "categories": [
+    "Birthday"
+   ],
+   "summary": "Turns 29 today.",
+   "tags": [
+    {
+     "category": "Birthday",
+     "kind": "birthday",
+     "confidence": "high",
+     "headline": "Turns 29 today.",
+     "detail": "Turns 29 today",
+     "sources": []
+    }
+   ],
+   "score": 10,
+   "stats": {
+    "gp": 23,
+    "min": 20.9,
+    "pts": 7.8,
+    "reb": 3.0,
+    "ast": 1.1
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/4065804",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401909452",
+       "date": "2026-12-05",
+       "venue": "DET",
+       "opp": "DET",
+       "tm": "BOS",
+       "home": false,
+       "result": "W",
+       "score": "117-103",
+       "min": 15,
+       "pts": 2,
+       "reb": 2,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401910078",
+       "date": "2026-12-02",
+       "venue": "BOS",
+       "opp": "CHA",
+       "tm": "BOS",
+       "home": true,
+       "result": "W",
+       "score": "105-99",
+       "min": 19,
+       "pts": 9,
+       "reb": 1,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401910065",
+       "date": "2026-11-30",
+       "venue": "DAL",
+       "opp": "DAL",
+       "tm": "BOS",
+       "home": false,
+       "result": "W",
+       "score": "125-101",
+       "min": 14,
+       "pts": 6,
+       "reb": 3,
+       "ast": 2,
+       "playoff": false
+      },
+      {
+       "gid": "401910052",
+       "date": "2026-11-29",
+       "venue": "SAS",
+       "opp": "SAS",
+       "tm": "BOS",
+       "home": false,
+       "result": "L",
+       "score": "126-105",
+       "min": 27,
+       "pts": 8,
+       "reb": 5,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401909330",
+       "date": "2026-11-27",
+       "venue": "BOS",
+       "opp": "ATL",
+       "tm": "BOS",
+       "home": true,
+       "result": "L",
+       "score": "87-86",
+       "min": 25,
+       "pts": 8,
+       "reb": 2,
+       "ast": 0,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 6.6,
+     "reb": 2.6,
+     "ast": 0.8,
+     "min": 20.0
+    },
+    "vs": {
+     "opp": "ATL",
+     "games": [
+      {
+       "gid": "401909330",
+       "date": "2026-11-27",
+       "venue": "BOS",
+       "opp": "ATL",
+       "tm": "BOS",
+       "home": true,
+       "result": "L",
+       "score": "87-86",
+       "min": 25,
+       "pts": 8,
+       "reb": 2,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401810947",
+       "date": "2026-03-30",
+       "venue": "ATL",
+       "opp": "ATL",
+       "tm": "BOS",
+       "home": false,
+       "result": "L",
+       "score": "112-102",
+       "min": 21,
+       "pts": 7,
+       "reb": 3,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401810922",
+       "date": "2026-03-27",
+       "venue": "BOS",
+       "opp": "ATL",
+       "tm": "BOS",
+       "home": true,
+       "result": "W",
+       "score": "109-102",
+       "min": 29,
+       "pts": 10,
+       "reb": 3,
+       "ast": 2,
+       "playoff": false
+      },
+      {
+       "gid": "401810528",
+       "date": "2026-01-28",
+       "venue": "BOS",
+       "opp": "ATL",
+       "tm": "BOS",
+       "home": true,
+       "result": "L",
+       "score": "117-106",
+       "min": 25,
+       "pts": 12,
+       "reb": 7,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401810449",
+       "date": "2026-01-17",
+       "venue": "ATL",
+       "opp": "ATL",
+       "tm": "BOS",
+       "home": false,
+       "result": "W",
+       "score": "132-106",
+       "min": 30,
+       "pts": 30,
+       "reb": 6,
+       "ast": 3,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 13.4,
+     "reb": 4.2,
+     "ast": 1.2,
+     "min": 26.0,
+     "note": "No games vs ATL in the last 3 seasons."
+    }
+   },
+   "headshot": "img/players/4065804.png",
+   "team_logo": "img/teams/BOS.png",
+   "opponent_logo": "img/teams/ATL.png",
+   "matchup": {
+    "notes": {
+     "pts": "ATL gives up the 14th-most points to forwards (42.0 a game, 22 games).",
+     "reb": "ATL gives up the 14th-most rebounds to forwards (18.1 a game, 22 games).",
+     "ast": "ATL gives up the 26th-most assists to forwards (7.3 a game, 22 games)."
+    },
+    "group": "F",
+    "games": 22,
+    "stats": {
+     "pts": {
+      "value": 42.0,
+      "rank": 14,
+      "of": 30,
+      "color": "yellow"
+     },
+     "reb": {
+      "value": 18.1,
+      "rank": 14,
+      "of": 30,
+      "color": "yellow"
+     },
+     "ast": {
+      "value": 7.3,
+      "rank": 26,
+      "of": 30,
+      "color": "red"
+     }
+    },
+    "score": 41,
+    "grade": "C",
+    "color": "yellow",
+    "best": "pts",
+    "note": "ATL gives up the 14th-most points to forwards (42.0 a game, 22 games)."
+   },
+   "injury": null,
+   "status_note": null,
+   "career": [
+    {
+     "kind": "birthday",
+     "label": "Birthday",
+     "text": "Has played on his birthday 1 time (avg 1.0 pts, 3.0 reb, 1.0 ast).",
+     "n": 1,
+     "pts": 1.0,
+     "reb": 3.0,
+     "ast": 1.0,
+     "scope": ""
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Pts",
+      "proj": 8,
+      "lo": 2,
+      "hi": 12
+     },
+     {
+      "label": "Reb",
+      "proj": 2.9,
+      "lo": 1,
+      "hi": 6
+     },
+     {
+      "label": "Ast",
+      "proj": 1.1,
+      "lo": 0,
+      "hi": 2
+     }
+    ],
+    "games_used": 20,
+    "minutes": 21,
+    "sims": 1000,
+    "opp_factor": 1.0,
+    "locked": false
+   }
+  }
+ ],
+ "warnings": [],
+ "matchups": [
+  {
+   "away": "BOS",
+   "home": "ATL",
+   "tip": "7:00 PM ET",
+   "away_logo": "img/teams/BOS.png",
+   "home_logo": "img/teams/ATL.png"
+  },
+  {
+   "away": "SAS",
+   "home": "MEM",
+   "tip": "9:30 PM ET",
+   "away_logo": "img/teams/SAS.png",
+   "home_logo": "img/teams/MEM.png"
+  }
+ ]
+}
