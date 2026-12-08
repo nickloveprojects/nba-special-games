@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T02:54:59Z",
+ "generated_at": "2026-12-08T07:21:31Z",
  "season": "2026-27",
  "games": 2,
  "entries": [
@@ -233,7 +233,7 @@
    "matchup": {
     "notes": {
      "pts": "BOS gives up the 30th-most points to guards (46.1 a game, 23 games).",
-     "reb": "BOS gives up the 26th-most rebounds to guards (13.9 a game, 23 games).",
+     "reb": "BOS gives up the 25th-most rebounds to guards (13.9 a game, 23 games).",
      "ast": "BOS gives up the 29th-most assists to guards (13.3 a game, 23 games)."
     },
     "group": "G",
@@ -247,7 +247,7 @@
      },
      "reb": {
       "value": 13.9,
-      "rank": 26,
+      "rank": 25,
       "of": 30,
       "color": "red"
      },
@@ -258,11 +258,11 @@
       "color": "red"
      }
     },
-    "score": 6,
+    "score": 7,
     "grade": "F",
     "color": "red",
     "best": "reb",
-    "note": "BOS gives up the 26th-most rebounds to guards (13.9 a game, 23 games)."
+    "note": "BOS gives up the 25th-most rebounds to guards (13.9 a game, 23 games)."
    },
    "injury": {
     "status": "Out",
@@ -754,7 +754,7 @@
    "opponent_logo": "img/teams/MEM.png",
    "matchup": {
     "notes": {
-     "pts": "MEM gives up the 20th-most points to forwards (40.5 a game, 24 games).",
+     "pts": "MEM gives up the 21st-most points to forwards (40.5 a game, 24 games).",
      "reb": "MEM gives up the 17th-most rebounds to forwards (17.9 a game, 24 games).",
      "ast": "MEM gives up the 23rd-most assists to forwards (7.5 a game, 24 games)."
     },
@@ -763,9 +763,9 @@
     "stats": {
      "pts": {
       "value": 40.5,
-      "rank": 20,
+      "rank": 21,
       "of": 30,
-      "color": "yellow"
+      "color": "red"
      },
      "reb": {
       "value": 17.9,
@@ -780,9 +780,9 @@
       "color": "red"
      }
     },
-    "score": 34,
+    "score": 33,
     "grade": "D",
-    "color": "yellow",
+    "color": "red",
     "best": "reb",
     "note": "MEM gives up the 17th-most rebounds to forwards (17.9 a game, 24 games)."
    },
@@ -1096,7 +1096,7 @@
    "matchup": {
     "notes": {
      "pts": "BOS gives up the 30th-most points to guards (46.1 a game, 23 games).",
-     "reb": "BOS gives up the 26th-most rebounds to guards (13.9 a game, 23 games).",
+     "reb": "BOS gives up the 25th-most rebounds to guards (13.9 a game, 23 games).",
      "ast": "BOS gives up the 29th-most assists to guards (13.3 a game, 23 games)."
     },
     "group": "G",
@@ -1110,7 +1110,7 @@
      },
      "reb": {
       "value": 13.9,
-      "rank": 26,
+      "rank": 25,
       "of": 30,
       "color": "red"
      },
@@ -1121,11 +1121,11 @@
       "color": "red"
      }
     },
-    "score": 6,
+    "score": 7,
     "grade": "F",
     "color": "red",
     "best": "reb",
-    "note": "BOS gives up the 26th-most rebounds to guards (13.9 a game, 23 games)."
+    "note": "BOS gives up the 25th-most rebounds to guards (13.9 a game, 23 games)."
    },
    "injury": null,
    "status_note": null,
@@ -1448,7 +1448,7 @@
    "matchup": {
     "notes": {
      "pts": "ATL gives up the 1st-most points to centers (19.0 a game, 22 games).",
-     "reb": "ATL gives up the 3rd-most rebounds to centers (12.7 a game, 22 games).",
+     "reb": "ATL gives up the 2nd-most rebounds to centers (12.7 a game, 22 games).",
      "ast": "ATL gives up the 1st-most assists to centers (5.1 a game, 22 games)."
     },
     "group": "C",
@@ -1462,7 +1462,7 @@
      },
      "reb": {
       "value": 12.7,
-      "rank": 3,
+      "rank": 2,
       "of": 30,
       "color": "green"
      },
@@ -1473,7 +1473,7 @@
       "color": "green"
      }
     },
-    "score": 98,
+    "score": 99,
     "grade": "A",
     "color": "green",
     "best": "pts",

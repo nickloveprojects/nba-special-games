@@ -1,0 +1,215 @@
+{
+ "date": "2026-12-14",
+ "sport": "nfl",
+ "week": 14,
+ "games": 1,
+ "entries": [
+  {
+   "player_id": 4047650,
+   "name": "DK Metcalf",
+   "team": "PIT",
+   "team_name": "Steelers",
+   "team_color": "#000000",
+   "team_alt": "#ffb612",
+   "opponent": "JAX",
+   "opponent_name": "Jaguars",
+   "opponent_color": "#007487",
+   "position": "WR",
+   "jersey": "4",
+   "home_away": "away",
+   "game_id": "401873123",
+   "game_kind": "Regular season",
+   "tip": "8:15 PM ET",
+   "tip_utc": "2026-12-15T01:15:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 66,
+    "wind": 6,
+    "gust": 17,
+    "rain": 37
+   },
+   "weather_text": "66\u00b0F, wind 6 mph, 37% rain",
+   "arena": "EverBank Stadium",
+   "location": "Jacksonville, FL",
+   "categories": [
+    "Birthday"
+   ],
+   "summary": "Birthday game.",
+   "score": 1.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4047650",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 2.2 rec, 31 yds, 0.4 TD",
+     "games": [
+      {
+       "date": "2026-12-06",
+       "home": true,
+       "opp": "HOU",
+       "result": "W",
+       "cells": [
+        "4",
+        "7",
+        "59",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-27",
+       "home": true,
+       "opp": "DEN",
+       "result": "W",
+       "cells": [
+        "3",
+        "4",
+        "36",
+        "1"
+       ]
+      },
+      {
+       "date": "2026-11-22",
+       "home": false,
+       "opp": "PHI",
+       "result": "L",
+       "cells": [
+        "1",
+        "4",
+        "2",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-15",
+       "home": false,
+       "opp": "CIN",
+       "result": "L",
+       "cells": [
+        "2",
+        "6",
+        "54",
+        "1"
+       ]
+      },
+      {
+       "date": "2026-11-01",
+       "home": true,
+       "opp": "CLE",
+       "result": "W",
+       "cells": [
+        "1",
+        "6",
+        "4",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "JAX",
+     "n": 1,
+     "text": "avg 6 rec, 43 yds, 2 TD",
+     "games": [
+      {
+       "date": "2021-10-31",
+       "home": true,
+       "opp": "JAX",
+       "result": "W",
+       "cells": [
+        "6",
+        "6",
+        "43",
+        "2"
+       ]
+      }
+     ],
+     "note": "No games vs JAX in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "JAX gives up the 7th-most receiving yards to receivers (150.7 a game, 12 games).",
+     "rec": "JAX gives up the 8th-most catches to receivers (11.2 a game, 12 games)."
+    },
+    "group": "WR",
+    "games": 12,
+    "stats": {
+     "rec_yds": {
+      "value": 150.7,
+      "rank": 7,
+      "of": 32,
+      "color": "green"
+     },
+     "rec": {
+      "value": 11.2,
+      "rank": 8,
+      "of": 32,
+      "color": "green"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 79,
+    "grade": "B",
+    "color": "green",
+    "best": "rec_yds",
+    "note": "JAX gives up the 7th-most receiving yards to receivers (150.7 a game, 12 games)."
+   },
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 3.6,
+      "lo": 1.1,
+      "hi": 5.7
+     },
+     {
+      "label": "Rec yds",
+      "proj": 49,
+      "lo": 0,
+      "hi": 118
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 1.07,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Birthday",
+     "kind": "birthday",
+     "confidence": "high",
+     "headline": "Birthday game.",
+     "detail": "Turns 29 today.",
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/4047650.png",
+   "team_logo": "img/nfl/teams/PIT.png",
+   "opponent_logo": "img/nfl/teams/JAX.png"
+  }
+ ],
+ "matchups": [
+  {
+   "away": "PIT",
+   "home": "JAX",
+   "tip": "8:15 PM ET",
+   "away_logo": "img/nfl/teams/PIT.png",
+   "home_logo": "img/nfl/teams/JAX.png"
+  }
+ ],
+ "warnings": [],
+ "generated_at": "2026-12-08T07:28:56+00:00"
+}
