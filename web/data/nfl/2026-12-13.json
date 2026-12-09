@@ -23,12 +23,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 54,
-    "wind": 11,
-    "gust": 20,
-    "rain": 1
+    "temp": 52,
+    "wind": 9,
+    "gust": 16,
+    "rain": 0
    },
-   "weather_text": "54\u00b0F, wind 11 mph",
+   "weather_text": "52\u00b0F, wind 9 mph",
    "arena": "Northwest Stadium",
    "location": "Landover, MD",
    "categories": [
@@ -253,12 +253,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 47,
+    "temp": 49,
     "wind": 13,
-    "gust": 26,
-    "rain": 32
+    "gust": 28,
+    "rain": 38
    },
-   "weather_text": "47\u00b0F, wind 13 mph, 32% rain",
+   "weather_text": "49\u00b0F, wind 13 mph, 38% rain",
    "arena": "Huntington Bank Field",
    "location": "Cleveland, OH",
    "categories": [
@@ -436,12 +436,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 79,
-    "wind": 20,
-    "gust": 23,
-    "rain": 11
+    "temp": 78,
+    "wind": 17,
+    "gust": 20,
+    "rain": 13
    },
-   "weather_text": "79\u00b0F, wind 20 mph",
+   "weather_text": "78\u00b0F, wind 17 mph",
    "arena": "Hard Rock Stadium",
    "location": "Miami Gardens, FL",
    "categories": [
@@ -638,12 +638,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 51,
-    "wind": 8,
+    "temp": 49,
+    "wind": 9,
     "gust": 15,
     "rain": 0
    },
-   "weather_text": "51\u00b0F, wind 8 mph",
+   "weather_text": "49\u00b0F, wind 9 mph",
    "arena": "MetLife Stadium",
    "location": "East Rutherford, NJ",
    "categories": [
@@ -821,12 +821,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 47,
-    "wind": 7,
-    "gust": 29,
-    "rain": 74
+    "temp": 54,
+    "wind": 9,
+    "gust": 23,
+    "rain": 78
    },
-   "weather_text": "47\u00b0F, wind 7 mph, 74% rain",
+   "weather_text": "54\u00b0F, wind 9 mph, 78% rain",
    "arena": "Paycor Stadium",
    "location": "Cincinnati, OH",
    "categories": [
@@ -929,12 +929,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 54,
-    "wind": 10,
-    "gust": 17,
-    "rain": 1
+    "temp": 53,
+    "wind": 9,
+    "gust": 16,
+    "rain": 0
    },
-   "weather_text": "54\u00b0F, wind 10 mph",
+   "weather_text": "53\u00b0F, wind 9 mph",
    "arena": "M&T Bank Stadium",
    "location": "Baltimore, MD",
    "categories": [
@@ -1117,12 +1117,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 51,
-    "wind": 8,
+    "temp": 49,
+    "wind": 9,
     "gust": 15,
     "rain": 0
    },
-   "weather_text": "51\u00b0F, wind 8 mph",
+   "weather_text": "49\u00b0F, wind 9 mph",
    "arena": "MetLife Stadium",
    "location": "East Rutherford, NJ",
    "categories": [
@@ -1317,8 +1317,8 @@
     "indoor": false,
     "temp": 57,
     "wind": 4,
-    "gust": 5,
-    "rain": 0
+    "gust": 6,
+    "rain": 1
    },
    "weather_text": "57\u00b0F, wind 4 mph",
    "arena": "Levi's Stadium",
@@ -1537,12 +1537,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 53,
+    "temp": 52,
     "wind": 9,
-    "gust": 16,
+    "gust": 14,
     "rain": 0
    },
-   "weather_text": "53\u00b0F, wind 9 mph",
+   "weather_text": "52\u00b0F, wind 9 mph",
    "arena": "Lincoln Financial Field",
    "location": "Philadelphia, PA",
    "categories": [
@@ -1702,12 +1702,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 47,
-    "wind": 7,
-    "gust": 29,
-    "rain": 74
+    "temp": 54,
+    "wind": 9,
+    "gust": 23,
+    "rain": 78
    },
-   "weather_text": "47\u00b0F, wind 7 mph, 74% rain",
+   "weather_text": "54\u00b0F, wind 9 mph, 78% rain",
    "arena": "Paycor Stadium",
    "location": "Cincinnati, OH",
    "categories": [
@@ -1915,18 +1915,18 @@
       "label": "Rec",
       "proj": 1.2,
       "lo": 0.0,
-      "hi": 3.7
+      "hi": 3.6
      },
      {
       "label": "Rec yds",
       "proj": 10,
       "lo": 0,
-      "hi": 63
+      "hi": 61
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 1.0,
+    "weather_factor": 0.97,
     "opp_factor": 0.93,
     "locked": false
    },
@@ -1976,7 +1976,7 @@
    "summary": "Birthday game.",
    "score": 1.0,
    "stats": {},
-   "status_note": "Out",
+   "status_note": "Questionable",
    "espn_url": "https://www.espn.com/nfl/player/_/id/4432665",
    "recent": {
     "cols": [
@@ -2140,7 +2140,27 @@
     "note": "LAC gives up the 4th-most receiving yards to tight ends (62.9 a game, 12 games)."
    },
    "career": [],
-   "projection": null,
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 5.8,
+      "lo": 2.0,
+      "hi": 8.1
+     },
+     {
+      "label": "Rec yds",
+      "proj": 77,
+      "lo": 4,
+      "hi": 128
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 1.01,
+    "locked": false
+   },
    "tags": [
     {
      "category": "Birthday",
@@ -2174,12 +2194,12 @@
    "tip_utc": "2026-12-13T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 45,
-    "wind": 4,
-    "gust": 7,
-    "rain": 44
+    "temp": 44,
+    "wind": 3,
+    "gust": 6,
+    "rain": 32
    },
-   "weather_text": "45\u00b0F, wind 4 mph, 44% rain",
+   "weather_text": "44\u00b0F, wind 3 mph, 32% rain",
    "arena": "Lumen Field",
    "location": "Seattle, WA",
    "categories": [
@@ -2393,5 +2413,5 @@
   }
  ],
  "warnings": [],
- "generated_at": "2026-12-08T07:50:20+00:00"
+ "generated_at": "2026-12-09T00:03:24+00:00"
 }

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-08T07:49:53Z",
+ "generated_at": "2026-12-09T00:02:36Z",
  "season": "2026-27",
  "games": 13,
  "entries": [
@@ -978,17 +978,17 @@
    "categories": [
     "Milestone"
    ],
-   "summary": "Needs 8 PTS to reach 6,000 career points.",
+   "summary": "Needs 3 PTS to reach 6,000 career points.",
    "tags": [
     {
      "category": "Milestone",
      "kind": "round",
      "stat": "pts",
      "confidence": "high",
-     "headline": "Needs 8 PTS to reach 6,000 career points.",
-     "needed": 8,
-     "current": 5992,
-     "detail": "T.J. McConnell has 5,992 career regular-season points. Totals are through the last finished game.",
+     "headline": "Needs 3 PTS to reach 6,000 career points.",
+     "needed": 3,
+     "current": 5997,
+     "detail": "T.J. McConnell has 5,997 career regular-season points. Totals are through the last finished game.",
      "sources": [
       {
        "label": "ESPN career totals",
@@ -1247,6 +1247,278 @@
    }
   },
   {
+   "player_id": 4396993,
+   "name": "Tyrese Haliburton",
+   "team": "IND",
+   "team_name": "Pacers",
+   "opponent": "WAS",
+   "opponent_name": "Wizards",
+   "position": "G",
+   "jersey": "0",
+   "home_away": "away",
+   "game_id": "401937109",
+   "game_kind": "Regular season",
+   "tip": "7:00 PM ET",
+   "tip_utc": "2026-12-11T00:00:00+00:00",
+   "arena": "Capital One Arena",
+   "location": "Washington, DC",
+   "categories": [
+    "Milestone"
+   ],
+   "summary": "Needs 26 PTS to reach 6,000 career points.",
+   "tags": [
+    {
+     "category": "Milestone",
+     "kind": "round",
+     "stat": "pts",
+     "confidence": "high",
+     "headline": "Needs 26 PTS to reach 6,000 career points.",
+     "needed": 26,
+     "current": 5974,
+     "detail": "Tyrese Haliburton has 5,974 career regular-season points. Totals are through the last finished game.",
+     "sources": [
+      {
+       "label": "ESPN career totals",
+       "url": "https://www.espn.com/nba/"
+      }
+     ]
+    }
+   ],
+   "score": 30,
+   "stats": {
+    "gp": 5,
+    "min": 29.6,
+    "pts": 19.8,
+    "reb": 4.0,
+    "ast": 8.8
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/4396993",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401937103",
+       "date": "2026-12-07",
+       "venue": "IND",
+       "opp": "MIA",
+       "tm": "IND",
+       "home": true,
+       "result": "W",
+       "score": "138-110",
+       "min": 21,
+       "pts": 33,
+       "reb": 3,
+       "ast": 4,
+       "playoff": false
+      },
+      {
+       "gid": "401910068",
+       "date": "2026-12-01",
+       "venue": "CLE",
+       "opp": "CLE",
+       "tm": "IND",
+       "home": false,
+       "result": "W",
+       "score": "124-107",
+       "min": 16,
+       "pts": 12,
+       "reb": 2,
+       "ast": 6,
+       "playoff": false
+      },
+      {
+       "gid": "401909872",
+       "date": "2026-10-26",
+       "venue": "MIL",
+       "opp": "MIL",
+       "tm": "IND",
+       "home": false,
+       "result": "L",
+       "score": "110-102",
+       "min": 35,
+       "pts": 22,
+       "reb": 6,
+       "ast": 9,
+       "playoff": false
+      },
+      {
+       "gid": "401909862",
+       "date": "2026-10-25",
+       "venue": "BKN",
+       "opp": "BKN",
+       "tm": "IND",
+       "home": false,
+       "result": "W",
+       "score": "136-109",
+       "min": 31,
+       "pts": 24,
+       "reb": 4,
+       "ast": 10,
+       "playoff": false
+      },
+      {
+       "gid": "401909844",
+       "date": "2026-10-23",
+       "venue": "IND",
+       "opp": "DAL",
+       "tm": "IND",
+       "home": true,
+       "result": "L",
+       "score": "121-105",
+       "min": 32,
+       "pts": 18,
+       "reb": 6,
+       "ast": 7,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 21.8,
+     "reb": 4.2,
+     "ast": 7.2,
+     "min": 27.0
+    },
+    "vs": {
+     "opp": "WAS",
+     "games": [
+      {
+       "gid": "401705714",
+       "date": "2025-04-08",
+       "venue": "IND",
+       "opp": "WAS",
+       "tm": "IND",
+       "home": true,
+       "result": "W",
+       "score": "104-98",
+       "min": 31,
+       "pts": 22,
+       "reb": 1,
+       "ast": 6,
+       "playoff": false
+      },
+      {
+       "gid": "401705627",
+       "date": "2025-03-27",
+       "venue": "WAS",
+       "opp": "WAS",
+       "tm": "IND",
+       "home": false,
+       "result": "W",
+       "score": "162-109",
+       "min": 25,
+       "pts": 29,
+       "reb": 2,
+       "ast": 6,
+       "playoff": false
+      },
+      {
+       "gid": "401705337",
+       "date": "2025-02-12",
+       "venue": "WAS",
+       "opp": "WAS",
+       "tm": "IND",
+       "home": false,
+       "result": "W",
+       "score": "134-130 OT",
+       "min": 32,
+       "pts": 20,
+       "reb": 2,
+       "ast": 7,
+       "playoff": false
+      },
+      {
+       "gid": "401704838",
+       "date": "2024-11-24",
+       "venue": "IND",
+       "opp": "WAS",
+       "tm": "IND",
+       "home": true,
+       "result": "W",
+       "score": "115-103",
+       "min": 34,
+       "pts": 21,
+       "reb": 4,
+       "ast": 9,
+       "playoff": false
+      }
+     ],
+     "n": 4,
+     "pts": 23.0,
+     "reb": 2.2,
+     "ast": 7.0,
+     "min": 30.5,
+     "note": "No games vs WAS in the last 3 seasons."
+    }
+   },
+   "headshot": "img/players/4396993.png",
+   "team_logo": "img/teams/IND.png",
+   "opponent_logo": "img/teams/WAS.png",
+   "matchup": {
+    "notes": {
+     "pts": "WAS gives up the 17th-most points to guards (55.5 a game, 23 games).",
+     "reb": "WAS gives up the 8th-most rebounds to guards (16.2 a game, 23 games).",
+     "ast": "WAS gives up the 2nd-most assists to guards (18.1 a game, 23 games)."
+    },
+    "group": "G",
+    "games": 23,
+    "stats": {
+     "pts": {
+      "value": 55.5,
+      "rank": 17,
+      "of": 30,
+      "color": "yellow"
+     },
+     "reb": {
+      "value": 16.2,
+      "rank": 8,
+      "of": 30,
+      "color": "green"
+     },
+     "ast": {
+      "value": 18.1,
+      "rank": 2,
+      "of": 30,
+      "color": "green"
+     }
+    },
+    "score": 72,
+    "grade": "B",
+    "color": "green",
+    "best": "ast",
+    "note": "WAS gives up the 2nd-most assists to guards (18.1 a game, 23 games)."
+   },
+   "injury": null,
+   "status_note": null,
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Pts",
+      "proj": 21,
+      "lo": 11,
+      "hi": 32
+     },
+     {
+      "label": "Reb",
+      "proj": 3.9,
+      "lo": 2,
+      "hi": 6
+     },
+     {
+      "label": "Ast",
+      "proj": 8.2,
+      "lo": 4,
+      "hi": 13
+     }
+    ],
+    "games_used": 6,
+    "minutes": 28,
+    "sims": 1000,
+    "opp_factor": 1.0,
+    "locked": false
+   }
+  },
+  {
    "player_id": 6606,
    "name": "Damian Lillard",
    "team": "POR",
@@ -1465,293 +1737,6 @@
    "status_note": "Out",
    "career": [],
    "projection": null
-  },
-  {
-   "player_id": 3134908,
-   "name": "Jakob Poeltl",
-   "team": "TOR",
-   "team_name": "Raptors",
-   "opponent": "MIL",
-   "opponent_name": "Bucks",
-   "position": "C",
-   "jersey": "19",
-   "home_away": "away",
-   "game_id": "401937112",
-   "game_kind": "Regular season",
-   "tip": "8:00 PM ET",
-   "tip_utc": "2026-12-11T01:00:00+00:00",
-   "arena": "Fiserv Forum",
-   "location": "Milwaukee, WI",
-   "categories": [
-    "Milestone"
-   ],
-   "summary": "Needs 16 PTS to reach 6,000 career points.",
-   "tags": [
-    {
-     "category": "Milestone",
-     "kind": "round",
-     "stat": "pts",
-     "confidence": "high",
-     "headline": "Needs 16 PTS to reach 6,000 career points.",
-     "needed": 16,
-     "current": 5984,
-     "detail": "Jakob Poeltl has 5,984 career regular-season points. Totals are through the last finished game.",
-     "sources": [
-      {
-       "label": "ESPN career totals",
-       "url": "https://www.espn.com/nba/"
-      }
-     ]
-    }
-   ],
-   "score": 30,
-   "stats": {
-    "gp": 19,
-    "min": 25.4,
-    "pts": 9.5,
-    "reb": 7.3,
-    "ast": 2.1
-   },
-   "espn_url": "https://www.espn.com/nba/player/_/id/3134908",
-   "recent": {
-    "form": {
-     "games": [
-      {
-       "gid": "401937104",
-       "date": "2026-12-07",
-       "venue": "TOR",
-       "opp": "CHA",
-       "tm": "TOR",
-       "home": true,
-       "result": "W",
-       "score": "117-111",
-       "min": 34,
-       "pts": 18,
-       "reb": 10,
-       "ast": 2,
-       "playoff": false
-      },
-      {
-       "gid": "401910088",
-       "date": "2026-12-02",
-       "venue": "SAS",
-       "opp": "SAS",
-       "tm": "TOR",
-       "home": false,
-       "result": "L",
-       "score": "120-109",
-       "min": 30,
-       "pts": 16,
-       "reb": 10,
-       "ast": 5,
-       "playoff": false
-      },
-      {
-       "gid": "401910072",
-       "date": "2026-12-01",
-       "venue": "HOU",
-       "opp": "HOU",
-       "tm": "TOR",
-       "home": false,
-       "result": "L",
-       "score": "119-114",
-       "min": 28,
-       "pts": 11,
-       "reb": 8,
-       "ast": 2,
-       "playoff": false
-      },
-      {
-       "gid": "401910057",
-       "date": "2026-11-29",
-       "venue": "TOR",
-       "opp": "DEN",
-       "tm": "TOR",
-       "home": true,
-       "result": "W",
-       "score": "118-105",
-       "min": 27,
-       "pts": 6,
-       "reb": 7,
-       "ast": 3,
-       "playoff": false
-      },
-      {
-       "gid": "401909329",
-       "date": "2026-11-27",
-       "venue": "TOR",
-       "opp": "BKN",
-       "tm": "TOR",
-       "home": true,
-       "result": "W",
-       "score": "124-100",
-       "min": 35,
-       "pts": 17,
-       "reb": 9,
-       "ast": 2,
-       "playoff": false
-      }
-     ],
-     "n": 5,
-     "pts": 13.6,
-     "reb": 8.8,
-     "ast": 2.8,
-     "min": 30.8
-    },
-    "vs": {
-     "opp": "MIL",
-     "games": [
-      {
-       "gid": "401910039",
-       "date": "2026-11-23",
-       "venue": "TOR",
-       "opp": "MIL",
-       "tm": "TOR",
-       "home": true,
-       "result": "L",
-       "score": "116-111",
-       "min": 28,
-       "pts": 15,
-       "reb": 10,
-       "ast": 3,
-       "playoff": false
-      },
-      {
-       "gid": "401909292",
-       "date": "2026-11-06",
-       "venue": "MIL",
-       "opp": "MIL",
-       "tm": "TOR",
-       "home": false,
-       "result": "W",
-       "score": "121-107",
-       "min": 31,
-       "pts": 19,
-       "reb": 11,
-       "ast": 2,
-       "playoff": false
-      },
-      {
-       "gid": "401810674",
-       "date": "2026-02-22",
-       "venue": "MIL",
-       "opp": "MIL",
-       "tm": "TOR",
-       "home": false,
-       "result": "W",
-       "score": "122-94",
-       "min": 26,
-       "pts": 6,
-       "reb": 8,
-       "ast": 2,
-       "playoff": false
-      },
-      {
-       "gid": "401810020",
-       "date": "2025-11-04",
-       "venue": "TOR",
-       "opp": "MIL",
-       "tm": "TOR",
-       "home": true,
-       "result": "W",
-       "score": "128-100",
-       "min": 20,
-       "pts": 8,
-       "reb": 9,
-       "ast": 0,
-       "playoff": false
-      },
-      {
-       "gid": "401809946",
-       "date": "2025-10-24",
-       "venue": "TOR",
-       "opp": "MIL",
-       "tm": "TOR",
-       "home": true,
-       "result": "L",
-       "score": "122-116",
-       "min": 27,
-       "pts": 6,
-       "reb": 5,
-       "ast": 2,
-       "playoff": false
-      }
-     ],
-     "n": 5,
-     "pts": 10.8,
-     "reb": 8.6,
-     "ast": 1.8,
-     "min": 26.4,
-     "note": "No games vs MIL in the last 3 seasons."
-    }
-   },
-   "headshot": "img/players/3134908.png",
-   "team_logo": "img/teams/TOR.png",
-   "opponent_logo": "img/teams/MIL.png",
-   "matchup": {
-    "notes": {
-     "pts": "MIL gives up the 4th-most points to centers (16.5 a game, 24 games).",
-     "reb": "MIL gives up the 7th-most rebounds to centers (11.9 a game, 24 games).",
-     "ast": "MIL gives up the 4th-most assists to centers (3.6 a game, 24 games)."
-    },
-    "group": "C",
-    "games": 24,
-    "stats": {
-     "pts": {
-      "value": 16.5,
-      "rank": 4,
-      "of": 30,
-      "color": "green"
-     },
-     "reb": {
-      "value": 11.9,
-      "rank": 7,
-      "of": 30,
-      "color": "green"
-     },
-     "ast": {
-      "value": 3.6,
-      "rank": 4,
-      "of": 30,
-      "color": "green"
-     }
-    },
-    "score": 86,
-    "grade": "A",
-    "color": "green",
-    "best": "pts",
-    "note": "MIL gives up the 4th-most points to centers (16.5 a game, 24 games)."
-   },
-   "injury": null,
-   "status_note": null,
-   "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 12,
-      "lo": 3,
-      "hi": 19
-     },
-     {
-      "label": "Reb",
-      "proj": 8.2,
-      "lo": 5,
-      "hi": 10
-     },
-     {
-      "label": "Ast",
-      "proj": 2.4,
-      "lo": 1,
-      "hi": 5
-     }
-    ],
-    "games_used": 20,
-    "minutes": 27,
-    "sims": 1000,
-    "opp_factor": 1.04,
-    "locked": false
-   }
   },
   {
    "player_id": 6450,
@@ -2308,11 +2293,11 @@
    ],
    "score": 30,
    "stats": {
-    "gp": 7,
-    "min": 13.7,
-    "pts": 3.9,
-    "reb": 4.6,
-    "ast": 1.1
+    "gp": 8,
+    "min": 13.1,
+    "pts": 3.8,
+    "reb": 4.3,
+    "ast": 1.0
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/2991235",
    "recent": {
@@ -2615,11 +2600,11 @@
    ],
    "score": 25.66,
    "stats": {
-    "gp": 15,
-    "min": 14.9,
-    "pts": 5.5,
+    "gp": 16,
+    "min": 14.1,
+    "pts": 5.1,
     "reb": 1.3,
-    "ast": 1.7
+    "ast": 1.6
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/3133635",
    "recent": {
@@ -3135,8 +3120,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "Brown (hamstring) didn't participate in Monday's practice, Kyle Neubeck of AllPHLY.com reports.",
-    "date": "2026-12-07T17:56Z"
+    "note": "Brown (hamstring) was a partial participant in Tuesday's practice, Ky Carlin of USA Today reports.",
+    "date": "2026-12-08T17:45Z"
    },
    "status_note": "Out",
    "career": [
@@ -3193,11 +3178,11 @@
    ],
    "score": 16.0,
    "stats": {
-    "gp": 17,
-    "min": 12.9,
-    "pts": 4.5,
-    "reb": 3.5,
-    "ast": 1.2
+    "gp": 18,
+    "min": 12.7,
+    "pts": 4.2,
+    "reb": 3.4,
+    "ast": 1.1
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/6478",
    "recent": {
@@ -3431,11 +3416,11 @@
    ],
    "score": 16.0,
    "stats": {
-    "gp": 21,
+    "gp": 22,
     "min": 31.6,
-    "pts": 13.3,
+    "pts": 13.0,
     "reb": 11.1,
-    "ast": 1.7
+    "ast": 1.9
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4433136",
    "recent": {
@@ -3699,11 +3684,11 @@
    ],
    "score": 15.54,
    "stats": {
-    "gp": 21,
-    "min": 17.8,
-    "pts": 10.1,
+    "gp": 22,
+    "min": 17.5,
+    "pts": 10.0,
     "reb": 1.9,
-    "ast": 2.3
+    "ast": 2.2
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4277811",
    "recent": {
@@ -4511,11 +4496,11 @@
    ],
    "score": 15.0,
    "stats": {
-    "gp": 23,
-    "min": 19.6,
-    "pts": 6.7,
-    "reb": 4.3,
-    "ast": 1.3
+    "gp": 24,
+    "min": 20.3,
+    "pts": 7.1,
+    "reb": 4.6,
+    "ast": 1.2
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/3136196",
    "recent": {
@@ -6063,10 +6048,10 @@
    ],
    "score": 14.06,
    "stats": {
-    "gp": 17,
-    "min": 11.1,
-    "pts": 1.6,
-    "reb": 3.5,
+    "gp": 18,
+    "min": 10.9,
+    "pts": 1.5,
+    "reb": 3.3,
     "ast": 0.9
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4278077",
@@ -7736,10 +7721,10 @@
    ],
    "score": 13.59,
    "stats": {
-    "gp": 20,
-    "min": 32.6,
+    "gp": 21,
+    "min": 32.3,
     "pts": 12.4,
-    "reb": 8.8,
+    "reb": 8.7,
     "ast": 1.6
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4277847",
@@ -10686,10 +10671,10 @@
    ],
    "score": 10,
    "stats": {
-    "gp": 21,
-    "min": 18.2,
-    "pts": 6.3,
-    "reb": 3.1,
+    "gp": 22,
+    "min": 18.0,
+    "pts": 6.1,
+    "reb": 3.0,
     "ast": 0.6
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/5164559",
@@ -10931,11 +10916,11 @@
    ],
    "score": 10,
    "stats": {
-    "gp": 21,
-    "min": 31.7,
-    "pts": 21.9,
+    "gp": 22,
+    "min": 31.6,
+    "pts": 21.8,
     "reb": 4.3,
-    "ast": 4.7
+    "ast": 4.6
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4395725",
    "recent": {
@@ -11511,9 +11496,9 @@
    ],
    "score": 10,
    "stats": {
-    "gp": 11,
-    "min": 4.1,
-    "pts": 2.5,
+    "gp": 12,
+    "min": 3.8,
+    "pts": 2.4,
     "reb": 0.7,
     "ast": 0.1
    },
@@ -11726,10 +11711,10 @@
    ],
    "score": 10,
    "stats": {
-    "gp": 19,
-    "min": 23.8,
-    "pts": 6.4,
-    "reb": 5.1,
+    "gp": 20,
+    "min": 23.6,
+    "pts": 6.3,
+    "reb": 5.0,
     "ast": 3.3
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4601023",
@@ -12631,9 +12616,9 @@
    ],
    "score": 10,
    "stats": {
-    "gp": 22,
-    "min": 23.8,
-    "pts": 10.1,
+    "gp": 23,
+    "min": 23.6,
+    "pts": 10.0,
     "reb": 5.9,
     "ast": 1.7
    },
