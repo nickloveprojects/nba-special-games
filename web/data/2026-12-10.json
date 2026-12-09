@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-09T00:02:36Z",
+ "generated_at": "2026-12-09T06:18:40Z",
  "season": "2026-27",
  "games": 13,
  "entries": [
@@ -299,7 +299,7 @@
    "opponent_logo": "img/teams/PHI.png",
    "matchup": {
     "notes": {
-     "pts": "PHI gives up the 14th-most points to forwards (42.0 a game, 24 games).",
+     "pts": "PHI gives up the 15th-most points to forwards (42.0 a game, 24 games).",
      "reb": "PHI gives up the 23rd-most rebounds to forwards (16.9 a game, 24 games).",
      "ast": "PHI gives up the 24th-most assists to forwards (7.4 a game, 24 games)."
     },
@@ -308,7 +308,7 @@
     "stats": {
      "pts": {
       "value": 42.0,
-      "rank": 14,
+      "rank": 15,
       "of": 30,
       "color": "yellow"
      },
@@ -325,11 +325,11 @@
       "color": "red"
      }
     },
-    "score": 33,
+    "score": 32,
     "grade": "D",
     "color": "red",
     "best": "pts",
-    "note": "PHI gives up the 14th-most points to forwards (42.0 a game, 24 games)."
+    "note": "PHI gives up the 15th-most points to forwards (42.0 a game, 24 games)."
    },
    "injury": null,
    "status_note": null,
@@ -1948,7 +1948,7 @@
    "matchup": {
     "notes": {
      "pts": "MIL gives up the 18th-most points to forwards (41.2 a game, 24 games).",
-     "reb": "MIL gives up the 17th-most rebounds to forwards (17.9 a game, 24 games).",
+     "reb": "MIL gives up the 18th-most rebounds to forwards (17.9 a game, 24 games).",
      "ast": "MIL gives up the 24th-most assists to forwards (7.4 a game, 24 games)."
     },
     "group": "F",
@@ -1962,7 +1962,7 @@
      },
      "reb": {
       "value": 17.9,
-      "rank": 17,
+      "rank": 18,
       "of": 30,
       "color": "yellow"
      },
@@ -1973,11 +1973,11 @@
       "color": "red"
      }
     },
-    "score": 36,
+    "score": 34,
     "grade": "D",
     "color": "yellow",
-    "best": "reb",
-    "note": "MIL gives up the 17th-most rebounds to forwards (17.9 a game, 24 games)."
+    "best": "pts",
+    "note": "MIL gives up the 18th-most points to forwards (41.2 a game, 24 games)."
    },
    "injury": {
     "status": "Out",
@@ -4166,7 +4166,7 @@
    "opponent_logo": "img/teams/PHI.png",
    "matchup": {
     "notes": {
-     "pts": "PHI gives up the 14th-most points to forwards (42.0 a game, 24 games).",
+     "pts": "PHI gives up the 15th-most points to forwards (42.0 a game, 24 games).",
      "reb": "PHI gives up the 23rd-most rebounds to forwards (16.9 a game, 24 games).",
      "ast": "PHI gives up the 24th-most assists to forwards (7.4 a game, 24 games)."
     },
@@ -4175,7 +4175,7 @@
     "stats": {
      "pts": {
       "value": 42.0,
-      "rank": 14,
+      "rank": 15,
       "of": 30,
       "color": "yellow"
      },
@@ -4192,11 +4192,11 @@
       "color": "red"
      }
     },
-    "score": 33,
+    "score": 32,
     "grade": "D",
     "color": "red",
     "best": "pts",
-    "note": "PHI gives up the 14th-most points to forwards (42.0 a game, 24 games)."
+    "note": "PHI gives up the 15th-most points to forwards (42.0 a game, 24 games)."
    },
    "injury": {
     "status": "Day-To-Day",
@@ -4943,7 +4943,7 @@
     "games_used": 20,
     "minutes": 23,
     "sims": 1000,
-    "opp_factor": 0.96,
+    "opp_factor": 0.97,
     "locked": false
    }
   },
@@ -5171,7 +5171,7 @@
    "opponent_logo": "img/teams/MIA.png",
    "matchup": {
     "notes": {
-     "pts": "MIA gives up the 21st-most points to centers (12.6 a game, 22 games).",
+     "pts": "MIA gives up the 20th-most points to centers (12.6 a game, 22 games).",
      "reb": "MIA gives up the 23rd-most rebounds to centers (9.1 a game, 22 games).",
      "ast": "MIA gives up the 29th-most assists to centers (1.9 a game, 22 games)."
     },
@@ -5180,9 +5180,9 @@
     "stats": {
      "pts": {
       "value": 12.6,
-      "rank": 21,
+      "rank": 20,
       "of": 30,
-      "color": "red"
+      "color": "yellow"
      },
      "reb": {
       "value": 9.1,
@@ -5197,11 +5197,11 @@
       "color": "red"
      }
     },
-    "score": 20,
+    "score": 21,
     "grade": "D",
     "color": "red",
     "best": "pts",
-    "note": "MIA gives up the 21st-most points to centers (12.6 a game, 22 games)."
+    "note": "MIA gives up the 20th-most points to centers (12.6 a game, 22 games)."
    },
    "injury": null,
    "status_note": null,
@@ -5223,7 +5223,7 @@
       "label": "Pts",
       "proj": 7,
       "lo": 2,
-      "hi": 11
+      "hi": 12
      },
      {
       "label": "Reb",
@@ -7063,7 +7063,7 @@
    "opponent_logo": "img/teams/PHI.png",
    "matchup": {
     "notes": {
-     "pts": "PHI gives up the 20th-most points to guards (54.0 a game, 24 games).",
+     "pts": "PHI gives up the 19th-most points to guards (54.0 a game, 24 games).",
      "reb": "PHI gives up the 2nd-most rebounds to guards (17.5 a game, 24 games).",
      "ast": "PHI gives up the 16th-most assists to guards (15.0 a game, 24 games)."
     },
@@ -7072,7 +7072,7 @@
     "stats": {
      "pts": {
       "value": 54.0,
-      "rank": 20,
+      "rank": 19,
       "of": 30,
       "color": "yellow"
      },
@@ -7089,7 +7089,7 @@
       "color": "yellow"
      }
     },
-    "score": 60,
+    "score": 61,
     "grade": "B",
     "color": "yellow",
     "best": "reb",
@@ -7677,7 +7677,7 @@
     "games_used": 17,
     "minutes": 19,
     "sims": 1000,
-    "opp_factor": 0.96,
+    "opp_factor": 0.97,
     "locked": false
    }
   },
@@ -7963,7 +7963,7 @@
       "label": "Reb",
       "proj": 9.0,
       "lo": 6,
-      "hi": 12
+      "hi": 11
      },
      {
       "label": "Ast",
@@ -8159,7 +8159,7 @@
    "matchup": {
     "notes": {
      "pts": "BKN gives up the 7th-most points to centers (16.0 a game, 22 games).",
-     "reb": "BKN gives up the 22nd-most rebounds to centers (9.4 a game, 22 games).",
+     "reb": "BKN gives up the 21st-most rebounds to centers (9.4 a game, 22 games).",
      "ast": "BKN gives up the 20th-most assists to centers (2.6 a game, 22 games)."
     },
     "group": "C",
@@ -8173,7 +8173,7 @@
      },
      "reb": {
       "value": 9.4,
-      "rank": 22,
+      "rank": 21,
       "of": 30,
       "color": "red"
      },
@@ -8184,7 +8184,7 @@
       "color": "yellow"
      }
     },
-    "score": 47,
+    "score": 48,
     "grade": "C",
     "color": "yellow",
     "best": "pts",
@@ -9302,7 +9302,7 @@
     "notes": {
      "pts": "NOP gives up the 10th-most points to forwards (43.7 a game, 24 games).",
      "reb": "NOP gives up the 2nd-most rebounds to forwards (22.6 a game, 24 games).",
-     "ast": "NOP gives up the 8th-most assists to forwards (8.7 a game, 24 games)."
+     "ast": "NOP gives up the 7th-most assists to forwards (8.7 a game, 24 games)."
     },
     "group": "F",
     "games": 24,
@@ -9321,12 +9321,12 @@
      },
      "ast": {
       "value": 8.7,
-      "rank": 8,
+      "rank": 7,
       "of": 30,
       "color": "green"
      }
     },
-    "score": 80,
+    "score": 82,
     "grade": "A",
     "color": "green",
     "best": "reb",
@@ -10046,8 +10046,8 @@
    "matchup": {
     "notes": {
      "pts": "DET gives up the 10th-most points to centers (15.5 a game, 22 games).",
-     "reb": "DET gives up the 1st-most rebounds to centers (12.9 a game, 22 games).",
-     "ast": "DET gives up the 26th-most assists to centers (2.5 a game, 22 games)."
+     "reb": "DET gives up the 2nd-most rebounds to centers (12.9 a game, 22 games).",
+     "ast": "DET gives up the 25th-most assists to centers (2.5 a game, 22 games)."
     },
     "group": "C",
     "games": 22,
@@ -10060,13 +10060,13 @@
      },
      "reb": {
       "value": 12.9,
-      "rank": 1,
+      "rank": 2,
       "of": 30,
       "color": "green"
      },
      "ast": {
       "value": 2.5,
-      "rank": 26,
+      "rank": 25,
       "of": 30,
       "color": "red"
      }
@@ -10075,7 +10075,7 @@
     "grade": "B",
     "color": "yellow",
     "best": "reb",
-    "note": "DET gives up the 1st-most rebounds to centers (12.9 a game, 22 games)."
+    "note": "DET gives up the 2nd-most rebounds to centers (12.9 a game, 22 games)."
    },
    "injury": null,
    "status_note": null,
