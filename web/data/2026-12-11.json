@@ -1,9 +1,324 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-09T06:19:03Z",
+ "generated_at": "2026-12-09T21:46:23Z",
  "season": "2026-27",
  "games": 1,
  "entries": [
+  {
+   "player_id": 3078576,
+   "name": "Derrick White",
+   "team": "BOS",
+   "team_name": "Celtics",
+   "opponent": "SAS",
+   "opponent_name": "Spurs",
+   "position": "G",
+   "jersey": "9",
+   "home_away": "home",
+   "game_id": "401909456",
+   "game_kind": "Regular season",
+   "tip": "8:00 PM ET",
+   "tip_utc": "2026-12-12T01:00:00+00:00",
+   "arena": "Hinkle Fieldhouse",
+   "location": "Indianapolis, IN",
+   "categories": [
+    "Milestone",
+    "Revenge"
+   ],
+   "summary": "Faces the Spurs, who traded him on Feb 10, 2022. Needs 39 PTS to reach 8,000 career points.",
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "trade",
+     "confidence": "high",
+     "headline": "Faces the Spurs, who traded him on Feb 10, 2022.",
+     "how_left": "Traded to the Celtics for Romeo Langford, Josh Richardson, a 2022 1st round draft pick and a 2028 1st round draft pick. 2022 1st-rd pick is BOS own and... (Feb 10, 2022).",
+     "detail": "Faces the Spurs, who traded him on Feb 10, 2022. Traded to the Celtics for Romeo Langford, Josh Richardson, a 2022 1st round draft pick and a 2028 1st round draft pick. 2022 1st-rd pick is BOS own and... (Feb 10, 2022).",
+     "games_with_team": "237 games with the Spurs",
+     "when": "2022-02-10",
+     "sources": [
+      {
+       "label": "Basketball-Reference transactions",
+       "url": "https://www.basketball-reference.com/players/w/whitede01.html#all_transactions"
+      }
+     ]
+    },
+    {
+     "category": "Milestone",
+     "kind": "round",
+     "stat": "pts",
+     "confidence": "high",
+     "headline": "Needs 39 PTS to reach 8,000 career points.",
+     "needed": 39,
+     "current": 7961,
+     "detail": "Derrick White has 7,961 career regular-season points. Totals are through the last finished game.",
+     "sources": [
+      {
+       "label": "ESPN career totals",
+       "url": "https://www.espn.com/nba/"
+      }
+     ]
+    }
+   ],
+   "score": 40,
+   "stats": {
+    "gp": 22,
+    "min": 29.9,
+    "pts": 12.7,
+    "reb": 3.3,
+    "ast": 5.0
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/3078576",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401937079",
+       "date": "2026-12-08",
+       "venue": "ATL",
+       "opp": "ATL",
+       "tm": "BOS",
+       "home": false,
+       "result": "W",
+       "score": "111-97",
+       "min": 32,
+       "pts": 16,
+       "reb": 1,
+       "ast": 5,
+       "playoff": false
+      },
+      {
+       "gid": "401909452",
+       "date": "2026-12-05",
+       "venue": "DET",
+       "opp": "DET",
+       "tm": "BOS",
+       "home": false,
+       "result": "W",
+       "score": "117-103",
+       "min": 34,
+       "pts": 12,
+       "reb": 6,
+       "ast": 8,
+       "playoff": false
+      },
+      {
+       "gid": "401910078",
+       "date": "2026-12-02",
+       "venue": "BOS",
+       "opp": "CHA",
+       "tm": "BOS",
+       "home": true,
+       "result": "W",
+       "score": "105-99",
+       "min": 28,
+       "pts": 18,
+       "reb": 2,
+       "ast": 4,
+       "playoff": false
+      },
+      {
+       "gid": "401910065",
+       "date": "2026-11-30",
+       "venue": "DAL",
+       "opp": "DAL",
+       "tm": "BOS",
+       "home": false,
+       "result": "W",
+       "score": "125-101",
+       "min": 28,
+       "pts": 12,
+       "reb": 1,
+       "ast": 8,
+       "playoff": false
+      },
+      {
+       "gid": "401910052",
+       "date": "2026-11-29",
+       "venue": "SAS",
+       "opp": "SAS",
+       "tm": "BOS",
+       "home": false,
+       "result": "L",
+       "score": "126-105",
+       "min": 27,
+       "pts": 14,
+       "reb": 5,
+       "ast": 5,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 14.4,
+     "reb": 3.0,
+     "ast": 6.0,
+     "min": 29.8
+    },
+    "vs": {
+     "opp": "SAS",
+     "games": [
+      {
+       "gid": "401910052",
+       "date": "2026-11-29",
+       "venue": "SAS",
+       "opp": "SAS",
+       "tm": "BOS",
+       "home": false,
+       "result": "L",
+       "score": "126-105",
+       "min": 27,
+       "pts": 14,
+       "reb": 5,
+       "ast": 5,
+       "playoff": false
+      },
+      {
+       "gid": "401810797",
+       "date": "2026-03-10",
+       "venue": "SAS",
+       "opp": "SAS",
+       "tm": "BOS",
+       "home": false,
+       "result": "L",
+       "score": "125-116",
+       "min": 40,
+       "pts": 34,
+       "reb": 5,
+       "ast": 7,
+       "playoff": false
+      },
+      {
+       "gid": "401810400",
+       "date": "2026-01-10",
+       "venue": "BOS",
+       "opp": "SAS",
+       "tm": "BOS",
+       "home": true,
+       "result": "L",
+       "score": "100-95",
+       "min": 42,
+       "pts": 29,
+       "reb": 9,
+       "ast": 3,
+       "playoff": false
+      },
+      {
+       "gid": "401705646",
+       "date": "2025-03-29",
+       "venue": "SAS",
+       "opp": "SAS",
+       "tm": "BOS",
+       "home": false,
+       "result": "W",
+       "score": "121-111",
+       "min": 40,
+       "pts": 13,
+       "reb": 8,
+       "ast": 6,
+       "playoff": false
+      },
+      {
+       "gid": "401705335",
+       "date": "2025-02-12",
+       "venue": "BOS",
+       "opp": "SAS",
+       "tm": "BOS",
+       "home": true,
+       "result": "W",
+       "score": "116-103",
+       "min": 39,
+       "pts": 19,
+       "reb": 7,
+       "ast": 9,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 21.8,
+     "reb": 6.8,
+     "ast": 6.0,
+     "min": 37.6,
+     "note": "No games vs SAS in the last 3 seasons."
+    }
+   },
+   "headshot": "img/players/3078576.png",
+   "team_logo": "img/teams/BOS.png",
+   "opponent_logo": "img/teams/SAS.png",
+   "matchup": {
+    "notes": {
+     "pts": "SAS gives up the 21st-most points to guards (53.5 a game, 25 games).",
+     "reb": "SAS gives up the 4th-most rebounds to guards (16.9 a game, 25 games).",
+     "ast": "SAS gives up the 20th-most assists to guards (14.6 a game, 25 games)."
+    },
+    "group": "G",
+    "games": 25,
+    "stats": {
+     "pts": {
+      "value": 53.5,
+      "rank": 21,
+      "of": 30,
+      "color": "red"
+     },
+     "reb": {
+      "value": 16.9,
+      "rank": 4,
+      "of": 30,
+      "color": "green"
+     },
+     "ast": {
+      "value": 14.6,
+      "rank": 20,
+      "of": 30,
+      "color": "yellow"
+     }
+    },
+    "score": 52,
+    "grade": "C",
+    "color": "yellow",
+    "best": "reb",
+    "note": "SAS gives up the 4th-most rebounds to guards (16.9 a game, 25 games)."
+   },
+   "injury": null,
+   "status_note": null,
+   "career": [
+    {
+     "kind": "revenge",
+     "label": "Revenge",
+     "text": "Has faced the Spurs 8 times since leaving them (avg 19.1 pts, 6.2 reb, 6.0 ast).",
+     "n": 8,
+     "pts": 19.1,
+     "reb": 6.2,
+     "ast": 6.0,
+     "scope": ""
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Pts",
+      "proj": 13,
+      "lo": 7,
+      "hi": 18
+     },
+     {
+      "label": "Reb",
+      "proj": 3.3,
+      "lo": 1,
+      "hi": 6
+     },
+     {
+      "label": "Ast",
+      "proj": 4.9,
+      "lo": 2,
+      "hi": 8
+     }
+    ],
+    "games_used": 20,
+    "minutes": 30,
+    "sims": 1000,
+    "opp_factor": 0.98,
+    "locked": false
+   }
+  },
   {
    "player_id": 6578,
    "name": "Harrison Barnes",
@@ -23,17 +338,17 @@
    "categories": [
     "Milestone"
    ],
-   "summary": "Needs 20 REB to reach 5,000 career rebounds.",
+   "summary": "Needs 18 REB to reach 5,000 career rebounds.",
    "tags": [
     {
      "category": "Milestone",
      "kind": "round",
      "stat": "reb",
      "confidence": "high",
-     "headline": "Needs 20 REB to reach 5,000 career rebounds.",
-     "needed": 20,
-     "current": 4980,
-     "detail": "Harrison Barnes has 4,980 career regular-season rebounds. Totals are through the last finished game.",
+     "headline": "Needs 18 REB to reach 5,000 career rebounds.",
+     "needed": 18,
+     "current": 4982,
+     "detail": "Harrison Barnes has 4,982 career regular-season rebounds. Totals are through the last finished game.",
      "sources": [
       {
        "label": "ESPN career totals",
@@ -295,17 +610,17 @@
    "categories": [
     "Milestone"
    ],
-   "summary": "Needs 20 REB to reach 6,000 career rebounds.",
+   "summary": "Needs 15 REB to reach 6,000 career rebounds.",
    "tags": [
     {
      "category": "Milestone",
      "kind": "round",
      "stat": "reb",
      "confidence": "high",
-     "headline": "Needs 20 REB to reach 6,000 career rebounds.",
-     "needed": 20,
-     "current": 5980,
-     "detail": "Paul George has 5,980 career regular-season rebounds. Totals are through the last finished game.",
+     "headline": "Needs 15 REB to reach 6,000 career rebounds.",
+     "needed": 15,
+     "current": 5985,
+     "detail": "Paul George has 5,985 career regular-season rebounds. Totals are through the last finished game.",
      "sources": [
       {
        "label": "ESPN career totals",
@@ -802,304 +1117,6 @@
     "minutes": 15,
     "sims": 1000,
     "opp_factor": 0.94,
-    "locked": false
-   }
-  },
-  {
-   "player_id": 3078576,
-   "name": "Derrick White",
-   "team": "BOS",
-   "team_name": "Celtics",
-   "opponent": "SAS",
-   "opponent_name": "Spurs",
-   "position": "G",
-   "jersey": "9",
-   "home_away": "home",
-   "game_id": "401909456",
-   "game_kind": "Regular season",
-   "tip": "8:00 PM ET",
-   "tip_utc": "2026-12-12T01:00:00+00:00",
-   "arena": "Hinkle Fieldhouse",
-   "location": "Indianapolis, IN",
-   "categories": [
-    "Revenge"
-   ],
-   "summary": "Faces the Spurs, who traded him on Feb 10, 2022.",
-   "tags": [
-    {
-     "category": "Revenge",
-     "kind": "trade",
-     "confidence": "high",
-     "headline": "Faces the Spurs, who traded him on Feb 10, 2022.",
-     "how_left": "Traded to the Celtics for Romeo Langford, Josh Richardson, a 2022 1st round draft pick and a 2028 1st round draft pick. 2022 1st-rd pick is BOS own and... (Feb 10, 2022).",
-     "detail": "Faces the Spurs, who traded him on Feb 10, 2022. Traded to the Celtics for Romeo Langford, Josh Richardson, a 2022 1st round draft pick and a 2028 1st round draft pick. 2022 1st-rd pick is BOS own and... (Feb 10, 2022).",
-     "games_with_team": "237 games with the Spurs",
-     "when": "2022-02-10",
-     "sources": [
-      {
-       "label": "Basketball-Reference transactions",
-       "url": "https://www.basketball-reference.com/players/w/whitede01.html#all_transactions"
-      }
-     ]
-    }
-   ],
-   "score": 14.4,
-   "stats": {
-    "gp": 22,
-    "min": 29.9,
-    "pts": 12.7,
-    "reb": 3.3,
-    "ast": 5.0
-   },
-   "espn_url": "https://www.espn.com/nba/player/_/id/3078576",
-   "recent": {
-    "form": {
-     "games": [
-      {
-       "gid": "401937079",
-       "date": "2026-12-08",
-       "venue": "ATL",
-       "opp": "ATL",
-       "tm": "BOS",
-       "home": false,
-       "result": "W",
-       "score": "111-97",
-       "min": 32,
-       "pts": 16,
-       "reb": 1,
-       "ast": 5,
-       "playoff": false
-      },
-      {
-       "gid": "401909452",
-       "date": "2026-12-05",
-       "venue": "DET",
-       "opp": "DET",
-       "tm": "BOS",
-       "home": false,
-       "result": "W",
-       "score": "117-103",
-       "min": 34,
-       "pts": 12,
-       "reb": 6,
-       "ast": 8,
-       "playoff": false
-      },
-      {
-       "gid": "401910078",
-       "date": "2026-12-02",
-       "venue": "BOS",
-       "opp": "CHA",
-       "tm": "BOS",
-       "home": true,
-       "result": "W",
-       "score": "105-99",
-       "min": 28,
-       "pts": 18,
-       "reb": 2,
-       "ast": 4,
-       "playoff": false
-      },
-      {
-       "gid": "401910065",
-       "date": "2026-11-30",
-       "venue": "DAL",
-       "opp": "DAL",
-       "tm": "BOS",
-       "home": false,
-       "result": "W",
-       "score": "125-101",
-       "min": 28,
-       "pts": 12,
-       "reb": 1,
-       "ast": 8,
-       "playoff": false
-      },
-      {
-       "gid": "401910052",
-       "date": "2026-11-29",
-       "venue": "SAS",
-       "opp": "SAS",
-       "tm": "BOS",
-       "home": false,
-       "result": "L",
-       "score": "126-105",
-       "min": 27,
-       "pts": 14,
-       "reb": 5,
-       "ast": 5,
-       "playoff": false
-      }
-     ],
-     "n": 5,
-     "pts": 14.4,
-     "reb": 3.0,
-     "ast": 6.0,
-     "min": 29.8
-    },
-    "vs": {
-     "opp": "SAS",
-     "games": [
-      {
-       "gid": "401910052",
-       "date": "2026-11-29",
-       "venue": "SAS",
-       "opp": "SAS",
-       "tm": "BOS",
-       "home": false,
-       "result": "L",
-       "score": "126-105",
-       "min": 27,
-       "pts": 14,
-       "reb": 5,
-       "ast": 5,
-       "playoff": false
-      },
-      {
-       "gid": "401810797",
-       "date": "2026-03-10",
-       "venue": "SAS",
-       "opp": "SAS",
-       "tm": "BOS",
-       "home": false,
-       "result": "L",
-       "score": "125-116",
-       "min": 40,
-       "pts": 34,
-       "reb": 5,
-       "ast": 7,
-       "playoff": false
-      },
-      {
-       "gid": "401810400",
-       "date": "2026-01-10",
-       "venue": "BOS",
-       "opp": "SAS",
-       "tm": "BOS",
-       "home": true,
-       "result": "L",
-       "score": "100-95",
-       "min": 42,
-       "pts": 29,
-       "reb": 9,
-       "ast": 3,
-       "playoff": false
-      },
-      {
-       "gid": "401705646",
-       "date": "2025-03-29",
-       "venue": "SAS",
-       "opp": "SAS",
-       "tm": "BOS",
-       "home": false,
-       "result": "W",
-       "score": "121-111",
-       "min": 40,
-       "pts": 13,
-       "reb": 8,
-       "ast": 6,
-       "playoff": false
-      },
-      {
-       "gid": "401705335",
-       "date": "2025-02-12",
-       "venue": "BOS",
-       "opp": "SAS",
-       "tm": "BOS",
-       "home": true,
-       "result": "W",
-       "score": "116-103",
-       "min": 39,
-       "pts": 19,
-       "reb": 7,
-       "ast": 9,
-       "playoff": false
-      }
-     ],
-     "n": 5,
-     "pts": 21.8,
-     "reb": 6.8,
-     "ast": 6.0,
-     "min": 37.6,
-     "note": "No games vs SAS in the last 3 seasons."
-    }
-   },
-   "headshot": "img/players/3078576.png",
-   "team_logo": "img/teams/BOS.png",
-   "opponent_logo": "img/teams/SAS.png",
-   "matchup": {
-    "notes": {
-     "pts": "SAS gives up the 21st-most points to guards (53.5 a game, 25 games).",
-     "reb": "SAS gives up the 4th-most rebounds to guards (16.9 a game, 25 games).",
-     "ast": "SAS gives up the 20th-most assists to guards (14.6 a game, 25 games)."
-    },
-    "group": "G",
-    "games": 25,
-    "stats": {
-     "pts": {
-      "value": 53.5,
-      "rank": 21,
-      "of": 30,
-      "color": "red"
-     },
-     "reb": {
-      "value": 16.9,
-      "rank": 4,
-      "of": 30,
-      "color": "green"
-     },
-     "ast": {
-      "value": 14.6,
-      "rank": 20,
-      "of": 30,
-      "color": "yellow"
-     }
-    },
-    "score": 52,
-    "grade": "C",
-    "color": "yellow",
-    "best": "reb",
-    "note": "SAS gives up the 4th-most rebounds to guards (16.9 a game, 25 games)."
-   },
-   "injury": null,
-   "status_note": null,
-   "career": [
-    {
-     "kind": "revenge",
-     "label": "Revenge",
-     "text": "Has faced the Spurs 8 times since leaving them (avg 19.1 pts, 6.2 reb, 6.0 ast).",
-     "n": 8,
-     "pts": 19.1,
-     "reb": 6.2,
-     "ast": 6.0,
-     "scope": ""
-    }
-   ],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 13,
-      "lo": 7,
-      "hi": 18
-     },
-     {
-      "label": "Reb",
-      "proj": 3.3,
-      "lo": 1,
-      "hi": 6
-     },
-     {
-      "label": "Ast",
-      "proj": 4.9,
-      "lo": 2,
-      "hi": 8
-     }
-    ],
-    "games_used": 20,
-    "minutes": 30,
-    "sims": 1000,
-    "opp_factor": 0.98,
     "locked": false
    }
   },

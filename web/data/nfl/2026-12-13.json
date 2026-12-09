@@ -5,6 +5,233 @@
  "games": 13,
  "entries": [
   {
+   "player_id": 16731,
+   "name": "Brandin Cooks",
+   "team": "SF",
+   "team_name": "49ers",
+   "team_color": "#aa0000",
+   "team_alt": "#b3995d",
+   "opponent": "LAR",
+   "opponent_name": "Rams",
+   "opponent_color": "#003594",
+   "position": "WR",
+   "jersey": "84",
+   "home_away": "home",
+   "game_id": "401873120",
+   "game_kind": "Regular season",
+   "tip": "4:25 PM ET",
+   "tip_utc": "2026-12-13T21:25:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 56,
+    "wind": 4,
+    "gust": 6,
+    "rain": 1
+   },
+   "weather_text": "56\u00b0F, wind 4 mph",
+   "arena": "Levi's Stadium",
+   "location": "Santa Clara, CA",
+   "categories": [
+    "Revenge"
+   ],
+   "summary": "Faces the Rams, who traded him.",
+   "score": 5.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/16731",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 1 rec, 11.6 yds, 0.2 TD",
+     "games": [
+      {
+       "date": "2026-11-08",
+       "home": true,
+       "opp": "LV",
+       "result": "W",
+       "cells": [
+        "2",
+        "2",
+        "25",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-10-25",
+       "home": false,
+       "opp": "ATL",
+       "result": "L",
+       "cells": [
+        "1",
+        "3",
+        "13",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-10-19",
+       "home": true,
+       "opp": "WSH",
+       "result": "W",
+       "cells": [
+        "1",
+        "2",
+        "13",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-10-11",
+       "home": false,
+       "opp": "SEA",
+       "result": "W",
+       "cells": [
+        "1",
+        "2",
+        "7",
+        "1"
+       ]
+      },
+      {
+       "date": "2026-10-04",
+       "home": true,
+       "opp": "DEN",
+       "result": "W",
+       "cells": [
+        "0",
+        "1",
+        "0",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "LAR",
+     "n": 3,
+     "text": "avg 3.7 rec, 49.3 yds, 0.7 TD",
+     "games": [
+      {
+       "date": "2025-11-02",
+       "home": false,
+       "opp": "LAR",
+       "result": "L",
+       "cells": [
+        "2",
+        "3",
+        "16",
+        "0"
+       ]
+      },
+      {
+       "date": "2023-10-29",
+       "home": true,
+       "opp": "LAR",
+       "result": "W",
+       "cells": [
+        "3",
+        "4",
+        "49",
+        "1"
+       ]
+      },
+      {
+       "date": "2021-10-31",
+       "home": true,
+       "opp": "LAR",
+       "result": "L",
+       "cells": [
+        "6",
+        "6",
+        "83",
+        "1"
+       ]
+      }
+     ],
+     "note": "No games vs LAR in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "LAR gives up the 28th-most receiving yards to receivers (107.2 a game, 12 games).",
+     "rec": "LAR gives up the 29th-most catches to receivers (8 a game, 12 games)."
+    },
+    "group": "WR",
+    "games": 12,
+    "stats": {
+     "rec_yds": {
+      "value": 107.2,
+      "rank": 28,
+      "of": 32,
+      "color": "red"
+     },
+     "rec": {
+      "value": 8.0,
+      "rank": 29,
+      "of": 32,
+      "color": "red"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 11,
+    "grade": "F",
+    "color": "red",
+    "best": "rec_yds",
+    "note": "LAR gives up the 28th-most receiving yards to receivers (107.2 a game, 12 games)."
+   },
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 1.1,
+      "lo": 0.0,
+      "hi": 2.0
+     },
+     {
+      "label": "Rec yds",
+      "proj": 14,
+      "lo": 0,
+      "hi": 30
+     }
+    ],
+    "games_used": 5,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 0.9,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "trade",
+     "confidence": "high",
+     "headline": "Traded by the Rams.",
+     "detail": "Played for the Rams in 2019 (14 games).",
+     "how_left": "Acquired WR Brandin Cooks and a future fourth-round pick from Los Angeles Rams for a second-round pick in the 2020 NFL Draft. (Apr 10, 2020)",
+     "sources": [
+      {
+       "label": "ESPN transactions",
+       "url": "https://www.espn.com/nfl/transactions"
+      }
+     ],
+     "when": "2020-04-10"
+    }
+   ],
+   "headshot": "img/nfl/players/16731.png",
+   "team_logo": "img/nfl/teams/SF.png",
+   "opponent_logo": "img/nfl/teams/LAR.png"
+  },
+  {
    "player_id": 2976212,
    "name": "Stefon Diggs",
    "team": "WSH",
@@ -23,12 +250,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 52,
-    "wind": 10,
-    "gust": 18,
+    "temp": 55,
+    "wind": 11,
+    "gust": 20,
     "rain": 0
    },
-   "weather_text": "52\u00b0F, wind 10 mph",
+   "weather_text": "55\u00b0F, wind 11 mph",
    "arena": "Northwest Stadium",
    "location": "Landover, MD",
    "categories": [
@@ -253,12 +480,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 48,
-    "wind": 15,
-    "gust": 34,
+    "temp": 47,
+    "wind": 14,
+    "gust": 29,
     "rain": 40
    },
-   "weather_text": "48\u00b0F, wind 15 mph, 40% rain",
+   "weather_text": "47\u00b0F, wind 14 mph, 40% rain",
    "arena": "Huntington Bank Field",
    "location": "Cleveland, OH",
    "categories": [
@@ -267,7 +494,7 @@
    "summary": "Faces the Browns, who released him.",
    "score": 4.0,
    "stats": {},
-   "status_note": "Questionable",
+   "status_note": "",
    "espn_url": "https://www.espn.com/nfl/player/_/id/3043275",
    "recent": {
     "cols": [
@@ -436,12 +663,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 81,
-    "wind": 17,
-    "gust": 20,
-    "rain": 10
+    "temp": 80,
+    "wind": 20,
+    "gust": 24,
+    "rain": 5
    },
-   "weather_text": "81\u00b0F, wind 17 mph",
+   "weather_text": "80\u00b0F, wind 20 mph",
    "arena": "Hard Rock Stadium",
    "location": "Miami Gardens, FL",
    "categories": [
@@ -541,21 +768,21 @@
    },
    "matchup": {
     "notes": {
-     "rush_yds": "MIA gives up the 7th-most rushing yards to running backs (99.8 a game, 12 games).",
-     "rec_yds": "MIA gives up the 7th-most receiving yards to running backs (36.7 a game, 12 games)."
+     "rush_yds": "MIA gives up the 6th-most rushing yards to running backs (99.8 a game, 12 games).",
+     "rec_yds": "MIA gives up the 6th-most receiving yards to running backs (36.7 a game, 12 games)."
     },
     "group": "RB",
     "games": 12,
     "stats": {
      "rush_yds": {
       "value": 99.8,
-      "rank": 7,
+      "rank": 6,
       "of": 32,
       "color": "green"
      },
      "rec_yds": {
       "value": 36.7,
-      "rank": 7,
+      "rank": 6,
       "of": 32,
       "color": "green"
      }
@@ -564,11 +791,11 @@
      "rush_yds": "RUSH YDS",
      "rec_yds": "REC YDS"
     },
-    "score": 81,
+    "score": 84,
     "grade": "A",
     "color": "green",
     "best": "rush_yds",
-    "note": "MIA gives up the 7th-most rushing yards to running backs (99.8 a game, 12 games)."
+    "note": "MIA gives up the 6th-most rushing yards to running backs (99.8 a game, 12 games)."
    },
    "career": [],
    "projection": {
@@ -638,12 +865,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 49,
-    "wind": 7,
-    "gust": 12,
+    "temp": 50,
+    "wind": 8,
+    "gust": 13,
     "rain": 0
    },
-   "weather_text": "49\u00b0F, wind 7 mph",
+   "weather_text": "50\u00b0F, wind 8 mph",
    "arena": "MetLife Stadium",
    "location": "East Rutherford, NJ",
    "categories": [
@@ -821,12 +1048,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 48,
-    "wind": 6,
-    "gust": 28,
-    "rain": 70
+    "temp": 45,
+    "wind": 8,
+    "gust": 30,
+    "rain": 69
    },
-   "weather_text": "48\u00b0F, wind 6 mph, 70% rain",
+   "weather_text": "45\u00b0F, wind 8 mph, 69% rain",
    "arena": "Paycor Stadium",
    "location": "Cincinnati, OH",
    "categories": [
@@ -860,15 +1087,15 @@
    },
    "matchup": {
     "notes": {
-     "pass_yds": "KC gives up the 30th-most passing yards to quarterbacks (166 a game, 12 games).",
+     "pass_yds": "KC gives up the 32nd-most passing yards to quarterbacks (142.2 a game, 12 games).",
      "pass_td": "KC gives up the 31st-most passing touchdowns to quarterbacks (0.7 a game, 12 games)."
     },
     "group": "QB",
     "games": 12,
     "stats": {
      "pass_yds": {
-      "value": 166.0,
-      "rank": 30,
+      "value": 142.2,
+      "rank": 32,
       "of": 32,
       "color": "red"
      },
@@ -883,11 +1110,11 @@
      "pass_yds": "PASS YDS",
      "pass_td": "PASS TD"
     },
-    "score": 5,
+    "score": 2,
     "grade": "F",
     "color": "red",
-    "best": "pass_yds",
-    "note": "KC gives up the 30th-most passing yards to quarterbacks (166 a game, 12 games)."
+    "best": "pass_td",
+    "note": "KC gives up the 31st-most passing touchdowns to quarterbacks (0.7 a game, 12 games)."
    },
    "career": [],
    "projection": null,
@@ -929,12 +1156,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 54,
+    "temp": 55,
     "wind": 10,
-    "gust": 17,
+    "gust": 18,
     "rain": 0
    },
-   "weather_text": "54\u00b0F, wind 10 mph",
+   "weather_text": "55\u00b0F, wind 10 mph",
    "arena": "M&T Bank Stadium",
    "location": "Baltimore, MD",
    "categories": [
@@ -1048,20 +1275,20 @@
    },
    "matchup": {
     "notes": {
-     "rush_yds": "BAL gives up the 21st-most rushing yards to running backs (82.8 a game, 12 games).",
-     "rec_yds": "BAL gives up the 31st-most receiving yards to running backs (19.2 a game, 12 games)."
+     "rush_yds": "BAL gives up the 21st-most rushing yards to running backs (79.8 a game, 12 games).",
+     "rec_yds": "BAL gives up the 31st-most receiving yards to running backs (18.1 a game, 12 games)."
     },
     "group": "RB",
     "games": 12,
     "stats": {
      "rush_yds": {
-      "value": 82.8,
+      "value": 79.8,
       "rank": 21,
       "of": 32,
       "color": "yellow"
      },
      "rec_yds": {
-      "value": 19.2,
+      "value": 18.1,
       "rank": 31,
       "of": 32,
       "color": "red"
@@ -1075,7 +1302,7 @@
     "grade": "F",
     "color": "red",
     "best": "rush_yds",
-    "note": "BAL gives up the 21st-most rushing yards to running backs (82.8 a game, 12 games)."
+    "note": "BAL gives up the 21st-most rushing yards to running backs (79.8 a game, 12 games)."
    },
    "career": [],
    "projection": null,
@@ -1117,12 +1344,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 49,
-    "wind": 7,
-    "gust": 12,
+    "temp": 50,
+    "wind": 8,
+    "gust": 13,
     "rain": 0
    },
-   "weather_text": "49\u00b0F, wind 7 mph",
+   "weather_text": "50\u00b0F, wind 8 mph",
    "arena": "MetLife Stadium",
    "location": "East Rutherford, NJ",
    "categories": [
@@ -1249,21 +1476,21 @@
    },
    "matchup": {
     "notes": {
-     "rush_yds": "DEN gives up the 11th-most rushing yards to running backs (96.2 a game, 12 games).",
-     "rec_yds": "DEN gives up the 3rd-most receiving yards to running backs (42.1 a game, 12 games)."
+     "rush_yds": "DEN gives up the 10th-most rushing yards to running backs (96.2 a game, 12 games).",
+     "rec_yds": "DEN gives up the 2nd-most receiving yards to running backs (42.1 a game, 12 games)."
     },
     "group": "RB",
     "games": 12,
     "stats": {
      "rush_yds": {
       "value": 96.2,
-      "rank": 11,
+      "rank": 10,
       "of": 32,
       "color": "green"
      },
      "rec_yds": {
       "value": 42.1,
-      "rank": 3,
+      "rank": 2,
       "of": 32,
       "color": "green"
      }
@@ -1272,11 +1499,11 @@
      "rush_yds": "RUSH YDS",
      "rec_yds": "REC YDS"
     },
-    "score": 81,
+    "score": 84,
     "grade": "A",
     "color": "green",
     "best": "rec_yds",
-    "note": "DEN gives up the 3rd-most receiving yards to running backs (42.1 a game, 12 games)."
+    "note": "DEN gives up the 2nd-most receiving yards to running backs (42.1 a game, 12 games)."
    },
    "career": [],
    "projection": null,
@@ -1317,8 +1544,8 @@
     "indoor": false,
     "temp": 56,
     "wind": 4,
-    "gust": 5,
-    "rain": 0
+    "gust": 6,
+    "rain": 1
    },
    "weather_text": "56\u00b0F, wind 4 mph",
    "arena": "Levi's Stadium",
@@ -1499,7 +1726,7 @@
     "games_used": 10,
     "sims": 1000,
     "weather_factor": 1.0,
-    "opp_factor": 0.91,
+    "opp_factor": 0.9,
     "locked": false
    },
    "tags": [
@@ -1537,12 +1764,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 53,
+    "temp": 54,
     "wind": 9,
     "gust": 15,
     "rain": 0
    },
-   "weather_text": "53\u00b0F, wind 9 mph",
+   "weather_text": "54\u00b0F, wind 9 mph",
    "arena": "Lincoln Financial Field",
    "location": "Philadelphia, PA",
    "categories": [
@@ -1702,12 +1929,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 48,
-    "wind": 6,
-    "gust": 28,
-    "rain": 70
+    "temp": 45,
+    "wind": 8,
+    "gust": 30,
+    "rain": 69
    },
-   "weather_text": "48\u00b0F, wind 6 mph, 70% rain",
+   "weather_text": "45\u00b0F, wind 8 mph, 69% rain",
    "arena": "Paycor Stadium",
    "location": "Cincinnati, OH",
    "categories": [
@@ -1873,7 +2100,7 @@
    },
    "matchup": {
     "notes": {
-     "rush_yds": "KC gives up the 26th-most rushing yards to running backs (74.2 a game, 12 games).",
+     "rush_yds": "KC gives up the 25th-most rushing yards to running backs (74.2 a game, 12 games).",
      "rec_yds": "KC gives up the 13th-most receiving yards to running backs (30.1 a game, 12 games)."
     },
     "group": "RB",
@@ -1881,7 +2108,7 @@
     "stats": {
      "rush_yds": {
       "value": 74.2,
-      "rank": 26,
+      "rank": 25,
       "of": 32,
       "color": "red"
      },
@@ -1896,7 +2123,7 @@
      "rush_yds": "RUSH YDS",
      "rec_yds": "REC YDS"
     },
-    "score": 40,
+    "score": 42,
     "grade": "C",
     "color": "yellow",
     "best": "rec_yds",
@@ -1915,18 +2142,18 @@
       "label": "Rec",
       "proj": 1.2,
       "lo": 0.0,
-      "hi": 3.7
+      "hi": 3.6
      },
      {
       "label": "Rec yds",
       "proj": 10,
       "lo": 0,
-      "hi": 63
+      "hi": 61
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 1.0,
+    "weather_factor": 0.97,
     "opp_factor": 0.93,
     "locked": false
    },
@@ -2194,12 +2421,12 @@
    "tip_utc": "2026-12-13T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 46,
-    "wind": 2,
-    "gust": 9,
-    "rain": 35
+    "temp": 44,
+    "wind": 9,
+    "gust": 20,
+    "rain": 36
    },
-   "weather_text": "46\u00b0F, wind 2 mph, 35% rain",
+   "weather_text": "44\u00b0F, wind 9 mph, 36% rain",
    "arena": "Lumen Field",
    "location": "Seattle, WA",
    "categories": [
@@ -2273,7 +2500,7 @@
    },
    "matchup": {
     "notes": {
-     "pass_yds": "NYG gives up the 10th-most passing yards to quarterbacks (214.2 a game, 12 games).",
+     "pass_yds": "NYG gives up the 8th-most passing yards to quarterbacks (214.2 a game, 12 games).",
      "pass_td": "NYG gives up the 2nd-most passing touchdowns to quarterbacks (1.8 a game, 12 games)."
     },
     "group": "QB",
@@ -2281,7 +2508,7 @@
     "stats": {
      "pass_yds": {
       "value": 214.2,
-      "rank": 10,
+      "rank": 8,
       "of": 32,
       "color": "green"
      },
@@ -2296,7 +2523,7 @@
      "pass_yds": "PASS YDS",
      "pass_td": "PASS TD"
     },
-    "score": 84,
+    "score": 87,
     "grade": "A",
     "color": "green",
     "best": "pass_td",
@@ -2413,5 +2640,5 @@
   }
  ],
  "warnings": [],
- "generated_at": "2026-12-09T06:19:45+00:00"
+ "generated_at": "2026-12-09T21:47:15+00:00"
 }
