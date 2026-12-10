@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T10:05:25Z",
+ "generated_at": "2026-12-10T18:16:14Z",
  "season": "2026-27",
  "games": 13,
  "entries": [
@@ -633,12 +633,8 @@
     "best": "reb",
     "note": "ORL gives up the 15th-most rebounds to guards (15.3 a game, 21 games)."
    },
-   "injury": {
-    "status": "Day-To-Day",
-    "note": "Giddey (hamstring) is probable for Thursday's game against Orlando.",
-    "date": "2026-12-09T19:35Z"
-   },
-   "status_note": "Day-To-Day",
+   "injury": null,
+   "status_note": null,
    "career": [],
    "projection": {
     "lines": [
@@ -3133,6 +3129,554 @@
      "reb": 6.8,
      "ast": 3.0,
      "text": "Has faced Duncan Robinson 42 times (avg 24.0 pts, 6.8 reb, 3.0 ast).",
+     "scope": "2017-18 to now, regular season and playoffs"
+    }
+   ],
+   "projection": null
+  },
+  {
+   "player_id": 3059318,
+   "name": "Joel Embiid",
+   "team": "PHI",
+   "team_name": "76ers",
+   "opponent": "DET",
+   "opponent_name": "Pistons",
+   "position": "C",
+   "jersey": "21",
+   "home_away": "home",
+   "game_id": "401938680",
+   "game_kind": "Regular season",
+   "tip": "7:00 PM ET",
+   "tip_utc": "2026-12-11T00:00:00+00:00",
+   "arena": "Xfinity Mobile Arena",
+   "location": "Philadelphia, PA",
+   "categories": [
+    "History"
+   ],
+   "summary": "Altercation history with Tolu Smith.",
+   "tags": [
+    {
+     "category": "History",
+     "kind": "rivalry",
+     "label": "Altercation",
+     "confidence": "high",
+     "headline": "Altercation history with Tolu Smith.",
+     "reason": "Embiid and Smith got into a shoving match in a 76ers-Pistons game on Nov. 4, 2026; officials ruled Embiid started it and gave him the only technical foul.",
+     "detail": "Embiid and Smith got into a shoving match in a 76ers-Pistons game on Nov. 4, 2026; officials ruled Embiid started it and gave him the only technical foul.",
+     "when": "2026-11-04",
+     "with": "Tolu Smith",
+     "with_id": 4397882,
+     "with_team": "DET",
+     "sources": [
+      {
+       "label": "Larry Brown Sports",
+       "url": "https://larrybrownsports.com/basketball/joel-embiid-technical-foul-pistons-tolu-smith/777164"
+      },
+      {
+       "label": "ClutchPoints",
+       "url": "https://clutchpoints.com/nba/detroit-pistons/pistons-fans-chant-f-embiid-after-technical-foul-on-tolu-smith"
+      }
+     ],
+     "h2h": {
+      "scope": "2017-18 to now, regular season and playoffs",
+      "games": 1,
+      "me": {
+       "n": 1,
+       "min": 33.0,
+       "pts": 26.0,
+       "reb": 15.0,
+       "ast": 2.0
+      },
+      "them": {
+       "n": 1,
+       "min": 5.0,
+       "pts": 1.0,
+       "reb": 1.0,
+       "ast": 0.0
+      },
+      "record": "1-0",
+      "recent": [
+       {
+        "date": "2026-11-04",
+        "me": 26,
+        "them": 1,
+        "playoff": false
+       }
+      ]
+     }
+    }
+   ],
+   "score": 18,
+   "stats": {
+    "gp": 17,
+    "min": 32.2,
+    "pts": 19.9,
+    "reb": 9.1,
+    "ast": 4.6
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/3059318",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401909450",
+       "date": "2026-12-04",
+       "venue": "ATL",
+       "opp": "ATL",
+       "tm": "PHI",
+       "home": false,
+       "result": "L",
+       "score": "107-98",
+       "min": 35,
+       "pts": 24,
+       "reb": 7,
+       "ast": 9,
+       "playoff": false
+      },
+      {
+       "gid": "401910069",
+       "date": "2026-12-01",
+       "venue": "PHI",
+       "opp": "MEM",
+       "tm": "PHI",
+       "home": true,
+       "result": "W",
+       "score": "103-97",
+       "min": 35,
+       "pts": 14,
+       "reb": 11,
+       "ast": 9,
+       "playoff": false
+      },
+      {
+       "gid": "401909328",
+       "date": "2026-11-27",
+       "venue": "IND",
+       "opp": "IND",
+       "tm": "PHI",
+       "home": false,
+       "result": "W",
+       "score": "111-87",
+       "min": 28,
+       "pts": 14,
+       "reb": 11,
+       "ast": 3,
+       "playoff": false
+      },
+      {
+       "gid": "401910023",
+       "date": "2026-11-21",
+       "venue": "PHI",
+       "opp": "MIL",
+       "tm": "PHI",
+       "home": true,
+       "result": "W",
+       "score": "132-129",
+       "min": 34,
+       "pts": 26,
+       "reb": 17,
+       "ast": 9,
+       "playoff": false
+      },
+      {
+       "gid": "401910010",
+       "date": "2026-11-18",
+       "venue": "ORL",
+       "opp": "ORL",
+       "tm": "PHI",
+       "home": false,
+       "result": "W",
+       "score": "121-116",
+       "min": 36,
+       "pts": 26,
+       "reb": 6,
+       "ast": 7,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 20.8,
+     "reb": 10.4,
+     "ast": 7.4,
+     "min": 33.6
+    },
+    "vs": {
+     "opp": "DET",
+     "games": [
+      {
+       "gid": "401909922",
+       "date": "2026-11-04",
+       "venue": "DET",
+       "opp": "DET",
+       "tm": "PHI",
+       "home": false,
+       "result": "W",
+       "score": "112-106",
+       "min": 33,
+       "pts": 26,
+       "reb": 15,
+       "ast": 2,
+       "playoff": false
+      },
+      {
+       "gid": "401705304",
+       "date": "2025-02-07",
+       "venue": "DET",
+       "opp": "DET",
+       "tm": "PHI",
+       "home": false,
+       "result": "L",
+       "score": "125-112",
+       "min": 30,
+       "pts": 23,
+       "reb": 7,
+       "ast": 6,
+       "playoff": false
+      }
+     ],
+     "n": 2,
+     "pts": 24.5,
+     "reb": 11.0,
+     "ast": 4.0,
+     "min": 31.5,
+     "note": "No games vs DET in the last 3 seasons."
+    }
+   },
+   "headshot": "img/players/3059318.png",
+   "team_logo": "img/teams/PHI.png",
+   "opponent_logo": "img/teams/DET.png",
+   "matchup": {
+    "notes": {
+     "pts": "DET gives up the 10th-most points to centers (15.5 a game, 22 games).",
+     "reb": "DET gives up the 2nd-most rebounds to centers (12.9 a game, 22 games).",
+     "ast": "DET gives up the 25th-most assists to centers (2.5 a game, 22 games)."
+    },
+    "group": "C",
+    "games": 22,
+    "stats": {
+     "pts": {
+      "value": 15.5,
+      "rank": 10,
+      "of": 30,
+      "color": "green"
+     },
+     "reb": {
+      "value": 12.9,
+      "rank": 2,
+      "of": 30,
+      "color": "green"
+     },
+     "ast": {
+      "value": 2.5,
+      "rank": 25,
+      "of": 30,
+      "color": "red"
+     }
+    },
+    "score": 61,
+    "grade": "B",
+    "color": "yellow",
+    "best": "reb",
+    "note": "DET gives up the 2nd-most rebounds to centers (12.9 a game, 22 games)."
+   },
+   "injury": null,
+   "status_note": null,
+   "career": [
+    {
+     "kind": "history",
+     "label": "Rivalry",
+     "n": 1,
+     "pts": 26.0,
+     "reb": 15.0,
+     "ast": 2.0,
+     "text": "Has faced Tolu Smith 1 time (avg 26.0 pts, 15.0 reb, 2.0 ast).",
+     "scope": "2017-18 to now, regular season and playoffs"
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Pts",
+      "proj": 21,
+      "lo": 13,
+      "hi": 29
+     },
+     {
+      "label": "Reb",
+      "proj": 9.4,
+      "lo": 5,
+      "hi": 16
+     },
+     {
+      "label": "Ast",
+      "proj": 4.6,
+      "lo": 1,
+      "hi": 8
+     }
+    ],
+    "games_used": 17,
+    "minutes": 32,
+    "sims": 1000,
+    "opp_factor": 1.01,
+    "locked": false
+   }
+  },
+  {
+   "player_id": 4397882,
+   "name": "Tolu Smith",
+   "team": "DET",
+   "team_name": "Pistons",
+   "opponent": "PHI",
+   "opponent_name": "76ers",
+   "position": "F",
+   "jersey": "35",
+   "home_away": "away",
+   "game_id": "401938680",
+   "game_kind": "Regular season",
+   "tip": "7:00 PM ET",
+   "tip_utc": "2026-12-11T00:00:00+00:00",
+   "arena": "Xfinity Mobile Arena",
+   "location": "Philadelphia, PA",
+   "categories": [
+    "History"
+   ],
+   "summary": "Altercation history with Joel Embiid.",
+   "tags": [
+    {
+     "category": "History",
+     "kind": "rivalry",
+     "label": "Altercation",
+     "confidence": "high",
+     "headline": "Altercation history with Joel Embiid.",
+     "reason": "Embiid and Smith got into a shoving match in a 76ers-Pistons game on Nov. 4, 2026; officials ruled Embiid started it and gave him the only technical foul.",
+     "detail": "Embiid and Smith got into a shoving match in a 76ers-Pistons game on Nov. 4, 2026; officials ruled Embiid started it and gave him the only technical foul.",
+     "when": "2026-11-04",
+     "with": "Joel Embiid",
+     "with_id": 3059318,
+     "with_team": "PHI",
+     "sources": [
+      {
+       "label": "Larry Brown Sports",
+       "url": "https://larrybrownsports.com/basketball/joel-embiid-technical-foul-pistons-tolu-smith/777164"
+      },
+      {
+       "label": "ClutchPoints",
+       "url": "https://clutchpoints.com/nba/detroit-pistons/pistons-fans-chant-f-embiid-after-technical-foul-on-tolu-smith"
+      }
+     ],
+     "h2h": {
+      "scope": "2017-18 to now, regular season and playoffs",
+      "games": 1,
+      "me": {
+       "n": 1,
+       "min": 5.0,
+       "pts": 1.0,
+       "reb": 1.0,
+       "ast": 0.0
+      },
+      "them": {
+       "n": 1,
+       "min": 33.0,
+       "pts": 26.0,
+       "reb": 15.0,
+       "ast": 2.0
+      },
+      "record": "0-1",
+      "recent": [
+       {
+        "date": "2026-11-04",
+        "me": 1,
+        "them": 26,
+        "playoff": false
+       }
+      ]
+     }
+    }
+   ],
+   "score": 18,
+   "stats": {
+    "gp": 12,
+    "min": 5.1,
+    "pts": 1.9,
+    "reb": 2.1,
+    "ast": 0.2
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/4397882",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401909452",
+       "date": "2026-12-05",
+       "venue": "DET",
+       "opp": "BOS",
+       "tm": "DET",
+       "home": true,
+       "result": "L",
+       "score": "117-103",
+       "min": 4,
+       "pts": 1,
+       "reb": 1,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401910062",
+       "date": "2026-11-30",
+       "venue": "DET",
+       "opp": "DEN",
+       "tm": "DET",
+       "home": true,
+       "result": "W",
+       "score": "112-99",
+       "min": 18,
+       "pts": 10,
+       "reb": 8,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401910055",
+       "date": "2026-11-29",
+       "venue": "DET",
+       "opp": "ORL",
+       "tm": "DET",
+       "home": true,
+       "result": "L",
+       "score": "108-101",
+       "min": 7,
+       "pts": 0,
+       "reb": 3,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401910013",
+       "date": "2026-11-18",
+       "venue": "NOP",
+       "opp": "NOP",
+       "tm": "DET",
+       "home": false,
+       "result": "W",
+       "score": "122-109",
+       "min": 3,
+       "pts": 3,
+       "reb": 0,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401909982",
+       "date": "2026-11-14",
+       "venue": "MIA",
+       "opp": "MIA",
+       "tm": "DET",
+       "home": false,
+       "result": "L",
+       "score": "137-117",
+       "min": 1,
+       "pts": 3,
+       "reb": 2,
+       "ast": 0,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 3.4,
+     "reb": 2.8,
+     "ast": 0.2,
+     "min": 6.6
+    },
+    "vs": {
+     "opp": "PHI",
+     "games": [
+      {
+       "gid": "401909922",
+       "date": "2026-11-04",
+       "venue": "DET",
+       "opp": "PHI",
+       "tm": "DET",
+       "home": true,
+       "result": "L",
+       "score": "112-106",
+       "min": 5,
+       "pts": 1,
+       "reb": 1,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401909866",
+       "date": "2026-10-25",
+       "venue": "PHI",
+       "opp": "PHI",
+       "tm": "DET",
+       "home": false,
+       "result": "W",
+       "score": "106-93",
+       "min": 3,
+       "pts": 0,
+       "reb": 1,
+       "ast": 0,
+       "playoff": false
+      }
+     ],
+     "n": 2,
+     "pts": 0.5,
+     "reb": 1.0,
+     "ast": 0.0,
+     "min": 4.0,
+     "note": "No games vs PHI in the last 3 seasons."
+    }
+   },
+   "headshot": "img/players/4397882.png",
+   "team_logo": "img/teams/DET.png",
+   "opponent_logo": "img/teams/PHI.png",
+   "matchup": {
+    "notes": {
+     "pts": "PHI gives up the 15th-most points to forwards (42.0 a game, 24 games).",
+     "reb": "PHI gives up the 23rd-most rebounds to forwards (16.9 a game, 24 games).",
+     "ast": "PHI gives up the 24th-most assists to forwards (7.4 a game, 24 games)."
+    },
+    "group": "F",
+    "games": 24,
+    "stats": {
+     "pts": {
+      "value": 42.0,
+      "rank": 15,
+      "of": 30,
+      "color": "yellow"
+     },
+     "reb": {
+      "value": 16.9,
+      "rank": 23,
+      "of": 30,
+      "color": "red"
+     },
+     "ast": {
+      "value": 7.4,
+      "rank": 24,
+      "of": 30,
+      "color": "red"
+     }
+    },
+    "score": 32,
+    "grade": "D",
+    "color": "red",
+    "best": "pts",
+    "note": "PHI gives up the 15th-most points to forwards (42.0 a game, 24 games)."
+   },
+   "injury": null,
+   "status_note": null,
+   "career": [
+    {
+     "kind": "history",
+     "label": "Rivalry",
+     "n": 1,
+     "pts": 1.0,
+     "reb": 1.0,
+     "ast": 0.0,
+     "text": "Has faced Joel Embiid 1 time (avg 1.0 pts, 1.0 reb, 0.0 ast).",
      "scope": "2017-18 to now, regular season and playoffs"
     }
    ],
@@ -8164,8 +8708,12 @@
     "best": "pts",
     "note": "BKN gives up the 7th-most points to centers (16.0 a game, 22 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Day-To-Day",
+    "note": "Jordan (illness) has been downgraded to questionable for Thursday's game against the Nets.",
+    "date": "2026-12-10T15:43Z"
+   },
+   "status_note": "Day-To-Day",
    "career": [
     {
      "kind": "revenge",
