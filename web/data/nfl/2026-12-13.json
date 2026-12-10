@@ -26,7 +26,7 @@
     "temp": 56,
     "wind": 4,
     "gust": 6,
-    "rain": 1
+    "rain": 0
    },
    "weather_text": "56\u00b0F, wind 4 mph",
    "arena": "Levi's Stadium",
@@ -250,12 +250,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 55,
-    "wind": 11,
-    "gust": 20,
+    "temp": 56,
+    "wind": 10,
+    "gust": 18,
     "rain": 0
    },
-   "weather_text": "55\u00b0F, wind 11 mph",
+   "weather_text": "56\u00b0F, wind 10 mph",
    "arena": "Northwest Stadium",
    "location": "Landover, MD",
    "categories": [
@@ -481,11 +481,11 @@
    "weather": {
     "indoor": false,
     "temp": 47,
-    "wind": 14,
-    "gust": 29,
-    "rain": 40
+    "wind": 12,
+    "gust": 25,
+    "rain": 56
    },
-   "weather_text": "47\u00b0F, wind 14 mph, 40% rain",
+   "weather_text": "47\u00b0F, wind 12 mph, 56% rain",
    "arena": "Huntington Bank Field",
    "location": "Cleveland, OH",
    "categories": [
@@ -663,12 +663,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 80,
+    "temp": 81,
     "wind": 20,
-    "gust": 24,
-    "rain": 5
+    "gust": 23,
+    "rain": 6
    },
-   "weather_text": "80\u00b0F, wind 20 mph",
+   "weather_text": "81\u00b0F, wind 20 mph",
    "arena": "Hard Rock Stadium",
    "location": "Miami Gardens, FL",
    "categories": [
@@ -865,12 +865,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 50,
-    "wind": 8,
-    "gust": 13,
+    "temp": 51,
+    "wind": 7,
+    "gust": 14,
     "rain": 0
    },
-   "weather_text": "50\u00b0F, wind 8 mph",
+   "weather_text": "51\u00b0F, wind 7 mph",
    "arena": "MetLife Stadium",
    "location": "East Rutherford, NJ",
    "categories": [
@@ -1048,12 +1048,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 45,
-    "wind": 8,
+    "temp": 46,
+    "wind": 7,
     "gust": 30,
-    "rain": 69
+    "rain": 76
    },
-   "weather_text": "45\u00b0F, wind 8 mph, 69% rain",
+   "weather_text": "46\u00b0F, wind 7 mph, 76% rain",
    "arena": "Paycor Stadium",
    "location": "Cincinnati, OH",
    "categories": [
@@ -1157,11 +1157,11 @@
    "weather": {
     "indoor": false,
     "temp": 55,
-    "wind": 10,
-    "gust": 18,
+    "wind": 9,
+    "gust": 16,
     "rain": 0
    },
-   "weather_text": "55\u00b0F, wind 10 mph",
+   "weather_text": "55\u00b0F, wind 9 mph",
    "arena": "M&T Bank Stadium",
    "location": "Baltimore, MD",
    "categories": [
@@ -1344,12 +1344,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 50,
-    "wind": 8,
-    "gust": 13,
+    "temp": 51,
+    "wind": 7,
+    "gust": 14,
     "rain": 0
    },
-   "weather_text": "50\u00b0F, wind 8 mph",
+   "weather_text": "51\u00b0F, wind 7 mph",
    "arena": "MetLife Stadium",
    "location": "East Rutherford, NJ",
    "categories": [
@@ -1545,7 +1545,7 @@
     "temp": 56,
     "wind": 4,
     "gust": 6,
-    "rain": 1
+    "rain": 0
    },
    "weather_text": "56\u00b0F, wind 4 mph",
    "arena": "Levi's Stadium",
@@ -1765,11 +1765,11 @@
    "weather": {
     "indoor": false,
     "temp": 54,
-    "wind": 9,
-    "gust": 15,
+    "wind": 10,
+    "gust": 17,
     "rain": 0
    },
-   "weather_text": "54\u00b0F, wind 9 mph",
+   "weather_text": "54\u00b0F, wind 10 mph",
    "arena": "Lincoln Financial Field",
    "location": "Philadelphia, PA",
    "categories": [
@@ -1929,12 +1929,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 45,
-    "wind": 8,
+    "temp": 46,
+    "wind": 7,
     "gust": 30,
-    "rain": 69
+    "rain": 76
    },
-   "weather_text": "45\u00b0F, wind 8 mph, 69% rain",
+   "weather_text": "46\u00b0F, wind 7 mph, 76% rain",
    "arena": "Paycor Stadium",
    "location": "Cincinnati, OH",
    "categories": [
@@ -2142,18 +2142,18 @@
       "label": "Rec",
       "proj": 1.2,
       "lo": 0.0,
-      "hi": 3.6
+      "hi": 3.7
      },
      {
       "label": "Rec yds",
-      "proj": 10,
+      "proj": 11,
       "lo": 0,
-      "hi": 61
+      "hi": 63
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.97,
+    "weather_factor": 1.0,
     "opp_factor": 0.93,
     "locked": false
    },
@@ -2421,12 +2421,12 @@
    "tip_utc": "2026-12-13T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 44,
-    "wind": 9,
-    "gust": 20,
-    "rain": 36
+    "temp": 43,
+    "wind": 10,
+    "gust": 26,
+    "rain": 41
    },
-   "weather_text": "44\u00b0F, wind 9 mph, 36% rain",
+   "weather_text": "43\u00b0F, wind 10 mph, 41% rain",
    "arena": "Lumen Field",
    "location": "Seattle, WA",
    "categories": [
@@ -2640,5 +2640,5 @@
   }
  ],
  "warnings": [],
- "generated_at": "2026-12-09T21:47:15+00:00"
+ "generated_at": "2026-12-10T04:04:07+00:00"
 }
