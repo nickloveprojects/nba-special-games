@@ -24,11 +24,11 @@
    "weather": {
     "indoor": false,
     "temp": 56,
-    "wind": 4,
-    "gust": 6,
+    "wind": 2,
+    "gust": 4,
     "rain": 0
    },
-   "weather_text": "56\u00b0F, wind 4 mph",
+   "weather_text": "56\u00b0F, wind 2 mph",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "categories": [
@@ -250,12 +250,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 56,
+    "temp": 54,
     "wind": 10,
     "gust": 18,
     "rain": 0
    },
-   "weather_text": "56\u00b0F, wind 10 mph",
+   "weather_text": "54\u00b0F, wind 10 mph",
    "arena": "Northwest Stadium",
    "location": "Landover, MD",
    "categories": [
@@ -480,12 +480,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 47,
-    "wind": 12,
-    "gust": 25,
-    "rain": 56
+    "temp": 46,
+    "wind": 13,
+    "gust": 28,
+    "rain": 49
    },
-   "weather_text": "47\u00b0F, wind 12 mph, 56% rain",
+   "weather_text": "46\u00b0F, wind 13 mph, 49% rain",
    "arena": "Huntington Bank Field",
    "location": "Cleveland, OH",
    "categories": [
@@ -664,11 +664,11 @@
    "weather": {
     "indoor": false,
     "temp": 81,
-    "wind": 20,
+    "wind": 19,
     "gust": 23,
-    "rain": 6
+    "rain": 5
    },
-   "weather_text": "81\u00b0F, wind 20 mph",
+   "weather_text": "81\u00b0F, wind 19 mph",
    "arena": "Hard Rock Stadium",
    "location": "Miami Gardens, FL",
    "categories": [
@@ -867,7 +867,7 @@
     "indoor": false,
     "temp": 51,
     "wind": 7,
-    "gust": 14,
+    "gust": 13,
     "rain": 0
    },
    "weather_text": "51\u00b0F, wind 7 mph",
@@ -1048,12 +1048,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 46,
-    "wind": 7,
-    "gust": 30,
-    "rain": 76
+    "temp": 47,
+    "wind": 4,
+    "gust": 12,
+    "rain": 65
    },
-   "weather_text": "46\u00b0F, wind 7 mph, 76% rain",
+   "weather_text": "47\u00b0F, wind 4 mph, 65% rain",
    "arena": "Paycor Stadium",
    "location": "Cincinnati, OH",
    "categories": [
@@ -1158,7 +1158,7 @@
     "indoor": false,
     "temp": 55,
     "wind": 9,
-    "gust": 16,
+    "gust": 17,
     "rain": 0
    },
    "weather_text": "55\u00b0F, wind 9 mph",
@@ -1346,7 +1346,7 @@
     "indoor": false,
     "temp": 51,
     "wind": 7,
-    "gust": 14,
+    "gust": 13,
     "rain": 0
    },
    "weather_text": "51\u00b0F, wind 7 mph",
@@ -1543,11 +1543,11 @@
    "weather": {
     "indoor": false,
     "temp": 56,
-    "wind": 4,
-    "gust": 6,
+    "wind": 2,
+    "gust": 4,
     "rain": 0
    },
-   "weather_text": "56\u00b0F, wind 4 mph",
+   "weather_text": "56\u00b0F, wind 2 mph",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "categories": [
@@ -1765,11 +1765,11 @@
    "weather": {
     "indoor": false,
     "temp": 54,
-    "wind": 10,
-    "gust": 17,
+    "wind": 9,
+    "gust": 15,
     "rain": 0
    },
-   "weather_text": "54\u00b0F, wind 10 mph",
+   "weather_text": "54\u00b0F, wind 9 mph",
    "arena": "Lincoln Financial Field",
    "location": "Philadelphia, PA",
    "categories": [
@@ -1929,12 +1929,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 46,
-    "wind": 7,
-    "gust": 30,
-    "rain": 76
+    "temp": 47,
+    "wind": 4,
+    "gust": 12,
+    "rain": 65
    },
-   "weather_text": "46\u00b0F, wind 7 mph, 76% rain",
+   "weather_text": "47\u00b0F, wind 4 mph, 65% rain",
    "arena": "Paycor Stadium",
    "location": "Cincinnati, OH",
    "categories": [
@@ -2421,12 +2421,12 @@
    "tip_utc": "2026-12-13T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 43,
+    "temp": 44,
     "wind": 10,
-    "gust": 26,
-    "rain": 41
+    "gust": 23,
+    "rain": 64
    },
-   "weather_text": "43\u00b0F, wind 10 mph, 41% rain",
+   "weather_text": "44\u00b0F, wind 10 mph, 64% rain",
    "arena": "Lumen Field",
    "location": "Seattle, WA",
    "categories": [
@@ -2640,5 +2640,5 @@
   }
  ],
  "warnings": [],
- "generated_at": "2026-12-10T04:04:07+00:00"
+ "generated_at": "2026-12-10T10:06:37+00:00"
 }
