@@ -1,29 +1,33 @@
-# Beef candidates — run of 2026-12-09
+# Beef candidates — run of 2026-12-10
 
-Games checked: NBA Dec 10 (13 games) and Dec 11 (SAS @ BOS); NFL Dec 10 (MIN @ NE). Already-listed pairs skipped.
+Games checked: NBA Dec 10 (13 games) and Dec 11 (SAS @ BOS); NFL Dec 10 (MIN @ NE). Pairs already in config/rivalries.yaml / rivalries_nfl.yaml were skipped. Rosters checked against ESPN's roster API on 2026-12-10.
 
-## 1. Draymond Green vs. Nikola Jokic — GSW vs DEN, Dec 10, 2026 (WEAK candidate)
+## 1. Joel Embiid vs. Tolu Smith — DET @ PHI, Dec 10, 2026
 
-- **Kind:** Backstory
-- **Reason (per article):** In Game 2 of the 2022 first-round series, Green gave Jokic a mocking wave goodbye as Jokic was ejected after a second technical foul; Green said the Warriors were trying to get under the Nuggets' skin.
-- **Sources:** Heavy, Apr. 19, 2022 (fetched and confirmed): https://heavy.com/sports/golden-state-warriors/warriors-green-taunts-jokic-ejection/
-- **Caveats:** 2022 taunt, not a fight or feud. SI articles I fetched show mutual respect (Jokic: Green "doesn't back down"; Green praised Jokic, Feb. 2024). Jokic's current roster/availability not verified. Recommend NO unless you want a light "Backstory" box.
+- **Kind:** Altercation
+- **Reason (per articles):** Embiid and Smith got into a shoving match in the second quarter of a 76ers-Pistons game in Detroit on Nov. 4, 2026; Embiid got the only technical foul after officials ruled he started it.
+- **Sources (both fetched and confirmed):**
+  - Larry Brown Sports, Nov. 4, 2026: https://larrybrownsports.com/basketball/joel-embiid-technical-foul-pistons-tolu-smith/777164
+  - ClutchPoints, Nov. 5, 2026: https://clutchpoints.com/nba/detroit-pistons/pistons-fans-chant-f-embiid-after-technical-foul-on-tolu-smith
+- **Notes:** No ejection and no punches were reported. ClutchPoints' headline mentions a technical on Smith, but its article text and Larry Brown Sports both say only Embiid got one. Both players are on the current ESPN rosters (Embiid, PHI; Smith, DET).
 
 ```yaml
-  - players: ["Draymond Green", "Nikola Jokic"]
-    kind: Backstory
-    date: "2022-04-18"
-    reason: "Green gave Jokic a mocking wave goodbye as Jokic was ejected in Game 2 of their 2022 first-round series; Green said the Warriors were trying to get under the Nuggets' skin."
+  - players: ["Joel Embiid", "Tolu Smith"]
+    kind: Altercation
+    date: "2026-11-04"
+    reason: "Embiid and Smith got into a shoving match in a 76ers-Pistons game on Nov. 4, 2026; officials ruled Embiid started it and gave him the only technical foul."
     sources:
-      - {label: "Heavy", url: "https://heavy.com/sports/golden-state-warriors/warriors-green-taunts-jokic-ejection/"}
+      - {label: "Larry Brown Sports", url: "https://larrybrownsports.com/basketball/joel-embiid-technical-foul-pistons-tolu-smith/777164"}
+      - {label: "ClutchPoints", url: "https://clutchpoints.com/nba/detroit-pistons/pistons-fans-chant-f-embiid-after-technical-foul-on-tolu-smith"}
 ```
 
 ## Otherwise: No new candidates
 
 ## Looked at and rejected / could not verify
-- Wembanyama "subtle shots" at Jaylen Brown (Hardwood Houdini, Mar. 11, 2026): Wembanyama did not name Brown; the shot is the outlet's reading. Not used. Brown's March 10 ejection was for arguing with officials, not another player.
-- Stefon Diggs / Adam Thielen (Sportskeeda): undated, playful, and Thielen is not on the Vikings per the article. Not used.
-- Patriots-Vikings joint practice fight (Bleacher Report, Aug. 14, 2025): article names no players. Not used.
-- LaMelo Ball / Isaiah Stewart taunt (Larry Brown Sports, Apr. 11, 2026): neither plays in the games checked (CHA-NYK, DET-PHI).
-- Durant / Dillon Brooks, Dort / Jokic, Luka / referee Tre Maddox: players not facing each other in these games, or involve a referee.
-- No credible two-player items surfaced in searches for: NYK-CHA, CHI-ORL, IND-WAS, NOP-BKN, CLE-MIA, TOR-MIL, POR-DAL, OKC-PHX, UTA-LAL, MIN-SAC, HOU-LAC. Search was one to two standard queries per game, so coverage is not exhaustive. Current rosters were not independently verified.
+- Grayson Allen vs. Chet Holmgren / Jalen Williams (Heavy, Dec. 10, 2025): Allen was ejected with a flagrant 2 for shoving Holmgren. But Allen is not on the current Suns roster, so the pair can't meet in OKC @ PHX. Dillon Brooks (PHX) also reacted, according to the article, but there was no specific act between him and a Thunder player. Not used.
+- Draymond Green ejected for shoving Collin Gillespie (Nov. 2026): Gillespie plays for Phoenix, not Denver, so this doesn't apply to DEN @ GSW.
+- Jeremiah Fears / Lu Dort, Jose Alvarado / Mark Williams, Naz Reid / Mouhamed Gueye: none of these pairs meet in the games checked.
+- Jaylen Brown (now PHI) / Jayson Tatum: already listed. Brown / Duncan Robinson: already listed.
+- Draymond Green / Nikola Jokic (2022 taunt): this was proposed in the Dec. 9 run as weak. It is not repeated here.
+- No credible two-player items came up for: NYK-CHA, CHI-ORL, IND-WAS, NOP-BKN, CLE-MIA, TOR-MIL, POR-DAL, UTA-LAL, MIN-SAC, HOU-LAC, SAS-BOS, MIN-NE (NFL). I ran one standard search per game, so coverage is not exhaustive.
+- Out of window (not checked this run): NFL games Dec 13–14.
