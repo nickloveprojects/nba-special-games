@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-10T18:16:24Z",
+ "generated_at": "2026-12-11T06:30:40Z",
  "season": "2026-27",
  "games": 1,
  "entries": [
@@ -528,8 +528,8 @@
    "opponent_logo": "img/teams/BOS.png",
    "matchup": {
     "notes": {
-     "pts": "BOS gives up the 4th-most points to forwards (46.0 a game, 24 games).",
-     "reb": "BOS gives up the 1st-most rebounds to forwards (23.0 a game, 24 games).",
+     "pts": "BOS gives up the 3rd-most points to forwards (46.0 a game, 24 games).",
+     "reb": "BOS gives up the 2nd-most rebounds to forwards (23.0 a game, 24 games).",
      "ast": "BOS gives up the 6th-most assists to forwards (8.9 a game, 24 games)."
     },
     "group": "F",
@@ -537,13 +537,13 @@
     "stats": {
      "pts": {
       "value": 46.0,
-      "rank": 4,
+      "rank": 3,
       "of": 30,
       "color": "green"
      },
      "reb": {
       "value": 23.0,
-      "rank": 1,
+      "rank": 2,
       "of": 30,
       "color": "green"
      },
@@ -558,7 +558,7 @@
     "grade": "A",
     "color": "green",
     "best": "reb",
-    "note": "BOS gives up the 1st-most rebounds to forwards (23.0 a game, 24 games)."
+    "note": "BOS gives up the 2nd-most rebounds to forwards (23.0 a game, 24 games)."
    },
    "injury": null,
    "status_note": null,
@@ -1044,7 +1044,7 @@
     "notes": {
      "pts": "BOS gives up the 30th-most points to centers (10.3 a game, 24 games).",
      "reb": "BOS gives up the 30th-most rebounds to centers (6.0 a game, 24 games).",
-     "ast": "BOS gives up the 25th-most assists to centers (2.5 a game, 24 games)."
+     "ast": "BOS gives up the 24th-most assists to centers (2.5 a game, 24 games)."
     },
     "group": "C",
     "games": 24,
@@ -1063,16 +1063,16 @@
      },
      "ast": {
       "value": 2.5,
-      "rank": 25,
+      "rank": 24,
       "of": 30,
       "color": "red"
      }
     },
-    "score": 6,
+    "score": 7,
     "grade": "F",
     "color": "red",
     "best": "ast",
-    "note": "BOS gives up the 25th-most assists to centers (2.5 a game, 24 games)."
+    "note": "BOS gives up the 24th-most assists to centers (2.5 a game, 24 games)."
    },
    "injury": {
     "status": "Out",

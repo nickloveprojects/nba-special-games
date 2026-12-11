@@ -24,11 +24,11 @@
    "weather": {
     "indoor": false,
     "temp": 64,
-    "wind": 9,
-    "gust": 24,
-    "rain": 50
+    "wind": 2,
+    "gust": 6,
+    "rain": 56
    },
-   "weather_text": "64\u00b0F, wind 9 mph, 50% rain",
+   "weather_text": "64\u00b0F, wind 2 mph, 56% rain",
    "arena": "EverBank Stadium",
    "location": "Jacksonville, FL",
    "categories": [
@@ -169,20 +169,20 @@
     "lines": [
      {
       "label": "Rec",
-      "proj": 3.5,
+      "proj": 3.6,
       "lo": 1.1,
-      "hi": 5.5
+      "hi": 5.7
      },
      {
       "label": "Rec yds",
-      "proj": 47,
+      "proj": 49,
       "lo": 0,
-      "hi": 114
+      "hi": 118
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.97,
+    "weather_factor": 1.0,
     "opp_factor": 1.07,
     "locked": false
    },
@@ -211,5 +211,5 @@
   }
  ],
  "warnings": [],
- "generated_at": "2026-12-10T18:18:10+00:00"
+ "generated_at": "2026-12-11T06:33:08+00:00"
 }
