@@ -1,9 +1,63 @@
-# Beef candidates (auto-generated 2026-12-11)
+# Beef candidates (auto-generated 2026-12-12)
 
-Window: games on Dec 11-13, 2026 (1 NBA Fri, 8 NBA Sat, 13 NFL Sun). Nothing here is added to config/rivalries.yaml or config/rivalries_nfl.yaml; paste only what you approve.
-Caveat for both items: I could not load ESPN roster pages this run, so confirm both players are still active on these teams for the game. The History box only shows when both are on the two teams, so a stale pair is harmless.
+Window: games on Dec 12-14, 2026 (8 NBA Sat, 6 NBA Sun, 13 NFL Sun, 1 NFL Mon). Nothing here is added to config/rivalries.yaml or config/rivalries_nfl.yaml; paste only what you approve.
+Items 1-3 are new. Items 4-5 are carried over from the Dec 11 run.
+All players below appeared on the listed team's ESPN roster on Dec 12, 2026.
 
-## 1. Maxx Crosby vs Justin Herbert (NFL)
+## 1. Deommodore Lenoir vs Kyren Williams (NFL)
+- Game: Rams at 49ers, Sun 2026-12-13
+- Kind: Feud
+- Reason (per sources): After the 49ers beat the Rams on Oct. 2, 2025, Lenoir said on Instagram Live that Williams has "a fat mouth" and "shouldn't have been talking," because Williams pointed at him after scoring.
+- Sources:
+  - NBC Sports Bay Area, Oct 4, 2025: https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/deommodore-lenoir-kyren-williams/1879295/?noamp=mobile
+  - Heavy, Oct 5, 2025: https://heavy.com/sports/nfl/san-francisco-49ers/deommodore-lenoir-kyren-williams-ig-live/
+- Note: about 14 months old.
+
+```yaml
+  - players: ["Deommodore Lenoir", "Kyren Williams"]
+    kind: Feud
+    date: "2025-10"
+    reason: "After an Oct. 2025 49ers-Rams game, Lenoir said on Instagram Live that Williams has \"a fat mouth\" because Williams had pointed at him after scoring."
+    sources:
+      - {label: "NBC Sports Bay Area", url: "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/deommodore-lenoir-kyren-williams/1879295/?noamp=mobile"}
+      - {label: "Heavy", url: "https://heavy.com/sports/nfl/san-francisco-49ers/deommodore-lenoir-kyren-williams-ig-live/"}
+```
+
+## 2. Draymond Green vs Jarrett Allen (NBA, game is TODAY)
+- Game: Warriors at Cavaliers, Sat 2026-12-12, 8:00 PM ET
+- Kind: Feud (one-sided; the article includes no reply from Allen)
+- Reason (per source): In April 2026, Green said on his podcast that Allen "seems to get into these playoffs and get really, really, really soft."
+- Sources:
+  - Larry Brown Sports, Apr 28, 2026: https://larrybrownsports.com/basketball/draymond-green-nba-all-star-soft-jarrett-allen/752212
+- Note: ESPN lists Green as OUT, so this box may not matter for tonight.
+
+```yaml
+  - players: ["Draymond Green", "Jarrett Allen"]
+    kind: Feud
+    date: "2026-04"
+    reason: "Green said on his podcast in April 2026 that Allen \"seems to get into these playoffs and get really, really, really soft.\""
+    sources:
+      - {label: "Larry Brown Sports", url: "https://larrybrownsports.com/basketball/draymond-green-nba-all-star-soft-jarrett-allen/752212"}
+```
+
+## 3. Mitchell Robinson vs Noah Clowney (NBA)
+- Game: Celtics at Nets, Sun 2026-12-13
+- Kind: Altercation (minor; verbal only)
+- Reason (per source): Robinson and Clowney had a heated verbal exchange in the Oct. 27, 2026 Nets-Celtics game, and Robinson received a technical foul.
+- Sources:
+  - ClutchPoints, Oct 28, 2026: https://clutchpoints.com/nba/boston-celtics/celtics-news-mitchell-robinson-nets-noah-clowney-confrontation
+- Note: single source; no punches shown and no ejection or fine reported.
+
+```yaml
+  - players: ["Mitchell Robinson", "Noah Clowney"]
+    kind: Altercation
+    date: "2026-10-27"
+    reason: "They had a heated verbal exchange in a Nets-Celtics game on Oct. 27, 2026, and Robinson received a technical foul."
+    sources:
+      - {label: "ClutchPoints", url: "https://clutchpoints.com/nba/boston-celtics/celtics-news-mitchell-robinson-nets-noah-clowney-confrontation"}
+```
+
+## 4. Maxx Crosby vs Justin Herbert (NFL) (repeat from Dec 11, awaiting your decision)
 - Game: Chargers at Raiders, Sun 2026-12-13
 - Kind: Altercation
 - Reason (per source): In the fourth quarter of a Nov. 30, 2025 Raiders-Chargers game, Herbert celebrated a third-down conversion near Crosby, Crosby shoved him to the ground and was penalized 15 yards, and Crosby afterward said "I turn around and I push him and he flops" while also saying he has "a ton of respect" for Herbert.
@@ -22,7 +76,7 @@ Caveat for both items: I could not load ESPN roster pages this run, so confirm b
       - {label: "SI Chargers", url: "https://www.si.com/nfl/chargers/onsi/chargers-justin-herbert-suffers-dirty-play-maxx-crosby-major-escalation"}
 ```
 
-## 2. Devin Booker vs Jaden McDaniels (NBA)
+## 5. Devin Booker vs Jaden McDaniels (NBA, game is TODAY) (repeat from Dec 11, awaiting your decision)
 - Game: Timberwolves at Suns, Sat 2026-12-12
 - Kind: Altercation
 - Reason (per source): With the game decided on Jan. 29, 2025 in Phoenix, Booker and McDaniels jawed at each other, McDaniels poked a finger at Booker's face and was ejected for contact with Booker, and Booker received a technical.
@@ -40,13 +94,13 @@ Caveat for both items: I could not load ESPN roster pages this run, so confirm b
 ```
 
 ## Looked at and rejected
-- Bam Adebayo vs Tyler Herro (altercation reported July 2026): Heat and Bucks are not playing each other in this window.
-- Jaylen Brown / Spurs (Mar 10, 2026 ejection): SI says the ejection was over a referee call after a push from Stephon Castle; no feud with a specific Spurs player, and Brown's earlier "ain't that damn good" remark was about the team.
-- Brian Branch vs JuJu Smith-Schuster, Jamarr Chase vs Jalen Ramsey, Bradley Chubb vs Alaric Jackson, Jalen Suggs vs Andre Drummond (already listed), Kyle Juszczyk vs Nick Emmanwori, Brandon Cooks-type revenge items: teams not facing each other in this window or pair already in yaml.
-- Gardner-Johnson spitting toward Brock Bowers and Tyler Linderbaum (Bills at Raiders, Oct 18, 2026): Bills play the Packers this week, not the Raiders.
-- Panthers-Saints D'Onta Foreman vs Marcus Davenport (Jan 2023): Saints at Panthers is on the slate, but I did not confirm either player is still on those teams, so not listed.
+- Chris Jones vs Joe Burrow (Chiefs at Bengals, Sun): on Dec 3, 2026 Jones said "Burrowhead" in a postgame interview. Reads as a slip of the tongue, not beef. https://larrybrownsports.com/football/chiefs-bizarre-joe-burrow-slip-up-chris-jones-bengals/781083
+- Dillon Brooks vs Anthony Edwards (Timberwolves at Suns, today): they tangled when Brooks was a Rocket (about Feb 2025; the article shows no publication date), and ESPN lists Edwards as OUT. https://www.thescore.com/nba/news/3211879
+- Dillon Brooks' Mar 2026 "We got their number" remark was about the Timberwolves as a team.
+- Dillon Brooks vs Julius Randle (Nov 2025): Randle was traded to the Nets.
+- Kyle Juszczyk vs Nick Emmanwori, DK Metcalf vs Cooper DeJean: those teams do not play each other in this window.
 
 ## Claims I could not verify
-- Whether Crosby, Herbert, Booker and McDaniels are all on the same teams as of Dec 11, 2026 (roster pages blocked).
 - Exact date of the Crosby-Herbert game (inferred Nov 30, 2025).
-- No qualifying, confirmable two-player items turned up for: SAS@BOS, MIL@MEM, CHA@WAS, GSW@CLE, NYK@MIA, DEN@UTA, ATL@POR, KC@CIN, ATL@CLE, TEN@DET, CHI@MIA, DEN@NYJ, IND@PHI, HOU@WSH, NO@CAR, TB@BAL, LAR@SF, NYG@SEA, BUF@GB (standard searches only; not exhaustive).
+- Exact date of Green's podcast comment (article dated Apr 28, 2026).
+- Standard searches turned up no other confirmable two-player item for this slate. Not every game got its own search this run; most of Sunday's NFL games and Saturday's NBA games rely in part on the Dec 11 run.
