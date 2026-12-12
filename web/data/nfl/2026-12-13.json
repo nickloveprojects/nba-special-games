@@ -23,12 +23,12 @@
    "tip_utc": "2026-12-13T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 56,
-    "wind": 3,
-    "gust": 5,
+    "temp": 58,
+    "wind": 10,
+    "gust": 15,
     "rain": 0
    },
-   "weather_text": "56\u00b0F, wind 3 mph",
+   "weather_text": "58\u00b0F, wind 10 mph",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "categories": [
@@ -199,14 +199,14 @@
      },
      {
       "label": "Rec yds",
-      "proj": 14,
+      "proj": 13,
       "lo": 0,
-      "hi": 30
+      "hi": 29
      }
     ],
     "games_used": 5,
     "sims": 1000,
-    "weather_factor": 1.0,
+    "weather_factor": 0.97,
     "opp_factor": 0.91,
     "locked": false
    },
@@ -251,11 +251,11 @@
    "weather": {
     "indoor": false,
     "temp": 55,
-    "wind": 10,
-    "gust": 19,
+    "wind": 9,
+    "gust": 21,
     "rain": 0
    },
-   "weather_text": "55\u00b0F, wind 10 mph",
+   "weather_text": "55\u00b0F, wind 9 mph",
    "arena": "Northwest Stadium",
    "location": "Landover, MD",
    "categories": [
@@ -480,12 +480,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 46,
-    "wind": 11,
-    "gust": 26,
-    "rain": 47
+    "temp": 43,
+    "wind": 7,
+    "gust": 10,
+    "rain": 70
    },
-   "weather_text": "46\u00b0F, wind 11 mph, 47% rain",
+   "weather_text": "43\u00b0F, wind 7 mph, 70% rain",
    "arena": "Huntington Bank Field",
    "location": "Cleveland, OH",
    "categories": [
@@ -663,12 +663,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 80,
-    "wind": 21,
-    "gust": 26,
-    "rain": 7
+    "temp": 82,
+    "wind": 15,
+    "gust": 25,
+    "rain": 6
    },
-   "weather_text": "80\u00b0F, wind 21 mph",
+   "weather_text": "82\u00b0F, wind 15 mph",
    "arena": "Hard Rock Stadium",
    "location": "Miami Gardens, FL",
    "categories": [
@@ -865,12 +865,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 53,
+    "temp": 54,
     "wind": 10,
-    "gust": 17,
+    "gust": 21,
     "rain": 0
    },
-   "weather_text": "53\u00b0F, wind 10 mph",
+   "weather_text": "54\u00b0F, wind 10 mph",
    "arena": "MetLife Stadium",
    "location": "East Rutherford, NJ",
    "categories": [
@@ -1048,12 +1048,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 47,
-    "wind": 6,
-    "gust": 21,
-    "rain": 84
+    "temp": 48,
+    "wind": 5,
+    "gust": 8,
+    "rain": 85
    },
-   "weather_text": "47\u00b0F, wind 6 mph, 84% rain",
+   "weather_text": "48\u00b0F, wind 5 mph, 85% rain",
    "arena": "Paycor Stadium",
    "location": "Cincinnati, OH",
    "categories": [
@@ -1157,11 +1157,11 @@
    "weather": {
     "indoor": false,
     "temp": 55,
-    "wind": 10,
-    "gust": 17,
+    "wind": 9,
+    "gust": 22,
     "rain": 0
    },
-   "weather_text": "55\u00b0F, wind 10 mph",
+   "weather_text": "55\u00b0F, wind 9 mph",
    "arena": "M&T Bank Stadium",
    "location": "Baltimore, MD",
    "categories": [
@@ -1275,14 +1275,14 @@
    },
    "matchup": {
     "notes": {
-     "rush_yds": "BAL gives up the 21st-most rushing yards to running backs (79.8 a game, 12 games).",
+     "rush_yds": "BAL gives up the 21st-most rushing yards to running backs (79.7 a game, 12 games).",
      "rec_yds": "BAL gives up the 31st-most receiving yards to running backs (18.1 a game, 12 games)."
     },
     "group": "RB",
     "games": 12,
     "stats": {
      "rush_yds": {
-      "value": 79.8,
+      "value": 79.7,
       "rank": 21,
       "of": 32,
       "color": "yellow"
@@ -1302,7 +1302,7 @@
     "grade": "F",
     "color": "red",
     "best": "rush_yds",
-    "note": "BAL gives up the 21st-most rushing yards to running backs (79.8 a game, 12 games)."
+    "note": "BAL gives up the 21st-most rushing yards to running backs (79.7 a game, 12 games)."
    },
    "career": [],
    "projection": null,
@@ -1344,12 +1344,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 53,
+    "temp": 54,
     "wind": 10,
-    "gust": 17,
+    "gust": 21,
     "rain": 0
    },
-   "weather_text": "53\u00b0F, wind 10 mph",
+   "weather_text": "54\u00b0F, wind 10 mph",
    "arena": "MetLife Stadium",
    "location": "East Rutherford, NJ",
    "categories": [
@@ -1542,12 +1542,12 @@
    "tip_utc": "2026-12-13T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 56,
-    "wind": 3,
-    "gust": 5,
+    "temp": 58,
+    "wind": 10,
+    "gust": 15,
     "rain": 0
    },
-   "weather_text": "56\u00b0F, wind 3 mph",
+   "weather_text": "58\u00b0F, wind 10 mph",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "categories": [
@@ -1718,14 +1718,14 @@
      },
      {
       "label": "Rec yds",
-      "proj": 16,
+      "proj": 15,
       "lo": 0,
-      "hi": 44
+      "hi": 42
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 1.0,
+    "weather_factor": 0.97,
     "opp_factor": 0.91,
     "locked": false
    },
@@ -1764,12 +1764,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 54,
-    "wind": 10,
-    "gust": 18,
+    "temp": 53,
+    "wind": 8,
+    "gust": 22,
     "rain": 0
    },
-   "weather_text": "54\u00b0F, wind 10 mph",
+   "weather_text": "53\u00b0F, wind 8 mph",
    "arena": "Lincoln Financial Field",
    "location": "Philadelphia, PA",
    "categories": [
@@ -1929,12 +1929,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 47,
-    "wind": 6,
-    "gust": 21,
-    "rain": 84
+    "temp": 48,
+    "wind": 5,
+    "gust": 8,
+    "rain": 85
    },
-   "weather_text": "47\u00b0F, wind 6 mph, 84% rain",
+   "weather_text": "48\u00b0F, wind 5 mph, 85% rain",
    "arena": "Paycor Stadium",
    "location": "Cincinnati, OH",
    "categories": [
@@ -2136,7 +2136,7 @@
       "label": "Rush yds",
       "proj": 28,
       "lo": 5,
-      "hi": 70
+      "hi": 71
      },
      {
       "label": "Rec",
@@ -2154,7 +2154,7 @@
     "games_used": 10,
     "sims": 1000,
     "weather_factor": 1.0,
-    "opp_factor": 0.93,
+    "opp_factor": 0.94,
     "locked": false
    },
    "tags": [
@@ -2421,12 +2421,12 @@
    "tip_utc": "2026-12-13T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 44,
-    "wind": 5,
-    "gust": 19,
-    "rain": 80
+    "temp": 47,
+    "wind": 3,
+    "gust": 8,
+    "rain": 77
    },
-   "weather_text": "44\u00b0F, wind 5 mph, 80% rain",
+   "weather_text": "47\u00b0F, wind 3 mph, 77% rain",
    "arena": "Lumen Field",
    "location": "Seattle, WA",
    "categories": [
@@ -2640,5 +2640,5 @@
   }
  ],
  "warnings": [],
- "generated_at": "2026-12-11T11:40:44+00:00"
+ "generated_at": "2026-12-12T06:32:50+00:00"
 }
