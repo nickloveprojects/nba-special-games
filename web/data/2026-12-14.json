@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "generated_at": "2026-12-13T05:13:23Z",
+ "generated_at": "2026-12-13T09:22:57Z",
  "season": "2026-27",
  "games": 11,
  "entries": [
@@ -233,8 +233,8 @@
    "matchup": {
     "notes": {
      "pts": "MEM gives up the 23rd-most points to forwards (40.7 a game, 26 games).",
-     "reb": "MEM gives up the 18th-most rebounds to forwards (17.9 a game, 26 games).",
-     "ast": "MEM gives up the 23rd-most assists to forwards (7.6 a game, 26 games)."
+     "reb": "MEM gives up the 17th-most rebounds to forwards (17.9 a game, 26 games).",
+     "ast": "MEM gives up the 22nd-most assists to forwards (7.6 a game, 26 games)."
     },
     "group": "F",
     "games": 26,
@@ -247,22 +247,22 @@
      },
      "reb": {
       "value": 17.9,
-      "rank": 18,
+      "rank": 17,
       "of": 30,
       "color": "yellow"
      },
      "ast": {
       "value": 7.6,
-      "rank": 23,
+      "rank": 22,
       "of": 30,
       "color": "red"
      }
     },
-    "score": 30,
+    "score": 32,
     "grade": "D",
     "color": "red",
     "best": "reb",
-    "note": "MEM gives up the 18th-most rebounds to forwards (17.9 a game, 26 games)."
+    "note": "MEM gives up the 17th-most rebounds to forwards (17.9 a game, 26 games)."
    },
    "injury": {
     "status": "Out",
@@ -1592,7 +1592,7 @@
     "notes": {
      "pts": "CHA gives up the 12th-most points to forwards (43.4 a game, 23 games).",
      "reb": "CHA gives up the 21st-most rebounds to forwards (16.9 a game, 23 games).",
-     "ast": "CHA gives up the 23rd-most assists to forwards (7.6 a game, 23 games)."
+     "ast": "CHA gives up the 22nd-most assists to forwards (7.6 a game, 23 games)."
     },
     "group": "F",
     "games": 23,
@@ -1611,13 +1611,13 @@
      },
      "ast": {
       "value": 7.6,
-      "rank": 23,
+      "rank": 22,
       "of": 30,
       "color": "red"
      }
     },
-    "score": 39,
-    "grade": "D",
+    "score": 40,
+    "grade": "C",
     "color": "yellow",
     "best": "pts",
     "note": "CHA gives up the 12th-most points to forwards (43.4 a game, 23 games)."
@@ -2129,7 +2129,7 @@
     "notes": {
      "pts": "WAS gives up the 9th-most points to forwards (43.6 a game, 25 games).",
      "reb": "WAS gives up the 15th-most rebounds to forwards (18.3 a game, 25 games).",
-     "ast": "WAS gives up the 23rd-most assists to forwards (7.6 a game, 25 games)."
+     "ast": "WAS gives up the 22nd-most assists to forwards (7.6 a game, 25 games)."
     },
     "group": "F",
     "games": 25,
@@ -2148,12 +2148,12 @@
      },
      "ast": {
       "value": 7.6,
-      "rank": 23,
+      "rank": 22,
       "of": 30,
       "color": "red"
      }
     },
-    "score": 49,
+    "score": 51,
     "grade": "C",
     "color": "yellow",
     "best": "pts",
@@ -3401,7 +3401,7 @@
     "games_used": 15,
     "minutes": 28,
     "sims": 1000,
-    "opp_factor": 1.0,
+    "opp_factor": 0.99,
     "locked": false
    }
   },
@@ -3796,21 +3796,21 @@
    "opponent_logo": "img/teams/ATL.png",
    "matchup": {
     "notes": {
-     "pts": "ATL gives up the 28th-most points to guards (50.6 a game, 23 games).",
-     "reb": "ATL gives up the 27th-most rebounds to guards (13.4 a game, 23 games).",
-     "ast": "ATL gives up the 17th-most assists to guards (14.7 a game, 23 games)."
+     "pts": "ATL gives up the 28th-most points to guards (50.8 a game, 24 games).",
+     "reb": "ATL gives up the 27th-most rebounds to guards (13.5 a game, 24 games).",
+     "ast": "ATL gives up the 17th-most assists to guards (14.7 a game, 24 games)."
     },
     "group": "G",
-    "games": 23,
+    "games": 24,
     "stats": {
      "pts": {
-      "value": 50.6,
+      "value": 50.8,
       "rank": 28,
       "of": 30,
       "color": "red"
      },
      "reb": {
-      "value": 13.4,
+      "value": 13.5,
       "rank": 27,
       "of": 30,
       "color": "red"
@@ -3826,12 +3826,12 @@
     "grade": "D",
     "color": "red",
     "best": "ast",
-    "note": "ATL gives up the 17th-most assists to guards (14.7 a game, 23 games)."
+    "note": "ATL gives up the 17th-most assists to guards (14.7 a game, 24 games)."
    },
    "injury": {
     "status": "Out",
     "note": "Kennard (back) won't play in Saturday's game against Minnesota.",
-    "date": "2026-12-13T05:00Z"
+    "date": "2026-12-13T09:01Z"
    },
    "status_note": "Out",
    "career": [],
@@ -4284,21 +4284,21 @@
    "opponent_logo": "img/teams/ATL.png",
    "matchup": {
     "notes": {
-     "pts": "ATL gives up the 28th-most points to guards (50.6 a game, 23 games).",
-     "reb": "ATL gives up the 27th-most rebounds to guards (13.4 a game, 23 games).",
-     "ast": "ATL gives up the 17th-most assists to guards (14.7 a game, 23 games)."
+     "pts": "ATL gives up the 28th-most points to guards (50.8 a game, 24 games).",
+     "reb": "ATL gives up the 27th-most rebounds to guards (13.5 a game, 24 games).",
+     "ast": "ATL gives up the 17th-most assists to guards (14.7 a game, 24 games)."
     },
     "group": "G",
-    "games": 23,
+    "games": 24,
     "stats": {
      "pts": {
-      "value": 50.6,
+      "value": 50.8,
       "rank": 28,
       "of": 30,
       "color": "red"
      },
      "reb": {
-      "value": 13.4,
+      "value": 13.5,
       "rank": 27,
       "of": 30,
       "color": "red"
@@ -4314,7 +4314,7 @@
     "grade": "D",
     "color": "red",
     "best": "ast",
-    "note": "ATL gives up the 17th-most assists to guards (14.7 a game, 23 games)."
+    "note": "ATL gives up the 17th-most assists to guards (14.7 a game, 24 games)."
    },
    "injury": null,
    "status_note": null,
@@ -5288,7 +5288,7 @@
    "matchup": {
     "notes": {
      "pts": "UTA gives up the 22nd-most points to centers (12.8 a game, 26 games).",
-     "reb": "UTA gives up the 18th-most rebounds to centers (9.8 a game, 26 games).",
+     "reb": "UTA gives up the 17th-most rebounds to centers (9.8 a game, 26 games).",
      "ast": "UTA gives up the 9th-most assists to centers (3.1 a game, 26 games)."
     },
     "group": "C",
@@ -5302,7 +5302,7 @@
      },
      "reb": {
       "value": 9.8,
-      "rank": 18,
+      "rank": 17,
       "of": 30,
       "color": "yellow"
      },
@@ -5313,7 +5313,7 @@
       "color": "green"
      }
     },
-    "score": 47,
+    "score": 48,
     "grade": "C",
     "color": "yellow",
     "best": "ast",
@@ -9789,37 +9789,37 @@
    "opponent_logo": "img/teams/ATL.png",
    "matchup": {
     "notes": {
-     "pts": "ATL gives up the 15th-most points to forwards (42.2 a game, 23 games).",
-     "reb": "ATL gives up the 17th-most rebounds to forwards (18.1 a game, 23 games).",
-     "ast": "ATL gives up the 26th-most assists to forwards (7.3 a game, 23 games)."
+     "pts": "ATL gives up the 15th-most points to forwards (42.3 a game, 24 games).",
+     "reb": "ATL gives up the 18th-most rebounds to forwards (17.8 a game, 24 games).",
+     "ast": "ATL gives up the 26th-most assists to forwards (7.5 a game, 24 games)."
     },
     "group": "F",
-    "games": 23,
+    "games": 24,
     "stats": {
      "pts": {
-      "value": 42.2,
+      "value": 42.3,
       "rank": 15,
       "of": 30,
       "color": "yellow"
      },
      "reb": {
-      "value": 18.1,
-      "rank": 17,
+      "value": 17.8,
+      "rank": 18,
       "of": 30,
       "color": "yellow"
      },
      "ast": {
-      "value": 7.3,
+      "value": 7.5,
       "rank": 26,
       "of": 30,
       "color": "red"
      }
     },
-    "score": 37,
+    "score": 36,
     "grade": "D",
     "color": "yellow",
     "best": "pts",
-    "note": "ATL gives up the 15th-most points to forwards (42.2 a game, 23 games)."
+    "note": "ATL gives up the 15th-most points to forwards (42.3 a game, 24 games)."
    },
    "injury": null,
    "status_note": null,
@@ -10049,37 +10049,37 @@
    "opponent_logo": "img/teams/ATL.png",
    "matchup": {
     "notes": {
-     "pts": "ATL gives up the 15th-most points to forwards (42.2 a game, 23 games).",
-     "reb": "ATL gives up the 17th-most rebounds to forwards (18.1 a game, 23 games).",
-     "ast": "ATL gives up the 26th-most assists to forwards (7.3 a game, 23 games)."
+     "pts": "ATL gives up the 15th-most points to forwards (42.3 a game, 24 games).",
+     "reb": "ATL gives up the 18th-most rebounds to forwards (17.8 a game, 24 games).",
+     "ast": "ATL gives up the 26th-most assists to forwards (7.5 a game, 24 games)."
     },
     "group": "F",
-    "games": 23,
+    "games": 24,
     "stats": {
      "pts": {
-      "value": 42.2,
+      "value": 42.3,
       "rank": 15,
       "of": 30,
       "color": "yellow"
      },
      "reb": {
-      "value": 18.1,
-      "rank": 17,
+      "value": 17.8,
+      "rank": 18,
       "of": 30,
       "color": "yellow"
      },
      "ast": {
-      "value": 7.3,
+      "value": 7.5,
       "rank": 26,
       "of": 30,
       "color": "red"
      }
     },
-    "score": 37,
+    "score": 36,
     "grade": "D",
     "color": "yellow",
     "best": "pts",
-    "note": "ATL gives up the 15th-most points to forwards (42.2 a game, 23 games)."
+    "note": "ATL gives up the 15th-most points to forwards (42.3 a game, 24 games)."
    },
    "injury": null,
    "status_note": null,
