@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "generated_at": "2026-12-12T11:36:29Z",
+ "generated_at": "2026-12-13T05:10:47Z",
  "season": "2026-27",
  "games": 6,
  "entries": [
@@ -48,11 +48,11 @@
    ],
    "score": 35,
    "stats": {
-    "gp": 20,
-    "min": 28.6,
-    "pts": 10.3,
-    "reb": 6.3,
-    "ast": 9.2
+    "gp": 21,
+    "min": 28.7,
+    "pts": 10.7,
+    "reb": 6.4,
+    "ast": 8.9
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4871145",
    "recent": {
@@ -189,7 +189,7 @@
     "notes": {
      "pts": "HOU gives up the 16th-most points to guards (56.0 a game, 24 games).",
      "reb": "HOU gives up the 29th-most rebounds to guards (12.7 a game, 24 games).",
-     "ast": "HOU gives up the 22nd-most assists to guards (14.0 a game, 24 games)."
+     "ast": "HOU gives up the 21st-most assists to guards (14.0 a game, 24 games)."
     },
     "group": "G",
     "games": 24,
@@ -208,12 +208,12 @@
      },
      "ast": {
       "value": 14.0,
-      "rank": 22,
+      "rank": 21,
       "of": 30,
       "color": "red"
      }
     },
-    "score": 26,
+    "score": 28,
     "grade": "D",
     "color": "red",
     "best": "pts",
@@ -475,7 +475,7 @@
    "matchup": {
     "notes": {
      "pts": "BKN gives up the 12th-most points to guards (57.2 a game, 23 games).",
-     "reb": "BKN gives up the 13th-most rebounds to guards (15.5 a game, 23 games).",
+     "reb": "BKN gives up the 12th-most rebounds to guards (15.5 a game, 23 games).",
      "ast": "BKN gives up the 7th-most assists to guards (16.5 a game, 23 games)."
     },
     "group": "G",
@@ -489,7 +489,7 @@
      },
      "reb": {
       "value": 15.5,
-      "rank": 13,
+      "rank": 12,
       "of": 30,
       "color": "yellow"
      },
@@ -500,7 +500,7 @@
       "color": "green"
      }
     },
-    "score": 67,
+    "score": 68,
     "grade": "B",
     "color": "green",
     "best": "ast",
@@ -793,8 +793,12 @@
     "best": "pts",
     "note": "BKN gives up the 12th-most points to forwards (43.4 a game, 23 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Day-To-Day",
+    "note": "George (rest) is listed as questionable for Sunday's game against the Nets, Jack Simone of BostonSportsJournal.com reports.",
+    "date": "2026-12-12T21:20Z"
+   },
+   "status_note": "Day-To-Day",
    "career": [],
    "projection": {
     "lines": [
@@ -1020,7 +1024,7 @@
     "notes": {
      "pts": "OKC gives up the 8th-most points to forwards (44.1 a game, 24 games).",
      "reb": "OKC gives up the 4th-most rebounds to forwards (20.8 a game, 24 games).",
-     "ast": "OKC gives up the 4th-most assists to forwards (9.1 a game, 24 games)."
+     "ast": "OKC gives up the 3rd-most assists to forwards (9.1 a game, 24 games)."
     },
     "group": "F",
     "games": 24,
@@ -1039,21 +1043,21 @@
      },
      "ast": {
       "value": 9.1,
-      "rank": 4,
+      "rank": 3,
       "of": 30,
       "color": "green"
      }
     },
-    "score": 85,
+    "score": 86,
     "grade": "A",
     "color": "green",
-    "best": "reb",
-    "note": "OKC gives up the 4th-most rebounds to forwards (20.8 a game, 24 games)."
+    "best": "ast",
+    "note": "OKC gives up the 3rd-most assists to forwards (9.1 a game, 24 games)."
    },
    "injury": {
     "status": "Out",
-    "note": "Leonard (knee) was recalled from the G League's Raptors 905 on Thursday, Vivek Jacob of the Raptors' official site reports.",
-    "date": "2026-12-11T04:28Z"
+    "note": "Leonard (knee) did not practice Saturday, though he participated in individual workouts, Josh Lewenberg of TSN.ca reports.",
+    "date": "2026-12-12T17:10Z"
    },
    "status_note": "Out",
    "career": [],
@@ -1283,7 +1287,7 @@
    "opponent_logo": "img/teams/IND.png",
    "matchup": {
     "notes": {
-     "pts": "IND gives up the 22nd-most points to forwards (40.7 a game, 24 games).",
+     "pts": "IND gives up the 23rd-most points to forwards (40.7 a game, 24 games).",
      "reb": "IND gives up the 9th-most rebounds to forwards (18.7 a game, 24 games).",
      "ast": "IND gives up the 13th-most assists to forwards (8.2 a game, 24 games)."
     },
@@ -1292,7 +1296,7 @@
     "stats": {
      "pts": {
       "value": 40.7,
-      "rank": 22,
+      "rank": 23,
       "of": 30,
       "color": "red"
      },
@@ -1309,7 +1313,7 @@
       "color": "yellow"
      }
     },
-    "score": 53,
+    "score": 52,
     "grade": "C",
     "color": "yellow",
     "best": "reb",
@@ -1386,10 +1390,10 @@
    ],
    "score": 30,
    "stats": {
-    "gp": 6,
-    "min": 28.2,
-    "pts": 22.0,
-    "reb": 3.8,
+    "gp": 7,
+    "min": 27.9,
+    "pts": 20.9,
+    "reb": 3.6,
     "ast": 8.0
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4396993",
@@ -1587,8 +1591,12 @@
     "best": "pts",
     "note": "DET gives up the 29th-most points to guards (47.3 a game, 23 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Day-To-Day",
+    "note": "Haliburton is questionable for Sunday's meeting with the Pistons due to tightness in his right calf.",
+    "date": "2026-12-12T22:11Z"
+   },
+   "status_note": "Day-To-Day",
    "career": [],
    "projection": {
     "lines": [
@@ -1799,7 +1807,7 @@
     "notes": {
      "pts": "CHI gives up the 2nd-most points to centers (18.1 a game, 23 games).",
      "reb": "CHI gives up the 1st-most rebounds to centers (13.1 a game, 23 games).",
-     "ast": "CHI gives up the 7th-most assists to centers (3.2 a game, 23 games)."
+     "ast": "CHI gives up the 6th-most assists to centers (3.2 a game, 23 games)."
     },
     "group": "C",
     "games": 23,
@@ -1818,12 +1826,12 @@
      },
      "ast": {
       "value": 3.2,
-      "rank": 7,
+      "rank": 6,
       "of": 30,
       "color": "green"
      }
     },
-    "score": 92,
+    "score": 93,
     "grade": "A",
     "color": "green",
     "best": "reb",
@@ -2084,7 +2092,7 @@
    "opponent_logo": "img/teams/LAC.png",
    "matchup": {
     "notes": {
-     "pts": "LAC gives up the 7th-most points to forwards (44.7 a game, 23 games).",
+     "pts": "LAC gives up the 6th-most points to forwards (44.7 a game, 23 games).",
      "reb": "LAC gives up the 5th-most rebounds to forwards (20.6 a game, 23 games).",
      "ast": "LAC gives up the 8th-most assists to forwards (8.6 a game, 23 games)."
     },
@@ -2093,7 +2101,7 @@
     "stats": {
      "pts": {
       "value": 44.7,
-      "rank": 7,
+      "rank": 6,
       "of": 30,
       "color": "green"
      },
@@ -2110,7 +2118,7 @@
       "color": "green"
      }
     },
-    "score": 80,
+    "score": 82,
     "grade": "A",
     "color": "green",
     "best": "reb",
@@ -2289,7 +2297,7 @@
    "opponent_logo": "img/teams/CHI.png",
    "matchup": {
     "notes": {
-     "pts": "CHI gives up the 19th-most points to forwards (41.3 a game, 23 games).",
+     "pts": "CHI gives up the 21st-most points to forwards (41.3 a game, 23 games).",
      "reb": "CHI gives up the 28th-most rebounds to forwards (16.3 a game, 23 games).",
      "ast": "CHI gives up the 11th-most assists to forwards (8.4 a game, 23 games)."
     },
@@ -2298,9 +2306,9 @@
     "stats": {
      "pts": {
       "value": 41.3,
-      "rank": 19,
+      "rank": 21,
       "of": 30,
-      "color": "yellow"
+      "color": "red"
      },
      "reb": {
       "value": 16.3,
@@ -2315,7 +2323,7 @@
       "color": "yellow"
      }
     },
-    "score": 37,
+    "score": 34,
     "grade": "D",
     "color": "yellow",
     "best": "ast",
@@ -2638,10 +2646,10 @@
    ],
    "score": 15.17,
    "stats": {
-    "gp": 13,
-    "min": 6.2,
-    "pts": 2.6,
-    "reb": 1.3,
+    "gp": 14,
+    "min": 5.7,
+    "pts": 2.4,
+    "reb": 1.2,
     "ast": 0.3
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4687718",
@@ -2792,7 +2800,7 @@
    "opponent_logo": "img/teams/BOS.png",
    "matchup": {
     "notes": {
-     "pts": "BOS gives up the 3rd-most points to forwards (45.8 a game, 25 games).",
+     "pts": "BOS gives up the 2nd-most points to forwards (45.8 a game, 25 games).",
      "reb": "BOS gives up the 2nd-most rebounds to forwards (23.1 a game, 25 games).",
      "ast": "BOS gives up the 7th-most assists to forwards (8.7 a game, 25 games)."
     },
@@ -2801,7 +2809,7 @@
     "stats": {
      "pts": {
       "value": 45.8,
-      "rank": 3,
+      "rank": 2,
       "of": 30,
       "color": "green"
      },
@@ -2818,11 +2826,11 @@
       "color": "green"
      }
     },
-    "score": 90,
+    "score": 91,
     "grade": "A",
     "color": "green",
-    "best": "reb",
-    "note": "BOS gives up the 2nd-most rebounds to forwards (23.1 a game, 25 games)."
+    "best": "pts",
+    "note": "BOS gives up the 2nd-most points to forwards (45.8 a game, 25 games)."
    },
    "injury": null,
    "status_note": null,
@@ -3013,7 +3021,7 @@
    "opponent_logo": "img/teams/LAC.png",
    "matchup": {
     "notes": {
-     "pts": "LAC gives up the 7th-most points to forwards (44.7 a game, 23 games).",
+     "pts": "LAC gives up the 6th-most points to forwards (44.7 a game, 23 games).",
      "reb": "LAC gives up the 5th-most rebounds to forwards (20.6 a game, 23 games).",
      "ast": "LAC gives up the 8th-most assists to forwards (8.6 a game, 23 games)."
     },
@@ -3022,7 +3030,7 @@
     "stats": {
      "pts": {
       "value": 44.7,
-      "rank": 7,
+      "rank": 6,
       "of": 30,
       "color": "green"
      },
@@ -3039,7 +3047,7 @@
       "color": "green"
      }
     },
-    "score": 80,
+    "score": 82,
     "grade": "A",
     "color": "green",
     "best": "reb",
@@ -3047,8 +3055,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "Harris (calf) has been ruled out for Friday's game against Boston.",
-    "date": "2026-12-10T17:28Z"
+    "note": "Harris (calf) is expected to make his season debut on Sunday versus the Clippers, Shams Charania of ESPN reportts.",
+    "date": "2026-12-12T23:24Z"
    },
    "status_note": "Out",
    "career": [
