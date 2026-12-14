@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "generated_at": "2026-12-13T09:21:47Z",
+ "generated_at": "2026-12-14T04:20:44Z",
  "season": "2026-27",
  "games": 6,
  "entries": [
@@ -247,7 +247,7 @@
     "minutes": 29,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -534,7 +534,7 @@
     "minutes": 31,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -794,39 +794,13 @@
     "note": "BKN gives up the 12th-most points to forwards (43.4 a game, 23 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "George (rest) is listed as questionable for Sunday's game against the Nets, Jack Simone of BostonSportsJournal.com reports.",
-    "date": "2026-12-12T21:20Z"
+    "status": "Out",
+    "note": "George (rest) is listed as out for Sunday's game versus the Nets.",
+    "date": "2026-12-13T18:54Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 18,
-      "lo": 8,
-      "hi": 28
-     },
-     {
-      "label": "Reb",
-      "proj": 5.1,
-      "lo": 3,
-      "hi": 8
-     },
-     {
-      "label": "Ast",
-      "proj": 4.0,
-      "lo": 1,
-      "hi": 8
-     }
-    ],
-    "games_used": 20,
-    "minutes": 31,
-    "sims": 1000,
-    "opp_factor": 1.01,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 6450,
@@ -1054,12 +1028,8 @@
     "best": "ast",
     "note": "OKC gives up the 3rd-most assists to forwards (9.1 a game, 24 games)."
    },
-   "injury": {
-    "status": "Out",
-    "note": "Leonard (knee) did not practice Saturday, though he participated in individual workouts, Josh Lewenberg of TSN.ca reports.",
-    "date": "2026-12-12T17:10Z"
-   },
-   "status_note": "Out",
+   "injury": null,
+   "status_note": null,
    "career": [],
    "projection": null
   },
@@ -1347,7 +1317,7 @@
     "minutes": 29,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -1592,39 +1562,13 @@
     "note": "DET gives up the 29th-most points to guards (47.3 a game, 23 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "Haliburton is questionable for Sunday's meeting with the Pistons due to tightness in his right calf.",
-    "date": "2026-12-12T22:11Z"
+    "status": "Out",
+    "note": "Haliburton (calf) has been ruled out for Sunday's game against the Pistons, Tony East of Forbes.com reports.",
+    "date": "2026-12-13T20:27Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 19,
-      "lo": 11,
-      "hi": 31
-     },
-     {
-      "label": "Reb",
-      "proj": 3.4,
-      "lo": 2,
-      "hi": 6
-     },
-     {
-      "label": "Ast",
-      "proj": 7.5,
-      "lo": 4,
-      "hi": 12
-     }
-    ],
-    "games_used": 7,
-    "minutes": 27,
-    "sims": 1000,
-    "opp_factor": 0.96,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 2991235,
@@ -1865,7 +1809,7 @@
     "minutes": 15,
     "sims": 1000,
     "opp_factor": 1.06,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -2152,7 +2096,7 @@
     "minutes": 14,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -3053,12 +2997,8 @@
     "best": "reb",
     "note": "LAC gives up the 5th-most rebounds to forwards (20.6 a game, 23 games)."
    },
-   "injury": {
-    "status": "Out",
-    "note": "Harris (calf) is expected to make his season debut on Sunday versus the Clippers, Shams Charania of ESPN reportts.",
-    "date": "2026-12-12T23:24Z"
-   },
-   "status_note": "Out",
+   "injury": null,
+   "status_note": null,
    "career": [
     {
      "kind": "revenge",
@@ -3511,11 +3451,14 @@
     "minutes": 17,
     "sims": 1000,
     "opp_factor": 0.96,
-    "locked": false
+    "locked": true
    }
   }
  ],
- "warnings": [],
+ "warnings": [
+  "Coordinates unavailable for Libertyville, IL (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Libertyville%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Illinois%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Coordinates unavailable for Libertyville, Illinois (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Libertyville%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Illinois%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)"
+ ],
  "matchups": [
   {
    "away": "BOS",

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "generated_at": "2026-12-13T09:22:57Z",
+ "generated_at": "2026-12-14T04:22:10Z",
  "season": "2026-27",
  "games": 11,
  "entries": [
@@ -232,7 +232,7 @@
    "opponent_logo": "img/teams/MEM.png",
    "matchup": {
     "notes": {
-     "pts": "MEM gives up the 23rd-most points to forwards (40.7 a game, 26 games).",
+     "pts": "MEM gives up the 24th-most points to forwards (40.7 a game, 26 games).",
      "reb": "MEM gives up the 17th-most rebounds to forwards (17.9 a game, 26 games).",
      "ast": "MEM gives up the 22nd-most assists to forwards (7.6 a game, 26 games)."
     },
@@ -241,7 +241,7 @@
     "stats": {
      "pts": {
       "value": 40.7,
-      "rank": 23,
+      "rank": 24,
       "of": 30,
       "color": "red"
      },
@@ -258,20 +258,46 @@
       "color": "red"
      }
     },
-    "score": 32,
+    "score": 31,
     "grade": "D",
     "color": "red",
     "best": "reb",
     "note": "MEM gives up the 17th-most rebounds to forwards (17.9 a game, 26 games)."
    },
    "injury": {
-    "status": "Out",
-    "note": "Green (shoulder) is listed as out for Saturday's game in Cleveland.",
-    "date": "2026-12-12T17:43Z"
+    "status": "Day-To-Day",
+    "note": "Green (shoulder) is listed as questionable for Monday's game against the Grizzlies.",
+    "date": "2026-12-13T22:26Z"
    },
-   "status_note": "Out",
+   "status_note": "Day-To-Day",
    "career": [],
-   "projection": null
+   "projection": {
+    "lines": [
+     {
+      "label": "Pts",
+      "proj": 5,
+      "lo": 3,
+      "hi": 8
+     },
+     {
+      "label": "Reb",
+      "proj": 4.7,
+      "lo": 1,
+      "hi": 9
+     },
+     {
+      "label": "Ast",
+      "proj": 5.4,
+      "lo": 2,
+      "hi": 11
+     }
+    ],
+    "games_used": 19,
+    "minutes": 26,
+    "sims": 1000,
+    "opp_factor": 0.99,
+    "locked": false
+   }
   },
   {
    "player_id": 4871145,
@@ -327,6 +353,21 @@
    "recent": {
     "form": {
      "games": [
+      {
+       "gid": "401910101",
+       "date": "2026-12-13",
+       "venue": "CHI",
+       "opp": "HOU",
+       "tm": "CHI",
+       "home": true,
+       "result": "W",
+       "score": "115-107",
+       "min": 26,
+       "pts": 9,
+       "reb": 3,
+       "ast": 11,
+       "playoff": false
+      },
       {
        "gid": "401937108",
        "date": "2026-12-10",
@@ -386,28 +427,13 @@
        "reb": 11,
        "ast": 7,
        "playoff": false
-      },
-      {
-       "gid": "401910041",
-       "date": "2026-11-23",
-       "venue": "CHI",
-       "opp": "CLE",
-       "tm": "CHI",
-       "home": true,
-       "result": "W",
-       "score": "122-108",
-       "min": 22,
-       "pts": 4,
-       "reb": 2,
-       "ast": 11,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 10.4,
-     "reb": 6.4,
+     "pts": 11.4,
+     "reb": 6.6,
      "ast": 7.8,
-     "min": 29.0
+     "min": 29.8
     },
     "vs": {
      "opp": "MIA",
@@ -546,13 +572,13 @@
      },
      {
       "label": "Reb",
-      "proj": 7.1,
+      "proj": 6.8,
       "lo": 2,
       "hi": 15
      },
      {
       "label": "Ast",
-      "proj": 9.3,
+      "proj": 9.5,
       "lo": 4,
       "hi": 14
      }
@@ -583,17 +609,17 @@
    "categories": [
     "Milestone"
    ],
-   "summary": "Needs 39 PTS to pass DeMar DeRozan for 16th on the all-time points list.",
+   "summary": "Needs 24 PTS to pass DeMar DeRozan for 16th on the all-time points list.",
    "tags": [
     {
      "category": "Milestone",
      "kind": "rank",
      "stat": "pts",
      "confidence": "high",
-     "headline": "Needs 39 PTS to pass DeMar DeRozan for 16th on the all-time points list.",
-     "needed": 39,
-     "current": 26876,
-     "detail": "Stephen Curry has 26,876 career regular-season points; DeMar DeRozan has 26,914. Totals are through the last finished game.",
+     "headline": "Needs 24 PTS to pass DeMar DeRozan for 16th on the all-time points list.",
+     "needed": 24,
+     "current": 26900,
+     "detail": "Stephen Curry has 26,900 career regular-season points; DeMar DeRozan has 26,923. Totals are through the last finished game.",
      "sources": [
       {
        "label": "Land of Basketball, all-time points leaders",
@@ -794,7 +820,7 @@
     "notes": {
      "pts": "MEM gives up the 17th-most points to guards (55.0 a game, 26 games).",
      "reb": "MEM gives up the 26th-most rebounds to guards (13.8 a game, 26 games).",
-     "ast": "MEM gives up the 28th-most assists to guards (13.5 a game, 26 games)."
+     "ast": "MEM gives up the 27th-most assists to guards (13.5 a game, 26 games)."
     },
     "group": "G",
     "games": 26,
@@ -813,12 +839,12 @@
      },
      "ast": {
       "value": 13.5,
-      "rank": 28,
+      "rank": 27,
       "of": 30,
       "color": "red"
      }
     },
-    "score": 22,
+    "score": 23,
     "grade": "D",
     "color": "red",
     "best": "pts",
@@ -1070,7 +1096,7 @@
     "notes": {
      "pts": "PHX gives up the 7th-most points to guards (59.2 a game, 24 games).",
      "reb": "PHX gives up the 10th-most rebounds to guards (15.8 a game, 24 games).",
-     "ast": "PHX gives up the 25th-most assists to guards (13.7 a game, 24 games)."
+     "ast": "PHX gives up the 26th-most assists to guards (13.7 a game, 24 games)."
     },
     "group": "G",
     "games": 24,
@@ -1089,12 +1115,12 @@
      },
      "ast": {
       "value": 13.7,
-      "rank": 25,
+      "rank": 26,
       "of": 30,
       "color": "red"
      }
     },
-    "score": 55,
+    "score": 54,
     "grade": "C",
     "color": "yellow",
     "best": "pts",
@@ -1160,6 +1186,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910100",
+       "date": "2026-12-13",
+       "venue": "IND",
+       "opp": "IND",
+       "tm": "DET",
+       "home": false,
+       "result": "L",
+       "score": "122-108",
+       "min": 32,
+       "pts": 18,
+       "reb": 3,
+       "ast": 2,
+       "playoff": false
+      },
+      {
        "gid": "401938680",
        "date": "2026-12-10",
        "venue": "PHI",
@@ -1218,28 +1259,13 @@
        "reb": 2,
        "ast": 2,
        "playoff": false
-      },
-      {
-       "gid": "401909982",
-       "date": "2026-11-14",
-       "venue": "MIA",
-       "opp": "MIA",
-       "tm": "DET",
-       "home": false,
-       "result": "L",
-       "score": "137-117",
-       "min": 17,
-       "pts": 10,
-       "reb": 1,
-       "ast": 1,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 10.6,
-     "reb": 1.4,
-     "ast": 1.8,
-     "min": 25.0
+     "pts": 12.2,
+     "reb": 1.8,
+     "ast": 2.0,
+     "min": 28.0
     },
     "vs": {
      "opp": "BKN",
@@ -1333,37 +1359,37 @@
    "opponent_logo": "img/teams/BKN.png",
    "matchup": {
     "notes": {
-     "pts": "BKN gives up the 12th-most points to forwards (43.4 a game, 23 games).",
-     "reb": "BKN gives up the 25th-most rebounds to forwards (16.5 a game, 23 games).",
-     "ast": "BKN gives up the 15th-most assists to forwards (8.1 a game, 23 games)."
+     "pts": "BKN gives up the 9th-most points to forwards (43.8 a game, 24 games).",
+     "reb": "BKN gives up the 27th-most rebounds to forwards (16.2 a game, 24 games).",
+     "ast": "BKN gives up the 13th-most assists to forwards (8.3 a game, 24 games)."
     },
     "group": "F",
-    "games": 23,
+    "games": 24,
     "stats": {
      "pts": {
-      "value": 43.4,
-      "rank": 12,
+      "value": 43.8,
+      "rank": 9,
       "of": 30,
-      "color": "yellow"
+      "color": "green"
      },
      "reb": {
-      "value": 16.5,
-      "rank": 25,
+      "value": 16.2,
+      "rank": 27,
       "of": 30,
       "color": "red"
      },
      "ast": {
-      "value": 8.1,
-      "rank": 15,
+      "value": 8.3,
+      "rank": 13,
       "of": 30,
       "color": "yellow"
      }
     },
-    "score": 44,
+    "score": 47,
     "grade": "C",
     "color": "yellow",
     "best": "pts",
-    "note": "BKN gives up the 12th-most points to forwards (43.4 a game, 23 games)."
+    "note": "BKN gives up the 9th-most points to forwards (43.8 a game, 24 games)."
    },
    "injury": null,
    "status_note": null,
@@ -1374,11 +1400,11 @@
       "label": "Pts",
       "proj": 15,
       "lo": 10,
-      "hi": 24
+      "hi": 22
      },
      {
       "label": "Reb",
-      "proj": 1.8,
+      "proj": 1.9,
       "lo": 1,
       "hi": 3
      },
@@ -1389,7 +1415,7 @@
       "hi": 3
      }
     ],
-    "games_used": 16,
+    "games_used": 17,
     "minutes": 29,
     "sims": 1000,
     "opp_factor": 1.01,
@@ -1590,7 +1616,7 @@
    "opponent_logo": "img/teams/CHA.png",
    "matchup": {
     "notes": {
-     "pts": "CHA gives up the 12th-most points to forwards (43.4 a game, 23 games).",
+     "pts": "CHA gives up the 13th-most points to forwards (43.4 a game, 23 games).",
      "reb": "CHA gives up the 21st-most rebounds to forwards (16.9 a game, 23 games).",
      "ast": "CHA gives up the 22nd-most assists to forwards (7.6 a game, 23 games)."
     },
@@ -1599,7 +1625,7 @@
     "stats": {
      "pts": {
       "value": 43.4,
-      "rank": 12,
+      "rank": 13,
       "of": 30,
       "color": "yellow"
      },
@@ -1616,18 +1642,14 @@
       "color": "red"
      }
     },
-    "score": 40,
-    "grade": "C",
+    "score": 39,
+    "grade": "D",
     "color": "yellow",
     "best": "pts",
-    "note": "CHA gives up the 12th-most points to forwards (43.4 a game, 23 games)."
+    "note": "CHA gives up the 13th-most points to forwards (43.4 a game, 23 games)."
    },
-   "injury": {
-    "status": "Out",
-    "note": "Leonard (knee) did not practice Saturday, though he participated in individual workouts, Josh Lewenberg of TSN.ca reports.",
-    "date": "2026-12-12T17:10Z"
-   },
-   "status_note": "Out",
+   "injury": null,
+   "status_note": null,
    "career": [],
    "projection": null
   },
@@ -1681,6 +1703,21 @@
    "recent": {
     "form": {
      "games": [
+      {
+       "gid": "401910098",
+       "date": "2026-12-13",
+       "venue": "BKN",
+       "opp": "BKN",
+       "tm": "BOS",
+       "home": false,
+       "result": "W",
+       "score": "115-105",
+       "min": 36,
+       "pts": 22,
+       "reb": 0,
+       "ast": 4,
+       "playoff": false
+      },
       {
        "gid": "401909456",
        "date": "2026-12-11",
@@ -1740,28 +1777,13 @@
        "reb": 2,
        "ast": 4,
        "playoff": false
-      },
-      {
-       "gid": "401910065",
-       "date": "2026-11-30",
-       "venue": "DAL",
-       "opp": "DAL",
-       "tm": "BOS",
-       "home": false,
-       "result": "W",
-       "score": "125-101",
-       "min": 28,
-       "pts": 12,
-       "reb": 1,
-       "ast": 8,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 15.4,
-     "reb": 2.8,
-     "ast": 5.4,
-     "min": 31.6
+     "pts": 17.4,
+     "reb": 2.6,
+     "ast": 4.6,
+     "min": 33.2
     },
     "vs": {
      "opp": "WAS",
@@ -1856,7 +1878,7 @@
    "matchup": {
     "notes": {
      "pts": "WAS gives up the 19th-most points to guards (54.8 a game, 25 games).",
-     "reb": "WAS gives up the 8th-most rebounds to guards (16.2 a game, 25 games).",
+     "reb": "WAS gives up the 7th-most rebounds to guards (16.2 a game, 25 games).",
      "ast": "WAS gives up the 2nd-most assists to guards (18.0 a game, 25 games)."
     },
     "group": "G",
@@ -1870,7 +1892,7 @@
      },
      "reb": {
       "value": 16.2,
-      "rank": 8,
+      "rank": 7,
       "of": 30,
       "color": "green"
      },
@@ -1881,7 +1903,7 @@
       "color": "green"
      }
     },
-    "score": 70,
+    "score": 71,
     "grade": "B",
     "color": "green",
     "best": "ast",
@@ -1894,13 +1916,13 @@
     "lines": [
      {
       "label": "Pts",
-      "proj": 13,
+      "proj": 14,
       "lo": 7,
-      "hi": 19
+      "hi": 22
      },
      {
       "label": "Reb",
-      "proj": 3.3,
+      "proj": 3.1,
       "lo": 1,
       "hi": 6
      },
@@ -1908,7 +1930,7 @@
       "label": "Ast",
       "proj": 4.9,
       "lo": 2,
-      "hi": 8
+      "hi": 9
      }
     ],
     "games_used": 20,
@@ -2127,7 +2149,7 @@
    "opponent_logo": "img/teams/WAS.png",
    "matchup": {
     "notes": {
-     "pts": "WAS gives up the 9th-most points to forwards (43.6 a game, 25 games).",
+     "pts": "WAS gives up the 10th-most points to forwards (43.6 a game, 25 games).",
      "reb": "WAS gives up the 15th-most rebounds to forwards (18.3 a game, 25 games).",
      "ast": "WAS gives up the 22nd-most assists to forwards (7.6 a game, 25 games)."
     },
@@ -2136,7 +2158,7 @@
     "stats": {
      "pts": {
       "value": 43.6,
-      "rank": 9,
+      "rank": 10,
       "of": 30,
       "color": "green"
      },
@@ -2153,46 +2175,20 @@
       "color": "red"
      }
     },
-    "score": 51,
+    "score": 49,
     "grade": "C",
     "color": "yellow",
     "best": "pts",
-    "note": "WAS gives up the 9th-most points to forwards (43.6 a game, 25 games)."
+    "note": "WAS gives up the 10th-most points to forwards (43.6 a game, 25 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "George (rest) is listed as questionable for Sunday's game against the Nets, Jack Simone of BostonSportsJournal.com reports.",
-    "date": "2026-12-12T21:20Z"
+    "status": "Out",
+    "note": "George (rest) is listed as out for Sunday's game versus the Nets.",
+    "date": "2026-12-13T18:54Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 18,
-      "lo": 8,
-      "hi": 27
-     },
-     {
-      "label": "Reb",
-      "proj": 5.3,
-      "lo": 3,
-      "hi": 8
-     },
-     {
-      "label": "Ast",
-      "proj": 4.0,
-      "lo": 1,
-      "hi": 8
-     }
-    ],
-    "games_used": 20,
-    "minutes": 31,
-    "sims": 1000,
-    "opp_factor": 1.01,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 2991235,
@@ -2375,7 +2371,7 @@
     "notes": {
      "pts": "NYK gives up the 25th-most points to centers (12.3 a game, 25 games).",
      "reb": "NYK gives up the 25th-most rebounds to centers (8.9 a game, 25 games).",
-     "ast": "NYK gives up the 22nd-most assists to centers (2.6 a game, 25 games)."
+     "ast": "NYK gives up the 21st-most assists to centers (2.6 a game, 25 games)."
     },
     "group": "C",
     "games": 25,
@@ -2394,16 +2390,16 @@
      },
      "ast": {
       "value": 2.6,
-      "rank": 22,
+      "rank": 21,
       "of": 30,
       "color": "red"
      }
     },
-    "score": 21,
+    "score": 22,
     "grade": "D",
     "color": "red",
     "best": "ast",
-    "note": "NYK gives up the 22nd-most assists to centers (2.6 a game, 25 games)."
+    "note": "NYK gives up the 21st-most assists to centers (2.6 a game, 25 games)."
    },
    "injury": null,
    "status_note": null,
@@ -2432,7 +2428,7 @@
     "games_used": 9,
     "minutes": 15,
     "sims": 1000,
-    "opp_factor": 0.96,
+    "opp_factor": 0.97,
     "locked": false
    }
   },
@@ -2661,7 +2657,7 @@
    "matchup": {
     "notes": {
      "pts": "UTA gives up the 6th-most points to guards (59.5 a game, 26 games).",
-     "reb": "UTA gives up the 17th-most rebounds to guards (14.5 a game, 26 games).",
+     "reb": "UTA gives up the 18th-most rebounds to guards (14.5 a game, 26 games).",
      "ast": "UTA gives up the 23rd-most assists to guards (13.8 a game, 26 games)."
     },
     "group": "G",
@@ -2675,7 +2671,7 @@
      },
      "reb": {
       "value": 14.5,
-      "rank": 17,
+      "rank": 18,
       "of": 30,
       "color": "yellow"
      },
@@ -2686,7 +2682,7 @@
       "color": "red"
      }
     },
-    "score": 51,
+    "score": 49,
     "grade": "C",
     "color": "yellow",
     "best": "pts",
@@ -2979,8 +2975,8 @@
    "opponent_logo": "img/teams/ORL.png",
    "matchup": {
     "notes": {
-     "pts": "ORL gives up the 6th-most points to forwards (44.7 a game, 23 games).",
-     "reb": "ORL gives up the 29th-most rebounds to forwards (16.1 a game, 23 games).",
+     "pts": "ORL gives up the 7th-most points to forwards (44.7 a game, 23 games).",
+     "reb": "ORL gives up the 28th-most rebounds to forwards (16.1 a game, 23 games).",
      "ast": "ORL gives up the 2nd-most assists to forwards (9.3 a game, 23 games)."
     },
     "group": "F",
@@ -2988,13 +2984,13 @@
     "stats": {
      "pts": {
       "value": 44.7,
-      "rank": 6,
+      "rank": 7,
       "of": 30,
       "color": "green"
      },
      "reb": {
       "value": 16.1,
-      "rank": 29,
+      "rank": 28,
       "of": 30,
       "color": "red"
      },
@@ -3333,7 +3329,7 @@
     "notes": {
      "pts": "PHI gives up the 18th-most points to guards (54.9 a game, 26 games).",
      "reb": "PHI gives up the 1st-most rebounds to guards (17.9 a game, 26 games).",
-     "ast": "PHI gives up the 14th-most assists to guards (15.5 a game, 26 games)."
+     "ast": "PHI gives up the 13th-most assists to guards (15.5 a game, 26 games)."
     },
     "group": "G",
     "games": 26,
@@ -3352,14 +3348,14 @@
      },
      "ast": {
       "value": 15.5,
-      "rank": 14,
+      "rank": 13,
       "of": 30,
       "color": "yellow"
      }
     },
-    "score": 66,
+    "score": 67,
     "grade": "B",
-    "color": "yellow",
+    "color": "green",
     "best": "reb",
     "note": "PHI gives up the 1st-most rebounds to guards (17.9 a game, 26 games)."
    },
@@ -3569,7 +3565,7 @@
    "opponent_logo": "img/teams/UTA.png",
    "matchup": {
     "notes": {
-     "pts": "UTA gives up the 10th-most points to forwards (43.5 a game, 26 games).",
+     "pts": "UTA gives up the 11th-most points to forwards (43.5 a game, 26 games).",
      "reb": "UTA gives up the 6th-most rebounds to forwards (19.2 a game, 26 games).",
      "ast": "UTA gives up the 19th-most assists to forwards (7.8 a game, 26 games)."
     },
@@ -3578,9 +3574,9 @@
     "stats": {
      "pts": {
       "value": 43.5,
-      "rank": 10,
+      "rank": 11,
       "of": 30,
-      "color": "green"
+      "color": "yellow"
      },
      "reb": {
       "value": 19.2,
@@ -3595,7 +3591,7 @@
       "color": "yellow"
      }
     },
-    "score": 63,
+    "score": 62,
     "grade": "B",
     "color": "yellow",
     "best": "reb",
@@ -3798,7 +3794,7 @@
     "notes": {
      "pts": "ATL gives up the 28th-most points to guards (50.8 a game, 24 games).",
      "reb": "ATL gives up the 27th-most rebounds to guards (13.5 a game, 24 games).",
-     "ast": "ATL gives up the 17th-most assists to guards (14.7 a game, 24 games)."
+     "ast": "ATL gives up the 18th-most assists to guards (14.7 a game, 24 games)."
     },
     "group": "G",
     "games": 24,
@@ -3817,21 +3813,21 @@
      },
      "ast": {
       "value": 14.7,
-      "rank": 17,
+      "rank": 18,
       "of": 30,
       "color": "yellow"
      }
     },
-    "score": 21,
+    "score": 20,
     "grade": "D",
     "color": "red",
     "best": "ast",
-    "note": "ATL gives up the 17th-most assists to guards (14.7 a game, 24 games)."
+    "note": "ATL gives up the 18th-most assists to guards (14.7 a game, 24 games)."
    },
    "injury": {
     "status": "Out",
-    "note": "Kennard (back) won't play in Saturday's game against Minnesota.",
-    "date": "2026-12-13T09:01Z"
+    "note": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",
+    "date": "2026-12-14T04:01Z"
    },
    "status_note": "Out",
    "career": [],
@@ -4128,7 +4124,7 @@
    "opponent": "ATL",
    "opponent_name": "Hawks",
    "position": "G",
-   "jersey": "5",
+   "jersey": "",
    "home_away": "home",
    "game_id": "401910112",
    "game_kind": "Regular season",
@@ -4286,7 +4282,7 @@
     "notes": {
      "pts": "ATL gives up the 28th-most points to guards (50.8 a game, 24 games).",
      "reb": "ATL gives up the 27th-most rebounds to guards (13.5 a game, 24 games).",
-     "ast": "ATL gives up the 17th-most assists to guards (14.7 a game, 24 games)."
+     "ast": "ATL gives up the 18th-most assists to guards (14.7 a game, 24 games)."
     },
     "group": "G",
     "games": 24,
@@ -4305,16 +4301,16 @@
      },
      "ast": {
       "value": 14.7,
-      "rank": 17,
+      "rank": 18,
       "of": 30,
       "color": "yellow"
      }
     },
-    "score": 21,
+    "score": 20,
     "grade": "D",
     "color": "red",
     "best": "ast",
-    "note": "ATL gives up the 17th-most assists to guards (14.7 a game, 24 games)."
+    "note": "ATL gives up the 18th-most assists to guards (14.7 a game, 24 games)."
    },
    "injury": null,
    "status_note": null,
@@ -4490,7 +4486,7 @@
    "opponent_logo": "img/teams/MIA.png",
    "matchup": {
     "notes": {
-     "pts": "MIA gives up the 21st-most points to centers (13.0 a game, 24 games).",
+     "pts": "MIA gives up the 20th-most points to centers (13.0 a game, 24 games).",
      "reb": "MIA gives up the 14th-most rebounds to centers (10.1 a game, 24 games).",
      "ast": "MIA gives up the 30th-most assists to centers (1.9 a game, 24 games)."
     },
@@ -4499,9 +4495,9 @@
     "stats": {
      "pts": {
       "value": 13.0,
-      "rank": 21,
+      "rank": 20,
       "of": 30,
-      "color": "red"
+      "color": "yellow"
      },
      "reb": {
       "value": 10.1,
@@ -4516,7 +4512,7 @@
       "color": "red"
      }
     },
-    "score": 29,
+    "score": 30,
     "grade": "D",
     "color": "red",
     "best": "reb",
@@ -4719,7 +4715,7 @@
     "notes": {
      "pts": "GSW gives up the 13th-most points to centers (14.5 a game, 24 games).",
      "reb": "GSW gives up the 15th-most rebounds to centers (10.0 a game, 24 games).",
-     "ast": "GSW gives up the 6th-most assists to centers (3.2 a game, 24 games)."
+     "ast": "GSW gives up the 7th-most assists to centers (3.2 a game, 24 games)."
     },
     "group": "C",
     "games": 24,
@@ -4738,16 +4734,16 @@
      },
      "ast": {
       "value": 3.2,
-      "rank": 6,
+      "rank": 7,
       "of": 30,
       "color": "green"
      }
     },
-    "score": 64,
+    "score": 63,
     "grade": "B",
     "color": "yellow",
     "best": "ast",
-    "note": "GSW gives up the 6th-most assists to centers (3.2 a game, 24 games)."
+    "note": "GSW gives up the 7th-most assists to centers (3.2 a game, 24 games)."
    },
    "injury": null,
    "status_note": null,
@@ -4989,37 +4985,37 @@
    "opponent_logo": "img/teams/TOR.png",
    "matchup": {
     "notes": {
-     "pts": "TOR gives up the 15th-most points to guards (56.4 a game, 23 games).",
-     "reb": "TOR gives up the 18th-most rebounds to guards (14.4 a game, 23 games).",
-     "ast": "TOR gives up the 17th-most assists to guards (14.7 a game, 23 games)."
+     "pts": "TOR gives up the 11th-most points to guards (58.0 a game, 24 games).",
+     "reb": "TOR gives up the 16th-most rebounds to guards (14.9 a game, 24 games).",
+     "ast": "TOR gives up the 17th-most assists to guards (14.8 a game, 24 games)."
     },
     "group": "G",
-    "games": 23,
+    "games": 24,
     "stats": {
      "pts": {
-      "value": 56.4,
-      "rank": 15,
+      "value": 58.0,
+      "rank": 11,
       "of": 30,
       "color": "yellow"
      },
      "reb": {
-      "value": 14.4,
-      "rank": 18,
+      "value": 14.9,
+      "rank": 16,
       "of": 30,
       "color": "yellow"
      },
      "ast": {
-      "value": 14.7,
+      "value": 14.8,
       "rank": 17,
       "of": 30,
       "color": "yellow"
      }
     },
-    "score": 46,
+    "score": 53,
     "grade": "C",
     "color": "yellow",
     "best": "pts",
-    "note": "TOR gives up the 15th-most points to guards (56.4 a game, 23 games)."
+    "note": "TOR gives up the 11th-most points to guards (58.0 a game, 24 games)."
    },
    "injury": null,
    "status_note": null,
@@ -5059,7 +5055,7 @@
     "games_used": 12,
     "minutes": 25,
     "sims": 1000,
-    "opp_factor": 1.0,
+    "opp_factor": 1.01,
     "locked": false
    }
   },
@@ -5343,7 +5339,7 @@
      },
      {
       "label": "Reb",
-      "proj": 9.5,
+      "proj": 9.6,
       "lo": 5,
       "hi": 13
      },
@@ -5557,7 +5553,7 @@
     "notes": {
      "pts": "MEM gives up the 17th-most points to guards (55.0 a game, 26 games).",
      "reb": "MEM gives up the 26th-most rebounds to guards (13.8 a game, 26 games).",
-     "ast": "MEM gives up the 28th-most assists to guards (13.5 a game, 26 games)."
+     "ast": "MEM gives up the 27th-most assists to guards (13.5 a game, 26 games)."
     },
     "group": "G",
     "games": 26,
@@ -5576,12 +5572,12 @@
      },
      "ast": {
       "value": 13.5,
-      "rank": 28,
+      "rank": 27,
       "of": 30,
       "color": "red"
      }
     },
-    "score": 22,
+    "score": 23,
     "grade": "D",
     "color": "red",
     "best": "pts",
@@ -6043,7 +6039,7 @@
    "opponent_logo": "img/teams/NOP.png",
    "matchup": {
     "notes": {
-     "pts": "NOP gives up the 5th-most points to forwards (45.4 a game, 25 games).",
+     "pts": "NOP gives up the 6th-most points to forwards (45.4 a game, 25 games).",
      "reb": "NOP gives up the 1st-most rebounds to forwards (23.2 a game, 25 games).",
      "ast": "NOP gives up the 5th-most assists to forwards (9.0 a game, 25 games)."
     },
@@ -6052,7 +6048,7 @@
     "stats": {
      "pts": {
       "value": 45.4,
-      "rank": 5,
+      "rank": 6,
       "of": 30,
       "color": "green"
      },
@@ -6069,7 +6065,7 @@
       "color": "green"
      }
     },
-    "score": 91,
+    "score": 90,
     "grade": "A",
     "color": "green",
     "best": "reb",
@@ -6289,12 +6285,12 @@
    "opponent_logo": "img/teams/CHI.png",
    "matchup": {
     "notes": {
-     "pts": "CHI gives up the 2nd-most points to centers (18.1 a game, 23 games).",
-     "reb": "CHI gives up the 1st-most rebounds to centers (13.1 a game, 23 games).",
-     "ast": "CHI gives up the 6th-most assists to centers (3.2 a game, 23 games)."
+     "pts": "CHI gives up the 2nd-most points to centers (18.1 a game, 24 games).",
+     "reb": "CHI gives up the 3rd-most rebounds to centers (12.9 a game, 24 games).",
+     "ast": "CHI gives up the 5th-most assists to centers (3.5 a game, 24 games)."
     },
     "group": "C",
-    "games": 23,
+    "games": 24,
     "stats": {
      "pts": {
       "value": 18.1,
@@ -6303,23 +6299,23 @@
       "color": "green"
      },
      "reb": {
-      "value": 13.1,
-      "rank": 1,
+      "value": 12.9,
+      "rank": 3,
       "of": 30,
       "color": "green"
      },
      "ast": {
-      "value": 3.2,
-      "rank": 6,
+      "value": 3.5,
+      "rank": 5,
       "of": 30,
       "color": "green"
      }
     },
-    "score": 93,
+    "score": 92,
     "grade": "A",
     "color": "green",
-    "best": "reb",
-    "note": "CHI gives up the 1st-most rebounds to centers (13.1 a game, 23 games)."
+    "best": "pts",
+    "note": "CHI gives up the 2nd-most points to centers (18.1 a game, 24 games)."
    },
    "injury": null,
    "status_note": null,
@@ -6550,22 +6546,22 @@
    "opponent_logo": "img/teams/CHI.png",
    "matchup": {
     "notes": {
-     "pts": "CHI gives up the 21st-most points to forwards (41.3 a game, 23 games).",
-     "reb": "CHI gives up the 28th-most rebounds to forwards (16.3 a game, 23 games).",
-     "ast": "CHI gives up the 11th-most assists to forwards (8.4 a game, 23 games)."
+     "pts": "CHI gives up the 20th-most points to forwards (41.4 a game, 24 games).",
+     "reb": "CHI gives up the 26th-most rebounds to forwards (16.3 a game, 24 games).",
+     "ast": "CHI gives up the 11th-most assists to forwards (8.4 a game, 24 games)."
     },
     "group": "F",
-    "games": 23,
+    "games": 24,
     "stats": {
      "pts": {
-      "value": 41.3,
-      "rank": 21,
+      "value": 41.4,
+      "rank": 20,
       "of": 30,
-      "color": "red"
+      "color": "yellow"
      },
      "reb": {
       "value": 16.3,
-      "rank": 28,
+      "rank": 26,
       "of": 30,
       "color": "red"
      },
@@ -6576,11 +6572,11 @@
       "color": "yellow"
      }
     },
-    "score": 34,
+    "score": 38,
     "grade": "D",
     "color": "yellow",
     "best": "ast",
-    "note": "CHI gives up the 11th-most assists to forwards (8.4 a game, 23 games)."
+    "note": "CHI gives up the 11th-most assists to forwards (8.4 a game, 24 games)."
    },
    "injury": null,
    "status_note": null,
@@ -6818,7 +6814,7 @@
    "opponent_logo": "img/teams/UTA.png",
    "matchup": {
     "notes": {
-     "pts": "UTA gives up the 10th-most points to forwards (43.5 a game, 26 games).",
+     "pts": "UTA gives up the 11th-most points to forwards (43.5 a game, 26 games).",
      "reb": "UTA gives up the 6th-most rebounds to forwards (19.2 a game, 26 games).",
      "ast": "UTA gives up the 19th-most assists to forwards (7.8 a game, 26 games)."
     },
@@ -6827,9 +6823,9 @@
     "stats": {
      "pts": {
       "value": 43.5,
-      "rank": 10,
+      "rank": 11,
       "of": 30,
-      "color": "green"
+      "color": "yellow"
      },
      "reb": {
       "value": 19.2,
@@ -6844,7 +6840,7 @@
       "color": "yellow"
      }
     },
-    "score": 63,
+    "score": 62,
     "grade": "B",
     "color": "yellow",
     "best": "reb",
@@ -7682,37 +7678,37 @@
    "opponent_logo": "img/teams/BKN.png",
    "matchup": {
     "notes": {
-     "pts": "BKN gives up the 12th-most points to forwards (43.4 a game, 23 games).",
-     "reb": "BKN gives up the 25th-most rebounds to forwards (16.5 a game, 23 games).",
-     "ast": "BKN gives up the 15th-most assists to forwards (8.1 a game, 23 games)."
+     "pts": "BKN gives up the 9th-most points to forwards (43.8 a game, 24 games).",
+     "reb": "BKN gives up the 27th-most rebounds to forwards (16.2 a game, 24 games).",
+     "ast": "BKN gives up the 13th-most assists to forwards (8.3 a game, 24 games)."
     },
     "group": "F",
-    "games": 23,
+    "games": 24,
     "stats": {
      "pts": {
-      "value": 43.4,
-      "rank": 12,
+      "value": 43.8,
+      "rank": 9,
       "of": 30,
-      "color": "yellow"
+      "color": "green"
      },
      "reb": {
-      "value": 16.5,
-      "rank": 25,
+      "value": 16.2,
+      "rank": 27,
       "of": 30,
       "color": "red"
      },
      "ast": {
-      "value": 8.1,
-      "rank": 15,
+      "value": 8.3,
+      "rank": 13,
       "of": 30,
       "color": "yellow"
      }
     },
-    "score": 44,
+    "score": 47,
     "grade": "C",
     "color": "yellow",
     "best": "pts",
-    "note": "BKN gives up the 12th-most points to forwards (43.4 a game, 23 games)."
+    "note": "BKN gives up the 9th-most points to forwards (43.8 a game, 24 games)."
    },
    "injury": {
     "status": "Out",
@@ -7959,7 +7955,7 @@
    "matchup": {
     "notes": {
      "pts": "PHI gives up the 13th-most points to centers (14.5 a game, 26 games).",
-     "reb": "PHI gives up the 11th-most rebounds to centers (10.9 a game, 26 games).",
+     "reb": "PHI gives up the 10th-most rebounds to centers (10.9 a game, 26 games).",
      "ast": "PHI gives up the 4th-most assists to centers (3.7 a game, 26 games)."
     },
     "group": "C",
@@ -7973,9 +7969,9 @@
      },
      "reb": {
       "value": 10.9,
-      "rank": 11,
+      "rank": 10,
       "of": 30,
-      "color": "yellow"
+      "color": "green"
      },
      "ast": {
       "value": 3.7,
@@ -7984,7 +7980,7 @@
       "color": "green"
      }
     },
-    "score": 71,
+    "score": 72,
     "grade": "B",
     "color": "green",
     "best": "ast",
@@ -8083,6 +8079,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910097",
+       "date": "2026-12-12",
+       "venue": "POR",
+       "opp": "POR",
+       "tm": "ATL",
+       "home": false,
+       "result": "W",
+       "score": "121-114",
+       "min": 23,
+       "pts": 19,
+       "reb": 8,
+       "ast": 2,
+       "playoff": false
+      },
+      {
        "gid": "401909450",
        "date": "2026-12-04",
        "venue": "ATL",
@@ -8141,28 +8152,13 @@
        "reb": 0,
        "ast": 0,
        "playoff": false
-      },
-      {
-       "gid": "401909893",
-       "date": "2026-10-29",
-       "venue": "ATL",
-       "opp": "CLE",
-       "tm": "ATL",
-       "home": true,
-       "result": "W",
-       "score": "114-111",
-       "min": 15,
-       "pts": 6,
-       "reb": 10,
-       "ast": 1,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 5.0,
-     "reb": 4.0,
-     "ast": 0.4,
-     "min": 10.4
+     "pts": 7.6,
+     "reb": 3.6,
+     "ast": 0.6,
+     "min": 12.0
     },
     "vs": {
      "opp": "PHX",
@@ -8291,25 +8287,25 @@
     "lines": [
      {
       "label": "Pts",
-      "proj": 7,
+      "proj": 8,
       "lo": 2,
-      "hi": 13
+      "hi": 20
      },
      {
       "label": "Reb",
-      "proj": 4.1,
+      "proj": 4.5,
       "lo": 0,
-      "hi": 10
+      "hi": 8
      },
      {
       "label": "Ast",
-      "proj": 1.4,
+      "proj": 1.5,
       "lo": 0,
       "hi": 4
      }
     ],
-    "games_used": 10,
-    "minutes": 14,
+    "games_used": 11,
+    "minutes": 15,
     "sims": 1000,
     "opp_factor": 1.04,
     "locked": false
@@ -8540,7 +8536,7 @@
    "matchup": {
     "notes": {
      "pts": "GSW gives up the 25th-most points to guards (52.0 a game, 24 games).",
-     "reb": "GSW gives up the 25th-most rebounds to guards (14.0 a game, 24 games).",
+     "reb": "GSW gives up the 24th-most rebounds to guards (14.0 a game, 24 games).",
      "ast": "GSW gives up the 10th-most assists to guards (15.7 a game, 24 games)."
     },
     "group": "G",
@@ -8554,7 +8550,7 @@
      },
      "reb": {
       "value": 14.0,
-      "rank": 25,
+      "rank": 24,
       "of": 30,
       "color": "red"
      },
@@ -8565,7 +8561,7 @@
       "color": "green"
      }
     },
-    "score": 34,
+    "score": 36,
     "grade": "D",
     "color": "yellow",
     "best": "ast",
@@ -8773,37 +8769,37 @@
    "opponent_logo": "img/teams/TOR.png",
    "matchup": {
     "notes": {
-     "pts": "TOR gives up the 25th-most points to forwards (40.0 a game, 23 games).",
-     "reb": "TOR gives up the 25th-most rebounds to forwards (16.5 a game, 23 games).",
-     "ast": "TOR gives up the 29th-most assists to forwards (6.9 a game, 23 games)."
+     "pts": "TOR gives up the 28th-most points to forwards (38.5 a game, 24 games).",
+     "reb": "TOR gives up the 29th-most rebounds to forwards (16.0 a game, 24 games).",
+     "ast": "TOR gives up the 30th-most assists to forwards (6.6 a game, 24 games)."
     },
     "group": "F",
-    "games": 23,
+    "games": 24,
     "stats": {
      "pts": {
-      "value": 40.0,
-      "rank": 25,
+      "value": 38.5,
+      "rank": 28,
       "of": 30,
       "color": "red"
      },
      "reb": {
-      "value": 16.5,
-      "rank": 25,
+      "value": 16.0,
+      "rank": 29,
       "of": 30,
       "color": "red"
      },
      "ast": {
-      "value": 6.9,
-      "rank": 29,
+      "value": 6.6,
+      "rank": 30,
       "of": 30,
       "color": "red"
      }
     },
-    "score": 13,
+    "score": 3,
     "grade": "F",
     "color": "red",
     "best": "pts",
-    "note": "TOR gives up the 25th-most points to forwards (40.0 a game, 23 games)."
+    "note": "TOR gives up the 28th-most points to forwards (38.5 a game, 24 games)."
    },
    "injury": null,
    "status_note": null,
@@ -8843,7 +8839,7 @@
     "games_used": 10,
     "minutes": 20,
     "sims": 1000,
-    "opp_factor": 0.99,
+    "opp_factor": 0.98,
     "locked": false
    }
   },
@@ -9010,15 +9006,15 @@
    "opponent_logo": "img/teams/BOS.png",
    "matchup": {
     "notes": {
-     "pts": "BOS gives up the 2nd-most points to forwards (45.8 a game, 25 games).",
-     "reb": "BOS gives up the 2nd-most rebounds to forwards (23.1 a game, 25 games).",
-     "ast": "BOS gives up the 7th-most assists to forwards (8.7 a game, 25 games)."
+     "pts": "BOS gives up the 2nd-most points to forwards (46.4 a game, 26 games).",
+     "reb": "BOS gives up the 2nd-most rebounds to forwards (23.1 a game, 26 games).",
+     "ast": "BOS gives up the 6th-most assists to forwards (8.9 a game, 26 games)."
     },
     "group": "F",
-    "games": 25,
+    "games": 26,
     "stats": {
      "pts": {
-      "value": 45.8,
+      "value": 46.4,
       "rank": 2,
       "of": 30,
       "color": "green"
@@ -9030,17 +9026,17 @@
       "color": "green"
      },
      "ast": {
-      "value": 8.7,
-      "rank": 7,
+      "value": 8.9,
+      "rank": 6,
       "of": 30,
       "color": "green"
      }
     },
-    "score": 91,
+    "score": 92,
     "grade": "A",
     "color": "green",
     "best": "pts",
-    "note": "BOS gives up the 2nd-most points to forwards (45.8 a game, 25 games)."
+    "note": "BOS gives up the 2nd-most points to forwards (46.4 a game, 26 games)."
    },
    "injury": null,
    "status_note": null,
@@ -9300,7 +9296,7 @@
    "opponent_logo": "img/teams/MIL.png",
    "matchup": {
     "notes": {
-     "pts": "MIL gives up the 4th-most points to guards (60.4 a game, 26 games).",
+     "pts": "MIL gives up the 3rd-most points to guards (60.4 a game, 26 games).",
      "reb": "MIL gives up the 5th-most rebounds to guards (16.6 a game, 26 games).",
      "ast": "MIL gives up the 4th-most assists to guards (17.2 a game, 26 games)."
     },
@@ -9309,7 +9305,7 @@
     "stats": {
      "pts": {
       "value": 60.4,
-      "rank": 4,
+      "rank": 3,
       "of": 30,
       "color": "green"
      },
@@ -9326,11 +9322,11 @@
       "color": "green"
      }
     },
-    "score": 89,
+    "score": 90,
     "grade": "A",
     "color": "green",
     "best": "pts",
-    "note": "MIL gives up the 4th-most points to guards (60.4 a game, 26 games)."
+    "note": "MIL gives up the 3rd-most points to guards (60.4 a game, 26 games)."
    },
    "injury": null,
    "status_note": null,
@@ -9789,7 +9785,7 @@
    "opponent_logo": "img/teams/ATL.png",
    "matchup": {
     "notes": {
-     "pts": "ATL gives up the 15th-most points to forwards (42.3 a game, 24 games).",
+     "pts": "ATL gives up the 14th-most points to forwards (42.3 a game, 24 games).",
      "reb": "ATL gives up the 18th-most rebounds to forwards (17.8 a game, 24 games).",
      "ast": "ATL gives up the 26th-most assists to forwards (7.5 a game, 24 games)."
     },
@@ -9798,7 +9794,7 @@
     "stats": {
      "pts": {
       "value": 42.3,
-      "rank": 15,
+      "rank": 14,
       "of": 30,
       "color": "yellow"
      },
@@ -9815,11 +9811,11 @@
       "color": "red"
      }
     },
-    "score": 36,
+    "score": 37,
     "grade": "D",
     "color": "yellow",
     "best": "pts",
-    "note": "ATL gives up the 15th-most points to forwards (42.3 a game, 24 games)."
+    "note": "ATL gives up the 14th-most points to forwards (42.3 a game, 24 games)."
    },
    "injury": null,
    "status_note": null,
@@ -10049,7 +10045,7 @@
    "opponent_logo": "img/teams/ATL.png",
    "matchup": {
     "notes": {
-     "pts": "ATL gives up the 15th-most points to forwards (42.3 a game, 24 games).",
+     "pts": "ATL gives up the 14th-most points to forwards (42.3 a game, 24 games).",
      "reb": "ATL gives up the 18th-most rebounds to forwards (17.8 a game, 24 games).",
      "ast": "ATL gives up the 26th-most assists to forwards (7.5 a game, 24 games)."
     },
@@ -10058,7 +10054,7 @@
     "stats": {
      "pts": {
       "value": 42.3,
-      "rank": 15,
+      "rank": 14,
       "of": 30,
       "color": "yellow"
      },
@@ -10075,11 +10071,11 @@
       "color": "red"
      }
     },
-    "score": 36,
+    "score": 37,
     "grade": "D",
     "color": "yellow",
     "best": "pts",
-    "note": "ATL gives up the 15th-most points to forwards (42.3 a game, 24 games)."
+    "note": "ATL gives up the 14th-most points to forwards (42.3 a game, 24 games)."
    },
    "injury": null,
    "status_note": null,
@@ -10339,7 +10335,10 @@
    "projection": null
   }
  ],
- "warnings": [],
+ "warnings": [
+  "Coordinates unavailable for Libertyville, IL (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Libertyville%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Illinois%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Coordinates unavailable for Libertyville, Illinois (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Libertyville%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Illinois%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)"
+ ],
  "matchups": [
   {
    "away": "TOR",

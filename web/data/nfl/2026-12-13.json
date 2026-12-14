@@ -24,11 +24,11 @@
    "weather": {
     "indoor": false,
     "temp": 58,
-    "wind": 8,
-    "gust": 14,
+    "wind": 7,
+    "gust": 10,
     "rain": 0
    },
-   "weather_text": "58\u00b0F, wind 8 mph",
+   "weather_text": "58\u00b0F, wind 7 mph",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "categories": [
@@ -37,7 +37,7 @@
    "summary": "Faces the Rams, who traded him.",
    "score": 5.0,
    "stats": {},
-   "status_note": "",
+   "status_note": "Out",
    "espn_url": "https://www.espn.com/nfl/player/_/id/16731",
    "recent": {
     "cols": [
@@ -208,7 +208,7 @@
     "sims": 1000,
     "weather_factor": 0.97,
     "opp_factor": 0.9,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -250,12 +250,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 54,
-    "wind": 10,
-    "gust": 19,
+    "temp": 51,
+    "wind": 2,
+    "gust": 6,
     "rain": 1
    },
-   "weather_text": "54\u00b0F, wind 10 mph",
+   "weather_text": "51\u00b0F, wind 2 mph",
    "arena": "Northwest Stadium",
    "location": "Landover, MD",
    "categories": [
@@ -276,8 +276,20 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 4.6 rec, 55 yds, 0.2 TD",
+     "text": "avg 4.8 rec, 54.4 yds, 0.2 TD",
      "games": [
+      {
+       "date": "2026-12-13",
+       "home": true,
+       "opp": "HOU",
+       "result": "W",
+       "cells": [
+        "4",
+        "5",
+        "48",
+        "0"
+       ]
+      },
       {
        "date": "2026-12-06",
        "home": false,
@@ -325,26 +337,26 @@
         "83",
         "1"
        ]
-      },
-      {
-       "date": "2026-11-08",
-       "home": true,
-       "opp": "LAR",
-       "result": "L",
-       "cells": [
-        "3",
-        "5",
-        "51",
-        "0"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "HOU",
-     "n": 2,
-     "text": "avg 5.5 rec, 77 yds, 0.5 TD",
+     "n": 3,
+     "text": "avg 5 rec, 67.3 yds, 0.3 TD",
      "games": [
+      {
+       "date": "2026-12-13",
+       "home": true,
+       "opp": "HOU",
+       "result": "W",
+       "cells": [
+        "4",
+        "5",
+        "48",
+        "0"
+       ]
+      },
       {
        "date": "2026-01-18",
        "home": true,
@@ -430,7 +442,7 @@
     "sims": 1000,
     "weather_factor": 0.97,
     "opp_factor": 1.03,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -480,12 +492,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 48,
-    "wind": 9,
-    "gust": 17,
-    "rain": 35
+    "temp": 46,
+    "wind": 5,
+    "gust": 10,
+    "rain": 42
    },
-   "weather_text": "48\u00b0F, wind 9 mph, 35% rain",
+   "weather_text": "46\u00b0F, wind 5 mph, 42% rain",
    "arena": "Huntington Bank Field",
    "location": "Cleveland, OH",
    "categories": [
@@ -505,8 +517,20 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 0.6 rec, 4.6 yds, 0 TD",
+     "text": "avg 0.4 rec, 2.8 yds, 0 TD",
      "games": [
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "CLE",
+       "result": "L",
+       "cells": [
+        "0",
+        "2",
+        "0",
+        "0"
+       ]
+      },
       {
        "date": "2026-12-06",
        "home": true,
@@ -554,26 +578,26 @@
         "0",
         "0"
        ]
-      },
-      {
-       "date": "2026-11-01",
-       "home": false,
-       "opp": "TB",
-       "result": "L",
-       "cells": [
-        "1",
-        "1",
-        "9",
-        "0"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "CLE",
-     "n": 1,
-     "text": "avg 2 rec, 38 yds, 0 TD",
+     "n": 2,
+     "text": "avg 1 rec, 19 yds, 0 TD",
      "games": [
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "CLE",
+       "result": "L",
+       "cells": [
+        "0",
+        "2",
+        "0",
+        "0"
+       ]
+      },
       {
        "date": "2025-10-26",
        "home": true,
@@ -663,12 +687,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 81,
-    "wind": 16,
-    "gust": 25,
-    "rain": 6
+    "temp": 77,
+    "wind": 14,
+    "gust": 29,
+    "rain": 14
    },
-   "weather_text": "81\u00b0F, wind 16 mph",
+   "weather_text": "77\u00b0F, wind 14 mph",
    "arena": "Hard Rock Stadium",
    "location": "Miami Gardens, FL",
    "categories": [
@@ -689,8 +713,21 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 22.8 rush yds, 0.2 TD, 1 rec",
+     "text": "avg 24.6 rush yds, 0 TD, 0.6 rec",
      "games": [
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "4",
+        "15",
+        "0",
+        "1",
+        "5"
+       ]
+      },
       {
        "date": "2026-12-06",
        "home": true,
@@ -742,27 +779,28 @@
         "0",
         "0"
        ]
-      },
-      {
-       "date": "2023-11-19",
-       "home": true,
-       "opp": "LV",
-       "result": "W",
-       "cells": [
-        "3",
-        "6",
-        "1",
-        "3",
-        "25"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "MIA",
-     "n": 0,
-     "text": "",
-     "games": [],
+     "n": 1,
+     "text": "avg 15 rush yds, 0 TD, 1 rec",
+     "games": [
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "4",
+        "15",
+        "0",
+        "1",
+        "5"
+       ]
+      }
+     ],
      "note": "No games vs MIA in his NFL career so far."
     }
    },
@@ -823,7 +861,7 @@
     "sims": 1000,
     "weather_factor": 0.88,
     "opp_factor": 1.08,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -865,12 +903,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 53,
-    "wind": 9,
-    "gust": 16,
+    "temp": 51,
+    "wind": 4,
+    "gust": 18,
     "rain": 1
    },
-   "weather_text": "53\u00b0F, wind 9 mph",
+   "weather_text": "51\u00b0F, wind 4 mph",
    "arena": "MetLife Stadium",
    "location": "East Rutherford, NJ",
    "categories": [
@@ -879,7 +917,7 @@
    "summary": "Faces the Broncos, who released him.",
    "score": 4.0,
    "stats": {},
-   "status_note": "",
+   "status_note": "Out",
    "espn_url": "https://www.espn.com/nfl/player/_/id/3134353",
    "recent": {
     "cols": [
@@ -1048,12 +1086,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 49,
-    "wind": 5,
-    "gust": 15,
-    "rain": 51
+    "temp": 46,
+    "wind": 3,
+    "gust": 6,
+    "rain": 63
    },
-   "weather_text": "49\u00b0F, wind 5 mph, 51% rain",
+   "weather_text": "46\u00b0F, wind 3 mph, 63% rain",
    "arena": "Paycor Stadium",
    "location": "Cincinnati, OH",
    "categories": [
@@ -1156,12 +1194,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 54,
-    "wind": 9,
-    "gust": 17,
-    "rain": 2
+    "temp": 50,
+    "wind": 4,
+    "gust": 8,
+    "rain": 1
    },
-   "weather_text": "54\u00b0F, wind 9 mph",
+   "weather_text": "50\u00b0F, wind 4 mph",
    "arena": "M&T Bank Stadium",
    "location": "Baltimore, MD",
    "categories": [
@@ -1182,8 +1220,21 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 0 rush yds, 0 TD, 0.2 rec",
+     "text": "avg 4.8 rush yds, 0 TD, 0.2 rec",
      "games": [
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "BAL",
+       "result": "W",
+       "cells": [
+        "4",
+        "24",
+        "0",
+        "0",
+        "0"
+       ]
+      },
       {
        "date": "2026-12-06",
        "home": true,
@@ -1235,27 +1286,27 @@
         "0",
         "0"
        ]
-      },
-      {
-       "date": "2026-11-01",
-       "home": true,
-       "opp": "ATL",
-       "result": "W",
-       "cells": [
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "BAL",
-     "n": 1,
-     "text": "avg 29 rush yds, 0 TD, 1 rec",
+     "n": 2,
+     "text": "avg 26.5 rush yds, 0 TD, 0.5 rec",
      "games": [
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "BAL",
+       "result": "W",
+       "cells": [
+        "4",
+        "24",
+        "0",
+        "0",
+        "0"
+       ]
+      },
       {
        "date": "2024-10-21",
        "home": true,
@@ -1344,12 +1395,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 53,
-    "wind": 9,
-    "gust": 16,
+    "temp": 51,
+    "wind": 4,
+    "gust": 18,
     "rain": 1
    },
-   "weather_text": "53\u00b0F, wind 9 mph",
+   "weather_text": "51\u00b0F, wind 4 mph",
    "arena": "MetLife Stadium",
    "location": "East Rutherford, NJ",
    "categories": [
@@ -1372,6 +1423,19 @@
      "n": 5,
      "text": "avg 1 rush yds, 0.2 TD, 0 rec",
      "games": [
+      {
+       "date": "2026-12-13",
+       "home": true,
+       "opp": "DEN",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
       {
        "date": "2026-11-29",
        "home": false,
@@ -1423,11 +1487,18 @@
         "0",
         "0"
        ]
-      },
+      }
+     ]
+    },
+    "vs": {
+     "opp": "DEN",
+     "n": 3,
+     "text": "avg 0 rush yds, 0 TD, 0.7 rec",
+     "games": [
       {
-       "date": "2026-11-01",
+       "date": "2026-12-13",
        "home": true,
-       "opp": "LV",
+       "opp": "DEN",
        "result": "L",
        "cells": [
         "0",
@@ -1436,14 +1507,7 @@
         "0",
         "0"
        ]
-      }
-     ]
-    },
-    "vs": {
-     "opp": "DEN",
-     "n": 2,
-     "text": "avg 0 rush yds, 0 TD, 1 rec",
-     "games": [
+      },
       {
        "date": "2025-10-12",
        "home": true,
@@ -1543,11 +1607,11 @@
    "weather": {
     "indoor": false,
     "temp": 58,
-    "wind": 8,
-    "gust": 14,
+    "wind": 7,
+    "gust": 10,
     "rain": 0
    },
-   "weather_text": "58\u00b0F, wind 8 mph",
+   "weather_text": "58\u00b0F, wind 7 mph",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "categories": [
@@ -1567,8 +1631,20 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 1.2 rec, 11.2 yds, 0 TD",
+     "text": "avg 0.8 rec, 7.6 yds, 0 TD",
      "games": [
+      {
+       "date": "2026-12-13",
+       "home": true,
+       "opp": "LAR",
+       "result": "W",
+       "cells": [
+        "1",
+        "1",
+        "16",
+        "0"
+       ]
+      },
       {
        "date": "2026-12-06",
        "home": false,
@@ -1616,26 +1692,26 @@
         "22",
         "0"
        ]
-      },
-      {
-       "date": "2026-09-20",
-       "home": true,
-       "opp": "MIA",
-       "result": "W",
-       "cells": [
-        "3",
-        "3",
-        "34",
-        "0"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "LAR",
-     "n": 3,
-     "text": "avg 2.7 rec, 41 yds, 0.3 TD",
+     "n": 4,
+     "text": "avg 2.2 rec, 34.8 yds, 0.2 TD",
      "games": [
+      {
+       "date": "2026-12-13",
+       "home": true,
+       "opp": "LAR",
+       "result": "W",
+       "cells": [
+        "1",
+        "1",
+        "16",
+        "0"
+       ]
+      },
       {
        "date": "2026-09-10",
        "home": true,
@@ -1727,7 +1803,7 @@
     "sims": 1000,
     "weather_factor": 0.97,
     "opp_factor": 0.9,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -1764,12 +1840,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 52,
-    "wind": 8,
-    "gust": 19,
-    "rain": 1
+    "temp": 49,
+    "wind": 2,
+    "gust": 10,
+    "rain": 0
    },
-   "weather_text": "52\u00b0F, wind 8 mph",
+   "weather_text": "49\u00b0F, wind 2 mph",
    "arena": "Lincoln Financial Field",
    "location": "Philadelphia, PA",
    "categories": [
@@ -1789,8 +1865,20 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 2.4 rec, 26.2 yds, 0.2 TD",
+     "text": "avg 2.6 rec, 34.4 yds, 0.4 TD",
      "games": [
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "PHI",
+       "result": "W",
+       "cells": [
+        "1",
+        "2",
+        "41",
+        "1"
+       ]
+      },
       {
        "date": "2026-11-29",
        "home": true,
@@ -1838,26 +1926,27 @@
         "93",
         "1"
        ]
-      },
-      {
-       "date": "2023-12-25",
-       "home": true,
-       "opp": "NYG",
-       "result": "W",
-       "cells": [
-        "0",
-        "0",
-        "0",
-        "0"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "PHI",
-     "n": 0,
-     "text": "",
-     "games": [],
+     "n": 1,
+     "text": "avg 1 rec, 41 yds, 1 TD",
+     "games": [
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "PHI",
+       "result": "W",
+       "cells": [
+        "1",
+        "2",
+        "41",
+        "1"
+       ]
+      }
+     ],
      "note": "No games vs PHI in his NFL career so far."
     }
    },
@@ -1929,12 +2018,12 @@
    "tip_utc": "2026-12-13T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 49,
-    "wind": 5,
-    "gust": 15,
-    "rain": 51
+    "temp": 46,
+    "wind": 3,
+    "gust": 6,
+    "rain": 63
    },
-   "weather_text": "49\u00b0F, wind 5 mph, 51% rain",
+   "weather_text": "46\u00b0F, wind 3 mph, 63% rain",
    "arena": "Paycor Stadium",
    "location": "Cincinnati, OH",
    "categories": [
@@ -1955,8 +2044,21 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 32.8 rush yds, 0.4 TD, 1.6 rec",
+     "text": "avg 27 rush yds, 0.4 TD, 1.8 rec",
      "games": [
+      {
+       "date": "2026-12-13",
+       "home": true,
+       "opp": "KC",
+       "result": "W",
+       "cells": [
+        "6",
+        "14",
+        "0",
+        "1",
+        "7"
+       ]
+      },
       {
        "date": "2026-12-06",
        "home": false,
@@ -2008,27 +2110,27 @@
         "4",
         "25"
        ]
-      },
-      {
-       "date": "2026-11-08",
-       "home": true,
-       "opp": "ATL",
-       "result": "W",
-       "cells": [
-        "11",
-        "43",
-        "0",
-        "0",
-        "0"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "KC",
      "n": 5,
-     "text": "avg 26.6 rush yds, 0.4 TD, 3.2 rec",
+     "text": "avg 29.4 rush yds, 0.2 TD, 2.8 rec",
      "games": [
+      {
+       "date": "2026-12-13",
+       "home": true,
+       "opp": "KC",
+       "result": "W",
+       "cells": [
+        "6",
+        "14",
+        "0",
+        "1",
+        "7"
+       ]
+      },
       {
        "date": "2023-10-29",
        "home": true,
@@ -2079,19 +2181,6 @@
         "0",
         "6",
         "49"
-       ]
-      },
-      {
-       "date": "2022-01-30",
-       "home": false,
-       "opp": "KC",
-       "result": "W",
-       "cells": [
-        "0",
-        "0",
-        "1",
-        "3",
-        "43"
        ]
       }
      ],
@@ -2155,7 +2244,7 @@
     "sims": 1000,
     "weather_factor": 1.0,
     "opp_factor": 0.93,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -2203,7 +2292,7 @@
    "summary": "Birthday game.",
    "score": 1.0,
    "stats": {},
-   "status_note": "Questionable",
+   "status_note": "",
    "espn_url": "https://www.espn.com/nfl/player/_/id/4432665",
    "recent": {
     "cols": [
@@ -2214,8 +2303,20 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 5.2 rec, 72.8 yds, 0.6 TD",
+     "text": "avg 5 rec, 69.8 yds, 0.6 TD",
      "games": [
+      {
+       "date": "2026-12-13",
+       "home": true,
+       "opp": "LAC",
+       "result": "L",
+       "cells": [
+        "3",
+        "7",
+        "55",
+        "0"
+       ]
+      },
       {
        "date": "2026-11-15",
        "home": true,
@@ -2263,26 +2364,26 @@
         "73",
         "0"
        ]
-      },
-      {
-       "date": "2026-10-18",
-       "home": true,
-       "opp": "BUF",
-       "result": "L",
-       "cells": [
-        "4",
-        "9",
-        "70",
-        "0"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "LAC",
-     "n": 4,
-     "text": "avg 4.8 rec, 52.2 yds, 0.8 TD",
+     "n": 5,
+     "text": "avg 4.4 rec, 52.8 yds, 0.6 TD",
      "games": [
+      {
+       "date": "2026-12-13",
+       "home": true,
+       "opp": "LAC",
+       "result": "L",
+       "cells": [
+        "3",
+        "7",
+        "55",
+        "0"
+       ]
+      },
       {
        "date": "2025-11-30",
        "home": false,
@@ -2386,7 +2487,7 @@
     "sims": 1000,
     "weather_factor": 1.0,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -2421,12 +2522,12 @@
    "tip_utc": "2026-12-13T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 47,
-    "wind": 5,
-    "gust": 8,
-    "rain": 68
+    "temp": 45,
+    "wind": 4,
+    "gust": 10,
+    "rain": 57
    },
-   "weather_text": "47\u00b0F, wind 5 mph, 68% rain",
+   "weather_text": "45\u00b0F, wind 4 mph, 57% rain",
    "arena": "Lumen Field",
    "location": "Seattle, WA",
    "categories": [
@@ -2446,9 +2547,22 @@
      "RUSH"
     ],
     "form": {
-     "n": 3,
+     "n": 4,
      "text": "avg 0 pass yds, 0 TD, 0 INT",
      "games": [
+      {
+       "date": "2026-12-13",
+       "home": true,
+       "opp": "NYG",
+       "result": "W",
+       "cells": [
+        "0/1",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
       {
        "date": "2025-10-05",
        "home": true,
@@ -2492,9 +2606,23 @@
     },
     "vs": {
      "opp": "NYG",
-     "n": 0,
-     "text": "",
-     "games": [],
+     "n": 1,
+     "text": "avg 0 pass yds, 0 TD, 0 INT",
+     "games": [
+      {
+       "date": "2026-12-13",
+       "home": true,
+       "opp": "NYG",
+       "result": "W",
+       "cells": [
+        "0/1",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ],
      "note": "No games vs NYG in his NFL career so far."
     }
    },
@@ -2547,6 +2675,13 @@
   }
  ],
  "matchups": [
+  {
+   "away": "BUF",
+   "home": "GB",
+   "tip": "8:20 PM ET",
+   "away_logo": "img/nfl/teams/BUF.png",
+   "home_logo": "img/nfl/teams/GB.png"
+  },
   {
    "away": "KC",
    "home": "CIN",
@@ -2630,15 +2765,8 @@
    "tip": "4:25 PM ET",
    "away_logo": "img/nfl/teams/NYG.png",
    "home_logo": "img/nfl/teams/SEA.png"
-  },
-  {
-   "away": "BUF",
-   "home": "GB",
-   "tip": "8:20 PM ET",
-   "away_logo": "img/nfl/teams/BUF.png",
-   "home_logo": "img/nfl/teams/GB.png"
   }
  ],
  "warnings": [],
- "generated_at": "2026-12-13T09:23:23+00:00"
+ "generated_at": "2026-12-14T04:23:06+00:00"
 }
