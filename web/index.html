@@ -122,6 +122,9 @@ svg.i{width:1.1em;height:1.1em;flex:none;fill:none;stroke:currentColor;stroke-wi
 .espn{display:inline-flex;align-items:center;gap:6px;flex:none;align-self:flex-start;font-weight:600;font-size:14px;color:var(--ink);
   text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:6px 10px;background:var(--surface)}
 .espn:hover{border-color:var(--ink)}
+.acts{display:flex;gap:6px;flex:none;align-self:flex-start}
+button.espn{font:600 14px var(--font-body);cursor:pointer}
+.sharebtn[data-busy]{opacity:.6;pointer-events:none}
 .why{margin:6px 14px 8px;font-weight:500;text-wrap:pretty}
 
 .flag{margin:0 14px 10px;padding:8px 10px;border-radius:8px;background:var(--bg-t);color:var(--ink);border-left:4px solid var(--c)}
@@ -194,7 +197,8 @@ th{color:var(--muted);font-weight:600}
   .bar{gap:6px;margin-bottom:6px}
   select,input,button{min-height:38px;padding:6px 9px}
   #cats .chip{padding:5px 9px;gap:5px;font-size:15px}
-  .espn span{display:none}
+  a.espn span{display:none}
+  .sharebtn{padding:6px 9px}
   .who h2{font-size:24px}
   .game .when{margin-left:0;text-align:left;flex-basis:100%}
 }
@@ -779,6 +783,83 @@ document.addEventListener("keydown",ev=>{
   const tabs=[...b.parentElement.querySelectorAll(".atab")],i=tabs.indexOf(b),nx=tabs[(i+(ev.key==="ArrowRight"?1:tabs.length-1))%tabs.length];
   nx.focus();nx.click();ev.preventDefault();
 });
+
+// ---- share picture: drawn in the browser, so it costs nothing and always matches the card on screen
+const CATCOL={Revenge:"#e5484d",Hometown:"#2fa36b",Birthday:"#e5a50a",Holiday:"#8e6bd8",History:"#4c8df6",Milestone:"#1fb5cc"};
+function wrapText(ctx,text,maxW,maxLines){
+  const words=String(text).split(/\s+/),lines=[];let cur="";
+  for(const w of words){const t=cur?cur+" "+w:w;if(ctx.measureText(t).width>maxW&&cur){lines.push(cur);cur=w}else cur=t}
+  if(cur)lines.push(cur);
+  if(lines.length>maxLines){lines.length=maxLines;let l=lines[maxLines-1];while(l&&ctx.measureText(l+"…").width>maxW)l=l.slice(0,-1);lines[maxLines-1]=l.replace(/[ ,.;:]+$/,"")+"…"}
+  return lines;
+}
+function loadImg(src){return new Promise(res=>{if(!src)return res(null);const i=new Image();i.onload=()=>res(i);i.onerror=()=>res(null);i.src=src})}
+async function shareImage(e){
+  await Promise.all([document.fonts.load('800 80px "Barlow Condensed"'),document.fonts.load('700 40px "Barlow Condensed"'),document.fonts.load('500 30px Barlow')]).catch(()=>{});
+  const W=1200,H=675,c=document.createElement("canvas");c.width=W;c.height=H;const x=c.getContext("2d");
+  const main=CATS.find(k=>e.tags.some(t=>t.category===k))||"History",col=CATCOL[main]||"#4c8df6";
+  const tc=e.team_color||(TEAMC[e.team]||["#2a3340"])[0];
+  const g=x.createLinearGradient(0,0,W,H);g.addColorStop(0,tc);g.addColorStop(.55,"#121821");g.addColorStop(1,"#0b0f15");x.fillStyle=g;x.fillRect(0,0,W,H);
+  x.fillStyle=col;x.fillRect(0,0,16,H);
+  const [shot,logo,oppLogo]=await Promise.all([loadImg(e.headshot),loadImg(e.team_logo),loadImg(e.opponent_logo)]);
+  // headshot in a ring
+  const cx=270,cy=300,r=190;
+  x.save();x.beginPath();x.arc(cx,cy,r,0,7);x.fillStyle="rgba(255,255,255,.12)";x.fill();x.lineWidth=8;x.strokeStyle=col;x.stroke();x.clip();
+  if(shot){const k=Math.max(2*r/shot.width,2*r/shot.height);const w=shot.width*k,h=shot.height*k;x.drawImage(shot,cx-w/2,cy+r-h,w,h)}
+  else{x.fillStyle="#fff";x.font='800 120px "Barlow Condensed",sans-serif';x.textAlign="center";x.fillText(initials(e.name),cx,cy+40);x.textAlign="left"}
+  x.restore();
+  const L=520,maxW=W-L-60;
+  x.fillStyle=col;x.font='800 40px "Barlow Condensed",sans-serif';x.textBaseline="alphabetic";
+  const label=e.tags.filter(t=>CATS.includes(t.category)).map(t=>t.category).filter((v,i,a)=>a.indexOf(v)===i).slice(0,3).join(" · ").toUpperCase();
+  x.fillText(label,L,110);
+  let size=104;x.font=`800 ${size}px "Barlow Condensed",sans-serif`;
+  while(x.measureText(e.name.toUpperCase()).width>maxW&&size>56){size-=4;x.font=`800 ${size}px "Barlow Condensed",sans-serif`}
+  x.fillStyle="#fff";x.fillText(e.name.toUpperCase(),L,110+size+6);
+  const t0=e.tags.find(t=>t.category===main)||e.tags[0]||{};
+  const head=t0.headline||t0.detail||e.summary||"";
+  x.font='500 38px Barlow,sans-serif';x.fillStyle="rgba(255,255,255,.94)";
+  let y=110+size+70;
+  for(const l of wrapText(x,head,maxW,3)){x.fillText(l,L,y);y+=50}
+  const t1=e.tags.find(t=>t.category!==main&&CATS.includes(t.category));
+  if(t1){x.font='500 29px Barlow,sans-serif';x.fillStyle="rgba(255,255,255,.72)";y+=8;
+    for(const l of wrapText(x,`Also ${t1.category.toLowerCase()}: ${t1.headline||t1.detail||""}`,maxW,2)){x.fillText(l,L,y);y+=38}}
+  // matchup bar
+  const by=H-118;x.fillStyle="rgba(0,0,0,.35)";x.fillRect(L-20,by,W-L+20,70);
+  const lh=46;let lx=L;if(logo){x.drawImage(logo,lx,by+12,lh,lh);lx+=lh+10}
+  x.fillStyle="#fff";x.font='700 36px "Barlow Condensed",sans-serif';const vs=` ${e.home_away==="home"?"vs":"@"} `;
+  x.fillText(e.team,lx,by+48);lx+=x.measureText(e.team).width;x.fillStyle="rgba(255,255,255,.6)";x.fillText(vs,lx,by+48);lx+=x.measureText(vs).width;
+  if(oppLogo){x.drawImage(oppLogo,lx,by+12,lh,lh);lx+=lh+10}
+  x.fillStyle="#fff";x.fillText(e.opponent,lx,by+48);lx+=x.measureText(e.opponent).width;
+  x.fillStyle="rgba(255,255,255,.75)";x.font='600 30px Barlow,sans-serif';x.fillText(`   ${e.tip}`,lx,by+46);
+  // brand
+  x.fillStyle="#fff";x.font='800 34px "Barlow Condensed",sans-serif';x.fillText("BACKSTORY SPORTS",60,H-34);
+  x.fillStyle="rgba(255,255,255,.7)";x.font='500 26px Barlow,sans-serif';x.textAlign="right";x.fillText("backstorysports.com",W-48,H-34);x.textAlign="left";
+  const blob=await new Promise(r=>c.toBlob(r,"image/png"));
+  return {blob,head,main};
+}
+function shareText(e,head){
+  const url=`https://backstorysports.com/#/${sport}/${e.player_id}?d=${slate.date}`;
+  const body=`${e.name}: ${head} ${e.team} ${e.home_away==="home"?"vs":"@"} ${e.opponent}, ${e.tip}.`;
+  return {text:body.length>235?body.slice(0,232)+"…":body,url};
+}
+document.addEventListener("click",async ev=>{
+  const b=ev.target.closest(".sharebtn[data-share]");if(!b||!slate)return;
+  const e=slate.entries.find(z=>String(z.player_id)===b.dataset.share);if(!e)return;
+  b.dataset.busy="1";const lab=b.querySelector("span");const old=lab.textContent;lab.textContent="Making…";
+  try{
+    const {blob,head}=await shareImage(e),{text,url}=shareText(e,head);
+    const file=new File([blob],`${e.name.replace(/[^A-Za-z]+/g,"-")}-backstory.png`,{type:"image/png"});
+    const full=`${text}\n${url}`;
+    if(navigator.canShare&&navigator.canShare({files:[file]})){
+      try{await navigator.share({files:[file],text:full});lab.textContent="Shared";}catch(err){lab.textContent=err&&err.name==="AbortError"?old:"Saved";}
+    }else{
+      const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=file.name;document.body.appendChild(a);a.click();a.remove();
+      let ok=false;try{await navigator.clipboard.writeText(full);ok=true}catch(_){}
+      lab.textContent=ok?"Saved + text copied":"Saved";
+    }
+  }catch(err){lab.textContent="Try again"}
+  setTimeout(()=>{lab.textContent=old;delete b.dataset.busy},2200);
+});
 function card(e){
   const main=CATS.find(c=>e.tags.some(t=>t.category===c));
   const why=e.summary||e.tags.map(t=>t.headline||t.detail).join(" ");
@@ -790,7 +871,7 @@ function card(e){
       <div class="when">${esc(e.tip)}, ${esc(e.arena||e.location)}${e.weather_text?` · <a class="wx" href="#/weather/${esc(e.game_id)}" title="Open the full weather report for this game">${esc(e.weather_text)} \u203a</a>`:""}</div></div>
     <div class="player"><div class="shot"${e.team_logo?` style="--lg:url('${esc(e.team_logo)}')"`:""}><span>${esc(initials(e.name))}</span>${e.headshot?`<img src="${esc(e.headshot)}" alt="" loading="lazy" onerror="this.remove()">`:""}</div>
       <div class="who"><h2>${esc(e.name)}</h2><div class="id"><span class="pill"${pillFor(e)}>${logo(e.team_logo,"")}${esc(team)}</span>${pos?`<span class="pos">${esc(pos)}</span>`:""}${e.status_note?`<span class="snote" data-s="${esc(e.status_note.toLowerCase().replace(/[^a-z]+/g,"-"))}"${e.injury&&e.injury.note?` title="${esc(e.injury.note)}"`:""}>${esc(e.status_note)}</span>`:""}</div></div>
-      ${e.espn_url?`<a class="espn" href="${esc(e.espn_url)}" target="_blank" rel="noopener" aria-label="${esc(e.name)} on ESPN">${icon("link")}<span>ESPN</span></a>`:""}</div>
+      <div class="acts"><button type="button" class="espn sharebtn" data-share="${esc(e.player_id)}" title="Make a picture and post text to share this" aria-label="Share ${esc(e.name)}"><span>Share</span></button>${e.espn_url?`<a class="espn" href="${esc(e.espn_url)}" target="_blank" rel="noopener" aria-label="${esc(e.name)} on ESPN">${icon("link")}<span>ESPN</span></a>`:""}</div></div>
     <p class="why">${esc(why)}</p>
     ${mpRow(e)}
     ${flagTabs(e)}${careerBox(e)}${recent(e)}</article>`;

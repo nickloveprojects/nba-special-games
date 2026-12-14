@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
@@ -72,5 +72,16 @@ jobs:
         with:
           path: web
 
+      # GitHub's publish step fails now and then for reasons on their side ("no artifacts found", "try again later").
+      # The site data is already saved at this point, so try again after a pause instead of leaving the site stale.
       - id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - name: Publish again after a pause
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 90
+
+      - id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
