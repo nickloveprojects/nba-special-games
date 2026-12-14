@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "generated_at": "2026-12-14T04:22:10Z",
+ "generated_at": "2026-12-14T05:50:56Z",
  "season": "2026-27",
  "games": 11,
  "entries": [
@@ -2657,7 +2657,7 @@
    "matchup": {
     "notes": {
      "pts": "UTA gives up the 6th-most points to guards (59.5 a game, 26 games).",
-     "reb": "UTA gives up the 18th-most rebounds to guards (14.5 a game, 26 games).",
+     "reb": "UTA gives up the 17th-most rebounds to guards (14.5 a game, 26 games).",
      "ast": "UTA gives up the 23rd-most assists to guards (13.8 a game, 26 games)."
     },
     "group": "G",
@@ -2671,7 +2671,7 @@
      },
      "reb": {
       "value": 14.5,
-      "rank": 18,
+      "rank": 17,
       "of": 30,
       "color": "yellow"
      },
@@ -2682,7 +2682,7 @@
       "color": "red"
      }
     },
-    "score": 49,
+    "score": 51,
     "grade": "C",
     "color": "yellow",
     "best": "pts",
@@ -2975,7 +2975,7 @@
    "opponent_logo": "img/teams/ORL.png",
    "matchup": {
     "notes": {
-     "pts": "ORL gives up the 7th-most points to forwards (44.7 a game, 23 games).",
+     "pts": "ORL gives up the 6th-most points to forwards (44.7 a game, 23 games).",
      "reb": "ORL gives up the 28th-most rebounds to forwards (16.1 a game, 23 games).",
      "ast": "ORL gives up the 2nd-most assists to forwards (9.3 a game, 23 games)."
     },
@@ -2984,7 +2984,7 @@
     "stats": {
      "pts": {
       "value": 44.7,
-      "rank": 7,
+      "rank": 6,
       "of": 30,
       "color": "green"
      },
@@ -3001,7 +3001,7 @@
       "color": "green"
      }
     },
-    "score": 61,
+    "score": 62,
     "grade": "B",
     "color": "yellow",
     "best": "ast",
@@ -3329,7 +3329,7 @@
     "notes": {
      "pts": "PHI gives up the 18th-most points to guards (54.9 a game, 26 games).",
      "reb": "PHI gives up the 1st-most rebounds to guards (17.9 a game, 26 games).",
-     "ast": "PHI gives up the 13th-most assists to guards (15.5 a game, 26 games)."
+     "ast": "PHI gives up the 11th-most assists to guards (15.5 a game, 26 games)."
     },
     "group": "G",
     "games": 26,
@@ -3348,12 +3348,12 @@
      },
      "ast": {
       "value": 15.5,
-      "rank": 13,
+      "rank": 11,
       "of": 30,
       "color": "yellow"
      }
     },
-    "score": 67,
+    "score": 69,
     "grade": "B",
     "color": "green",
     "best": "reb",
@@ -3397,7 +3397,7 @@
     "games_used": 15,
     "minutes": 28,
     "sims": 1000,
-    "opp_factor": 0.99,
+    "opp_factor": 1.0,
     "locked": false
    }
   },
@@ -3827,7 +3827,7 @@
    "injury": {
     "status": "Out",
     "note": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",
-    "date": "2026-12-14T04:01Z"
+    "date": "2026-12-14T05:01Z"
    },
    "status_note": "Out",
    "career": [],
@@ -6039,37 +6039,37 @@
    "opponent_logo": "img/teams/NOP.png",
    "matchup": {
     "notes": {
-     "pts": "NOP gives up the 6th-most points to forwards (45.4 a game, 25 games).",
-     "reb": "NOP gives up the 1st-most rebounds to forwards (23.2 a game, 25 games).",
-     "ast": "NOP gives up the 5th-most assists to forwards (9.0 a game, 25 games)."
+     "pts": "NOP gives up the 6th-most points to forwards (44.7 a game, 26 games).",
+     "reb": "NOP gives up the 2nd-most rebounds to forwards (23.0 a game, 26 games).",
+     "ast": "NOP gives up the 5th-most assists to forwards (8.9 a game, 26 games)."
     },
     "group": "F",
-    "games": 25,
+    "games": 26,
     "stats": {
      "pts": {
-      "value": 45.4,
+      "value": 44.7,
       "rank": 6,
       "of": 30,
       "color": "green"
      },
      "reb": {
-      "value": 23.2,
-      "rank": 1,
+      "value": 23.0,
+      "rank": 2,
       "of": 30,
       "color": "green"
      },
      "ast": {
-      "value": 9.0,
+      "value": 8.9,
       "rank": 5,
       "of": 30,
       "color": "green"
      }
     },
-    "score": 90,
+    "score": 89,
     "grade": "A",
     "color": "green",
     "best": "reb",
-    "note": "NOP gives up the 1st-most rebounds to forwards (23.2 a game, 25 games)."
+    "note": "NOP gives up the 2nd-most rebounds to forwards (23.0 a game, 26 games)."
    },
    "injury": null,
    "status_note": null,
@@ -9006,37 +9006,37 @@
    "opponent_logo": "img/teams/BOS.png",
    "matchup": {
     "notes": {
-     "pts": "BOS gives up the 2nd-most points to forwards (46.4 a game, 26 games).",
-     "reb": "BOS gives up the 2nd-most rebounds to forwards (23.1 a game, 26 games).",
-     "ast": "BOS gives up the 6th-most assists to forwards (8.9 a game, 26 games)."
+     "pts": "BOS gives up the 3rd-most points to forwards (46.4 a game, 26 games).",
+     "reb": "BOS gives up the 1st-most rebounds to forwards (23.1 a game, 26 games).",
+     "ast": "BOS gives up the 5th-most assists to forwards (8.9 a game, 26 games)."
     },
     "group": "F",
     "games": 26,
     "stats": {
      "pts": {
       "value": 46.4,
-      "rank": 2,
+      "rank": 3,
       "of": 30,
       "color": "green"
      },
      "reb": {
       "value": 23.1,
-      "rank": 2,
+      "rank": 1,
       "of": 30,
       "color": "green"
      },
      "ast": {
       "value": 8.9,
-      "rank": 6,
+      "rank": 5,
       "of": 30,
       "color": "green"
      }
     },
-    "score": 92,
+    "score": 93,
     "grade": "A",
     "color": "green",
-    "best": "pts",
-    "note": "BOS gives up the 2nd-most points to forwards (46.4 a game, 26 games)."
+    "best": "reb",
+    "note": "BOS gives up the 1st-most rebounds to forwards (23.1 a game, 26 games)."
    },
    "injury": null,
    "status_note": null,
@@ -9584,7 +9584,7 @@
     "notes": {
      "pts": "DAL gives up the 24th-most points to centers (12.4 a game, 23 games).",
      "reb": "DAL gives up the 13th-most rebounds to centers (10.4 a game, 23 games).",
-     "ast": "DAL gives up the 17th-most assists to centers (2.8 a game, 23 games)."
+     "ast": "DAL gives up the 18th-most assists to centers (2.8 a game, 23 games)."
     },
     "group": "C",
     "games": 23,
@@ -9603,12 +9603,12 @@
      },
      "ast": {
       "value": 2.8,
-      "rank": 17,
+      "rank": 18,
       "of": 30,
       "color": "yellow"
      }
     },
-    "score": 41,
+    "score": 40,
     "grade": "C",
     "color": "yellow",
     "best": "reb",
@@ -10286,37 +10286,37 @@
    "opponent_logo": "img/teams/NOP.png",
    "matchup": {
     "notes": {
-     "pts": "NOP gives up the 2nd-most points to guards (61.6 a game, 25 games).",
-     "reb": "NOP gives up the 28th-most rebounds to guards (13.0 a game, 25 games).",
-     "ast": "NOP gives up the 10th-most assists to guards (15.7 a game, 25 games)."
+     "pts": "NOP gives up the 2nd-most points to guards (61.7 a game, 26 games).",
+     "reb": "NOP gives up the 28th-most rebounds to guards (13.3 a game, 26 games).",
+     "ast": "NOP gives up the 11th-most assists to guards (15.5 a game, 26 games)."
     },
     "group": "G",
-    "games": 25,
+    "games": 26,
     "stats": {
      "pts": {
-      "value": 61.6,
+      "value": 61.7,
       "rank": 2,
       "of": 30,
       "color": "green"
      },
      "reb": {
-      "value": 13.0,
+      "value": 13.3,
       "rank": 28,
       "of": 30,
       "color": "red"
      },
      "ast": {
-      "value": 15.7,
-      "rank": 10,
+      "value": 15.5,
+      "rank": 11,
       "of": 30,
-      "color": "green"
+      "color": "yellow"
      }
     },
-    "score": 57,
+    "score": 56,
     "grade": "C",
     "color": "yellow",
     "best": "pts",
-    "note": "NOP gives up the 2nd-most points to guards (61.6 a game, 25 games)."
+    "note": "NOP gives up the 2nd-most points to guards (61.7 a game, 26 games)."
    },
    "injury": null,
    "status_note": null,
