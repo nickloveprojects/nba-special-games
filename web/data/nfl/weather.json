@@ -1,6 +1,6 @@
 {
  "week": 14,
- "generated_at": "2026-12-14T05:52:06+00:00",
+ "generated_at": "2026-12-14T09:48:04+00:00",
  "games": [
   {
    "id": "401873123",
@@ -20,68 +20,70 @@
      {
       "utc": "2026-12-15T01:00Z",
       "temp": 67,
-      "feels": 70,
-      "humidity": 95,
-      "rain": 85,
-      "precip_in": 0.03,
-      "wind": 6,
-      "gust": 11,
-      "dir": 190,
-      "dir_txt": "S",
+      "feels": 67,
+      "humidity": 93,
+      "rain": 73,
+      "precip_in": 0.1,
+      "wind": 12,
+      "gust": 22,
+      "dir": 299,
+      "dir_txt": "WNW",
       "cloud": 100,
-      "cond": "Drizzle"
+      "cond": "Rain"
      },
      {
       "utc": "2026-12-15T02:00Z",
-      "temp": 67,
-      "feels": 70,
-      "humidity": 96,
+      "temp": 66,
+      "feels": 68,
+      "humidity": 92,
       "rain": 59,
-      "precip_in": 0.02,
-      "wind": 7,
-      "gust": 11,
-      "dir": 200,
-      "dir_txt": "SSW",
+      "precip_in": 0.0,
+      "wind": 5,
+      "gust": 14,
+      "dir": 340,
+      "dir_txt": "NNW",
       "cloud": 100,
-      "cond": "Light drizzle"
+      "cond": "Overcast"
      },
      {
       "utc": "2026-12-15T03:00Z",
       "temp": 66,
       "feels": 69,
-      "humidity": 93,
-      "rain": 45,
-      "precip_in": 0.0,
-      "wind": 5,
-      "gust": 8,
-      "dir": 245,
-      "dir_txt": "WSW",
+      "humidity": 96,
+      "rain": 36,
+      "precip_in": 0.09,
+      "wind": 4,
+      "gust": 9,
+      "dir": 271,
+      "dir_txt": "W",
       "cloud": 100,
-      "cond": "Overcast"
+      "cond": "Light rain"
      },
      {
       "utc": "2026-12-15T04:00Z",
       "temp": 65,
-      "feels": 68,
-      "humidity": 92,
-      "rain": 51,
-      "precip_in": 0.03,
-      "wind": 4,
-      "gust": 9,
-      "dir": 235,
-      "dir_txt": "SW",
+      "feels": 69,
+      "humidity": 96,
+      "rain": 48,
+      "precip_in": 0.0,
+      "wind": 2,
+      "gust": 4,
+      "dir": 163,
+      "dir_txt": "SSE",
       "cloud": 100,
-      "cond": "Drizzle"
+      "cond": "Overcast"
      }
     ],
     "effects": [
+     "Breezy (12 mph). A small trim is applied to passing and receiving projections.",
      "Wet conditions likely. This is not factored into projections: we found no reliable effect to measure."
     ],
     "impact": {
-     "pct": 0,
-     "level": "none",
+     "pct": 1,
+     "level": "minor",
      "drivers": [
-      "85% chance of precipitation (not scored)"
+      "wind up to 12 mph",
+      "73% chance of precipitation (not scored)"
      ]
     }
    }
