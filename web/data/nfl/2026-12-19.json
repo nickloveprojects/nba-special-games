@@ -1,0 +1,231 @@
+{
+ "date": "2026-12-19",
+ "sport": "nfl",
+ "week": 15,
+ "games": 2,
+ "entries": [
+  {
+   "player_id": 3915416,
+   "name": "DJ Moore",
+   "team": "BUF",
+   "team_name": "Bills",
+   "team_color": "#00338d",
+   "team_alt": "#d50a0a",
+   "opponent": "CHI",
+   "opponent_name": "Bears",
+   "opponent_color": "#0b1c3a",
+   "position": "WR",
+   "jersey": "2",
+   "home_away": "home",
+   "game_id": "401873126",
+   "game_kind": "Regular season",
+   "tip": "8:20 PM ET",
+   "tip_utc": "2026-12-20T01:20:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 30,
+    "wind": 3,
+    "gust": 3,
+    "rain": 8
+   },
+   "weather_text": "30\u00b0F, wind 3 mph",
+   "arena": "Highmark Stadium",
+   "location": "Orchard Park, NY",
+   "categories": [
+    "Revenge"
+   ],
+   "summary": "Faces the Bears, his former team.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/3915416",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 5 rec, 65.8 yds, 0.6 TD",
+     "games": [
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "GB",
+       "result": "W",
+       "cells": [
+        "7",
+        "8",
+        "98",
+        "1"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": false,
+       "opp": "NE",
+       "result": "L",
+       "cells": [
+        "4",
+        "5",
+        "35",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-26",
+       "home": true,
+       "opp": "KC",
+       "result": "W",
+       "cells": [
+        "2",
+        "6",
+        "15",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-22",
+       "home": true,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "8",
+        "10",
+        "91",
+        "1"
+       ]
+      },
+      {
+       "date": "2026-11-15",
+       "home": false,
+       "opp": "NYJ",
+       "result": "W",
+       "cells": [
+        "4",
+        "6",
+        "90",
+        "1"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "CHI",
+     "n": 1,
+     "text": "avg 5 rec, 93 yds, 0 TD",
+     "games": [
+      {
+       "date": "2020-10-18",
+       "home": true,
+       "opp": "CHI",
+       "result": "L",
+       "cells": [
+        "5",
+        "11",
+        "93",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs CHI in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "CHI gives up the 8th-most receiving yards to receivers (150.4 a game, 13 games).",
+     "rec": "CHI gives up the 14th-most catches to receivers (10.2 a game, 13 games)."
+    },
+    "group": "WR",
+    "games": 13,
+    "stats": {
+     "rec_yds": {
+      "value": 150.4,
+      "rank": 8,
+      "of": 32,
+      "color": "green"
+     },
+     "rec": {
+      "value": 10.2,
+      "rank": 14,
+      "of": 32,
+      "color": "yellow"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 68,
+    "grade": "B",
+    "color": "green",
+    "best": "rec_yds",
+    "note": "CHI gives up the 8th-most receiving yards to receivers (150.4 a game, 13 games)."
+   },
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 3.9,
+      "lo": 0.9,
+      "hi": 6.5
+     },
+     {
+      "label": "Rec yds",
+      "proj": 53,
+      "lo": 0,
+      "hi": 106
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 0.95,
+    "opp_factor": 1.0,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "unknown",
+     "confidence": "low",
+     "headline": "Former Bears player.",
+     "detail": "Played for the Bears from 2023 to 2025 (53 games).",
+     "how_left": "Played for the Bears from 2023 to 2025 (53 games). No trade or release is in ESPN's log, so how he left is not confirmed.",
+     "sources": [],
+     "when": "2025"
+    }
+   ],
+   "headshot": "img/nfl/players/3915416.png",
+   "team_logo": "img/nfl/teams/BUF.png",
+   "opponent_logo": "img/nfl/teams/CHI.png"
+  }
+ ],
+ "matchups": [
+  {
+   "away": "SEA",
+   "home": "PHI",
+   "tip": "5:00 PM ET",
+   "away_logo": "img/nfl/teams/SEA.png",
+   "home_logo": "img/nfl/teams/PHI.png"
+  },
+  {
+   "away": "CHI",
+   "home": "BUF",
+   "tip": "8:20 PM ET",
+   "away_logo": "img/nfl/teams/CHI.png",
+   "home_logo": "img/nfl/teams/BUF.png"
+  }
+ ],
+ "warnings": [
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Sicklerville%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22New+Jersey%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Jamestown%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22New+York%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Bel+Air%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Maryland%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Roseland%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22New+Jersey%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Washington%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Washington%2C+D.C.%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (Wikidata unavailable (skipped after repeated failures))"
+ ],
+ "generated_at": "2026-12-15T10:50:10+00:00"
+}

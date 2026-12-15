@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "generated_at": "2026-12-14T09:47:34Z",
+ "generated_at": "2026-12-15T10:43:57Z",
  "season": "2026-27",
  "games": 2,
  "entries": [
@@ -64,10 +64,10 @@
    ],
    "score": 45,
    "stats": {
-    "gp": 20,
+    "gp": 21,
     "min": 21.9,
-    "pts": 10.2,
-    "reb": 2.1,
+    "pts": 10.1,
+    "reb": 2.0,
     "ast": 2.2
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/3978",
@@ -330,17 +330,17 @@
    "categories": [
     "Milestone"
    ],
-   "summary": "Needs 18 REB to reach 5,000 career rebounds.",
+   "summary": "Needs 16 REB to reach 5,000 career rebounds.",
    "tags": [
     {
      "category": "Milestone",
      "kind": "round",
      "stat": "reb",
      "confidence": "high",
-     "headline": "Needs 18 REB to reach 5,000 career rebounds.",
-     "needed": 18,
-     "current": 4982,
-     "detail": "Harrison Barnes has 4,982 career regular-season rebounds. Totals are through the last finished game.",
+     "headline": "Needs 16 REB to reach 5,000 career rebounds.",
+     "needed": 16,
+     "current": 4984,
+     "detail": "Harrison Barnes has 4,984 career regular-season rebounds. Totals are through the last finished game.",
      "sources": [
       {
        "label": "ESPN career totals",
@@ -351,10 +351,10 @@
    ],
    "score": 30,
    "stats": {
-    "gp": 22,
-    "min": 13.9,
+    "gp": 23,
+    "min": 14.1,
     "pts": 4.8,
-    "reb": 1.2,
+    "reb": 1.3,
     "ast": 0.9
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/6578",
@@ -522,7 +522,7 @@
     "notes": {
      "pts": "CLE gives up the 17th-most points to forwards (41.8 a game, 25 games).",
      "reb": "CLE gives up the 30th-most rebounds to forwards (15.1 a game, 25 games).",
-     "ast": "CLE gives up the 16th-most assists to forwards (8.1 a game, 25 games)."
+     "ast": "CLE gives up the 17th-most assists to forwards (8.1 a game, 25 games)."
     },
     "group": "F",
     "games": 25,
@@ -541,16 +541,16 @@
      },
      "ast": {
       "value": 8.1,
-      "rank": 16,
+      "rank": 17,
       "of": 30,
       "color": "yellow"
      }
     },
-    "score": 31,
+    "score": 30,
     "grade": "D",
     "color": "red",
-    "best": "ast",
-    "note": "CLE gives up the 16th-most assists to forwards (8.1 a game, 25 games)."
+    "best": "pts",
+    "note": "CLE gives up the 17th-most points to forwards (41.8 a game, 25 games)."
    },
    "injury": null,
    "status_note": null,
@@ -762,8 +762,8 @@
    "opponent_logo": "img/teams/DEN.png",
    "matchup": {
     "notes": {
-     "pts": "DEN gives up the 27th-most points to guards (51.0 a game, 23 games).",
-     "reb": "DEN gives up the 18th-most rebounds to guards (14.4 a game, 23 games).",
+     "pts": "DEN gives up the 28th-most points to guards (51.0 a game, 23 games).",
+     "reb": "DEN gives up the 19th-most rebounds to guards (14.4 a game, 23 games).",
      "ast": "DEN gives up the 8th-most assists to guards (16.0 a game, 23 games)."
     },
     "group": "G",
@@ -771,13 +771,13 @@
     "stats": {
      "pts": {
       "value": 51.0,
-      "rank": 27,
+      "rank": 28,
       "of": 30,
       "color": "red"
      },
      "reb": {
       "value": 14.4,
-      "rank": 18,
+      "rank": 19,
       "of": 30,
       "color": "yellow"
      },
@@ -788,7 +788,7 @@
       "color": "green"
      }
     },
-    "score": 43,
+    "score": 40,
     "grade": "C",
     "color": "yellow",
     "best": "ast",
@@ -796,8 +796,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "Lillard (calf) has been ruled out for Saturday's game against the Hawks.",
-    "date": "2026-12-13T01:56Z"
+    "note": "Lillard (calf) is listed as doubtful for Tuesday's game versus Denver.",
+    "date": "2026-12-15T01:06Z"
    },
    "status_note": "Out",
    "career": [],
@@ -870,7 +870,7 @@
     "notes": {
      "pts": "CLE gives up the 17th-most points to forwards (41.8 a game, 25 games).",
      "reb": "CLE gives up the 30th-most rebounds to forwards (15.1 a game, 25 games).",
-     "ast": "CLE gives up the 16th-most assists to forwards (8.1 a game, 25 games)."
+     "ast": "CLE gives up the 17th-most assists to forwards (8.1 a game, 25 games)."
     },
     "group": "F",
     "games": 25,
@@ -889,21 +889,21 @@
      },
      "ast": {
       "value": 8.1,
-      "rank": 16,
+      "rank": 17,
       "of": 30,
       "color": "yellow"
      }
     },
-    "score": 31,
+    "score": 30,
     "grade": "D",
     "color": "red",
-    "best": "ast",
-    "note": "CLE gives up the 16th-most assists to forwards (8.1 a game, 25 games)."
+    "best": "pts",
+    "note": "CLE gives up the 17th-most points to forwards (41.8 a game, 25 games)."
    },
    "injury": {
     "status": "Out",
-    "note": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
-    "date": "2026-12-03T23:20Z"
+    "note": "Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+    "date": "2026-12-14T22:27Z"
    },
    "status_note": "Out",
    "career": [],

@@ -1,0 +1,208 @@
+{
+ "date": "2026-12-17",
+ "sport": "nfl",
+ "week": 15,
+ "games": 1,
+ "entries": [
+  {
+   "player_id": 15818,
+   "name": "Keenan Allen",
+   "team": "SF",
+   "team_name": "49ers",
+   "team_color": "#aa0000",
+   "team_alt": "#b3995d",
+   "opponent": "LAC",
+   "opponent_name": "Chargers",
+   "opponent_color": "#0080c6",
+   "position": "WR",
+   "jersey": "3",
+   "home_away": "away",
+   "game_id": "401873124",
+   "game_kind": "Regular season",
+   "tip": "8:15 PM ET",
+   "tip_utc": "2026-12-18T01:15:00+00:00",
+   "weather": {
+    "indoor": true,
+    "roof": "canopy"
+   },
+   "weather_text": "Covered, open sides: not adjusted",
+   "arena": "SoFi Stadium",
+   "location": "Inglewood, CA",
+   "categories": [
+    "Revenge"
+   ],
+   "summary": "Faces the Chargers, his former team.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/15818",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 4 rec, 48 yds, 0.2 TD",
+     "games": [
+      {
+       "date": "2026-12-13",
+       "home": true,
+       "opp": "LAR",
+       "result": "W",
+       "cells": [
+        "3",
+        "3",
+        "29",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": false,
+       "opp": "NYG",
+       "result": "W",
+       "cells": [
+        "7",
+        "7",
+        "99",
+        "1"
+       ]
+      },
+      {
+       "date": "2026-11-29",
+       "home": true,
+       "opp": "SEA",
+       "result": "W",
+       "cells": [
+        "2",
+        "3",
+        "13",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-22",
+       "home": true,
+       "opp": "MIN",
+       "result": "W",
+       "cells": [
+        "3",
+        "4",
+        "38",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-15",
+       "home": false,
+       "opp": "DAL",
+       "result": "W",
+       "cells": [
+        "5",
+        "7",
+        "61",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "LAC",
+     "n": 0,
+     "text": "",
+     "games": [],
+     "note": "No games vs LAC in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "LAC gives up the 22nd-most receiving yards to receivers (124.7 a game, 13 games).",
+     "rec": "LAC gives up the 26th-most catches to receivers (8.4 a game, 13 games)."
+    },
+    "group": "WR",
+    "games": 13,
+    "stats": {
+     "rec_yds": {
+      "value": 124.7,
+      "rank": 22,
+      "of": 32,
+      "color": "red"
+     },
+     "rec": {
+      "value": 8.4,
+      "rank": 26,
+      "of": 32,
+      "color": "red"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 26,
+    "grade": "D",
+    "color": "red",
+    "best": "rec_yds",
+    "note": "LAC gives up the 22nd-most receiving yards to receivers (124.7 a game, 13 games)."
+   },
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 3.2,
+      "lo": 1.6,
+      "hi": 5.6
+     },
+     {
+      "label": "Rec yds",
+      "proj": 41,
+      "lo": 4,
+      "hi": 97
+     }
+    ],
+    "games_used": 5,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 0.92,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "unknown",
+     "confidence": "low",
+     "headline": "Former Chargers player.",
+     "detail": "Played for the Chargers from 2019 to 2025 (88 games).",
+     "how_left": "Played for the Chargers from 2019 to 2025 (88 games). No trade or release is in ESPN's log, so how he left is not confirmed. His next signing was with the Colts (Aug 18, 2026).",
+     "sources": [],
+     "when": "2025"
+    }
+   ],
+   "headshot": "img/nfl/players/15818.png",
+   "team_logo": "img/nfl/teams/SF.png",
+   "opponent_logo": "img/nfl/teams/LAC.png"
+  }
+ ],
+ "matchups": [
+  {
+   "away": "SF",
+   "home": "LAC",
+   "tip": "8:15 PM ET",
+   "away_logo": "img/nfl/teams/SF.png",
+   "home_logo": "img/nfl/teams/LAC.png"
+  }
+ ],
+ "warnings": [
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Sicklerville%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22New+Jersey%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Jamestown%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22New+York%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Bel+Air%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Maryland%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Roseland%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22New+Jersey%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Washington%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Washington%2C+D.C.%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (Wikidata unavailable (skipped after repeated failures))"
+ ],
+ "generated_at": "2026-12-15T10:49:31+00:00"
+}
