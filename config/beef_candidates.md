@@ -1,91 +1,57 @@
-# Beef candidates (auto-generated 2026-12-14)
+# Beef candidates (auto-generated 2026-12-15)
 
-Window: 11 NBA games and 1 NFL game on Mon Dec 14, plus 2 NBA games on Tue Dec 15.
+Window: 2 NBA games on Tue Dec 15, 13 NBA games on Wed Dec 16, and 1 NFL game (Chargers-49ers) on Thu Dec 17.
 Nothing here is added to config/rivalries.yaml or config/rivalries_nfl.yaml; paste only what you approve.
-1 new candidate (item 1). Items 2-4 are carried over from earlier runs and are for TODAY.
-All players below were on the listed team's ESPN roster on Dec 14, 2026.
+2 new candidates (items 1-2), both for Wed Dec 16. Items from the Dec 14 run (Thompson/Alvarado, Portis/Powell, Curry/Stewart, Doncic/Fears) were for Dec 14 games and are dropped.
+Each team assignment below comes from data/nba.sqlite (last seen Oct 30 - Nov 1, 2026), not a live ESPN roster check, because the ESPN roster pages could not be fetched this run. Please confirm both players are active before pasting.
 
-## 1. Amen Thompson vs Jose Alvarado (NBA) (new)
-- Game: Knicks at Rockets, TODAY Mon 2026-12-14, 8:30 PM ET
+## 1. Scotty Pippen Jr. vs Myron Gardner (NBA)
+- Game: Heat at Grizzlies, Wed 2026-12-16, 8:00 PM ET (FedExForum)
 - Kind: Altercation
-- Reason (per sources): They scuffled during a Rockets-Pelicans preseason game on Oct. 14, 2025. Alvarado got a technical foul and Thompson a flagrant 1; neither was ejected.
+- Reason (per sources): In a Grizzlies-Heat game on Feb. 21, 2026, Gardner bumped Pippen from behind, Pippen shoved Gardner, both got technical fouls and were ejected, and the NBA fined each $35,000.
 - Sources:
-  - Larry Brown Sports, Oct 14, 2025: https://larrybrownsports.com/basketball/amen-thompson-jose-alvarado-fight-preseason/722279
-  - Sports Illustrated, Oct 15, 2025: https://www.si.com/nba/amen-thompson-jose-alvardo-get-into-heated-scuffle-in-rockets-pelicans-preseason-game
-- Note: preseason, 14 months old, and Alvarado was with New Orleans then.
+  - NBA Communications, Feb 23, 2026: https://pr.nba.com/scotty-pippen-jr-myron-gardner-fined/
+  - Fox Sports, updated Feb 23, 2026: https://www.foxsports.com/articles/nba/nba-fines-scotty-pippen-jr-and-myron-gardner-35000-each-for-scuffle-at-grizzliesheat-game
+- Note: the Fox Sports page says only "Saturday night"; the Feb. 21 date comes from the NBA page. A larger scrum spilled into the stands per Fox Sports, but this reason covers only the two players.
 
 ```yaml
-  - players: ["Amen Thompson", "Jose Alvarado"]
+  - players: ["Scotty Pippen Jr.", "Myron Gardner"]
     kind: Altercation
-    date: "2025-10-14"
-    reason: "They scuffled in a Rockets-Pelicans preseason game on Oct. 14, 2025; Alvarado got a technical foul and Thompson a flagrant 1."
+    date: "2026-02-21"
+    reason: "Gardner bumped Pippen from behind and Pippen shoved him in a Grizzlies-Heat game on Feb. 21, 2026. Both were ejected and the NBA fined each $35,000."
     sources:
-      - {label: "Larry Brown Sports", url: "https://larrybrownsports.com/basketball/amen-thompson-jose-alvarado-fight-preseason/722279"}
-      - {label: "Sports Illustrated", url: "https://www.si.com/nba/amen-thompson-jose-alvardo-get-into-heated-scuffle-in-rockets-pelicans-preseason-game"}
+      - {label: "NBA Communications", url: "https://pr.nba.com/scotty-pippen-jr-myron-gardner-fined/"}
+      - {label: "Fox Sports", url: "https://www.foxsports.com/articles/nba/nba-fines-scotty-pippen-jr-and-myron-gardner-35000-each-for-scuffle-at-grizzliesheat-game"}
 ```
 
-## 2. Bobby Portis vs Norman Powell (NBA) (carried over)
-- Game: Heat at Bulls, TODAY Mon 2026-12-14, 8:00 PM ET
-- Kind: Feud (brief)
-- Reason (per sources): In August 2026, after Powell's comments about Portis being part of the Giannis Antetokounmpo trade, Portis posted on X that Powell should "keep my name out your mouth." Powell responded that he meant no disrespect.
-- Sources:
-  - Bleacher Report, Aug 11, 2026: https://bleacherreport.com/articles/25470151-heats-bobby-portis-calls-out-norman-powell-giannis-trade-remark-keep-my-name-out-your-mouth
-  - Larry Brown Sports, Aug 10, 2026: https://larrybrownsports.com/basketball/bobby-portis-fires-back-norman-powell/765413
+## 2. Anthony Edwards vs Jarred Vanderbilt (NBA)
+- Game: Lakers at Timberwolves, Wed 2026-12-16, 9:30 PM ET (Target Center)
+- Kind: Altercation (minor; shoves)
+- Reason (per source): At the end of the first quarter of a Timberwolves-Lakers game on Feb. 27, 2025, Vanderbilt bumped Edwards, Edwards shoved him, Vanderbilt shoved back, and both got technical fouls.
+- Source: Larry Brown Sports, Feb 27, 2025: https://larrybrownsports.com/basketball/anthony-edwards-shoving-match-lakers-player-jarred-vanderbilt/684086
+- Note: 22 months old, single source, no ejections or suspensions.
 
 ```yaml
-  - players: ["Bobby Portis", "Norman Powell"]
-    kind: Feud
-    date: "2026-08"
-    reason: "In August 2026, after Powell commented on Portis being part of the Giannis Antetokounmpo trade, Portis posted that Powell should \"keep my name out your mouth.\" Powell responded that he meant no disrespect."
-    sources:
-      - {label: "Bleacher Report", url: "https://bleacherreport.com/articles/25470151-heats-bobby-portis-calls-out-norman-powell-giannis-trade-remark-keep-my-name-out-your-mouth"}
-      - {label: "Larry Brown Sports", url: "https://larrybrownsports.com/basketball/bobby-portis-fires-back-norman-powell/765413"}
-```
-
-## 3. Stephen Curry vs Isaiah Stewart (NBA) (carried over)
-- Game: Warriors at Grizzlies, TODAY Mon 2026-12-14, 8:00 PM ET
-- Kind: Altercation (minor; words and gestures)
-- Reason (per source): In a Pistons-Warriors game on March 8, 2025, Curry taunted Detroit's bench with a gesture, Stewart objected, they exchanged words and gestures, and both got technical fouls.
-- Source: NBC Sports Bay Area, Mar 8, 2025: https://www.nbcsportsbayarea.com/nba/golden-state-warriors/steph-curry-isaiah-stewart-technical-foul/1832970/
-- Note: 21 months old, single source, and Stewart now plays for Memphis.
-
-```yaml
-  - players: ["Stephen Curry", "Isaiah Stewart"]
+  - players: ["Anthony Edwards", "Jarred Vanderbilt"]
     kind: Altercation
-    date: "2025-03-08"
-    reason: "They exchanged words and gestures and both got technical fouls in a Pistons-Warriors game on March 8, 2025."
+    date: "2025-02-27"
+    reason: "They shoved each other at the end of the first quarter of a Timberwolves-Lakers game on Feb. 27, 2025, and both got technical fouls."
     sources:
-      - {label: "NBC Sports Bay Area", url: "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/steph-curry-isaiah-stewart-technical-foul/1832970/"}
-```
-
-## 4. Luka Doncic vs Jeremiah Fears (NBA) (carried over)
-- Game: Pelicans at Lakers, TODAY Mon 2026-12-14, 10:00 PM ET
-- Kind: Altercation
-- Reason (per sources): They clashed after a Fears block in the third quarter of a Pelicans-Lakers game on Nov. 30, 2025; both got technical fouls and neither was ejected.
-- Sources:
-  - ESPN play-by-play, game of Nov 30, 2025: https://www.espn.com/nba/game/_/gameId/401810163
-  - EssentiallySports (page shows no date): https://www.essentiallysports.com/nba-active-basketball-news-what-happened-between-luka-doncic-and-jeremiah-fears-hostile-act-leads-to-double-tech-in-lakers-pelicans/
-- Note: **ESPN lists Doncic as Out**, so this may not be worth adding today.
-
-```yaml
-  - players: ["Luka Doncic", "Jeremiah Fears"]
-    kind: Altercation
-    date: "2025-11-30"
-    reason: "They clashed and both got technical fouls in a Pelicans-Lakers game on Nov. 30, 2025."
-    sources:
-      - {label: "ESPN", url: "https://www.espn.com/nba/game/_/gameId/401810163"}
-      - {label: "EssentiallySports", url: "https://www.essentiallysports.com/nba-active-basketball-news-what-happened-between-luka-doncic-and-jeremiah-fears-hostile-act-leads-to-double-tech-in-lakers-pelicans/"}
+      - {label: "Larry Brown Sports", url: "https://larrybrownsports.com/basketball/anthony-edwards-shoving-match-lakers-player-jarred-vanderbilt/684086"}
 ```
 
 ## Looked at and rejected
-- Jalen Ramsey returns to Jacksonville (Steelers at Jaguars): no current Jaguars player is named in any beef with him. https://steelersnow.com/jalen-ramsey-opens-up-on-return-to-jacksonville/
-- Jose Alvarado vs Kevin Durant: trash talk in Feb 2026, but Alvarado called it "all love". https://clutchpoints.com/nba/new-york-knicks/knicks-news-jose-alvarado-kevin-durant-trash-talk-rockets-game
-- Giannis Antetokounmpo's late dunk against the Bulls (Dec 2025): the only Bull named is Nikola Vucevic, now with Orlando.
-- Trae Young vs Daniss Jenkins (both ejected, Oct 10, 2026 preseason): Wizards and Pistons do not meet in this window. https://larrybrownsports.com/basketball/trae-young-thrown-out-preseason-game-heated-confrontation/773869
+- Draymond Green and Tyrese Haliburton (Warriors-Pacers, Dec 16): Yardbarker (May 23, 2025) shows Green defending Haliburton's choke pose on his podcast; no beef between them. https://www.yardbarker.com/nba/articles/draymond_green_prays_to_god_adam_silver_and_the_nba_do_not_go_after_tyrese_haliburtons_wealth_after_choke_pose/s1_17667_42236771
+- Nuggets-Trail Blazers (Dec 15): the only search hits were the 2019 playoff scuffle and a 2020 Seth Curry/Barton scuffle; I did not check whether anyone involved is still on either roster, and no current-player beef turned up.
+- Jose Alvarado vs Pelicans (Knicks at Pelicans, Dec 16): coverage of his return is friendly; no named Pelicans player in any dispute.
+- Chargers-49ers (Thu Dec 17): the only 49ers beef found involves Seahawks and Rams players, not the Chargers.
+- Spurs-Cavaliers, Spurs-Raptors, Cavaliers-Magic, Kings-Thunder: searches returned only old or unrelated incidents (e.g. 2023 Draymond Green/Sabonis stomp, which is Warriors-Kings, not this game).
+- Pistons-Suns: Jalen Duren and Miles Bridges are already in config/rivalries.yaml.
 
 ## Claims I could not verify
-- Doncic-Fears: no dated written account found. The date and double technical are confirmed by ESPN's play-by-play; the clash details rest on the undated EssentiallySports page.
-- Portis-Powell: Powell's reply is reported by Bleacher Report without a direct quote.
+- Current teams for Pippen Jr., Gardner, Vanderbilt and Edwards rest on the repo's data/nba.sqlite (last updated Oct 30 - Nov 1, 2026), not a live roster.
+- I ran one or two broad searches for most games rather than a search per matchup, so quiet games are not proof that no beef exists.
+- Only the articles fetched for items 1-2 and the Yardbarker piece were opened; nothing else in the search results was used.
 
 ## Still unapplied
 - The Herro-Adebayo and Antetokounmpo-Herro entries on the beef-approved branch are not in main's config/rivalries.yaml.
