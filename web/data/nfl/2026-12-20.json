@@ -23,12 +23,12 @@
    "tip_utc": "2026-12-20T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 45,
-    "wind": 10,
+    "temp": 44,
+    "wind": 9,
     "gust": 14,
-    "rain": 3
+    "rain": 1
    },
-   "weather_text": "45\u00b0F, wind 10 mph",
+   "weather_text": "44\u00b0F, wind 9 mph",
    "arena": "Northwest Stadium",
    "location": "Landover, MD",
    "categories": [
@@ -274,12 +274,12 @@
    "tip_utc": "2026-12-20T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 36,
-    "wind": 9,
-    "gust": 17,
-    "rain": 10
+    "temp": 41,
+    "wind": 18,
+    "gust": 33,
+    "rain": 8
    },
-   "weather_text": "36\u00b0F, wind 9 mph",
+   "weather_text": "41\u00b0F, wind 18 mph",
    "arena": "Lambeau Field",
    "location": "Green Bay, WI",
    "categories": [
@@ -741,12 +741,12 @@
    "tip_utc": "2026-12-20T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 36,
-    "wind": 9,
-    "gust": 17,
-    "rain": 10
+    "temp": 41,
+    "wind": 18,
+    "gust": 33,
+    "rain": 8
    },
-   "weather_text": "36\u00b0F, wind 9 mph",
+   "weather_text": "41\u00b0F, wind 18 mph",
    "arena": "Lambeau Field",
    "location": "Green Bay, WI",
    "categories": [
@@ -900,20 +900,20 @@
      },
      {
       "label": "Rec",
-      "proj": 1.5,
+      "proj": 1.4,
       "lo": 0.0,
-      "hi": 3.7
+      "hi": 3.5
      },
      {
       "label": "Rec yds",
-      "proj": 12,
+      "proj": 11,
       "lo": 0,
-      "hi": 34
+      "hi": 33
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.92,
+    "weather_factor": 0.88,
     "opp_factor": 1.08,
     "locked": false
    },
@@ -957,12 +957,12 @@
    "tip_utc": "2026-12-20T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 45,
-    "wind": 10,
+    "temp": 44,
+    "wind": 9,
     "gust": 14,
-    "rain": 3
+    "rain": 1
    },
-   "weather_text": "45\u00b0F, wind 10 mph",
+   "weather_text": "44\u00b0F, wind 9 mph",
    "arena": "Northwest Stadium",
    "location": "Landover, MD",
    "categories": [
@@ -1106,12 +1106,12 @@
    "tip_utc": "2026-12-20T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 45,
-    "wind": 10,
+    "temp": 44,
+    "wind": 9,
     "gust": 14,
-    "rain": 3
+    "rain": 1
    },
-   "weather_text": "45\u00b0F, wind 10 mph",
+   "weather_text": "44\u00b0F, wind 9 mph",
    "arena": "Northwest Stadium",
    "location": "Landover, MD",
    "categories": [
@@ -1335,12 +1335,12 @@
    "tip_utc": "2026-12-20T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 40,
-    "wind": 10,
-    "gust": 19,
-    "rain": 3
+    "temp": 41,
+    "wind": 8,
+    "gust": 14,
+    "rain": 4
    },
-   "weather_text": "40\u00b0F, wind 10 mph",
+   "weather_text": "41\u00b0F, wind 8 mph",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "categories": [
@@ -1677,12 +1677,12 @@
    "tip_utc": "2026-12-20T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 45,
-    "wind": 10,
+    "temp": 44,
+    "wind": 9,
     "gust": 14,
-    "rain": 3
+    "rain": 1
    },
-   "weather_text": "45\u00b0F, wind 10 mph",
+   "weather_text": "44\u00b0F, wind 9 mph",
    "arena": "Northwest Stadium",
    "location": "Landover, MD",
    "categories": [
@@ -2293,11 +2293,11 @@
    "weather": {
     "indoor": false,
     "temp": 41,
-    "wind": 9,
-    "gust": 13,
-    "rain": 5
+    "wind": 7,
+    "gust": 9,
+    "rain": 1
    },
-   "weather_text": "41\u00b0F, wind 9 mph",
+   "weather_text": "41\u00b0F, wind 7 mph",
    "arena": "MetLife Stadium",
    "location": "East Rutherford, NJ",
    "categories": [
@@ -2463,12 +2463,12 @@
    "tip_utc": "2026-12-20T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 50,
-    "wind": 9,
-    "gust": 19,
+    "temp": 49,
+    "wind": 4,
+    "gust": 8,
     "rain": 0
    },
-   "weather_text": "50\u00b0F, wind 9 mph",
+   "weather_text": "49\u00b0F, wind 4 mph",
    "arena": "Nissan Stadium",
    "location": "Nashville, TN",
    "categories": [
@@ -2628,12 +2628,12 @@
    "tip_utc": "2026-12-20T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 40,
-    "wind": 10,
-    "gust": 19,
-    "rain": 3
+    "temp": 41,
+    "wind": 8,
+    "gust": 14,
+    "rain": 4
    },
-   "weather_text": "40\u00b0F, wind 10 mph",
+   "weather_text": "41\u00b0F, wind 8 mph",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "categories": [
@@ -2830,12 +2830,12 @@
    "tip_utc": "2026-12-20T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 45,
-    "wind": 10,
+    "temp": 44,
+    "wind": 9,
     "gust": 14,
-    "rain": 3
+    "rain": 1
    },
-   "weather_text": "45\u00b0F, wind 10 mph",
+   "weather_text": "44\u00b0F, wind 9 mph",
    "arena": "Northwest Stadium",
    "location": "Landover, MD",
    "categories": [
@@ -3076,12 +3076,12 @@
    "tip_utc": "2026-12-20T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 45,
-    "wind": 10,
+    "temp": 44,
+    "wind": 9,
     "gust": 14,
-    "rain": 3
+    "rain": 1
    },
-   "weather_text": "45\u00b0F, wind 10 mph",
+   "weather_text": "44\u00b0F, wind 9 mph",
    "arena": "Northwest Stadium",
    "location": "Landover, MD",
    "categories": [
@@ -3274,12 +3274,12 @@
    "tip_utc": "2026-12-20T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 50,
-    "wind": 9,
-    "gust": 19,
+    "temp": 49,
+    "wind": 4,
+    "gust": 8,
     "rain": 0
    },
-   "weather_text": "50\u00b0F, wind 9 mph",
+   "weather_text": "49\u00b0F, wind 4 mph",
    "arena": "Nissan Stadium",
    "location": "Nashville, TN",
    "categories": [
@@ -3476,18 +3476,18 @@
       "label": "Rec",
       "proj": 1.0,
       "lo": 0.0,
-      "hi": 4.7
+      "hi": 4.9
      },
      {
       "label": "Rec yds",
       "proj": 14,
       "lo": 0,
-      "hi": 82
+      "hi": 84
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.97,
+    "weather_factor": 1.0,
     "opp_factor": 0.91,
     "locked": false
    },
@@ -3600,5 +3600,5 @@
   "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Washington%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Washington%2C+D.C.%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Some birthplaces could not be located (Wikidata unavailable (skipped after repeated failures))"
  ],
- "generated_at": "2026-12-15T10:51:13+00:00"
+ "generated_at": "2026-12-15T15:56:04+00:00"
 }
