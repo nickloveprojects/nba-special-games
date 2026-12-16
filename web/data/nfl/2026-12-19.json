@@ -23,12 +23,12 @@
    "tip_utc": "2026-12-20T01:20:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 29,
-    "wind": 9,
-    "gust": 20,
-    "rain": 13
+    "temp": 31,
+    "wind": 10,
+    "gust": 23,
+    "rain": 10
    },
-   "weather_text": "29\u00b0F, wind 9 mph",
+   "weather_text": "31\u00b0F, wind 10 mph",
    "arena": "Highmark Stadium",
    "location": "Orchard Park, NY",
    "categories": [
@@ -227,5 +227,5 @@
   "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Athens%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Some birthplaces could not be located (Wikidata unavailable (skipped after repeated failures))"
  ],
- "generated_at": "2026-12-16T09:42:52+00:00"
+ "generated_at": "2026-12-16T21:43:01+00:00"
 }

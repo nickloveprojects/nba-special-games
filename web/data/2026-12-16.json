@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16T09:41:33Z",
+ "generated_at": "2026-12-16T21:41:07Z",
  "season": "2026-27",
  "games": 13,
  "entries": [
@@ -551,17 +551,17 @@
    "categories": [
     "Milestone"
    ],
-   "summary": "Needs 7 PTS to pass Hakeem Olajuwon for 15th on the all-time points list.",
+   "summary": "Needs 1 PTS to pass DeMar DeRozan for 16th on the all-time points list.",
    "tags": [
     {
      "category": "Milestone",
      "kind": "rank",
      "stat": "pts",
      "confidence": "high",
-     "headline": "Needs 7 PTS to pass Hakeem Olajuwon for 15th on the all-time points list.",
-     "needed": 7,
+     "headline": "Needs 1 PTS to pass DeMar DeRozan for 16th on the all-time points list.",
+     "needed": 1,
      "current": 26940,
-     "detail": "Stephen Curry has 26,940 career regular-season points; Hakeem Olajuwon has 26,946. Totals are through the last finished game.",
+     "detail": "Stephen Curry has 26,940 career regular-season points; DeMar DeRozan has 26,940. Totals are through the last finished game.",
      "sources": [
       {
        "label": "Land of Basketball, all-time points leaders",
@@ -747,8 +747,12 @@
     "best": "pts",
     "note": "IND gives up the 10th-most points to guards (58.4 a game, 25 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Day-To-Day",
+    "note": "Curry (elbow) has been downgraded to questionable for Wednesday's game against the Pacers.",
+    "date": "2026-12-16T15:07Z"
+   },
+   "status_note": "Day-To-Day",
    "career": [],
    "projection": {
     "lines": [
@@ -1822,17 +1826,17 @@
    "categories": [
     "Milestone"
    ],
-   "summary": "Needs 16 REB to reach 5,000 career rebounds.",
+   "summary": "Needs 14 REB to reach 5,000 career rebounds.",
    "tags": [
     {
      "category": "Milestone",
      "kind": "round",
      "stat": "reb",
      "confidence": "high",
-     "headline": "Needs 16 REB to reach 5,000 career rebounds.",
-     "needed": 16,
-     "current": 4984,
-     "detail": "Harrison Barnes has 4,984 career regular-season rebounds. Totals are through the last finished game.",
+     "headline": "Needs 14 REB to reach 5,000 career rebounds.",
+     "needed": 14,
+     "current": 4986,
+     "detail": "Harrison Barnes has 4,986 career regular-season rebounds. Totals are through the last finished game.",
      "sources": [
       {
        "label": "ESPN career totals",
@@ -2813,12 +2817,8 @@
     "best": "ast",
     "note": "BKN gives up the 7th-most assists to guards (16.5 a game, 25 games)."
    },
-   "injury": {
-    "status": "Day-To-Day",
-    "note": "Irving (thumb) is questionable for Wednesday's game against the Nets.",
-    "date": "2026-12-15T21:36Z"
-   },
-   "status_note": "Day-To-Day",
+   "injury": null,
+   "status_note": null,
    "career": [
     {
      "kind": "hometown",
@@ -6026,7 +6026,7 @@
    "injury": {
     "status": "Out",
     "note": "Kennard (back soreness) is doubtful for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
-    "date": "2026-12-16T09:01Z"
+    "date": "2026-12-16T21:33Z"
    },
    "status_note": "Out",
    "career": [
