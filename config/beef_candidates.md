@@ -1,18 +1,50 @@
-# Beef candidates (auto-generated 2026-12-15)
+# Beef candidates (auto-generated 2026-12-16)
 
-Window: 2 NBA games on Tue Dec 15, 13 NBA games on Wed Dec 16, and 1 NFL game (Chargers-49ers) on Thu Dec 17.
+Window: NBA games Wed Dec 16 (13) and Thu Dec 17 (3), plus Chargers-49ers on Thu Dec 17.
 Nothing here is added to config/rivalries.yaml or config/rivalries_nfl.yaml; paste only what you approve.
-2 new candidates (items 1-2), both for Wed Dec 16. Items from the Dec 14 run (Thompson/Alvarado, Portis/Powell, Curry/Stewart, Doncic/Fears) were for Dec 14 games and are dropped.
-Each team assignment below comes from data/nba.sqlite (last seen Oct 30 - Nov 1, 2026), not a live ESPN roster check, because the ESPN roster pages could not be fetched this run. Please confirm both players are active before pasting.
+4 candidates, all for tonight (Wed Dec 16): items 1-2 are new, items 3-4 are carried over from the Dec 15 run. Nothing found for the Dec 17 games.
+All eight players were on their team's ESPN roster when checked on Dec 16.
 
-## 1. Scotty Pippen Jr. vs Myron Gardner (NBA)
-- Game: Heat at Grizzlies, Wed 2026-12-16, 8:00 PM ET (FedExForum)
+**Injury note:** ESPN's roster lists Anthony Edwards as Out. Items 2 and 4 involve him, so their History boxes would probably not matter tonight.
+
+## 1. John Collins vs Dillon Brooks (NBA) - new
+- Game: Suns at Pistons, Wed 2026-12-16, 7:00 PM ET
 - Kind: Altercation
-- Reason (per sources): In a Grizzlies-Heat game on Feb. 21, 2026, Gardner bumped Pippen from behind, Pippen shoved Gardner, both got technical fouls and were ejected, and the NBA fined each $35,000.
+- Reason (per sources): In a Pistons-Suns preseason game on Oct. 5, 2026, Collins grabbed Brooks by the throat during a rebound battle. Collins got a Flagrant 1 and Brooks a technical; neither was ejected.
 - Sources:
-  - NBA Communications, Feb 23, 2026: https://pr.nba.com/scotty-pippen-jr-myron-gardner-fined/
-  - Fox Sports, updated Feb 23, 2026: https://www.foxsports.com/articles/nba/nba-fines-scotty-pippen-jr-and-myron-gardner-35000-each-for-scuffle-at-grizzliesheat-game
-- Note: the Fox Sports page says only "Saturday night"; the Feb. 21 date comes from the NBA page. A larger scrum spilled into the stands per Fox Sports, but this reason covers only the two players.
+  - Eurohoops, Oct 6, 2026: https://www.eurohoops.net/en/nba-news/2016858/john-collins-dillon-brooks-fight-detroit-pistons-versus-phoenix-suns-nba-preseason/
+  - ClutchPoints, Oct 6, 2026: https://clutchpoints.com/nba/phoenix-suns/suns-news-dillon-brooks-immediately-back-on-his-bs-in-preseason-and-john-collins-was-big-mad-about-it
+
+```yaml
+  - players: ["John Collins", "Dillon Brooks"]
+    kind: Altercation
+    date: "2026-10-05"
+    reason: "Collins grabbed Brooks by the throat in a Pistons-Suns preseason game on Oct. 5, 2026. Collins got a Flagrant 1 and Brooks a technical foul."
+    sources:
+      - {label: "Eurohoops", url: "https://www.eurohoops.net/en/nba-news/2016858/john-collins-dillon-brooks-fight-detroit-pistons-versus-phoenix-suns-nba-preseason/"}
+      - {label: "ClutchPoints", url: "https://clutchpoints.com/nba/phoenix-suns/suns-news-dillon-brooks-immediately-back-on-his-bs-in-preseason-and-john-collins-was-big-mad-about-it"}
+```
+
+## 2. Jake LaRavia vs Anthony Edwards (NBA) - new
+- Game: Lakers at Timberwolves, Wed 2026-12-16, 9:30 PM ET
+- Kind: Feud (light; bench heckle and social media replies)
+- Reason (per source): During a Lakers win over the Timberwolves in late October 2025, Edwards, on the bench, echoed a fan's "Who is No. 12?" about LaRavia by saying "I don't know!" LaRavia answered with an Instagram caption and a custom shirt using the exchange.
+- Source: ESPN, Dec 2025: https://africa.espn.com/nba/story/_/id/46787712/lakers-jake-laravia-anthony-edwards-timberwolves-no-12
+
+```yaml
+  - players: ["Jake LaRavia", "Anthony Edwards"]
+    kind: Feud
+    date: "2025-10"
+    reason: "In late October 2025, after Edwards said \"I don't know!\" when a fan asked who No. 12 (LaRavia) was, LaRavia answered with an Instagram post and a custom shirt quoting the exchange."
+    sources:
+      - {label: "ESPN", url: "https://africa.espn.com/nba/story/_/id/46787712/lakers-jake-laravia-anthony-edwards-timberwolves-no-12"}
+```
+
+## 3. Scotty Pippen Jr. vs Myron Gardner (NBA) - carried over
+- Game: Heat at Grizzlies, Wed 2026-12-16, 8:00 PM ET
+- Kind: Altercation
+- Reason (per source): In a Grizzlies-Heat game on Feb. 21, 2026, Gardner bumped Pippen from behind, Pippen shoved him, both were ejected, and the NBA fined each $35,000.
+- Source: NBA Communications, Feb 23, 2026: https://pr.nba.com/scotty-pippen-jr-myron-gardner-fined/
 
 ```yaml
   - players: ["Scotty Pippen Jr.", "Myron Gardner"]
@@ -21,15 +53,13 @@ Each team assignment below comes from data/nba.sqlite (last seen Oct 30 - Nov 1,
     reason: "Gardner bumped Pippen from behind and Pippen shoved him in a Grizzlies-Heat game on Feb. 21, 2026. Both were ejected and the NBA fined each $35,000."
     sources:
       - {label: "NBA Communications", url: "https://pr.nba.com/scotty-pippen-jr-myron-gardner-fined/"}
-      - {label: "Fox Sports", url: "https://www.foxsports.com/articles/nba/nba-fines-scotty-pippen-jr-and-myron-gardner-35000-each-for-scuffle-at-grizzliesheat-game"}
 ```
 
-## 2. Anthony Edwards vs Jarred Vanderbilt (NBA)
-- Game: Lakers at Timberwolves, Wed 2026-12-16, 9:30 PM ET (Target Center)
+## 4. Anthony Edwards vs Jarred Vanderbilt (NBA) - carried over
+- Game: Lakers at Timberwolves, Wed 2026-12-16, 9:30 PM ET
 - Kind: Altercation (minor; shoves)
-- Reason (per source): At the end of the first quarter of a Timberwolves-Lakers game on Feb. 27, 2025, Vanderbilt bumped Edwards, Edwards shoved him, Vanderbilt shoved back, and both got technical fouls.
+- Reason (per source): At the end of the first quarter of a Timberwolves-Lakers game on Feb. 27, 2025, they shoved each other and both got technical fouls.
 - Source: Larry Brown Sports, Feb 27, 2025: https://larrybrownsports.com/basketball/anthony-edwards-shoving-match-lakers-player-jarred-vanderbilt/684086
-- Note: 22 months old, single source, no ejections or suspensions.
 
 ```yaml
   - players: ["Anthony Edwards", "Jarred Vanderbilt"]
@@ -41,17 +71,12 @@ Each team assignment below comes from data/nba.sqlite (last seen Oct 30 - Nov 1,
 ```
 
 ## Looked at and rejected
-- Draymond Green and Tyrese Haliburton (Warriors-Pacers, Dec 16): Yardbarker (May 23, 2025) shows Green defending Haliburton's choke pose on his podcast; no beef between them. https://www.yardbarker.com/nba/articles/draymond_green_prays_to_god_adam_silver_and_the_nba_do_not_go_after_tyrese_haliburtons_wealth_after_choke_pose/s1_17667_42236771
-- Nuggets-Trail Blazers (Dec 15): the only search hits were the 2019 playoff scuffle and a 2020 Seth Curry/Barton scuffle; I did not check whether anyone involved is still on either roster, and no current-player beef turned up.
-- Jose Alvarado vs Pelicans (Knicks at Pelicans, Dec 16): coverage of his return is friendly; no named Pelicans player in any dispute.
-- Chargers-49ers (Thu Dec 17): the only 49ers beef found involves Seahawks and Rams players, not the Chargers.
-- Spurs-Cavaliers, Spurs-Raptors, Cavaliers-Magic, Kings-Thunder: searches returned only old or unrelated incidents (e.g. 2023 Draymond Green/Sabonis stomp, which is Warriors-Kings, not this game).
-- Pistons-Suns: Jalen Duren and Miles Bridges are already in config/rivalries.yaml.
+- Cooper Flagg and VJ Edgecombe (Mavericks at 76ers, Dec 17): Flagg said "I wouldn't say it's a rivalry" (Fadeaway World, Jan 2, 2026): https://fadeawayworld.net/nba/dallas-mavericks/cooper-flagg-shuts-down-rivalry-claims-with-v-j-edgecombe-after-mavericks-fumble-76ers-matchup
+- Keenan Allen vs Chargers (Dec 17): a former-team reunion, but no second player in a dispute turned up in search results.
 
 ## Claims I could not verify
-- Current teams for Pippen Jr., Gardner, Vanderbilt and Edwards rest on the repo's data/nba.sqlite (last updated Oct 30 - Nov 1, 2026), not a live roster.
-- I ran one or two broad searches for most games rather than a search per matchup, so quiet games are not proof that no beef exists.
-- Only the articles fetched for items 1-2 and the Yardbarker piece were opened; nothing else in the search results was used.
+- Collins/Brooks: I found no NBA fine or later discipline for the Oct. 5 incident; that is not proof there was none.
+- Searches were a sample, not one per player pairing, so quiet games are not proof that no beef exists.
 
 ## Still unapplied
 - The Herro-Adebayo and Antetokounmpo-Herro entries on the beef-approved branch are not in main's config/rivalries.yaml.
