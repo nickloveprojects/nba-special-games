@@ -25,8 +25,8 @@
     "indoor": false,
     "temp": 45,
     "wind": 5,
-    "gust": 11,
-    "rain": 1
+    "gust": 8,
+    "rain": 0
    },
    "weather_text": "45\u00b0F, wind 5 mph",
    "arena": "Northwest Stadium",
@@ -276,8 +276,8 @@
     "indoor": false,
     "temp": 43,
     "wind": 19,
-    "gust": 13,
-    "rain": 17
+    "gust": 37,
+    "rain": 12
    },
    "weather_text": "43\u00b0F, wind 19 mph",
    "arena": "Lambeau Field",
@@ -743,8 +743,8 @@
     "indoor": false,
     "temp": 43,
     "wind": 19,
-    "gust": 13,
-    "rain": 17
+    "gust": 37,
+    "rain": 12
    },
    "weather_text": "43\u00b0F, wind 19 mph",
    "arena": "Lambeau Field",
@@ -959,8 +959,8 @@
     "indoor": false,
     "temp": 45,
     "wind": 5,
-    "gust": 11,
-    "rain": 1
+    "gust": 8,
+    "rain": 0
    },
    "weather_text": "45\u00b0F, wind 5 mph",
    "arena": "Northwest Stadium",
@@ -1108,8 +1108,8 @@
     "indoor": false,
     "temp": 45,
     "wind": 5,
-    "gust": 11,
-    "rain": 1
+    "gust": 8,
+    "rain": 0
    },
    "weather_text": "45\u00b0F, wind 5 mph",
    "arena": "Northwest Stadium",
@@ -1337,8 +1337,8 @@
     "indoor": false,
     "temp": 41,
     "wind": 11,
-    "gust": 29,
-    "rain": 8
+    "gust": 25,
+    "rain": 5
    },
    "weather_text": "41\u00b0F, wind 11 mph",
    "arena": "Acrisure Stadium",
@@ -1679,8 +1679,8 @@
     "indoor": false,
     "temp": 45,
     "wind": 5,
-    "gust": 11,
-    "rain": 1
+    "gust": 8,
+    "rain": 0
    },
    "weather_text": "45\u00b0F, wind 5 mph",
    "arena": "Northwest Stadium",
@@ -2320,7 +2320,7 @@
     "indoor": false,
     "temp": 43,
     "wind": 6,
-    "gust": 11,
+    "gust": 10,
     "rain": 0
    },
    "weather_text": "43\u00b0F, wind 6 mph",
@@ -2491,7 +2491,7 @@
     "indoor": false,
     "temp": 51,
     "wind": 6,
-    "gust": 14,
+    "gust": 12,
     "rain": 0
    },
    "weather_text": "51\u00b0F, wind 6 mph",
@@ -2656,8 +2656,8 @@
     "indoor": false,
     "temp": 41,
     "wind": 11,
-    "gust": 29,
-    "rain": 8
+    "gust": 25,
+    "rain": 5
    },
    "weather_text": "41\u00b0F, wind 11 mph",
    "arena": "Acrisure Stadium",
@@ -2858,8 +2858,8 @@
     "indoor": false,
     "temp": 45,
     "wind": 5,
-    "gust": 11,
-    "rain": 1
+    "gust": 8,
+    "rain": 0
    },
    "weather_text": "45\u00b0F, wind 5 mph",
    "arena": "Northwest Stadium",
@@ -3104,8 +3104,8 @@
     "indoor": false,
     "temp": 45,
     "wind": 5,
-    "gust": 11,
-    "rain": 1
+    "gust": 8,
+    "rain": 0
    },
    "weather_text": "45\u00b0F, wind 5 mph",
    "arena": "Northwest Stadium",
@@ -3302,7 +3302,7 @@
     "indoor": false,
     "temp": 51,
     "wind": 6,
-    "gust": 14,
+    "gust": 12,
     "rain": 0
    },
    "weather_text": "51\u00b0F, wind 6 mph",
@@ -3626,5 +3626,5 @@
   "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Athens%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Some birthplaces could not be located (Wikidata unavailable (skipped after repeated failures))"
  ],
- "generated_at": "2026-12-16T06:31:58+00:00"
+ "generated_at": "2026-12-16T09:43:30+00:00"
 }
