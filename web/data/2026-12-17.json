@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generated_at": "2026-12-16T09:41:58Z",
+ "generated_at": "2026-12-16T21:41:42Z",
  "season": "2026-27",
  "games": 3,
  "entries": [
@@ -23,17 +23,17 @@
    "categories": [
     "Milestone"
    ],
-   "summary": "Needs 18 PTS to pass Stephen Curry for 16th on the all-time points list. Needs 8 FTM to reach 7,000 career free throws made.",
+   "summary": "Needs 1 PTS to pass Stephen Curry for 16th on the all-time points list. Needs 2 FTM to reach 7,000 career free throws made.",
    "tags": [
     {
      "category": "Milestone",
      "kind": "rank",
      "stat": "pts",
      "confidence": "high",
-     "headline": "Needs 18 PTS to pass Stephen Curry for 16th on the all-time points list.",
-     "needed": 18,
-     "current": 26923,
-     "detail": "DeMar DeRozan has 26,923 career regular-season points; Stephen Curry has 26,940. Totals are through the last finished game.",
+     "headline": "Needs 1 PTS to pass Stephen Curry for 16th on the all-time points list.",
+     "needed": 1,
+     "current": 26940,
+     "detail": "DeMar DeRozan has 26,940 career regular-season points; Stephen Curry has 26,940. Totals are through the last finished game.",
      "sources": [
       {
        "label": "Land of Basketball, all-time points leaders",
@@ -50,10 +50,10 @@
      "kind": "round",
      "stat": "ftm",
      "confidence": "high",
-     "headline": "Needs 8 FTM to reach 7,000 career free throws made.",
-     "needed": 8,
-     "current": 6992,
-     "detail": "DeMar DeRozan has 6,992 career regular-season free throws made. Totals are through the last finished game.",
+     "headline": "Needs 2 FTM to reach 7,000 career free throws made.",
+     "needed": 2,
+     "current": 6998,
+     "detail": "DeMar DeRozan has 6,998 career regular-season free throws made. Totals are through the last finished game.",
      "sources": [
       {
        "label": "ESPN career totals",
@@ -74,6 +74,21 @@
    "recent": {
     "form": {
      "games": [
+      {
+       "gid": "401910116",
+       "date": "2026-12-15",
+       "venue": "POR",
+       "opp": "POR",
+       "tm": "DEN",
+       "home": false,
+       "result": "W",
+       "score": "120-111",
+       "min": 22,
+       "pts": 17,
+       "reb": 4,
+       "ast": 1,
+       "playoff": false
+      },
       {
        "gid": "401910096",
        "date": "2026-12-12",
@@ -133,28 +148,13 @@
        "reb": 0,
        "ast": 0,
        "playoff": false
-      },
-      {
-       "gid": "401910057",
-       "date": "2026-11-29",
-       "venue": "TOR",
-       "opp": "TOR",
-       "tm": "DEN",
-       "home": false,
-       "result": "L",
-       "score": "118-105",
-       "min": 21,
-       "pts": 6,
-       "reb": 2,
-       "ast": 2,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 11.0,
-     "reb": 2.0,
-     "ast": 2.2,
-     "min": 21.0
+     "pts": 13.2,
+     "reb": 2.4,
+     "ast": 2.0,
+     "min": 21.2
     },
     "vs": {
      "opp": "ATL",
@@ -259,17 +259,17 @@
       "label": "Pts",
       "proj": 10,
       "lo": 4,
-      "hi": 19
+      "hi": 17
      },
      {
       "label": "Reb",
-      "proj": 2.0,
+      "proj": 2.1,
       "lo": 0,
       "hi": 5
      },
      {
       "label": "Ast",
-      "proj": 2.2,
+      "proj": 2.1,
       "lo": 0,
       "hi": 4
      }
@@ -1082,6 +1082,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910116",
+       "date": "2026-12-15",
+       "venue": "POR",
+       "opp": "DEN",
+       "tm": "POR",
+       "home": true,
+       "result": "L",
+       "score": "120-111",
+       "min": 1,
+       "pts": 0,
+       "reb": 0,
+       "ast": 0,
+       "playoff": false
+      },
+      {
        "gid": "401910097",
        "date": "2026-12-12",
        "venue": "POR",
@@ -1140,28 +1155,13 @@
        "reb": 5,
        "ast": 3,
        "playoff": false
-      },
-      {
-       "gid": "401910074",
-       "date": "2026-12-01",
-       "venue": "POR",
-       "opp": "MIN",
-       "tm": "POR",
-       "home": true,
-       "result": "L",
-       "score": "113-104",
-       "min": 12,
-       "pts": 0,
-       "reb": 4,
-       "ast": 0,
-       "playoff": false
       }
      ],
      "n": 5,
      "pts": 1.6,
-     "reb": 3.4,
+     "reb": 2.6,
      "ast": 1.2,
-     "min": 11.8
+     "min": 9.6
     },
     "vs": {
      "opp": "IND",

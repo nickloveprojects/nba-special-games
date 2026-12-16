@@ -23,12 +23,12 @@
    "tip_utc": "2026-12-20T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 45,
-    "wind": 5,
-    "gust": 8,
+    "temp": 47,
+    "wind": 9,
+    "gust": 20,
     "rain": 0
    },
-   "weather_text": "45\u00b0F, wind 5 mph",
+   "weather_text": "47\u00b0F, wind 9 mph",
    "arena": "Northwest Stadium",
    "location": "Landover, MD",
    "categories": [
@@ -217,20 +217,20 @@
     "lines": [
      {
       "label": "Rec",
-      "proj": 2.3,
+      "proj": 2.2,
       "lo": 1.2,
-      "hi": 3.6
+      "hi": 3.5
      },
      {
       "label": "Rec yds",
-      "proj": 36,
+      "proj": 35,
       "lo": 0,
-      "hi": 99
+      "hi": 96
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 1.0,
+    "weather_factor": 0.97,
     "opp_factor": 1.07,
     "locked": false
    },
@@ -274,12 +274,12 @@
    "tip_utc": "2026-12-20T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 43,
-    "wind": 19,
-    "gust": 37,
-    "rain": 12
+    "temp": 37,
+    "wind": 7,
+    "gust": 10,
+    "rain": 2
    },
-   "weather_text": "43\u00b0F, wind 19 mph",
+   "weather_text": "37\u00b0F, wind 7 mph",
    "arena": "Lambeau Field",
    "location": "Green Bay, WI",
    "categories": [
@@ -422,21 +422,21 @@
    },
    "matchup": {
     "notes": {
-     "rec_yds": "MIA gives up the 30th-most receiving yards to tight ends (41.1 a game, 13 games).",
-     "rec": "MIA gives up the 28th-most catches to tight ends (4.1 a game, 13 games)."
+     "rec_yds": "MIA gives up the 27th-most receiving yards to tight ends (41.1 a game, 13 games).",
+     "rec": "MIA gives up the 27th-most catches to tight ends (4.1 a game, 13 games)."
     },
     "group": "TE",
     "games": 13,
     "stats": {
      "rec_yds": {
       "value": 41.1,
-      "rank": 30,
+      "rank": 27,
       "of": 32,
       "color": "red"
      },
      "rec": {
       "value": 4.1,
-      "rank": 28,
+      "rank": 27,
       "of": 32,
       "color": "red"
      }
@@ -445,11 +445,11 @@
      "rec_yds": "REC YDS",
      "rec": "REC"
     },
-    "score": 10,
+    "score": 16,
     "grade": "F",
     "color": "red",
-    "best": "rec",
-    "note": "MIA gives up the 28th-most catches to tight ends (4.1 a game, 13 games)."
+    "best": "rec_yds",
+    "note": "MIA gives up the 27th-most receiving yards to tight ends (41.1 a game, 13 games)."
    },
    "career": [],
    "projection": null,
@@ -504,7 +504,7 @@
    "summary": "Faces the Lions, who traded him.",
    "score": 5.0,
    "stats": {},
-   "status_note": "",
+   "status_note": "Questionable",
    "espn_url": "https://www.espn.com/nfl/player/_/id/4036133",
    "recent": {
     "cols": [
@@ -650,20 +650,20 @@
    },
    "matchup": {
     "notes": {
-     "rec_yds": "DET gives up the 3rd-most receiving yards to tight ends (68.6 a game, 13 games).",
-     "rec": "DET gives up the 1st-most catches to tight ends (6.7 a game, 13 games)."
+     "rec_yds": "DET gives up the 4th-most receiving yards to tight ends (64.9 a game, 13 games).",
+     "rec": "DET gives up the 1st-most catches to tight ends (6.4 a game, 13 games)."
     },
     "group": "TE",
     "games": 13,
     "stats": {
      "rec_yds": {
-      "value": 68.6,
-      "rank": 3,
+      "value": 64.9,
+      "rank": 4,
       "of": 32,
       "color": "green"
      },
      "rec": {
-      "value": 6.7,
+      "value": 6.4,
       "rank": 1,
       "of": 32,
       "color": "green"
@@ -673,11 +673,11 @@
      "rec_yds": "REC YDS",
      "rec": "REC"
     },
-    "score": 97,
+    "score": 95,
     "grade": "A",
     "color": "green",
     "best": "rec",
-    "note": "DET gives up the 1st-most catches to tight ends (6.7 a game, 13 games)."
+    "note": "DET gives up the 1st-most catches to tight ends (6.4 a game, 13 games)."
    },
    "career": [],
    "projection": {
@@ -741,12 +741,12 @@
    "tip_utc": "2026-12-20T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 43,
-    "wind": 19,
-    "gust": 37,
-    "rain": 12
+    "temp": 37,
+    "wind": 7,
+    "gust": 10,
+    "rain": 2
    },
-   "weather_text": "43\u00b0F, wind 19 mph",
+   "weather_text": "37\u00b0F, wind 7 mph",
    "arena": "Lambeau Field",
    "location": "Green Bay, WI",
    "categories": [
@@ -894,26 +894,26 @@
     "lines": [
      {
       "label": "Rush yds",
-      "proj": 13,
+      "proj": 14,
       "lo": 0,
       "hi": 35
      },
      {
       "label": "Rec",
-      "proj": 1.4,
+      "proj": 1.5,
       "lo": 0.0,
-      "hi": 3.5
+      "hi": 3.8
      },
      {
       "label": "Rec yds",
-      "proj": 11,
+      "proj": 12,
       "lo": 0,
-      "hi": 33
+      "hi": 35
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.88,
+    "weather_factor": 0.95,
     "opp_factor": 1.08,
     "locked": false
    },
@@ -957,12 +957,12 @@
    "tip_utc": "2026-12-20T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 45,
-    "wind": 5,
-    "gust": 8,
+    "temp": 47,
+    "wind": 9,
+    "gust": 20,
     "rain": 0
    },
-   "weather_text": "45\u00b0F, wind 5 mph",
+   "weather_text": "47\u00b0F, wind 9 mph",
    "arena": "Northwest Stadium",
    "location": "Landover, MD",
    "categories": [
@@ -1106,12 +1106,12 @@
    "tip_utc": "2026-12-20T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 45,
-    "wind": 5,
-    "gust": 8,
+    "temp": 47,
+    "wind": 9,
+    "gust": 20,
     "rain": 0
    },
-   "weather_text": "45\u00b0F, wind 5 mph",
+   "weather_text": "47\u00b0F, wind 9 mph",
    "arena": "Northwest Stadium",
    "location": "Landover, MD",
    "categories": [
@@ -1272,15 +1272,15 @@
     "lines": [
      {
       "label": "Pass yds",
-      "proj": 137,
+      "proj": 133,
       "lo": 0,
-      "hi": 273
+      "hi": 265
      },
      {
       "label": "Pass TD",
-      "proj": 0.8,
+      "proj": 0.7,
       "lo": 0.0,
-      "hi": 3.3
+      "hi": 3.2
      },
      {
       "label": "Rush yds",
@@ -1291,7 +1291,7 @@
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 1.0,
+    "weather_factor": 0.97,
     "opp_factor": 1.04,
     "locked": false
    },
@@ -1335,12 +1335,12 @@
    "tip_utc": "2026-12-20T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 41,
+    "temp": 42,
     "wind": 11,
-    "gust": 25,
-    "rain": 5
+    "gust": 26,
+    "rain": 8
    },
-   "weather_text": "41\u00b0F, wind 11 mph",
+   "weather_text": "42\u00b0F, wind 11 mph",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "categories": [
@@ -1602,21 +1602,21 @@
    },
    "matchup": {
     "notes": {
-     "rec_yds": "HOU gives up the 17th-most receiving yards to tight ends (47.9 a game, 13 games).",
-     "rec": "HOU gives up the 26th-most catches to tight ends (4.3 a game, 13 games)."
+     "rec_yds": "HOU gives up the 16th-most receiving yards to tight ends (47.9 a game, 13 games).",
+     "rec": "HOU gives up the 23rd-most catches to tight ends (4.3 a game, 13 games)."
     },
     "group": "TE",
     "games": 13,
     "stats": {
      "rec_yds": {
       "value": 47.9,
-      "rank": 17,
+      "rank": 16,
       "of": 32,
       "color": "yellow"
      },
      "rec": {
       "value": 4.3,
-      "rank": 26,
+      "rank": 23,
       "of": 32,
       "color": "red"
      }
@@ -1625,11 +1625,11 @@
      "rec_yds": "REC YDS",
      "rec": "REC"
     },
-    "score": 34,
-    "grade": "D",
+    "score": 40,
+    "grade": "C",
     "color": "yellow",
     "best": "rec_yds",
-    "note": "HOU gives up the 17th-most receiving yards to tight ends (47.9 a game, 13 games)."
+    "note": "HOU gives up the 16th-most receiving yards to tight ends (47.9 a game, 13 games)."
    },
    "career": [
     {
@@ -1677,12 +1677,12 @@
    "tip_utc": "2026-12-20T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 45,
-    "wind": 5,
-    "gust": 8,
+    "temp": 47,
+    "wind": 9,
+    "gust": 20,
     "rain": 0
    },
-   "weather_text": "45\u00b0F, wind 5 mph",
+   "weather_text": "47\u00b0F, wind 9 mph",
    "arena": "Northwest Stadium",
    "location": "Landover, MD",
    "categories": [
@@ -1853,20 +1853,20 @@
     "lines": [
      {
       "label": "Rec",
-      "proj": 4.8,
-      "lo": 3.2,
-      "hi": 7.5
+      "proj": 4.7,
+      "lo": 3.1,
+      "hi": 7.3
      },
      {
       "label": "Rec yds",
-      "proj": 52,
-      "lo": 27,
-      "hi": 97
+      "proj": 50,
+      "lo": 26,
+      "hi": 94
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 1.0,
+    "weather_factor": 0.97,
     "opp_factor": 1.1,
     "locked": false
    },
@@ -2053,21 +2053,21 @@
    },
    "matchup": {
     "notes": {
-     "rec_yds": "MIN gives up the 21st-most receiving yards to tight ends (44.8 a game, 13 games).",
-     "rec": "MIN gives up the 29th-most catches to tight ends (3.8 a game, 13 games)."
+     "rec_yds": "MIN gives up the 30th-most receiving yards to tight ends (38.4 a game, 13 games).",
+     "rec": "MIN gives up the 32nd-most catches to tight ends (3.5 a game, 13 games)."
     },
     "group": "TE",
     "games": 13,
     "stats": {
      "rec_yds": {
-      "value": 44.8,
-      "rank": 21,
+      "value": 38.4,
+      "rank": 30,
       "of": 32,
-      "color": "yellow"
+      "color": "red"
      },
      "rec": {
-      "value": 3.8,
-      "rank": 29,
+      "value": 3.5,
+      "rank": 32,
       "of": 32,
       "color": "red"
      }
@@ -2076,11 +2076,11 @@
      "rec_yds": "REC YDS",
      "rec": "REC"
     },
-    "score": 23,
-    "grade": "D",
+    "score": 3,
+    "grade": "F",
     "color": "red",
     "best": "rec_yds",
-    "note": "MIN gives up the 21st-most receiving yards to tight ends (44.8 a game, 13 games)."
+    "note": "MIN gives up the 30th-most receiving yards to tight ends (38.4 a game, 13 games)."
    },
    "career": [],
    "projection": null,
@@ -2319,11 +2319,11 @@
    "weather": {
     "indoor": false,
     "temp": 43,
-    "wind": 6,
-    "gust": 10,
-    "rain": 0
+    "wind": 11,
+    "gust": 16,
+    "rain": 1
    },
-   "weather_text": "43\u00b0F, wind 6 mph",
+   "weather_text": "43\u00b0F, wind 11 mph",
    "arena": "MetLife Stadium",
    "location": "East Rutherford, NJ",
    "categories": [
@@ -2489,12 +2489,12 @@
    "tip_utc": "2026-12-20T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 51,
+    "temp": 52,
     "wind": 6,
-    "gust": 12,
+    "gust": 11,
     "rain": 0
    },
-   "weather_text": "51\u00b0F, wind 6 mph",
+   "weather_text": "52\u00b0F, wind 6 mph",
    "arena": "Nissan Stadium",
    "location": "Nashville, TN",
    "categories": [
@@ -2588,21 +2588,21 @@
    },
    "matchup": {
     "notes": {
-     "rec_yds": "IND gives up the 24th-most receiving yards to tight ends (43.4 a game, 13 games).",
-     "rec": "IND gives up the 23rd-most catches to tight ends (4.4 a game, 13 games)."
+     "rec_yds": "IND gives up the 21st-most receiving yards to tight ends (43.4 a game, 13 games).",
+     "rec": "IND gives up the 22nd-most catches to tight ends (4.4 a game, 13 games)."
     },
     "group": "TE",
     "games": 13,
     "stats": {
      "rec_yds": {
       "value": 43.4,
-      "rank": 24,
+      "rank": 21,
       "of": 32,
-      "color": "red"
+      "color": "yellow"
      },
      "rec": {
       "value": 4.4,
-      "rank": 23,
+      "rank": 22,
       "of": 32,
       "color": "red"
      }
@@ -2611,11 +2611,11 @@
      "rec_yds": "REC YDS",
      "rec": "REC"
     },
-    "score": 27,
+    "score": 34,
     "grade": "D",
-    "color": "red",
-    "best": "rec",
-    "note": "IND gives up the 23rd-most catches to tight ends (4.4 a game, 13 games)."
+    "color": "yellow",
+    "best": "rec_yds",
+    "note": "IND gives up the 21st-most receiving yards to tight ends (43.4 a game, 13 games)."
    },
    "career": [],
    "projection": null,
@@ -2654,12 +2654,12 @@
    "tip_utc": "2026-12-20T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 41,
+    "temp": 42,
     "wind": 11,
-    "gust": 25,
-    "rain": 5
+    "gust": 26,
+    "rain": 8
    },
-   "weather_text": "41\u00b0F, wind 11 mph",
+   "weather_text": "42\u00b0F, wind 11 mph",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "categories": [
@@ -2790,7 +2790,7 @@
    },
    "matchup": {
     "notes": {
-     "rec_yds": "PIT gives up the 26th-most receiving yards to tight ends (42.5 a game, 13 games).",
+     "rec_yds": "PIT gives up the 23rd-most receiving yards to tight ends (42.5 a game, 13 games).",
      "rec": "PIT gives up the 29th-most catches to tight ends (3.8 a game, 13 games)."
     },
     "group": "TE",
@@ -2798,7 +2798,7 @@
     "stats": {
      "rec_yds": {
       "value": 42.5,
-      "rank": 26,
+      "rank": 23,
       "of": 32,
       "color": "red"
      },
@@ -2813,11 +2813,11 @@
      "rec_yds": "REC YDS",
      "rec": "REC"
     },
-    "score": 15,
+    "score": 19,
     "grade": "F",
     "color": "red",
     "best": "rec_yds",
-    "note": "PIT gives up the 26th-most receiving yards to tight ends (42.5 a game, 13 games)."
+    "note": "PIT gives up the 23rd-most receiving yards to tight ends (42.5 a game, 13 games)."
    },
    "career": [],
    "projection": null,
@@ -2856,12 +2856,12 @@
    "tip_utc": "2026-12-20T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 45,
-    "wind": 5,
-    "gust": 8,
+    "temp": 47,
+    "wind": 9,
+    "gust": 20,
     "rain": 0
    },
-   "weather_text": "45\u00b0F, wind 5 mph",
+   "weather_text": "47\u00b0F, wind 9 mph",
    "arena": "Northwest Stadium",
    "location": "Landover, MD",
    "categories": [
@@ -3050,20 +3050,20 @@
     "lines": [
      {
       "label": "Rec",
-      "proj": 0.8,
+      "proj": 0.7,
       "lo": 0.0,
-      "hi": 2.8
+      "hi": 2.7
      },
      {
       "label": "Rec yds",
       "proj": 4,
       "lo": 0,
-      "hi": 26
+      "hi": 25
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 1.0,
+    "weather_factor": 0.97,
     "opp_factor": 1.07,
     "locked": false
    },
@@ -3102,12 +3102,12 @@
    "tip_utc": "2026-12-20T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 45,
-    "wind": 5,
-    "gust": 8,
+    "temp": 47,
+    "wind": 9,
+    "gust": 20,
     "rain": 0
    },
-   "weather_text": "45\u00b0F, wind 5 mph",
+   "weather_text": "47\u00b0F, wind 9 mph",
    "arena": "Northwest Stadium",
    "location": "Landover, MD",
    "categories": [
@@ -3248,20 +3248,20 @@
     "lines": [
      {
       "label": "Rec",
-      "proj": 1.2,
+      "proj": 1.1,
       "lo": 0.0,
-      "hi": 6.5
+      "hi": 6.3
      },
      {
       "label": "Rec yds",
-      "proj": 14,
+      "proj": 13,
       "lo": 0,
-      "hi": 85
+      "hi": 83
      }
     ],
     "games_used": 8,
     "sims": 1000,
-    "weather_factor": 1.0,
+    "weather_factor": 0.97,
     "opp_factor": 1.1,
     "locked": false
    },
@@ -3300,12 +3300,12 @@
    "tip_utc": "2026-12-20T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 51,
+    "temp": 52,
     "wind": 6,
-    "gust": 12,
+    "gust": 11,
     "rain": 0
    },
-   "weather_text": "51\u00b0F, wind 6 mph",
+   "weather_text": "52\u00b0F, wind 6 mph",
    "arena": "Nissan Stadium",
    "location": "Nashville, TN",
    "categories": [
@@ -3626,5 +3626,5 @@
   "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Athens%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Some birthplaces could not be located (Wikidata unavailable (skipped after repeated failures))"
  ],
- "generated_at": "2026-12-16T09:43:30+00:00"
+ "generated_at": "2026-12-16T21:43:48+00:00"
 }
