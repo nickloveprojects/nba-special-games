@@ -13,6 +13,7 @@ import yaml
 from . import career, config, nfl_feed as feed, projection, weather
 from .matchups import _color, _letter, _ordinal
 from .net import SourceError
+from . import rules
 from .rules import norm_name
 from .sources import geocode, media
 
@@ -461,6 +462,13 @@ def build_slates(today: date | None = None) -> list[dict]:
                         if ht:
                             hxy = ht.pop("_place")
                             tags.append(ht)
+                    if not any(t["category"] == "Hometown" for t in tags) and p["city"]:
+                        st = rules.state_code(e.get("venue_state"))
+                        if st and rules.state_code(p["state"]) == st:     # born in the state he is playing in
+                            tags.append({"category": "Hometown", "kind": "state", "confidence": "medium",
+                                         "headline": f"Plays in {rules.STATES[st]}, where he was born.",
+                                         "detail": f"Born in {p['city']}, {p['state']}. Whether he grew up there is not confirmed.",
+                                         "sources": [], "_score": 1})
                     hist = history_tags(p, {oid}, rivalries, roster_names)
                     tags += hist
                     hol = career.holiday_name(d)

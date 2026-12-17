@@ -102,6 +102,58 @@ def hometown_tags(places: list[dict], game_loc, opp_loc, is_home: bool, arena_ci
     return []
 
 
+# ------------------------------------------------------------------ home state
+STATES = {
+    "AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado",
+    "CT": "Connecticut", "DE": "Delaware", "DC": "District of Columbia", "FL": "Florida", "GA": "Georgia",
+    "HI": "Hawaii", "ID": "Idaho", "IL": "Illinois", "IN": "Indiana", "IA": "Iowa", "KS": "Kansas", "KY": "Kentucky",
+    "LA": "Louisiana", "ME": "Maine", "MD": "Maryland", "MA": "Massachusetts", "MI": "Michigan", "MN": "Minnesota",
+    "MS": "Mississippi", "MO": "Missouri", "MT": "Montana", "NE": "Nebraska", "NV": "Nevada", "NH": "New Hampshire",
+    "NJ": "New Jersey", "NM": "New Mexico", "NY": "New York", "NC": "North Carolina", "ND": "North Dakota",
+    "OH": "Ohio", "OK": "Oklahoma", "OR": "Oregon", "PA": "Pennsylvania", "RI": "Rhode Island", "SC": "South Carolina",
+    "SD": "South Dakota", "TN": "Tennessee", "TX": "Texas", "UT": "Utah", "VT": "Vermont", "VA": "Virginia",
+    "WA": "Washington", "WV": "West Virginia", "WI": "Wisconsin", "WY": "Wyoming",
+}
+_BY_NAME = {v.lower(): k for k, v in STATES.items()}
+
+
+def state_code(text: str | None) -> str | None:
+    """'Grand Rapids, MI' / 'Moss Point, Mississippi' / 'MI' / 'Michigan' -> 'MI'. None when it is not a US state."""
+    if not text:
+        return None
+    last = text.split(",")[-1].strip()
+    if last.upper() in STATES and (len(last) == 2):
+        return last.upper()
+    return _BY_NAME.get(last.lower())
+
+
+def home_state_tags(places: list[dict], game_loc, arena_state: str) -> list[dict]:
+    """A game played in a US state where the player went to high school, was born, or has a hand-set hometown.
+    Meant as the fallback when there is no hometown-area tag. Plays in the state only: no distance cut-off."""
+    st = state_code(arena_state)
+    if not st:
+        return []
+    rank = {"override": 0, "high_school": 1, "birthplace": 2}
+    for pl in sorted(places, key=lambda x: rank.get(x["kind"], 9)):
+        if state_code(pl.get("label")) != st:
+            continue
+        name = STATES[st]
+        d = _near(pl, game_loc, 1e9)
+        away = "" if d is None else (" (under a mile from the arena)" if d < 1 else f" (about {d:.0f} mi from the arena)")
+        if pl["kind"] == "birthplace":
+            head, conf = f"Plays in {name}, where he was born.", "medium"
+            detail = f"Born in {pl['label']}{away}. Whether he grew up there is not confirmed."
+        elif pl["kind"] == "high_school":
+            head, conf = f"Plays in {name}, where he went to high school.", "high"
+            detail = f"Went to {pl['school']} in {pl['label']}{away}."
+        else:
+            head, conf = f"Plays in {name}, his home state.", "high"
+            detail = f"Hometown set manually: {pl['label']}{away}."
+        return [{"category": "Hometown", "kind": "state", "confidence": conf, "headline": head, "detail": detail,
+                 "miles": None if d is None else round(d), "where": "here", "_place_kind": pl["kind"]}]
+    return []
+
+
 # ------------------------------------------------------------------ revenge
 def _start_year(season_id: str) -> int:
     return int(season_id[:4])

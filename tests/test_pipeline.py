@@ -70,9 +70,12 @@ def test_end_to_end(monkeypatch):
     by = {e["name"]: e for e in slate["entries"]}
     assert set(by) == {"Jerami Grant", "Ja Morant", "Birthday Boy"}            # Plain Guy not flagged
     g = by["Jerami Grant"]
-    assert g["categories"] == ["Revenge"]                                       # born in Portland, raised in Maryland
+    assert g["categories"] == ["Hometown", "Revenge"]
+    ht = next(t for t in g["tags"] if t["category"] == "Hometown")             # born in Portland, raised in Maryland:
+    assert ht["kind"] == "state" and ht["confidence"] == "medium"              # not a hometown-area game, but he is from Oregon
+    assert ht["headline"] == "Plays in Oregon, where he was born."
     assert g["team_name"] == "Grizzlies" and g["position"] == "F" and g["jersey"] == "31"
-    rv = g["tags"][0]
+    rv = next(t for t in g["tags"] if t["category"] == "Revenge")
     assert rv["kind"] == "trade" and rv["confidence"] == "high"
     assert "Traded to the Grizzlies for Ja Morant and cash" in rv["how_left"]
     assert g["summary"].startswith("Faces the Trail Blazers, who traded him on Jun 29, 2026.")
