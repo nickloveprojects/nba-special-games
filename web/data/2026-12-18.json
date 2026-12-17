@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-17T18:21:06Z",
+ "generated_at": "2026-12-17T19:31:36Z",
  "season": "2026-27",
  "games": 12,
  "entries": [
@@ -3217,6 +3217,328 @@
     "minutes": 14,
     "sims": 1000,
     "opp_factor": 1.01,
+    "locked": false
+   }
+  },
+  {
+   "player_id": 3064560,
+   "name": "Luke Kornet",
+   "team": "SAS",
+   "team_name": "Spurs",
+   "opponent": "CHI",
+   "opponent_name": "Bulls",
+   "position": "C",
+   "jersey": "7",
+   "home_away": "home",
+   "game_id": "401910144",
+   "game_kind": "Regular season",
+   "tip": "8:00 PM ET",
+   "tip_utc": "2026-12-19T01:00:00+00:00",
+   "arena": "Frost Bank Center",
+   "location": "San Antonio, TX",
+   "categories": [
+    "Hometown",
+    "Revenge"
+   ],
+   "summary": "Faces the Bulls, who traded him on Mar 25, 2021. Plays in Texas, where he went to high school.",
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "trade",
+     "confidence": "high",
+     "headline": "Faces the Bulls, who traded him on Mar 25, 2021.",
+     "how_left": "Traded to the Celtics (Mar 25, 2021).",
+     "detail": "Faces the Bulls, who traded him on Mar 25, 2021. Traded to the Celtics (Mar 25, 2021).",
+     "games_with_team": "49 games with the Bulls",
+     "when": "2021-03-25",
+     "sources": [
+      {
+       "label": "Basketball-Reference transactions",
+       "url": "https://www.basketball-reference.com/players/k/kornelu01.html#all_transactions"
+      }
+     ]
+    },
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "high",
+     "headline": "Plays in Texas, where he went to high school.",
+     "detail": "Went to Liberty Christian in Argyle, Texas (about 266 mi from the arena).",
+     "miles": 266,
+     "where": "here",
+     "sources": [
+      {
+       "label": "Basketball-Reference",
+       "url": "https://www.basketball-reference.com/players/k/kornelu01.html"
+      },
+      {
+       "label": "Place on Wikidata",
+       "url": "https://www.wikidata.org/wiki/Q178424"
+      }
+     ]
+    }
+   ],
+   "score": 23.25,
+   "stats": {
+    "gp": 25,
+    "min": 14.9,
+    "pts": 3.8,
+    "reb": 3.6,
+    "ast": 1.2
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/3064560",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401910102",
+       "date": "2026-12-13",
+       "venue": "SAS",
+       "opp": "LAC",
+       "tm": "SAS",
+       "home": true,
+       "result": "W",
+       "score": "111-106 OT",
+       "min": 11,
+       "pts": 0,
+       "reb": 0,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401909451",
+       "date": "2026-12-04",
+       "venue": "DAL",
+       "opp": "DAL",
+       "tm": "SAS",
+       "home": false,
+       "result": "W",
+       "score": "129-122",
+       "min": 12,
+       "pts": 4,
+       "reb": 2,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401910088",
+       "date": "2026-12-02",
+       "venue": "SAS",
+       "opp": "TOR",
+       "tm": "SAS",
+       "home": true,
+       "result": "W",
+       "score": "120-109",
+       "min": 13,
+       "pts": 4,
+       "reb": 3,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401910066",
+       "date": "2026-11-30",
+       "venue": "MIL",
+       "opp": "MIL",
+       "tm": "SAS",
+       "home": false,
+       "result": "L",
+       "score": "132-125",
+       "min": 23,
+       "pts": 5,
+       "reb": 3,
+       "ast": 2,
+       "playoff": false
+      },
+      {
+       "gid": "401910052",
+       "date": "2026-11-29",
+       "venue": "SAS",
+       "opp": "BOS",
+       "tm": "SAS",
+       "home": true,
+       "result": "W",
+       "score": "126-105",
+       "min": 11,
+       "pts": 0,
+       "reb": 1,
+       "ast": 3,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 2.6,
+     "reb": 1.8,
+     "ast": 1.2,
+     "min": 14.0
+    },
+    "vs": {
+     "opp": "CHI",
+     "games": [
+      {
+       "gid": "401909969",
+       "date": "2026-11-11",
+       "venue": "CHI",
+       "opp": "CHI",
+       "tm": "SAS",
+       "home": false,
+       "result": "W",
+       "score": "124-119",
+       "min": 14,
+       "pts": 7,
+       "reb": 5,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401810949",
+       "date": "2026-03-30",
+       "venue": "SAS",
+       "opp": "CHI",
+       "tm": "SAS",
+       "home": true,
+       "result": "W",
+       "score": "129-114",
+       "min": 19,
+       "pts": 10,
+       "reb": 5,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401810057",
+       "date": "2025-11-10",
+       "venue": "CHI",
+       "opp": "CHI",
+       "tm": "SAS",
+       "home": false,
+       "result": "W",
+       "score": "121-117",
+       "min": 20,
+       "pts": 16,
+       "reb": 7,
+       "ast": 2,
+       "playoff": false
+      },
+      {
+       "gid": "401705232",
+       "date": "2025-01-29",
+       "venue": "BOS",
+       "opp": "CHI",
+       "tm": "BOS",
+       "home": true,
+       "result": "W",
+       "score": "122-100",
+       "min": 15,
+       "pts": 2,
+       "reb": 2,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401704947",
+       "date": "2024-12-21",
+       "venue": "CHI",
+       "opp": "CHI",
+       "tm": "BOS",
+       "home": false,
+       "result": "W",
+       "score": "123-98",
+       "min": 19,
+       "pts": 4,
+       "reb": 8,
+       "ast": 3,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 7.8,
+     "reb": 5.4,
+     "ast": 1.4,
+     "min": 17.4,
+     "note": "No games vs CHI in the last 3 seasons."
+    }
+   },
+   "headshot": "img/players/3064560.png",
+   "team_logo": "img/teams/SAS.png",
+   "opponent_logo": "img/teams/CHI.png",
+   "matchup": {
+    "notes": {
+     "pts": "CHI gives up the 2nd-most points to centers (18.2 a game, 26 games).",
+     "reb": "CHI gives up the 4th-most rebounds to centers (12.4 a game, 26 games).",
+     "ast": "CHI gives up the 6th-most assists to centers (3.4 a game, 26 games)."
+    },
+    "group": "C",
+    "games": 26,
+    "stats": {
+     "pts": {
+      "value": 18.2,
+      "rank": 2,
+      "of": 30,
+      "color": "green"
+     },
+     "reb": {
+      "value": 12.4,
+      "rank": 4,
+      "of": 30,
+      "color": "green"
+     },
+     "ast": {
+      "value": 3.4,
+      "rank": 6,
+      "of": 30,
+      "color": "green"
+     }
+    },
+    "score": 90,
+    "grade": "A",
+    "color": "green",
+    "best": "pts",
+    "note": "CHI gives up the 2nd-most points to centers (18.2 a game, 26 games)."
+   },
+   "injury": {
+    "status": "Day-To-Day",
+    "note": "Kornet (personal) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
+    "date": "2026-12-17T14:53Z"
+   },
+   "status_note": "Day-To-Day",
+   "career": [
+    {
+     "kind": "revenge",
+     "label": "Revenge",
+     "text": "Has faced the Bulls 15 times since leaving them (avg 5.0 pts, 4.1 reb, 1.1 ast).",
+     "n": 15,
+     "pts": 5.0,
+     "reb": 4.1,
+     "ast": 1.1,
+     "scope": ""
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Pts",
+      "proj": 5,
+      "lo": 0,
+      "hi": 8
+     },
+     {
+      "label": "Reb",
+      "proj": 3.7,
+      "lo": 0,
+      "hi": 8
+     },
+     {
+      "label": "Ast",
+      "proj": 1.4,
+      "lo": 0,
+      "hi": 3
+     }
+    ],
+    "games_used": 20,
+    "minutes": 15,
+    "sims": 1000,
+    "opp_factor": 1.06,
     "locked": false
    }
   },
@@ -7149,308 +7471,6 @@
    }
   },
   {
-   "player_id": 3064560,
-   "name": "Luke Kornet",
-   "team": "SAS",
-   "team_name": "Spurs",
-   "opponent": "CHI",
-   "opponent_name": "Bulls",
-   "position": "C",
-   "jersey": "7",
-   "home_away": "home",
-   "game_id": "401910144",
-   "game_kind": "Regular season",
-   "tip": "8:00 PM ET",
-   "tip_utc": "2026-12-19T01:00:00+00:00",
-   "arena": "Frost Bank Center",
-   "location": "San Antonio, TX",
-   "categories": [
-    "Revenge"
-   ],
-   "summary": "Faces the Bulls, who traded him on Mar 25, 2021.",
-   "tags": [
-    {
-     "category": "Revenge",
-     "kind": "trade",
-     "confidence": "high",
-     "headline": "Faces the Bulls, who traded him on Mar 25, 2021.",
-     "how_left": "Traded to the Celtics (Mar 25, 2021).",
-     "detail": "Faces the Bulls, who traded him on Mar 25, 2021. Traded to the Celtics (Mar 25, 2021).",
-     "games_with_team": "49 games with the Bulls",
-     "when": "2021-03-25",
-     "sources": [
-      {
-       "label": "Basketball-Reference transactions",
-       "url": "https://www.basketball-reference.com/players/k/kornelu01.html#all_transactions"
-      }
-     ]
-    }
-   ],
-   "score": 13.25,
-   "stats": {
-    "gp": 25,
-    "min": 14.9,
-    "pts": 3.8,
-    "reb": 3.6,
-    "ast": 1.2
-   },
-   "espn_url": "https://www.espn.com/nba/player/_/id/3064560",
-   "recent": {
-    "form": {
-     "games": [
-      {
-       "gid": "401910102",
-       "date": "2026-12-13",
-       "venue": "SAS",
-       "opp": "LAC",
-       "tm": "SAS",
-       "home": true,
-       "result": "W",
-       "score": "111-106 OT",
-       "min": 11,
-       "pts": 0,
-       "reb": 0,
-       "ast": 1,
-       "playoff": false
-      },
-      {
-       "gid": "401909451",
-       "date": "2026-12-04",
-       "venue": "DAL",
-       "opp": "DAL",
-       "tm": "SAS",
-       "home": false,
-       "result": "W",
-       "score": "129-122",
-       "min": 12,
-       "pts": 4,
-       "reb": 2,
-       "ast": 0,
-       "playoff": false
-      },
-      {
-       "gid": "401910088",
-       "date": "2026-12-02",
-       "venue": "SAS",
-       "opp": "TOR",
-       "tm": "SAS",
-       "home": true,
-       "result": "W",
-       "score": "120-109",
-       "min": 13,
-       "pts": 4,
-       "reb": 3,
-       "ast": 0,
-       "playoff": false
-      },
-      {
-       "gid": "401910066",
-       "date": "2026-11-30",
-       "venue": "MIL",
-       "opp": "MIL",
-       "tm": "SAS",
-       "home": false,
-       "result": "L",
-       "score": "132-125",
-       "min": 23,
-       "pts": 5,
-       "reb": 3,
-       "ast": 2,
-       "playoff": false
-      },
-      {
-       "gid": "401910052",
-       "date": "2026-11-29",
-       "venue": "SAS",
-       "opp": "BOS",
-       "tm": "SAS",
-       "home": true,
-       "result": "W",
-       "score": "126-105",
-       "min": 11,
-       "pts": 0,
-       "reb": 1,
-       "ast": 3,
-       "playoff": false
-      }
-     ],
-     "n": 5,
-     "pts": 2.6,
-     "reb": 1.8,
-     "ast": 1.2,
-     "min": 14.0
-    },
-    "vs": {
-     "opp": "CHI",
-     "games": [
-      {
-       "gid": "401909969",
-       "date": "2026-11-11",
-       "venue": "CHI",
-       "opp": "CHI",
-       "tm": "SAS",
-       "home": false,
-       "result": "W",
-       "score": "124-119",
-       "min": 14,
-       "pts": 7,
-       "reb": 5,
-       "ast": 1,
-       "playoff": false
-      },
-      {
-       "gid": "401810949",
-       "date": "2026-03-30",
-       "venue": "SAS",
-       "opp": "CHI",
-       "tm": "SAS",
-       "home": true,
-       "result": "W",
-       "score": "129-114",
-       "min": 19,
-       "pts": 10,
-       "reb": 5,
-       "ast": 1,
-       "playoff": false
-      },
-      {
-       "gid": "401810057",
-       "date": "2025-11-10",
-       "venue": "CHI",
-       "opp": "CHI",
-       "tm": "SAS",
-       "home": false,
-       "result": "W",
-       "score": "121-117",
-       "min": 20,
-       "pts": 16,
-       "reb": 7,
-       "ast": 2,
-       "playoff": false
-      },
-      {
-       "gid": "401705232",
-       "date": "2025-01-29",
-       "venue": "BOS",
-       "opp": "CHI",
-       "tm": "BOS",
-       "home": true,
-       "result": "W",
-       "score": "122-100",
-       "min": 15,
-       "pts": 2,
-       "reb": 2,
-       "ast": 0,
-       "playoff": false
-      },
-      {
-       "gid": "401704947",
-       "date": "2024-12-21",
-       "venue": "CHI",
-       "opp": "CHI",
-       "tm": "BOS",
-       "home": false,
-       "result": "W",
-       "score": "123-98",
-       "min": 19,
-       "pts": 4,
-       "reb": 8,
-       "ast": 3,
-       "playoff": false
-      }
-     ],
-     "n": 5,
-     "pts": 7.8,
-     "reb": 5.4,
-     "ast": 1.4,
-     "min": 17.4,
-     "note": "No games vs CHI in the last 3 seasons."
-    }
-   },
-   "headshot": "img/players/3064560.png",
-   "team_logo": "img/teams/SAS.png",
-   "opponent_logo": "img/teams/CHI.png",
-   "matchup": {
-    "notes": {
-     "pts": "CHI gives up the 2nd-most points to centers (18.2 a game, 26 games).",
-     "reb": "CHI gives up the 4th-most rebounds to centers (12.4 a game, 26 games).",
-     "ast": "CHI gives up the 6th-most assists to centers (3.4 a game, 26 games)."
-    },
-    "group": "C",
-    "games": 26,
-    "stats": {
-     "pts": {
-      "value": 18.2,
-      "rank": 2,
-      "of": 30,
-      "color": "green"
-     },
-     "reb": {
-      "value": 12.4,
-      "rank": 4,
-      "of": 30,
-      "color": "green"
-     },
-     "ast": {
-      "value": 3.4,
-      "rank": 6,
-      "of": 30,
-      "color": "green"
-     }
-    },
-    "score": 90,
-    "grade": "A",
-    "color": "green",
-    "best": "pts",
-    "note": "CHI gives up the 2nd-most points to centers (18.2 a game, 26 games)."
-   },
-   "injury": {
-    "status": "Day-To-Day",
-    "note": "Kornet (personal) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
-    "date": "2026-12-17T14:53Z"
-   },
-   "status_note": "Day-To-Day",
-   "career": [
-    {
-     "kind": "revenge",
-     "label": "Revenge",
-     "text": "Has faced the Bulls 15 times since leaving them (avg 5.0 pts, 4.1 reb, 1.1 ast).",
-     "n": 15,
-     "pts": 5.0,
-     "reb": 4.1,
-     "ast": 1.1,
-     "scope": ""
-    }
-   ],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 5,
-      "lo": 0,
-      "hi": 8
-     },
-     {
-      "label": "Reb",
-      "proj": 3.7,
-      "lo": 0,
-      "hi": 8
-     },
-     {
-      "label": "Ast",
-      "proj": 1.4,
-      "lo": 0,
-      "hi": 3
-     }
-    ],
-    "games_used": 20,
-    "minutes": 15,
-    "sims": 1000,
-    "opp_factor": 1.06,
-    "locked": false
-   }
-  },
-  {
    "player_id": 2990962,
    "name": "Taurean Prince",
    "team": "DET",
@@ -7725,6 +7745,251 @@
     }
    ],
    "projection": null
+  },
+  {
+   "player_id": 4395651,
+   "name": "Coby White",
+   "team": "CHA",
+   "team_name": "Hornets",
+   "opponent": "OKC",
+   "opponent_name": "Thunder",
+   "position": "G",
+   "jersey": "3",
+   "home_away": "home",
+   "game_id": "401910133",
+   "game_kind": "Regular season",
+   "tip": "7:00 PM ET",
+   "tip_utc": "2026-12-19T00:00:00+00:00",
+   "arena": "Spectrum Center",
+   "location": "Charlotte, NC",
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays in North Carolina, where he went to high school.",
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "high",
+     "headline": "Plays in North Carolina, where he went to high school.",
+     "detail": "Went to Greenfield School in Wilson, North Carolina (about 168 mi from the arena).",
+     "miles": 168,
+     "where": "here",
+     "sources": [
+      {
+       "label": "Basketball-Reference",
+       "url": "https://www.basketball-reference.com/players/w/whiteco01.html"
+      },
+      {
+       "label": "Place on Wikidata",
+       "url": "https://www.wikidata.org/wiki/Q595348"
+      }
+     ]
+    }
+   ],
+   "score": 10,
+   "stats": {
+    "gp": 17,
+    "min": 25.6,
+    "pts": 17.9,
+    "reb": 2.6,
+    "ast": 4.5
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/4395651",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401910118",
+       "date": "2026-12-16",
+       "venue": "CHA",
+       "opp": "LAC",
+       "tm": "CHA",
+       "home": true,
+       "result": "W",
+       "score": "109-86",
+       "min": 28,
+       "pts": 21,
+       "reb": 5,
+       "ast": 2,
+       "playoff": false
+      },
+      {
+       "gid": "401910104",
+       "date": "2026-12-14",
+       "venue": "CHA",
+       "opp": "TOR",
+       "tm": "CHA",
+       "home": true,
+       "result": "W",
+       "score": "110-99",
+       "min": 30,
+       "pts": 21,
+       "reb": 2,
+       "ast": 6,
+       "playoff": false
+      },
+      {
+       "gid": "401910091",
+       "date": "2026-12-12",
+       "venue": "WAS",
+       "opp": "WAS",
+       "tm": "CHA",
+       "home": false,
+       "result": "W",
+       "score": "96-90",
+       "min": 33,
+       "pts": 16,
+       "reb": 2,
+       "ast": 8,
+       "playoff": false
+      },
+      {
+       "gid": "401937107",
+       "date": "2026-12-10",
+       "venue": "CHA",
+       "opp": "NYK",
+       "tm": "CHA",
+       "home": true,
+       "result": "L",
+       "score": "114-103",
+       "min": 33,
+       "pts": 21,
+       "reb": 5,
+       "ast": 9,
+       "playoff": false
+      },
+      {
+       "gid": "401937104",
+       "date": "2026-12-07",
+       "venue": "TOR",
+       "opp": "TOR",
+       "tm": "CHA",
+       "home": false,
+       "result": "L",
+       "score": "117-111",
+       "min": 31,
+       "pts": 20,
+       "reb": 2,
+       "ast": 3,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 19.8,
+     "reb": 3.2,
+     "ast": 5.6,
+     "min": 31.0
+    },
+    "vs": {
+     "opp": "OKC",
+     "games": [
+      {
+       "gid": "401705660",
+       "date": "2025-03-31",
+       "venue": "OKC",
+       "opp": "OKC",
+       "tm": "CHI",
+       "home": false,
+       "result": "L",
+       "score": "145-117",
+       "min": 23,
+       "pts": 7,
+       "reb": 0,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401704657",
+       "date": "2024-10-26",
+       "venue": "CHI",
+       "opp": "OKC",
+       "tm": "CHI",
+       "home": true,
+       "result": "L",
+       "score": "114-95",
+       "min": 30,
+       "pts": 9,
+       "reb": 4,
+       "ast": 3,
+       "playoff": false
+      }
+     ],
+     "n": 2,
+     "pts": 8.0,
+     "reb": 2.0,
+     "ast": 2.0,
+     "min": 26.5,
+     "note": "No games vs OKC in the last 3 seasons."
+    }
+   },
+   "headshot": "img/players/4395651.png",
+   "team_logo": "img/teams/CHA.png",
+   "opponent_logo": "img/teams/OKC.png",
+   "matchup": {
+    "notes": {
+     "pts": "OKC gives up the 25th-most points to guards (51.7 a game, 26 games).",
+     "reb": "OKC gives up the 23rd-most rebounds to guards (14.0 a game, 26 games).",
+     "ast": "OKC gives up the 26th-most assists to guards (13.8 a game, 26 games)."
+    },
+    "group": "G",
+    "games": 26,
+    "stats": {
+     "pts": {
+      "value": 51.7,
+      "rank": 25,
+      "of": 30,
+      "color": "red"
+     },
+     "reb": {
+      "value": 14.0,
+      "rank": 23,
+      "of": 30,
+      "color": "red"
+     },
+     "ast": {
+      "value": 13.8,
+      "rank": 26,
+      "of": 30,
+      "color": "red"
+     }
+    },
+    "score": 18,
+    "grade": "F",
+    "color": "red",
+    "best": "reb",
+    "note": "OKC gives up the 23rd-most rebounds to guards (14.0 a game, 26 games)."
+   },
+   "injury": null,
+   "status_note": null,
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Pts",
+      "proj": 19,
+      "lo": 6,
+      "hi": 31
+     },
+     {
+      "label": "Reb",
+      "proj": 3.0,
+      "lo": 1,
+      "hi": 5
+     },
+     {
+      "label": "Ast",
+      "proj": 4.4,
+      "lo": 2,
+      "hi": 9
+     }
+    ],
+    "games_used": 18,
+    "minutes": 27,
+    "sims": 1000,
+    "opp_factor": 0.98,
+    "locked": false
+   }
   },
   {
    "player_id": 4066218,
@@ -9115,6 +9380,259 @@
    "projection": null
   },
   {
+   "player_id": 4066259,
+   "name": "De'Aaron Fox",
+   "team": "SAS",
+   "team_name": "Spurs",
+   "opponent": "CHI",
+   "opponent_name": "Bulls",
+   "position": "G",
+   "jersey": "4",
+   "home_away": "home",
+   "game_id": "401910144",
+   "game_kind": "Regular season",
+   "tip": "8:00 PM ET",
+   "tip_utc": "2026-12-19T01:00:00+00:00",
+   "arena": "Frost Bank Center",
+   "location": "San Antonio, TX",
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays in Texas, where he went to high school.",
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "high",
+     "headline": "Plays in Texas, where he went to high school.",
+     "detail": "Went to Cypress Lakes in Katy, Texas (about 162 mi from the arena).",
+     "miles": 162,
+     "where": "here",
+     "sources": [
+      {
+       "label": "Basketball-Reference",
+       "url": "https://www.basketball-reference.com/players/f/foxde01.html"
+      },
+      {
+       "label": "Place on Wikidata",
+       "url": "https://www.wikidata.org/wiki/Q981796"
+      }
+     ]
+    }
+   ],
+   "score": 10,
+   "stats": {
+    "gp": 22,
+    "min": 29.6,
+    "pts": 12.7,
+    "reb": 4.0,
+    "ast": 5.8
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/4066259",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401909456",
+       "date": "2026-12-11",
+       "venue": "BOS",
+       "opp": "BOS",
+       "tm": "SAS",
+       "home": true,
+       "result": "L",
+       "score": "94-84",
+       "min": 20,
+       "pts": 3,
+       "reb": 5,
+       "ast": 5,
+       "playoff": false
+      },
+      {
+       "gid": "401937080",
+       "date": "2026-12-08",
+       "venue": "MEM",
+       "opp": "MEM",
+       "tm": "SAS",
+       "home": false,
+       "result": "W",
+       "score": "109-91",
+       "min": 32,
+       "pts": 13,
+       "reb": 4,
+       "ast": 7,
+       "playoff": false
+      },
+      {
+       "gid": "401909451",
+       "date": "2026-12-04",
+       "venue": "DAL",
+       "opp": "DAL",
+       "tm": "SAS",
+       "home": false,
+       "result": "W",
+       "score": "129-122",
+       "min": 34,
+       "pts": 19,
+       "reb": 10,
+       "ast": 13,
+       "playoff": false
+      },
+      {
+       "gid": "401910088",
+       "date": "2026-12-02",
+       "venue": "SAS",
+       "opp": "TOR",
+       "tm": "SAS",
+       "home": true,
+       "result": "W",
+       "score": "120-109",
+       "min": 33,
+       "pts": 19,
+       "reb": 3,
+       "ast": 5,
+       "playoff": false
+      },
+      {
+       "gid": "401910066",
+       "date": "2026-11-30",
+       "venue": "MIL",
+       "opp": "MIL",
+       "tm": "SAS",
+       "home": false,
+       "result": "L",
+       "score": "132-125",
+       "min": 34,
+       "pts": 17,
+       "reb": 4,
+       "ast": 5,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 14.2,
+     "reb": 5.2,
+     "ast": 7.0,
+     "min": 30.6
+    },
+    "vs": {
+     "opp": "CHI",
+     "games": [
+      {
+       "gid": "401909969",
+       "date": "2026-11-11",
+       "venue": "CHI",
+       "opp": "CHI",
+       "tm": "SAS",
+       "home": false,
+       "result": "W",
+       "score": "124-119",
+       "min": 31,
+       "pts": 17,
+       "reb": 4,
+       "ast": 9,
+       "playoff": false
+      },
+      {
+       "gid": "401810949",
+       "date": "2026-03-30",
+       "venue": "SAS",
+       "opp": "CHI",
+       "tm": "SAS",
+       "home": true,
+       "result": "W",
+       "score": "129-114",
+       "min": 23,
+       "pts": 7,
+       "reb": 2,
+       "ast": 6,
+       "playoff": false
+      },
+      {
+       "gid": "401810057",
+       "date": "2025-11-10",
+       "venue": "CHI",
+       "opp": "CHI",
+       "tm": "SAS",
+       "home": false,
+       "result": "W",
+       "score": "121-117",
+       "min": 37,
+       "pts": 21,
+       "reb": 4,
+       "ast": 5,
+       "playoff": false
+      },
+      {
+       "gid": "401705107",
+       "date": "2025-01-12",
+       "venue": "CHI",
+       "opp": "CHI",
+       "tm": "SAC",
+       "home": false,
+       "result": "W",
+       "score": "124-119",
+       "min": 33,
+       "pts": 26,
+       "reb": 9,
+       "ast": 3,
+       "playoff": false
+      }
+     ],
+     "n": 4,
+     "pts": 17.8,
+     "reb": 4.8,
+     "ast": 5.8,
+     "min": 31.0,
+     "note": "No games vs CHI in the last 3 seasons."
+    }
+   },
+   "headshot": "img/players/4066259.png",
+   "team_logo": "img/teams/SAS.png",
+   "opponent_logo": "img/teams/CHI.png",
+   "matchup": {
+    "notes": {
+     "pts": "CHI gives up the 6th-most points to guards (59.2 a game, 26 games).",
+     "reb": "CHI gives up the 11th-most rebounds to guards (15.7 a game, 26 games).",
+     "ast": "CHI gives up the 8th-most assists to guards (16.0 a game, 26 games)."
+    },
+    "group": "G",
+    "games": 26,
+    "stats": {
+     "pts": {
+      "value": 59.2,
+      "rank": 6,
+      "of": 30,
+      "color": "green"
+     },
+     "reb": {
+      "value": 15.7,
+      "rank": 11,
+      "of": 30,
+      "color": "yellow"
+     },
+     "ast": {
+      "value": 16.0,
+      "rank": 8,
+      "of": 30,
+      "color": "green"
+     }
+    },
+    "score": 75,
+    "grade": "B",
+    "color": "green",
+    "best": "pts",
+    "note": "CHI gives up the 6th-most points to guards (59.2 a game, 26 games)."
+   },
+   "injury": {
+    "status": "Out",
+    "note": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
+    "date": "2026-12-14T17:28Z"
+   },
+   "status_note": "Out",
+   "career": [],
+   "projection": null
+  },
+  {
    "player_id": 4703115,
    "name": "Jaron Pierre Jr.",
    "team": "NOP",
@@ -9529,8 +10047,8 @@
    },
    "injury": {
     "status": "Day-To-Day",
-    "note": "Essengue did not return to Wednesday's 131-96 win over Utah due to lower-back pain, K.C. Johnson of Chicago Sports Network reports. He finished with three points (1-3 FG, 0-1 3Pt, 1-3 FT) and one rebound in eight minutes.",
-    "date": "2026-12-17T15:25Z"
+    "note": "Essengue (neck) is probable to play Friday against the Spurs.",
+    "date": "2026-12-17T18:33Z"
    },
    "status_note": "Day-To-Day",
    "career": [],
@@ -9862,6 +10380,164 @@
     "opp_factor": 1.0,
     "locked": false
    }
+  },
+  {
+   "player_id": 4837356,
+   "name": "Tre Donaldson",
+   "team": "MIA",
+   "team_name": "Heat",
+   "opponent": "LAC",
+   "opponent_name": "Clippers",
+   "position": "G",
+   "jersey": "24",
+   "home_away": "home",
+   "game_id": "401910134",
+   "game_kind": "Regular season",
+   "tip": "8:00 PM ET",
+   "tip_utc": "2026-12-19T01:00:00+00:00",
+   "arena": "Kaseya Center",
+   "location": "Miami, FL",
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays in Florida, where he went to high school.",
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "high",
+     "headline": "Plays in Florida, where he went to high school.",
+     "detail": "Went to Florida State University Schools in Tallahassee, Florida (about 407 mi from the arena).",
+     "miles": 407,
+     "where": "here",
+     "sources": [
+      {
+       "label": "Basketball-Reference",
+       "url": "https://www.basketball-reference.com/players/d/donaltr01.html"
+      },
+      {
+       "label": "Place on Wikidata",
+       "url": "https://www.wikidata.org/wiki/Q37043"
+      }
+     ]
+    }
+   ],
+   "score": 10,
+   "stats": {
+    "gp": 3,
+    "min": 2.0,
+    "pts": 0.7,
+    "reb": 0.0,
+    "ast": 0.0
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/4837356",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401910009",
+       "date": "2026-11-18",
+       "venue": "MIA",
+       "opp": "MIL",
+       "tm": "MIA",
+       "home": true,
+       "result": "W",
+       "score": "137-130",
+       "min": 1,
+       "pts": 0,
+       "reb": 0,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401909998",
+       "date": "2026-11-16",
+       "venue": "MIA",
+       "opp": "HOU",
+       "tm": "MIA",
+       "home": true,
+       "result": "W",
+       "score": "128-110",
+       "min": 3,
+       "pts": 0,
+       "reb": 0,
+       "ast": 0,
+       "playoff": false
+      },
+      {
+       "gid": "401909982",
+       "date": "2026-11-14",
+       "venue": "MIA",
+       "opp": "DET",
+       "tm": "MIA",
+       "home": true,
+       "result": "W",
+       "score": "137-117",
+       "min": 1,
+       "pts": 2,
+       "reb": 0,
+       "ast": 0,
+       "playoff": false
+      }
+     ],
+     "n": 3,
+     "pts": 0.7,
+     "reb": 0.0,
+     "ast": 0.0,
+     "min": 1.7
+    },
+    "vs": {
+     "opp": "LAC",
+     "games": [],
+     "n": 0,
+     "pts": 0,
+     "reb": 0,
+     "ast": 0,
+     "min": 0,
+     "note": "No games vs LAC in his NBA career so far."
+    }
+   },
+   "headshot": "img/players/4837356.png",
+   "team_logo": "img/teams/MIA.png",
+   "opponent_logo": "img/teams/LAC.png",
+   "matchup": {
+    "notes": {
+     "pts": "LAC gives up the 17th-most points to guards (55.9 a game, 25 games).",
+     "reb": "LAC gives up the 21st-most rebounds to guards (14.3 a game, 25 games).",
+     "ast": "LAC gives up the 14th-most assists to guards (15.2 a game, 25 games)."
+    },
+    "group": "G",
+    "games": 25,
+    "stats": {
+     "pts": {
+      "value": 55.9,
+      "rank": 17,
+      "of": 30,
+      "color": "yellow"
+     },
+     "reb": {
+      "value": 14.3,
+      "rank": 21,
+      "of": 30,
+      "color": "red"
+     },
+     "ast": {
+      "value": 15.2,
+      "rank": 14,
+      "of": 30,
+      "color": "yellow"
+     }
+    },
+    "score": 44,
+    "grade": "C",
+    "color": "yellow",
+    "best": "ast",
+    "note": "LAC gives up the 14th-most assists to guards (15.2 a game, 25 games)."
+   },
+   "injury": null,
+   "status_note": null,
+   "career": [],
+   "projection": null
   },
   {
    "player_id": 4395725,

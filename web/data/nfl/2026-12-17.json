@@ -185,6 +185,504 @@
    "headshot": "img/nfl/players/15818.png",
    "team_logo": "img/nfl/teams/SF.png",
    "opponent_logo": "img/nfl/teams/LAC.png"
+  },
+  {
+   "player_id": 16731,
+   "name": "Brandin Cooks",
+   "team": "SF",
+   "team_name": "49ers",
+   "team_color": "#aa0000",
+   "team_alt": "#b3995d",
+   "opponent": "LAC",
+   "opponent_name": "Chargers",
+   "opponent_color": "#0080c6",
+   "position": "WR",
+   "jersey": "84",
+   "home_away": "away",
+   "game_id": "401873124",
+   "game_kind": "Regular season",
+   "tip": "8:15 PM ET",
+   "tip_utc": "2026-12-18T01:15:00+00:00",
+   "weather": {
+    "indoor": true,
+    "roof": "canopy"
+   },
+   "weather_text": "Covered, open sides: not adjusted",
+   "arena": "SoFi Stadium",
+   "location": "Inglewood, CA",
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays in California, where he was born.",
+   "score": 1.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/16731",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 1 rec, 11.6 yds, 0.2 TD",
+     "games": [
+      {
+       "date": "2026-11-08",
+       "home": true,
+       "opp": "LV",
+       "result": "W",
+       "cells": [
+        "2",
+        "2",
+        "25",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-10-25",
+       "home": false,
+       "opp": "ATL",
+       "result": "L",
+       "cells": [
+        "1",
+        "3",
+        "13",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-10-19",
+       "home": true,
+       "opp": "WSH",
+       "result": "W",
+       "cells": [
+        "1",
+        "2",
+        "13",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-10-11",
+       "home": false,
+       "opp": "SEA",
+       "result": "W",
+       "cells": [
+        "1",
+        "2",
+        "7",
+        "1"
+       ]
+      },
+      {
+       "date": "2026-10-04",
+       "home": true,
+       "opp": "DEN",
+       "result": "W",
+       "cells": [
+        "0",
+        "1",
+        "0",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "LAC",
+     "n": 2,
+     "text": "avg 5.5 rec, 46.5 yds, 1 TD",
+     "games": [
+      {
+       "date": "2023-10-16",
+       "home": false,
+       "opp": "LAC",
+       "result": "W",
+       "cells": [
+        "4",
+        "4",
+        "36",
+        "1"
+       ]
+      },
+      {
+       "date": "2022-10-02",
+       "home": true,
+       "opp": "LAC",
+       "result": "L",
+       "cells": [
+        "7",
+        "7",
+        "57",
+        "1"
+       ]
+      }
+     ],
+     "note": "No games vs LAC in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "LAC gives up the 22nd-most receiving yards to receivers (124.7 a game, 13 games).",
+     "rec": "LAC gives up the 26th-most catches to receivers (8.4 a game, 13 games)."
+    },
+    "group": "WR",
+    "games": 13,
+    "stats": {
+     "rec_yds": {
+      "value": 124.7,
+      "rank": 22,
+      "of": 32,
+      "color": "red"
+     },
+     "rec": {
+      "value": 8.4,
+      "rank": 26,
+      "of": 32,
+      "color": "red"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 26,
+    "grade": "D",
+    "color": "red",
+    "best": "rec_yds",
+    "note": "LAC gives up the 22nd-most receiving yards to receivers (124.7 a game, 13 games)."
+   },
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 1.2,
+      "lo": 0.0,
+      "hi": 2.0
+     },
+     {
+      "label": "Rec yds",
+      "proj": 15,
+      "lo": 0,
+      "hi": 31
+     }
+    ],
+    "games_used": 5,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 0.92,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "medium",
+     "headline": "Plays in California, where he was born.",
+     "detail": "Born in Stockton, CA. Whether he grew up there is not confirmed.",
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/16731.png",
+   "team_logo": "img/nfl/teams/SF.png",
+   "opponent_logo": "img/nfl/teams/LAC.png"
+  },
+  {
+   "player_id": 4429020,
+   "name": "DJ Uiagalelei",
+   "team": "LAC",
+   "team_name": "Chargers",
+   "team_color": "#0080c6",
+   "team_alt": "#ffc20e",
+   "opponent": "SF",
+   "opponent_name": "49ers",
+   "opponent_color": "#aa0000",
+   "position": "QB",
+   "jersey": "7",
+   "home_away": "home",
+   "game_id": "401873124",
+   "game_kind": "Regular season",
+   "tip": "8:15 PM ET",
+   "tip_utc": "2026-12-18T01:15:00+00:00",
+   "weather": {
+    "indoor": true,
+    "roof": "canopy"
+   },
+   "weather_text": "Covered, open sides: not adjusted",
+   "arena": "SoFi Stadium",
+   "location": "Inglewood, CA",
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays in California, where he was born.",
+   "score": 1.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4429020",
+   "recent": {
+    "cols": [
+     "C/ATT",
+     "YDS",
+     "TD",
+     "INT",
+     "RUSH"
+    ],
+    "form": {
+     "n": 2,
+     "text": "avg 102 pass yds, 0.5 TD, 0.5 INT",
+     "games": [
+      {
+       "date": "2026-11-29",
+       "home": true,
+       "opp": "NE",
+       "result": "L",
+       "cells": [
+        "15/34",
+        "180",
+        "0",
+        "1",
+        "25"
+       ]
+      },
+      {
+       "date": "2026-11-08",
+       "home": true,
+       "opp": "HOU",
+       "result": "L",
+       "cells": [
+        "2/7",
+        "24",
+        "1",
+        "0",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "SF",
+     "n": 0,
+     "text": "",
+     "games": [],
+     "note": "No games vs SF in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "pass_yds": "SF gives up the 11th-most passing yards to quarterbacks (205 a game, 13 games).",
+     "pass_td": "SF gives up the 17th-most passing touchdowns to quarterbacks (1.2 a game, 13 games)."
+    },
+    "group": "QB",
+    "games": 13,
+    "stats": {
+     "pass_yds": {
+      "value": 205.0,
+      "rank": 11,
+      "of": 32,
+      "color": "green"
+     },
+     "pass_td": {
+      "value": 1.2,
+      "rank": 17,
+      "of": 32,
+      "color": "yellow"
+     }
+    },
+    "labels": {
+     "pass_yds": "PASS YDS",
+     "pass_td": "PASS TD"
+    },
+    "score": 58,
+    "grade": "C",
+    "color": "yellow",
+    "best": "pass_yds",
+    "note": "SF gives up the 11th-most passing yards to quarterbacks (205 a game, 13 games)."
+   },
+   "career": [],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "medium",
+     "headline": "Plays in California, where he was born.",
+     "detail": "Born in Inland Empire, CA. Whether he grew up there is not confirmed.",
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/4429020.png",
+   "team_logo": "img/nfl/teams/LAC.png",
+   "opponent_logo": "img/nfl/teams/SF.png"
+  },
+  {
+   "player_id": 3886812,
+   "name": "Jake Browning",
+   "team": "LAC",
+   "team_name": "Chargers",
+   "team_color": "#0080c6",
+   "team_alt": "#ffc20e",
+   "opponent": "SF",
+   "opponent_name": "49ers",
+   "opponent_color": "#aa0000",
+   "position": "QB",
+   "jersey": "6",
+   "home_away": "home",
+   "game_id": "401873124",
+   "game_kind": "Regular season",
+   "tip": "8:15 PM ET",
+   "tip_utc": "2026-12-18T01:15:00+00:00",
+   "weather": {
+    "indoor": true,
+    "roof": "canopy"
+   },
+   "weather_text": "Covered, open sides: not adjusted",
+   "arena": "SoFi Stadium",
+   "location": "Inglewood, CA",
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays in California, where he was born.",
+   "score": 1.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/3886812",
+   "recent": {
+    "cols": [
+     "C/ATT",
+     "YDS",
+     "TD",
+     "INT",
+     "RUSH"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 154.2 pass yds, 1.2 TD, 1.6 INT",
+     "games": [
+      {
+       "date": "2025-11-23",
+       "home": true,
+       "opp": "NE",
+       "result": "L",
+       "cells": [
+        "1/1",
+        "14",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2025-10-05",
+       "home": true,
+       "opp": "DET",
+       "result": "L",
+       "cells": [
+        "26/40",
+        "251",
+        "3",
+        "3",
+        "31"
+       ]
+      },
+      {
+       "date": "2025-09-29",
+       "home": false,
+       "opp": "DEN",
+       "result": "L",
+       "cells": [
+        "14/25",
+        "125",
+        "0",
+        "0",
+        "4"
+       ]
+      },
+      {
+       "date": "2025-09-21",
+       "home": false,
+       "opp": "MIN",
+       "result": "L",
+       "cells": [
+        "19/27",
+        "140",
+        "1",
+        "2",
+        "3"
+       ]
+      },
+      {
+       "date": "2025-09-14",
+       "home": true,
+       "opp": "JAX",
+       "result": "W",
+       "cells": [
+        "21/32",
+        "241",
+        "2",
+        "3",
+        "1"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "SF",
+     "n": 0,
+     "text": "",
+     "games": [],
+     "note": "No games vs SF in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "pass_yds": "SF gives up the 11th-most passing yards to quarterbacks (205 a game, 13 games).",
+     "pass_td": "SF gives up the 17th-most passing touchdowns to quarterbacks (1.2 a game, 13 games)."
+    },
+    "group": "QB",
+    "games": 13,
+    "stats": {
+     "pass_yds": {
+      "value": 205.0,
+      "rank": 11,
+      "of": 32,
+      "color": "green"
+     },
+     "pass_td": {
+      "value": 1.2,
+      "rank": 17,
+      "of": 32,
+      "color": "yellow"
+     }
+    },
+    "labels": {
+     "pass_yds": "PASS YDS",
+     "pass_td": "PASS TD"
+    },
+    "score": 58,
+    "grade": "C",
+    "color": "yellow",
+    "best": "pass_yds",
+    "note": "SF gives up the 11th-most passing yards to quarterbacks (205 a game, 13 games)."
+   },
+   "career": [],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "medium",
+     "headline": "Plays in California, where he was born.",
+     "detail": "Born in Folsom, CA. Whether he grew up there is not confirmed.",
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/3886812.png",
+   "team_logo": "img/nfl/teams/LAC.png",
+   "opponent_logo": "img/nfl/teams/SF.png"
   }
  ],
  "matchups": [
@@ -204,5 +702,5 @@
   "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Athens%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Some birthplaces could not be located (Wikidata unavailable (skipped after repeated failures))"
  ],
- "generated_at": "2026-12-17T18:21:45+00:00"
+ "generated_at": "2026-12-17T19:32:05+00:00"
 }
