@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16T21:41:07Z",
+ "generated_at": "2026-12-17T02:00:39Z",
  "season": "2026-27",
  "games": 13,
  "entries": [
@@ -497,12 +497,8 @@
     "best": "reb",
     "note": "IND gives up the 10th-most rebounds to forwards (19.0 a game, 25 games)."
    },
-   "injury": {
-    "status": "Day-To-Day",
-    "note": "Green (shoulder) is listed as questionable for Wednesday's game against the Pacers.",
-    "date": "2026-12-15T22:08Z"
-   },
-   "status_note": "Day-To-Day",
+   "injury": null,
+   "status_note": null,
    "career": [],
    "projection": {
     "lines": [
@@ -529,7 +525,7 @@
     "minutes": 26,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -748,39 +744,13 @@
     "note": "IND gives up the 10th-most points to guards (58.4 a game, 25 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "Curry (elbow) has been downgraded to questionable for Wednesday's game against the Pacers.",
-    "date": "2026-12-16T15:07Z"
+    "status": "Out",
+    "note": "Curry (elbow) won't play in Wednesday's game against the Pacers, Brett Siegel of ClutchPoints.com reports.",
+    "date": "2026-12-16T21:34Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 28,
-      "lo": 16,
-      "hi": 42
-     },
-     {
-      "label": "Reb",
-      "proj": 3.4,
-      "lo": 1,
-      "hi": 6
-     },
-     {
-      "label": "Ast",
-      "proj": 3.8,
-      "lo": 1,
-      "hi": 6
-     }
-    ],
-    "games_used": 14,
-    "minutes": 28,
-    "sims": 1000,
-    "opp_factor": 1.01,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 3032977,
@@ -1025,7 +995,7 @@
     "minutes": 32,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -1271,7 +1241,7 @@
     "minutes": 29,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -1530,36 +1500,14 @@
     "best": "pts",
     "note": "WAS gives up the 13th-most points to forwards (43.0 a game, 26 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Out",
+    "note": "George (knee) has been ruled out for Wednesday's game against the Wizards, Bobby Manning of CLNS Media Network reports.",
+    "date": "2026-12-16T23:41Z"
+   },
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 17,
-      "lo": 8,
-      "hi": 28
-     },
-     {
-      "label": "Reb",
-      "proj": 5.1,
-      "lo": 3,
-      "hi": 8
-     },
-     {
-      "label": "Ast",
-      "proj": 4.2,
-      "lo": 1,
-      "hi": 8
-     }
-    ],
-    "games_used": 20,
-    "minutes": 31,
-    "sims": 1000,
-    "opp_factor": 1.01,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 4396993,
@@ -1774,8 +1722,8 @@
    },
    "injury": {
     "status": "Day-To-Day",
-    "note": "Haliburton (calf) is questionable for Wednesday's game against the Warriors.",
-    "date": "2026-12-15T22:21Z"
+    "note": "Haliburton headed straight back to Indiana's locker room due to a leg injury, Scott Agness of FieldhouseFiles.com reports.",
+    "date": "2026-12-17T01:43Z"
    },
    "status_note": "Day-To-Day",
    "career": [],
@@ -1804,7 +1752,7 @@
     "minutes": 27,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -2091,7 +2039,7 @@
     "minutes": 14,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -2333,7 +2281,7 @@
     "minutes": 15,
     "sims": 1000,
     "opp_factor": 1.04,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -2866,7 +2814,7 @@
     "minutes": 32,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -3168,12 +3116,8 @@
     "best": "ast",
     "note": "PHX gives up the 2nd-most assists to centers (3.9 a game, 25 games)."
    },
-   "injury": {
-    "status": "Out",
-    "note": "Duren (ankle/hamstring) is listed as questionable for Wednesday's game against the Suns.",
-    "date": "2026-12-15T22:13Z"
-   },
-   "status_note": "Out",
+   "injury": null,
+   "status_note": null,
    "career": [
     {
      "kind": "history",
@@ -3541,7 +3485,7 @@
     "minutes": 29,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -3897,7 +3841,7 @@
     "minutes": 33,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -4253,7 +4197,7 @@
     "minutes": 32,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -4703,7 +4647,7 @@
     "minutes": 13,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -4971,7 +4915,7 @@
     "minutes": 28,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -5239,7 +5183,7 @@
     "minutes": 31,
     "sims": 1000,
     "opp_factor": 1.03,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -5764,7 +5708,7 @@
     "minutes": 30,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -6025,8 +5969,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "Kennard (back soreness) is doubtful for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
-    "date": "2026-12-16T21:33Z"
+    "note": "Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports.",
+    "date": "2026-12-17T01:47Z"
    },
    "status_note": "Out",
    "career": [
@@ -6338,7 +6282,7 @@
     "minutes": 30,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -6636,7 +6580,7 @@
     "minutes": 31,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -6919,7 +6863,7 @@
     "minutes": 18,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -7202,7 +7146,7 @@
     "minutes": 18,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -7440,7 +7384,7 @@
     "minutes": 17,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -7965,7 +7909,7 @@
     "minutes": 28,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -8218,7 +8162,7 @@
     "minutes": 16,
     "sims": 1000,
     "opp_factor": 0.96,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -8470,7 +8414,7 @@
     "minutes": 35,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -8695,7 +8639,7 @@
     "minutes": 16,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -9091,7 +9035,7 @@
     "minutes": 21,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -9624,7 +9568,7 @@
     "minutes": 34,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -10259,7 +10203,7 @@
     "minutes": 13,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -10484,7 +10428,7 @@
     "minutes": 15,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -10903,7 +10847,7 @@
     "minutes": 20,
     "sims": 1000,
     "opp_factor": 0.97,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -11085,8 +11029,12 @@
     "best": "reb",
     "note": "MIN gives up the 14th-most rebounds to guards (15.1 a game, 27 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Out",
+    "note": "Carr (illness) won't play in Wednesday's game against the Timberwolves.",
+    "date": "2026-12-17T00:48Z"
+   },
+   "status_note": "Out",
    "career": [],
    "projection": null
   }
