@@ -112,3 +112,22 @@ def test_recent_summary():
 def test_names():
     assert rules.norm_name("Jaren Jackson Jr.") == rules.norm_name("jaren jackson")
     assert rules.name_similarity("Luka Dončić", "Luka Doncic") > 0.95
+
+
+def test_home_state_tags_booker_in_detroit():
+    places = [{"kind": "high_school", "school": "Moss Point HS", "label": "Moss Point, Mississippi", "lat": 30.41, "lon": -88.53},
+              {"kind": "birthplace", "label": "Grand Rapids, MI", "lat": 42.96, "lon": -85.67}]
+    t = rules.home_state_tags(places, (42.34, -83.055), "MI")
+    assert len(t) == 1 and t[0]["category"] == "Hometown" and t[0]["kind"] == "state" and t[0]["confidence"] == "medium"
+    assert t[0]["headline"] == "Plays in Michigan, where he was born."
+    assert "Born in Grand Rapids, MI (about 1" in t[0]["detail"] and "not confirmed" in t[0]["detail"]
+
+
+def test_home_state_prefers_high_school_and_skips_other_states():
+    hs = {"kind": "high_school", "school": "Moss Point HS", "label": "Moss Point, MS", "lat": 30.41, "lon": -88.53}
+    t = rules.home_state_tags([hs], (29.95, -90.08), "LA")
+    assert t == []
+    t = rules.home_state_tags([hs], (32.3, -90.2), "MS")
+    assert t[0]["confidence"] == "high" and t[0]["headline"] == "Plays in Mississippi, where he went to high school."
+    assert rules.home_state_tags([hs], None, "") == []
+    assert rules.state_code("Toronto, Ontario") is None and rules.state_code("Akron, OH") == "OH"

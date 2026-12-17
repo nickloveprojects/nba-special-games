@@ -299,6 +299,17 @@ def player_tags(conn, pl, tid, opp, is_home, game, slate_date, season, ov, warn)
         tag["sources"] = src
         if used and used.get("lat") is not None:
             tag["_place"] = (used["lat"], used["lon"])
+    if not ht:      # no hometown-area game: still flag a game in a state he is from (high school, birth, or set by hand)
+        ht = rules.home_state_tags(places, venue, game.get("arena_state", ""))
+        for tag in ht:
+            kind = tag.pop("_place_kind")
+            used = next((x for x in places if x["kind"] == kind), None)
+            src = []
+            if used and used["kind"] == "high_school" and prof:
+                src.append({"label": "Basketball-Reference", "url": f"{bbref.BASE}/players/{prof['slug'][0]}/{prof['slug']}.html"})
+            if used and used.get("source_url"):
+                src.append({"label": "Place on Wikidata", "url": used["source_url"]})
+            tag["sources"] = src
     tags += ht
 
     # revenge / old team
@@ -377,6 +388,7 @@ def run(target: date | None = None, include_preseason=False, notify=False) -> di
                     ht = career.holiday_tag(player_logs(conn, pl["player_id"], slate_date, warn), slate_date, abbr(opp), nick(opp))
                     if ht:
                         tags.append(ht)
+                tags.sort(key=lambda t: t.get("kind") == "state")   # the softer home-state flag never leads the summary
                 meta[pl["player_id"]] = {"birth": pl["birth_date"], "tags": tags}
                 if not tags:
                     continue
