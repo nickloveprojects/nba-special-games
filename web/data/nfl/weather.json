@@ -1,6 +1,6 @@
 {
  "week": 15,
- "generated_at": "2026-12-17T19:34:04+00:00",
+ "generated_at": "2026-12-18T01:09:43+00:00",
  "games": [
   {
    "id": "401873124",
@@ -49,10 +49,10 @@
       "precip_in": 0.0,
       "wind": 6,
       "gust": 9,
-      "dir": 315,
+      "dir": 310,
       "dir_txt": "NW",
-      "cloud": 6,
-      "cond": "Clear"
+      "cloud": 72,
+      "cond": "Partly cloudy"
      },
      {
       "utc": "2026-12-19T23:00Z",
@@ -62,8 +62,8 @@
       "rain": 0,
       "precip_in": 0.0,
       "wind": 6,
-      "gust": 11,
-      "dir": 316,
+      "gust": 10,
+      "dir": 313,
       "dir_txt": "NW",
       "cloud": 6,
       "cond": "Clear"
@@ -71,29 +71,29 @@
      {
       "utc": "2026-12-20T00:00Z",
       "temp": 39,
-      "feels": 31,
-      "humidity": 45,
+      "feels": 32,
+      "humidity": 46,
       "rain": 0,
       "precip_in": 0.0,
       "wind": 6,
-      "gust": 14,
-      "dir": 306,
-      "dir_txt": "NW",
-      "cloud": 11,
+      "gust": 13,
+      "dir": 302,
+      "dir_txt": "WNW",
+      "cloud": 6,
       "cond": "Clear"
      },
      {
       "utc": "2026-12-20T01:00Z",
       "temp": 38,
       "feels": 31,
-      "humidity": 47,
+      "humidity": 48,
       "rain": 0,
       "precip_in": 0.0,
       "wind": 5,
-      "gust": 11,
-      "dir": 301,
-      "dir_txt": "WNW",
-      "cloud": 6,
+      "gust": 10,
+      "dir": 310,
+      "dir_txt": "NW",
+      "cloud": 11,
       "cond": "Clear"
      }
     ],
@@ -126,12 +126,26 @@
     "hours": [
      {
       "utc": "2026-12-20T01:00Z",
-      "temp": 31,
-      "feels": 21,
-      "humidity": 73,
-      "rain": 12,
+      "temp": 30,
+      "feels": 20,
+      "humidity": 74,
+      "rain": 9,
       "precip_in": 0.0,
       "wind": 12,
+      "gust": 26,
+      "dir": 201,
+      "dir_txt": "SSW",
+      "cloud": 71,
+      "cond": "Partly cloudy"
+     },
+     {
+      "utc": "2026-12-20T02:00Z",
+      "temp": 30,
+      "feels": 20,
+      "humidity": 71,
+      "rain": 9,
+      "precip_in": 0.0,
+      "wind": 11,
       "gust": 25,
       "dir": 210,
       "dir_txt": "SSW",
@@ -139,43 +153,29 @@
       "cond": "Overcast"
      },
      {
-      "utc": "2026-12-20T02:00Z",
-      "temp": 30,
-      "feels": 20,
-      "humidity": 72,
-      "rain": 12,
-      "precip_in": 0.0,
-      "wind": 13,
-      "gust": 26,
-      "dir": 207,
-      "dir_txt": "SSW",
-      "cloud": 98,
-      "cond": "Overcast"
-     },
-     {
       "utc": "2026-12-20T03:00Z",
-      "temp": 30,
+      "temp": 31,
       "feels": 20,
       "humidity": 70,
-      "rain": 12,
+      "rain": 9,
       "precip_in": 0.0,
       "wind": 12,
-      "gust": 27,
-      "dir": 206,
+      "gust": 25,
+      "dir": 203,
       "dir_txt": "SSW",
       "cloud": 100,
       "cond": "Overcast"
      },
      {
       "utc": "2026-12-20T04:00Z",
-      "temp": 31,
-      "feels": 20,
-      "humidity": 70,
-      "rain": 12,
+      "temp": 30,
+      "feels": 21,
+      "humidity": 76,
+      "rain": 9,
       "precip_in": 0.0,
-      "wind": 13,
-      "gust": 28,
-      "dir": 208,
+      "wind": 11,
+      "gust": 24,
+      "dir": 206,
       "dir_txt": "SSW",
       "cloud": 100,
       "cond": "Overcast"
@@ -183,13 +183,13 @@
     ],
     "effects": [
      "Breezy (12 mph). A small trim is applied to passing and receiving projections.",
-     "Cold (31\u00b0F). Passing projections are trimmed slightly."
+     "Cold (30\u00b0F). Passing projections are trimmed slightly."
     ],
     "impact": {
      "pct": 8,
      "level": "moderate",
      "drivers": [
-      "wind up to 13 mph",
+      "wind up to 12 mph",
       "cold, down to 30\u00b0F"
      ]
     }
@@ -212,28 +212,28 @@
     "hours": [
      {
       "utc": "2026-12-20T18:00Z",
-      "temp": 40,
-      "feels": 32,
-      "humidity": 62,
-      "rain": 2,
+      "temp": 38,
+      "feels": 28,
+      "humidity": 64,
+      "rain": 5,
       "precip_in": 0.0,
-      "wind": 9,
-      "gust": 16,
-      "dir": 200,
+      "wind": 12,
+      "gust": 28,
+      "dir": 210,
       "dir_txt": "SSW",
       "cloud": 100,
       "cond": "Overcast"
      },
      {
       "utc": "2026-12-20T19:00Z",
-      "temp": 41,
-      "feels": 33,
-      "humidity": 63,
-      "rain": 1,
+      "temp": 39,
+      "feels": 30,
+      "humidity": 66,
+      "rain": 0,
       "precip_in": 0.0,
-      "wind": 8,
-      "gust": 16,
-      "dir": 233,
+      "wind": 14,
+      "gust": 31,
+      "dir": 216,
       "dir_txt": "SW",
       "cloud": 100,
       "cond": "Overcast"
@@ -241,41 +241,42 @@
      {
       "utc": "2026-12-20T20:00Z",
       "temp": 40,
-      "feels": 32,
-      "humidity": 66,
-      "rain": 1,
+      "feels": 30,
+      "humidity": 65,
+      "rain": 0,
       "precip_in": 0.0,
-      "wind": 10,
-      "gust": 22,
-      "dir": 192,
-      "dir_txt": "SSW",
+      "wind": 14,
+      "gust": 33,
+      "dir": 215,
+      "dir_txt": "SW",
       "cloud": 100,
       "cond": "Overcast"
      },
      {
       "utc": "2026-12-20T21:00Z",
-      "temp": 39,
+      "temp": 40,
       "feels": 31,
-      "humidity": 71,
-      "rain": 1,
+      "humidity": 66,
+      "rain": 0,
       "precip_in": 0.0,
-      "wind": 9,
-      "gust": 20,
-      "dir": 198,
-      "dir_txt": "SSW",
+      "wind": 12,
+      "gust": 29,
+      "dir": 237,
+      "dir_txt": "WSW",
       "cloud": 100,
       "cond": "Overcast"
      }
     ],
     "effects": [
-     "Breezy (9 mph). A small trim is applied to passing and receiving projections."
+     "Breezy (12 mph). A small trim is applied to passing and receiving projections.",
+     "Cold (38\u00b0F). Passing projections are trimmed slightly."
     ],
     "impact": {
-     "pct": 4,
-     "level": "minor",
+     "pct": 5,
+     "level": "moderate",
      "drivers": [
-      "wind up to 10 mph",
-      "cold, down to 39\u00b0F"
+      "wind up to 14 mph",
+      "cold, down to 38\u00b0F"
      ]
     }
    }
@@ -298,13 +299,13 @@
      {
       "utc": "2026-12-20T18:00Z",
       "temp": 53,
-      "feels": 45,
+      "feels": 46,
       "humidity": 43,
       "rain": 0,
       "precip_in": 0.0,
-      "wind": 9,
-      "gust": 17,
-      "dir": 217,
+      "wind": 7,
+      "gust": 13,
+      "dir": 215,
       "dir_txt": "SW",
       "cloud": 0,
       "cond": "Clear"
@@ -313,12 +314,12 @@
       "utc": "2026-12-20T19:00Z",
       "temp": 55,
       "feels": 47,
-      "humidity": 41,
+      "humidity": 42,
       "rain": 0,
       "precip_in": 0.0,
-      "wind": 9,
-      "gust": 15,
-      "dir": 219,
+      "wind": 8,
+      "gust": 14,
+      "dir": 215,
       "dir_txt": "SW",
       "cloud": 0,
       "cond": "Clear"
@@ -331,9 +332,9 @@
       "rain": 0,
       "precip_in": 0.0,
       "wind": 9,
-      "gust": 15,
-      "dir": 218,
-      "dir_txt": "SW",
+      "gust": 14,
+      "dir": 211,
+      "dir_txt": "SSW",
       "cloud": 0,
       "cond": "Clear"
      },
@@ -344,19 +345,19 @@
       "humidity": 44,
       "rain": 0,
       "precip_in": 0.0,
-      "wind": 8,
-      "gust": 16,
-      "dir": 207,
+      "wind": 7,
+      "gust": 14,
+      "dir": 202,
       "dir_txt": "SSW",
       "cloud": 0,
       "cond": "Clear"
      }
     ],
     "effects": [
-     "Breezy (9 mph). A small trim is applied to passing and receiving projections."
+     "No weather concerns. Nothing is adjusted in the projections."
     ],
     "impact": {
-     "pct": 3,
+     "pct": 2,
      "level": "minor",
      "drivers": [
       "wind up to 9 mph"
@@ -381,69 +382,69 @@
     "hours": [
      {
       "utc": "2026-12-20T18:00Z",
-      "temp": 45,
-      "feels": 36,
+      "temp": 44,
+      "feels": 34,
       "humidity": 46,
       "rain": 0,
       "precip_in": 0.0,
-      "wind": 11,
-      "gust": 18,
-      "dir": 268,
+      "wind": 12,
+      "gust": 19,
+      "dir": 274,
       "dir_txt": "W",
-      "cloud": 17,
+      "cloud": 5,
       "cond": "Clear"
      },
      {
       "utc": "2026-12-20T19:00Z",
       "temp": 46,
-      "feels": 37,
-      "humidity": 43,
+      "feels": 36,
+      "humidity": 44,
       "rain": 2,
       "precip_in": 0.0,
-      "wind": 10,
-      "gust": 17,
-      "dir": 276,
+      "wind": 11,
+      "gust": 20,
+      "dir": 278,
       "dir_txt": "W",
       "cloud": 6,
       "cond": "Clear"
      },
      {
       "utc": "2026-12-20T20:00Z",
-      "temp": 47,
-      "feels": 38,
+      "temp": 45,
+      "feels": 36,
       "humidity": 43,
       "rain": 2,
       "precip_in": 0.0,
       "wind": 10,
-      "gust": 17,
-      "dir": 269,
+      "gust": 18,
+      "dir": 278,
       "dir_txt": "W",
       "cloud": 5,
       "cond": "Clear"
      },
      {
       "utc": "2026-12-20T21:00Z",
-      "temp": 45,
+      "temp": 44,
       "feels": 36,
-      "humidity": 46,
+      "humidity": 45,
       "rain": 2,
       "precip_in": 0.0,
-      "wind": 10,
-      "gust": 17,
-      "dir": 258,
-      "dir_txt": "WSW",
-      "cloud": 5,
+      "wind": 9,
+      "gust": 24,
+      "dir": 266,
+      "dir_txt": "W",
+      "cloud": 0,
       "cond": "Clear"
      }
     ],
     "effects": [
-     "Breezy (11 mph). A small trim is applied to passing and receiving projections."
+     "Breezy (12 mph). A small trim is applied to passing and receiving projections."
     ],
     "impact": {
      "pct": 3,
      "level": "minor",
      "drivers": [
-      "wind up to 11 mph"
+      "wind up to 12 mph"
      ]
     }
    }
@@ -465,45 +466,45 @@
     "hours": [
      {
       "utc": "2026-12-20T18:00Z",
-      "temp": 42,
-      "feels": 34,
-      "humidity": 63,
-      "rain": 4,
+      "temp": 43,
+      "feels": 35,
+      "humidity": 61,
+      "rain": 3,
       "precip_in": 0.0,
-      "wind": 9,
+      "wind": 10,
       "gust": 17,
-      "dir": 240,
-      "dir_txt": "WSW",
-      "cloud": 82,
-      "cond": "Overcast"
+      "dir": 236,
+      "dir_txt": "SW",
+      "cloud": 5,
+      "cond": "Clear"
      },
      {
       "utc": "2026-12-20T19:00Z",
       "temp": 44,
       "feels": 36,
-      "humidity": 61,
+      "humidity": 60,
       "rain": 1,
       "precip_in": 0.0,
       "wind": 9,
-      "gust": 17,
-      "dir": 243,
+      "gust": 16,
+      "dir": 240,
       "dir_txt": "WSW",
-      "cloud": 63,
-      "cond": "Partly cloudy"
+      "cloud": 15,
+      "cond": "Clear"
      },
      {
       "utc": "2026-12-20T20:00Z",
       "temp": 44,
-      "feels": 36,
+      "feels": 37,
       "humidity": 63,
       "rain": 1,
       "precip_in": 0.0,
       "wind": 9,
-      "gust": 20,
-      "dir": 237,
-      "dir_txt": "WSW",
-      "cloud": 80,
-      "cond": "Overcast"
+      "gust": 17,
+      "dir": 235,
+      "dir_txt": "SW",
+      "cloud": 18,
+      "cond": "Clear"
      },
      {
       "utc": "2026-12-20T21:00Z",
@@ -513,21 +514,21 @@
       "rain": 1,
       "precip_in": 0.0,
       "wind": 8,
-      "gust": 22,
-      "dir": 230,
+      "gust": 19,
+      "dir": 226,
       "dir_txt": "SW",
-      "cloud": 38,
-      "cond": "Mostly clear"
+      "cloud": 69,
+      "cond": "Partly cloudy"
      }
     ],
     "effects": [
-     "Breezy (9 mph). A small trim is applied to passing and receiving projections."
+     "Breezy (10 mph). A small trim is applied to passing and receiving projections."
     ],
     "impact": {
      "pct": 3,
      "level": "minor",
      "drivers": [
-      "wind up to 9 mph"
+      "wind up to 10 mph"
      ]
     }
    }
@@ -551,55 +552,55 @@
       "utc": "2026-12-20T18:00Z",
       "temp": 62,
       "feels": 58,
-      "humidity": 50,
+      "humidity": 51,
       "rain": 0,
       "precip_in": 0.0,
-      "wind": 6,
-      "gust": 8,
-      "dir": 46,
+      "wind": 7,
+      "gust": 9,
+      "dir": 54,
       "dir_txt": "NE",
       "cloud": 100,
       "cond": "Overcast"
      },
      {
       "utc": "2026-12-20T19:00Z",
-      "temp": 63,
-      "feels": 59,
-      "humidity": 49,
+      "temp": 64,
+      "feels": 60,
+      "humidity": 51,
       "rain": 0,
       "precip_in": 0.0,
-      "wind": 7,
-      "gust": 8,
-      "dir": 57,
+      "wind": 8,
+      "gust": 10,
+      "dir": 60,
       "dir_txt": "ENE",
       "cloud": 100,
       "cond": "Overcast"
      },
      {
       "utc": "2026-12-20T20:00Z",
-      "temp": 65,
-      "feels": 60,
-      "humidity": 48,
+      "temp": 66,
+      "feels": 62,
+      "humidity": 51,
       "rain": 0,
       "precip_in": 0.0,
-      "wind": 8,
+      "wind": 7,
       "gust": 9,
-      "dir": 43,
-      "dir_txt": "NE",
-      "cloud": 67,
-      "cond": "Partly cloudy"
+      "dir": 64,
+      "dir_txt": "ENE",
+      "cloud": 100,
+      "cond": "Overcast"
      },
      {
       "utc": "2026-12-20T21:00Z",
-      "temp": 64,
-      "feels": 61,
-      "humidity": 50,
+      "temp": 66,
+      "feels": 62,
+      "humidity": 53,
       "rain": 0,
       "precip_in": 0.0,
-      "wind": 6,
-      "gust": 8,
-      "dir": 56,
-      "dir_txt": "NE",
+      "wind": 8,
+      "gust": 11,
+      "dir": 72,
+      "dir_txt": "ENE",
       "cloud": 100,
       "cond": "Overcast"
      }
@@ -608,7 +609,7 @@
      "No weather concerns. Nothing is adjusted in the projections."
     ],
     "impact": {
-     "pct": 1,
+     "pct": 2,
      "level": "minor",
      "drivers": [
       "wind up to 8 mph"
@@ -633,69 +634,69 @@
     "hours": [
      {
       "utc": "2026-12-20T18:00Z",
-      "temp": 46,
-      "feels": 37,
-      "humidity": 40,
+      "temp": 48,
+      "feels": 39,
+      "humidity": 39,
       "rain": 0,
       "precip_in": 0.0,
-      "wind": 8,
-      "gust": 15,
-      "dir": 273,
+      "wind": 10,
+      "gust": 18,
+      "dir": 280,
       "dir_txt": "W",
-      "cloud": 100,
-      "cond": "Overcast"
+      "cloud": 7,
+      "cond": "Clear"
      },
      {
       "utc": "2026-12-20T19:00Z",
-      "temp": 47,
-      "feels": 39,
+      "temp": 49,
+      "feels": 40,
       "humidity": 41,
       "rain": 0,
       "precip_in": 0.0,
-      "wind": 8,
-      "gust": 15,
-      "dir": 256,
-      "dir_txt": "WSW",
-      "cloud": 100,
-      "cond": "Overcast"
+      "wind": 9,
+      "gust": 16,
+      "dir": 269,
+      "dir_txt": "W",
+      "cloud": 7,
+      "cond": "Clear"
      },
      {
       "utc": "2026-12-20T20:00Z",
-      "temp": 47,
-      "feels": 40,
-      "humidity": 44,
+      "temp": 49,
+      "feels": 41,
+      "humidity": 43,
       "rain": 0,
       "precip_in": 0.0,
-      "wind": 6,
-      "gust": 13,
-      "dir": 243,
-      "dir_txt": "WSW",
-      "cloud": 100,
-      "cond": "Overcast"
+      "wind": 8,
+      "gust": 16,
+      "dir": 259,
+      "dir_txt": "W",
+      "cloud": 11,
+      "cond": "Clear"
      },
      {
       "utc": "2026-12-20T21:00Z",
-      "temp": 46,
-      "feels": 39,
+      "temp": 47,
+      "feels": 41,
       "humidity": 47,
       "rain": 0,
       "precip_in": 0.0,
-      "wind": 5,
-      "gust": 8,
-      "dir": 216,
-      "dir_txt": "SW",
-      "cloud": 100,
+      "wind": 6,
+      "gust": 11,
+      "dir": 252,
+      "dir_txt": "WSW",
+      "cloud": 93,
       "cond": "Overcast"
      }
     ],
     "effects": [
-     "Breezy (8 mph). A small trim is applied to passing and receiving projections."
+     "Breezy (10 mph). A small trim is applied to passing and receiving projections."
     ],
     "impact": {
      "pct": 2,
      "level": "minor",
      "drivers": [
-      "wind up to 8 mph"
+      "wind up to 10 mph"
      ]
     }
    }
@@ -718,27 +719,27 @@
      {
       "utc": "2026-12-20T18:00Z",
       "temp": 51,
-      "feels": 44,
+      "feels": 45,
       "humidity": 41,
       "rain": 0,
       "precip_in": 0.0,
-      "wind": 6,
-      "gust": 10,
-      "dir": 242,
-      "dir_txt": "WSW",
+      "wind": 5,
+      "gust": 7,
+      "dir": 227,
+      "dir_txt": "SW",
       "cloud": 0,
       "cond": "Clear"
      },
      {
       "utc": "2026-12-20T19:00Z",
-      "temp": 52,
+      "temp": 53,
       "feels": 46,
-      "humidity": 38,
+      "humidity": 39,
       "rain": 0,
       "precip_in": 0.0,
       "wind": 6,
       "gust": 9,
-      "dir": 236,
+      "dir": 225,
       "dir_txt": "SW",
       "cloud": 0,
       "cond": "Clear"
@@ -750,9 +751,9 @@
       "humidity": 39,
       "rain": 0,
       "precip_in": 0.0,
-      "wind": 7,
-      "gust": 10,
-      "dir": 224,
+      "wind": 6,
+      "gust": 9,
+      "dir": 226,
       "dir_txt": "SW",
       "cloud": 0,
       "cond": "Clear"
@@ -760,13 +761,13 @@
      {
       "utc": "2026-12-20T21:00Z",
       "temp": 52,
-      "feels": 46,
-      "humidity": 43,
+      "feels": 45,
+      "humidity": 42,
       "rain": 0,
       "precip_in": 0.0,
       "wind": 6,
       "gust": 11,
-      "dir": 228,
+      "dir": 226,
       "dir_txt": "SW",
       "cloud": 0,
       "cond": "Clear"
@@ -802,26 +803,26 @@
       "temp": 60,
       "feels": 57,
       "humidity": 77,
-      "rain": 34,
+      "rain": 36,
       "precip_in": 0.0,
-      "wind": 8,
-      "gust": 20,
-      "dir": 104,
-      "dir_txt": "ESE",
+      "wind": 9,
+      "gust": 22,
+      "dir": 93,
+      "dir_txt": "E",
       "cloud": 100,
-      "cond": "Light drizzle"
+      "cond": "Overcast"
      },
      {
       "utc": "2026-12-20T19:00Z",
-      "temp": 60,
+      "temp": 61,
       "feels": 58,
-      "humidity": 77,
-      "rain": 61,
-      "precip_in": 0.01,
-      "wind": 8,
-      "gust": 21,
-      "dir": 112,
-      "dir_txt": "ESE",
+      "humidity": 78,
+      "rain": 52,
+      "precip_in": 0.0,
+      "wind": 9,
+      "gust": 23,
+      "dir": 101,
+      "dir_txt": "E",
       "cloud": 100,
       "cond": "Light drizzle"
      },
@@ -829,29 +830,29 @@
       "utc": "2026-12-20T20:00Z",
       "temp": 60,
       "feels": 58,
-      "humidity": 81,
-      "rain": 61,
-      "precip_in": 0.02,
-      "wind": 8,
-      "gust": 20,
-      "dir": 106,
-      "dir_txt": "ESE",
-      "cloud": 100,
-      "cond": "Light drizzle"
-     },
-     {
-      "utc": "2026-12-20T21:00Z",
-      "temp": 58,
-      "feels": 57,
-      "humidity": 94,
-      "rain": 61,
-      "precip_in": 0.25,
-      "wind": 8,
-      "gust": 20,
+      "humidity": 90,
+      "rain": 52,
+      "precip_in": 0.05,
+      "wind": 10,
+      "gust": 23,
       "dir": 93,
       "dir_txt": "E",
       "cloud": 100,
-      "cond": "Rain"
+      "cond": "Light showers"
+     },
+     {
+      "utc": "2026-12-20T21:00Z",
+      "temp": 59,
+      "feels": 58,
+      "humidity": 93,
+      "rain": 52,
+      "precip_in": 0.07,
+      "wind": 10,
+      "gust": 23,
+      "dir": 91,
+      "dir_txt": "E",
+      "cloud": 100,
+      "cond": "Light showers"
      }
     ],
     "effects": [
@@ -866,8 +867,8 @@
      "pct": 3,
      "level": "minor",
      "drivers": [
-      "wind up to 8 mph",
-      "61% chance of precipitation (not scored)"
+      "wind up to 10 mph",
+      "52% chance of precipitation (not scored)"
      ]
     }
    }
@@ -896,23 +897,23 @@
       "precip_in": 0.0,
       "wind": 5,
       "gust": 6,
-      "dir": 138,
+      "dir": 135,
       "dir_txt": "SE",
-      "cloud": 5,
+      "cloud": 6,
       "cond": "Clear"
      },
      {
       "utc": "2026-12-20T22:00Z",
       "temp": 71,
-      "feels": 65,
-      "humidity": 18,
+      "feels": 64,
+      "humidity": 17,
       "rain": 0,
       "precip_in": 0.0,
       "wind": 5,
       "gust": 5,
-      "dir": 149,
-      "dir_txt": "SSE",
-      "cloud": 5,
+      "dir": 146,
+      "dir_txt": "SE",
+      "cloud": 7,
       "cond": "Clear"
      },
      {
@@ -924,9 +925,9 @@
       "precip_in": 0.0,
       "wind": 4,
       "gust": 5,
-      "dir": 152,
+      "dir": 153,
       "dir_txt": "SSE",
-      "cloud": 5,
+      "cloud": 7,
       "cond": "Clear"
      },
      {
@@ -938,9 +939,9 @@
       "precip_in": 0.0,
       "wind": 3,
       "gust": 3,
-      "dir": 129,
+      "dir": 135,
       "dir_txt": "SE",
-      "cloud": 5,
+      "cloud": 7,
       "cond": "Clear"
      }
     ],
@@ -1045,69 +1046,69 @@
     "hours": [
      {
       "utc": "2026-12-22T01:00Z",
-      "temp": 60,
-      "feels": 50,
-      "humidity": 73,
+      "temp": 58,
+      "feels": 49,
+      "humidity": 79,
       "rain": 0,
       "precip_in": 0.0,
-      "wind": 24,
-      "gust": 43,
-      "dir": 196,
-      "dir_txt": "SSW",
+      "wind": 22,
+      "gust": 44,
+      "dir": 190,
+      "dir_txt": "S",
       "cloud": 100,
       "cond": "Overcast"
      },
      {
       "utc": "2026-12-22T02:00Z",
-      "temp": 59,
-      "feels": 50,
-      "humidity": 75,
+      "temp": 58,
+      "feels": 49,
+      "humidity": 77,
       "rain": 0,
       "precip_in": 0.0,
-      "wind": 22,
-      "gust": 42,
-      "dir": 192,
+      "wind": 23,
+      "gust": 45,
+      "dir": 193,
       "dir_txt": "SSW",
-      "cloud": 100,
-      "cond": "Overcast"
+      "cloud": 76,
+      "cond": "Partly cloudy"
      },
      {
       "utc": "2026-12-22T03:00Z",
       "temp": 59,
-      "feels": 51,
-      "humidity": 76,
+      "feels": 50,
+      "humidity": 77,
       "rain": 0,
       "precip_in": 0.0,
-      "wind": 22,
-      "gust": 42,
-      "dir": 196,
+      "wind": 23,
+      "gust": 45,
+      "dir": 193,
       "dir_txt": "SSW",
-      "cloud": 100,
+      "cloud": 92,
       "cond": "Overcast"
      },
      {
       "utc": "2026-12-22T04:00Z",
       "temp": 59,
       "feels": 50,
-      "humidity": 78,
+      "humidity": 79,
       "rain": 0,
       "precip_in": 0.0,
-      "wind": 22,
-      "gust": 43,
-      "dir": 195,
+      "wind": 23,
+      "gust": 46,
+      "dir": 196,
       "dir_txt": "SSW",
       "cloud": 100,
       "cond": "Overcast"
      }
     ],
     "effects": [
-     "Wind of 24 mph. In past games this much wind cut passing about 15%, and our projections trim passing and receiving yards."
+     "Wind of 22 mph. In past games this much wind cut passing about 15%, and our projections trim passing and receiving yards."
     ],
     "impact": {
      "pct": 12,
      "level": "strong",
      "drivers": [
-      "wind up to 24 mph"
+      "wind up to 23 mph"
      ]
     }
    }

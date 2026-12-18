@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-17T19:31:36Z",
+ "generated_at": "2026-12-18T01:07:25Z",
  "season": "2026-27",
  "games": 12,
  "entries": [
@@ -249,8 +249,8 @@
    },
    "injury": {
     "status": "Day-To-Day",
-    "note": "Adams did not return to Wednesday's 122-111 win over the Bucks due to a back injury, per Varun Shankar of the Houston Chronicle. He finished with two points (1-1 FG), five rebounds, one assist and one block in nine minutes.",
-    "date": "2026-12-17T15:21Z"
+    "note": "Adams (back) is questionable for Friday's game against Memphis.",
+    "date": "2026-12-17T23:17Z"
    },
    "status_note": "Day-To-Day",
    "career": [
@@ -523,8 +523,12 @@
     "best": "reb",
     "note": "TOR gives up the 23rd-most rebounds to forwards (16.7 a game, 26 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Day-To-Day",
+    "note": "Green (left abdominal injury management) is questionable for Friday's game in Toronto, Luca Evans of the San Francisco Chronicle reports.",
+    "date": "2026-12-17T21:51Z"
+   },
+   "status_note": "Day-To-Day",
    "career": [],
    "projection": {
     "lines": [
@@ -801,8 +805,8 @@
    },
    "injury": {
     "status": "Day-To-Day",
-    "note": "Curry (elbow) won't play in Wednesday's game against the Pacers, Brett Siegel of ClutchPoints.com reports.",
-    "date": "2026-12-17T14:50Z"
+    "note": "Curry (right elbow soreness) is questionable for Friday's game against the Raptors.",
+    "date": "2026-12-17T21:35Z"
    },
    "status_note": "Day-To-Day",
    "career": [],
@@ -1856,8 +1860,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "Leonard (knee) was recalled from the G League's Raptors 905 on Monday.",
-    "date": "2026-12-15T15:07Z"
+    "note": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",
+    "date": "2026-12-17T19:26Z"
    },
    "status_note": "Out",
    "career": [],
@@ -2346,12 +2350,8 @@
     "best": "reb",
     "note": "UTA gives up the 6th-most rebounds to forwards (19.6 a game, 28 games)."
    },
-   "injury": {
-    "status": "Day-To-Day",
-    "note": "George (knee) has been ruled out for Wednesday's game against the Wizards, Bobby Manning of CLNS Media Network reports.",
-    "date": "2026-12-17T14:47Z"
-   },
-   "status_note": "Day-To-Day",
+   "injury": null,
+   "status_note": null,
    "career": [],
    "projection": {
     "lines": [
@@ -3496,12 +3496,8 @@
     "best": "pts",
     "note": "CHI gives up the 2nd-most points to centers (18.2 a game, 26 games)."
    },
-   "injury": {
-    "status": "Day-To-Day",
-    "note": "Kornet (personal) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
-    "date": "2026-12-17T14:53Z"
-   },
-   "status_note": "Day-To-Day",
+   "injury": null,
+   "status_note": null,
    "career": [
     {
      "kind": "revenge",
@@ -4409,8 +4405,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "Wagner (knee) took contact in Wednesday's practice, Erik Slater of ClutchPoints.com reports.",
-    "date": "2026-12-16T22:59Z"
+    "note": "Wagner (left knee injury management) is probable for Friday's game against the Magic.",
+    "date": "2026-12-17T21:04Z"
    },
    "status_note": "Out",
    "career": [
@@ -6901,8 +6897,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "Green (adductor) is out for Wednesday's game versus the Suns.",
-    "date": "2026-12-15T22:15Z"
+    "note": "Green (adductor) is listed as doubtful for Friday's game against Cleveland.",
+    "date": "2026-12-17T22:07Z"
    },
    "status_note": "Out",
    "career": [
@@ -7960,36 +7956,14 @@
     "best": "reb",
     "note": "OKC gives up the 23rd-most rebounds to guards (14.0 a game, 26 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Out",
+    "note": "White (left calf) is out for Friday's game against the Thunder.",
+    "date": "2026-12-17T22:18Z"
+   },
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 19,
-      "lo": 6,
-      "hi": 31
-     },
-     {
-      "label": "Reb",
-      "proj": 3.0,
-      "lo": 1,
-      "hi": 5
-     },
-     {
-      "label": "Ast",
-      "proj": 4.4,
-      "lo": 2,
-      "hi": 9
-     }
-    ],
-    "games_used": 18,
-    "minutes": 27,
-    "sims": 1000,
-    "opp_factor": 0.98,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 4066218,
@@ -9370,12 +9344,8 @@
     "best": "reb",
     "note": "MIN gives up the 12th-most rebounds to guards (15.4 a game, 28 games)."
    },
-   "injury": {
-    "status": "Day-To-Day",
-    "note": "Carr (illness) won't play in Wednesday's game against the Timberwolves.",
-    "date": "2026-12-17T15:00Z"
-   },
-   "status_note": "Day-To-Day",
+   "injury": null,
+   "status_note": null,
    "career": [],
    "projection": null
   },
@@ -10768,8 +10738,12 @@
     "best": "pts",
     "note": "PHX gives up the 4th-most points to guards (59.3 a game, 26 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Day-To-Day",
+    "note": "Herro (foot) is listed as questionable for Friday's game against the Suns.",
+    "date": "2026-12-18T00:05Z"
+   },
+   "status_note": "Day-To-Day",
    "career": [
     {
      "kind": "hometown",
