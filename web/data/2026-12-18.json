@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-18T01:39:27Z",
+ "generated_at": "2026-12-18T15:24:08Z",
  "season": "2026-27",
  "games": 12,
  "entries": [
@@ -60,12 +60,13 @@
     }
    ],
    "score": 40,
+   "local_team": null,
    "stats": {
-    "gp": 9,
-    "min": 13.2,
+    "gp": 11,
+    "min": 13.3,
     "pts": 4.0,
-    "reb": 4.4,
-    "ast": 0.9
+    "reb": 5.3,
+    "ast": 1.0
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/2991235",
    "recent": {
@@ -215,7 +216,7 @@
    "opponent_logo": "img/teams/MEM.png",
    "matchup": {
     "notes": {
-     "pts": "MEM gives up the 22nd-most points to centers (12.9 a game, 28 games).",
+     "pts": "MEM gives up the 23rd-most points to centers (12.9 a game, 28 games).",
      "reb": "MEM gives up the 23rd-most rebounds to centers (9.2 a game, 28 games).",
      "ast": "MEM gives up the 11th-most assists to centers (3.0 a game, 28 games)."
     },
@@ -224,7 +225,7 @@
     "stats": {
      "pts": {
       "value": 12.9,
-      "rank": 22,
+      "rank": 23,
       "of": 30,
       "color": "red"
      },
@@ -241,7 +242,7 @@
       "color": "yellow"
      }
     },
-    "score": 39,
+    "score": 38,
     "grade": "D",
     "color": "yellow",
     "best": "ast",
@@ -289,7 +290,7 @@
     "games_used": 11,
     "minutes": 15,
     "sims": 1000,
-    "opp_factor": 0.98,
+    "opp_factor": 0.97,
     "locked": false
    }
   },
@@ -336,6 +337,7 @@
     }
    ],
    "score": 35,
+   "local_team": null,
    "stats": {
     "gp": 20,
     "min": 26.0,
@@ -492,7 +494,7 @@
    "matchup": {
     "notes": {
      "pts": "TOR gives up the 26th-most points to forwards (39.1 a game, 26 games).",
-     "reb": "TOR gives up the 23rd-most rebounds to forwards (16.7 a game, 26 games).",
+     "reb": "TOR gives up the 24th-most rebounds to forwards (16.7 a game, 26 games).",
      "ast": "TOR gives up the 30th-most assists to forwards (6.5 a game, 26 games)."
     },
     "group": "F",
@@ -506,7 +508,7 @@
      },
      "reb": {
       "value": 16.7,
-      "rank": 23,
+      "rank": 24,
       "of": 30,
       "color": "red"
      },
@@ -517,11 +519,11 @@
       "color": "red"
      }
     },
-    "score": 13,
+    "score": 11,
     "grade": "F",
     "color": "red",
     "best": "reb",
-    "note": "TOR gives up the 23rd-most rebounds to forwards (16.7 a game, 26 games)."
+    "note": "TOR gives up the 24th-most rebounds to forwards (16.7 a game, 26 games)."
    },
    "injury": {
     "status": "Day-To-Day",
@@ -577,17 +579,17 @@
    "categories": [
     "Milestone"
    ],
-   "summary": "Needs 1 PTS to pass DeMar DeRozan for 16th on the all-time points list.",
+   "summary": "Needs 7 PTS to pass Hakeem Olajuwon for 16th on the all-time points list.",
    "tags": [
     {
      "category": "Milestone",
      "kind": "rank",
      "stat": "pts",
      "confidence": "high",
-     "headline": "Needs 1 PTS to pass DeMar DeRozan for 16th on the all-time points list.",
-     "needed": 1,
+     "headline": "Needs 7 PTS to pass Hakeem Olajuwon for 16th on the all-time points list.",
+     "needed": 7,
      "current": 26940,
-     "detail": "Stephen Curry has 26,940 career regular-season points; DeMar DeRozan has 26,940. Totals are through the last finished game.",
+     "detail": "Stephen Curry has 26,940 career regular-season points; Hakeem Olajuwon has 26,946. Totals are through the last finished game.",
      "sources": [
       {
        "label": "Land of Basketball, all-time points leaders",
@@ -601,6 +603,7 @@
     }
    ],
    "score": 35,
+   "local_team": null,
    "stats": {
     "gp": 14,
     "min": 27.4,
@@ -773,7 +776,7 @@
     "notes": {
      "pts": "TOR gives up the 12th-most points to guards (57.7 a game, 26 games).",
      "reb": "TOR gives up the 19th-most rebounds to guards (14.6 a game, 26 games).",
-     "ast": "TOR gives up the 15th-most assists to guards (15.0 a game, 26 games)."
+     "ast": "TOR gives up the 16th-most assists to guards (15.0 a game, 26 games)."
     },
     "group": "G",
     "games": 26,
@@ -792,12 +795,12 @@
      },
      "ast": {
       "value": 15.0,
-      "rank": 15,
+      "rank": 16,
       "of": 30,
       "color": "yellow"
      }
     },
-    "score": 51,
+    "score": 49,
     "grade": "C",
     "color": "yellow",
     "best": "pts",
@@ -881,6 +884,7 @@
     }
    ],
    "score": 35,
+   "local_team": null,
    "stats": {
     "gp": 23,
     "min": 32.2,
@@ -1142,6 +1146,7 @@
     }
    ],
    "score": 35,
+   "local_team": null,
    "stats": {
     "gp": 23,
     "min": 28.7,
@@ -1414,12 +1419,13 @@
     }
    ],
    "score": 30,
+   "local_team": null,
    "stats": {
-    "gp": 22,
-    "min": 34.5,
-    "pts": 24.5,
-    "reb": 10.8,
-    "ast": 2.6
+    "gp": 24,
+    "min": 34.6,
+    "pts": 24.8,
+    "reb": 11.2,
+    "ast": 2.5
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/6583",
    "recent": {
@@ -1641,6 +1647,7 @@
     }
    ],
    "score": 30,
+   "local_team": null,
    "stats": {
     "gp": 2,
     "min": 26.0,
@@ -1828,7 +1835,7 @@
     "notes": {
      "pts": "GSW gives up the 3rd-most points to forwards (46.8 a game, 26 games).",
      "reb": "GSW gives up the 11th-most rebounds to forwards (18.3 a game, 26 games).",
-     "ast": "GSW gives up the 2nd-most assists to forwards (9.4 a game, 26 games)."
+     "ast": "GSW gives up the 1st-most assists to forwards (9.4 a game, 26 games)."
     },
     "group": "F",
     "games": 26,
@@ -1847,16 +1854,16 @@
      },
      "ast": {
       "value": 9.4,
-      "rank": 2,
+      "rank": 1,
       "of": 30,
       "color": "green"
      }
     },
-    "score": 85,
+    "score": 86,
     "grade": "A",
     "color": "green",
     "best": "ast",
-    "note": "GSW gives up the 2nd-most assists to forwards (9.4 a game, 26 games)."
+    "note": "GSW gives up the 1st-most assists to forwards (9.4 a game, 26 games)."
    },
    "injury": {
     "status": "Out",
@@ -1906,9 +1913,10 @@
     }
    ],
    "score": 30,
+   "local_team": null,
    "stats": {
-    "gp": 25,
-    "min": 34.2,
+    "gp": 27,
+    "min": 34.1,
     "pts": 17.5,
     "reb": 2.6,
     "ast": 8.9
@@ -2091,7 +2099,7 @@
    "opponent_logo": "img/teams/NYK.png",
    "matchup": {
     "notes": {
-     "pts": "NYK gives up the 27th-most points to guards (51.3 a game, 27 games).",
+     "pts": "NYK gives up the 28th-most points to guards (51.3 a game, 27 games).",
      "reb": "NYK gives up the 20th-most rebounds to guards (14.4 a game, 27 games).",
      "ast": "NYK gives up the 22nd-most assists to guards (14.2 a game, 27 games)."
     },
@@ -2100,7 +2108,7 @@
     "stats": {
      "pts": {
       "value": 51.3,
-      "rank": 27,
+      "rank": 28,
       "of": 30,
       "color": "red"
      },
@@ -2117,7 +2125,7 @@
       "color": "red"
      }
     },
-    "score": 24,
+    "score": 23,
     "grade": "D",
     "color": "red",
     "best": "reb",
@@ -2193,12 +2201,13 @@
     }
    ],
    "score": 30,
+   "local_team": null,
    "stats": {
-    "gp": 20,
-    "min": 30.5,
-    "pts": 18.6,
-    "reb": 5.3,
-    "ast": 3.9
+    "gp": 21,
+    "min": 30.2,
+    "pts": 18.2,
+    "reb": 5.1,
+    "ast": 4.0
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4251",
    "recent": {
@@ -2420,6 +2429,7 @@
     }
    ],
    "score": 30,
+   "local_team": null,
    "stats": {
     "gp": 4,
     "min": 33.8,
@@ -2685,6 +2695,7 @@
     }
    ],
    "score": 30,
+   "local_team": null,
    "stats": {
     "gp": 24,
     "min": 17.6,
@@ -2972,12 +2983,13 @@
     }
    ],
    "score": 30,
+   "local_team": null,
    "stats": {
-    "gp": 23,
-    "min": 14.1,
-    "pts": 4.8,
-    "reb": 1.3,
-    "ast": 0.9
+    "gp": 25,
+    "min": 14.0,
+    "pts": 4.6,
+    "reb": 1.2,
+    "ast": 0.8
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/6578",
    "recent": {
@@ -3158,7 +3170,7 @@
    "matchup": {
     "notes": {
      "pts": "CHI gives up the 17th-most points to forwards (41.7 a game, 26 games).",
-     "reb": "CHI gives up the 23rd-most rebounds to forwards (16.7 a game, 26 games).",
+     "reb": "CHI gives up the 24th-most rebounds to forwards (16.7 a game, 26 games).",
      "ast": "CHI gives up the 12th-most assists to forwards (8.3 a game, 26 games)."
     },
     "group": "F",
@@ -3172,7 +3184,7 @@
      },
      "reb": {
       "value": 16.7,
-      "rank": 23,
+      "rank": 24,
       "of": 30,
       "color": "red"
      },
@@ -3183,7 +3195,7 @@
       "color": "yellow"
      }
     },
-    "score": 44,
+    "score": 43,
     "grade": "C",
     "color": "yellow",
     "best": "ast",
@@ -3279,6 +3291,7 @@
     }
    ],
    "score": 23.25,
+   "local_team": null,
    "stats": {
     "gp": 25,
     "min": 14.9,
@@ -3577,6 +3590,7 @@
     }
    ],
    "score": 15.83,
+   "local_team": null,
    "stats": {
     "gp": 15,
     "min": 8.7,
@@ -3688,7 +3702,7 @@
     "notes": {
      "pts": "GSW gives up the 3rd-most points to forwards (46.8 a game, 26 games).",
      "reb": "GSW gives up the 11th-most rebounds to forwards (18.3 a game, 26 games).",
-     "ast": "GSW gives up the 2nd-most assists to forwards (9.4 a game, 26 games)."
+     "ast": "GSW gives up the 1st-most assists to forwards (9.4 a game, 26 games)."
     },
     "group": "F",
     "games": 26,
@@ -3707,16 +3721,16 @@
      },
      "ast": {
       "value": 9.4,
-      "rank": 2,
+      "rank": 1,
       "of": 30,
       "color": "green"
      }
     },
-    "score": 85,
+    "score": 86,
     "grade": "A",
     "color": "green",
     "best": "ast",
-    "note": "GSW gives up the 2nd-most assists to forwards (9.4 a game, 26 games)."
+    "note": "GSW gives up the 1st-most assists to forwards (9.4 a game, 26 games)."
    },
    "injury": {
     "status": "Out",
@@ -3766,6 +3780,7 @@
     }
    ],
    "score": 15.6,
+   "local_team": null,
    "stats": {
     "gp": 25,
     "min": 20.5,
@@ -4034,6 +4049,7 @@
     }
    ],
    "score": 15.58,
+   "local_team": null,
    "stats": {
     "gp": 14,
     "min": 11.5,
@@ -4161,7 +4177,7 @@
     "notes": {
      "pts": "SAS gives up the 27th-most points to forwards (38.9 a game, 29 games).",
      "reb": "SAS gives up the 16th-most rebounds to forwards (18.0 a game, 29 games).",
-     "ast": "SAS gives up the 11th-most assists to forwards (8.4 a game, 29 games)."
+     "ast": "SAS gives up the 10th-most assists to forwards (8.4 a game, 29 games)."
     },
     "group": "F",
     "games": 29,
@@ -4180,16 +4196,16 @@
      },
      "ast": {
       "value": 8.4,
-      "rank": 11,
+      "rank": 10,
       "of": 30,
-      "color": "yellow"
+      "color": "green"
      }
     },
-    "score": 41,
+    "score": 43,
     "grade": "C",
     "color": "yellow",
     "best": "ast",
-    "note": "SAS gives up the 11th-most assists to forwards (8.4 a game, 29 games)."
+    "note": "SAS gives up the 10th-most assists to forwards (8.4 a game, 29 games)."
    },
    "injury": null,
    "status_note": null,
@@ -4246,6 +4262,7 @@
     }
    ],
    "score": 15.0,
+   "local_team": null,
    "stats": {
     "gp": 17,
     "min": 17.1,
@@ -4462,12 +4479,13 @@
     }
    ],
    "score": 14.8,
+   "local_team": null,
    "stats": {
-    "gp": 10,
-    "min": 10.3,
-    "pts": 5.7,
-    "reb": 1.2,
-    "ast": 1.9
+    "gp": 12,
+    "min": 11.8,
+    "pts": 5.8,
+    "reb": 1.4,
+    "ast": 2.7
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/3195",
    "recent": {
@@ -4648,7 +4666,7 @@
    "matchup": {
     "notes": {
      "pts": "UTA gives up the 3rd-most points to guards (59.7 a game, 28 games).",
-     "reb": "UTA gives up the 17th-most rebounds to guards (14.8 a game, 28 games).",
+     "reb": "UTA gives up the 18th-most rebounds to guards (14.8 a game, 28 games).",
      "ast": "UTA gives up the 21st-most assists to guards (14.4 a game, 28 games)."
     },
     "group": "G",
@@ -4662,7 +4680,7 @@
      },
      "reb": {
       "value": 14.8,
-      "rank": 17,
+      "rank": 18,
       "of": 30,
       "color": "yellow"
      },
@@ -4673,7 +4691,7 @@
       "color": "red"
      }
     },
-    "score": 56,
+    "score": 55,
     "grade": "C",
     "color": "yellow",
     "best": "pts",
@@ -4760,12 +4778,13 @@
     }
    ],
    "score": 14.79,
+   "local_team": null,
    "stats": {
-    "gp": 19,
-    "min": 22.0,
-    "pts": 6.5,
+    "gp": 21,
+    "min": 22.3,
+    "pts": 6.7,
     "reb": 2.6,
-    "ast": 2.8
+    "ast": 3.0
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/2990992",
    "recent": {
@@ -4915,7 +4934,7 @@
    "opponent_logo": "img/teams/MEM.png",
    "matchup": {
     "notes": {
-     "pts": "MEM gives up the 16th-most points to guards (56.0 a game, 28 games).",
+     "pts": "MEM gives up the 15th-most points to guards (56.0 a game, 28 games).",
      "reb": "MEM gives up the 24th-most rebounds to guards (13.8 a game, 28 games).",
      "ast": "MEM gives up the 26th-most assists to guards (13.8 a game, 28 games)."
     },
@@ -4924,7 +4943,7 @@
     "stats": {
      "pts": {
       "value": 56.0,
-      "rank": 16,
+      "rank": 15,
       "of": 30,
       "color": "yellow"
      },
@@ -4941,11 +4960,11 @@
       "color": "red"
      }
     },
-    "score": 28,
+    "score": 29,
     "grade": "D",
     "color": "red",
     "best": "pts",
-    "note": "MEM gives up the 16th-most points to guards (56.0 a game, 28 games)."
+    "note": "MEM gives up the 15th-most points to guards (56.0 a game, 28 games)."
    },
    "injury": null,
    "status_note": null,
@@ -5028,6 +5047,7 @@
     }
    ],
    "score": 14.78,
+   "local_team": null,
    "stats": {
     "gp": 12,
     "min": 7.3,
@@ -5215,7 +5235,7 @@
     "notes": {
      "pts": "GSW gives up the 3rd-most points to forwards (46.8 a game, 26 games).",
      "reb": "GSW gives up the 11th-most rebounds to forwards (18.3 a game, 26 games).",
-     "ast": "GSW gives up the 2nd-most assists to forwards (9.4 a game, 26 games)."
+     "ast": "GSW gives up the 1st-most assists to forwards (9.4 a game, 26 games)."
     },
     "group": "F",
     "games": 26,
@@ -5234,16 +5254,16 @@
      },
      "ast": {
       "value": 9.4,
-      "rank": 2,
+      "rank": 1,
       "of": 30,
       "color": "green"
      }
     },
-    "score": 85,
+    "score": 86,
     "grade": "A",
     "color": "green",
     "best": "ast",
-    "note": "GSW gives up the 2nd-most assists to forwards (9.4 a game, 26 games)."
+    "note": "GSW gives up the 1st-most assists to forwards (9.4 a game, 26 games)."
    },
    "injury": null,
    "status_note": null,
@@ -5300,12 +5320,13 @@
     }
    ],
    "score": 14.73,
+   "local_team": null,
    "stats": {
-    "gp": 18,
-    "min": 24.3,
-    "pts": 7.5,
+    "gp": 19,
+    "min": 24.1,
+    "pts": 7.3,
     "reb": 4.2,
-    "ast": 3.0
+    "ast": 2.8
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4065778",
    "recent": {
@@ -5486,7 +5507,7 @@
    "matchup": {
     "notes": {
      "pts": "MIA gives up the 1st-most points to guards (68.0 a game, 26 games).",
-     "reb": "MIA gives up the 2nd-most rebounds to guards (17.5 a game, 26 games).",
+     "reb": "MIA gives up the 1st-most rebounds to guards (17.5 a game, 26 games).",
      "ast": "MIA gives up the 1st-most assists to guards (18.0 a game, 26 games)."
     },
     "group": "G",
@@ -5500,7 +5521,7 @@
      },
      "reb": {
       "value": 17.5,
-      "rank": 2,
+      "rank": 1,
       "of": 30,
       "color": "green"
      },
@@ -5511,7 +5532,7 @@
       "color": "green"
      }
     },
-    "score": 99,
+    "score": 100,
     "grade": "A",
     "color": "green",
     "best": "pts",
@@ -5555,7 +5576,7 @@
     "games_used": 19,
     "minutes": 24,
     "sims": 1000,
-    "opp_factor": 1.04,
+    "opp_factor": 1.05,
     "locked": false
    }
   },
@@ -5598,12 +5619,13 @@
     }
    ],
    "score": 14.62,
+   "local_team": null,
    "stats": {
-    "gp": 11,
-    "min": 5.0,
-    "pts": 2.4,
-    "reb": 0.4,
-    "ast": 1.1
+    "gp": 13,
+    "min": 6.2,
+    "pts": 2.5,
+    "reb": 0.8,
+    "ast": 1.4
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4280245",
    "recent": {
@@ -5810,11 +5832,12 @@
     }
    ],
    "score": 14.43,
+   "local_team": null,
    "stats": {
-    "gp": 25,
-    "min": 28.2,
-    "pts": 11.1,
-    "reb": 2.2,
+    "gp": 27,
+    "min": 28.4,
+    "pts": 11.6,
+    "reb": 2.4,
     "ast": 1.9
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/3914044",
@@ -5995,7 +6018,7 @@
    "opponent_logo": "img/teams/WAS.png",
    "matchup": {
     "notes": {
-     "pts": "WAS gives up the 19th-most points to guards (55.0 a game, 27 games).",
+     "pts": "WAS gives up the 18th-most points to guards (55.0 a game, 27 games).",
      "reb": "WAS gives up the 3rd-most rebounds to guards (17.1 a game, 27 games).",
      "ast": "WAS gives up the 1st-most assists to guards (18.0 a game, 27 games)."
     },
@@ -6004,7 +6027,7 @@
     "stats": {
      "pts": {
       "value": 55.0,
-      "rank": 19,
+      "rank": 18,
       "of": 30,
       "color": "yellow"
      },
@@ -6021,7 +6044,7 @@
       "color": "green"
      }
     },
-    "score": 77,
+    "score": 78,
     "grade": "B",
     "color": "green",
     "best": "ast",
@@ -6108,6 +6131,7 @@
     }
    ],
    "score": 14.1,
+   "local_team": null,
    "stats": {
     "gp": 19,
     "min": 10.5,
@@ -6293,7 +6317,7 @@
    "opponent_logo": "img/teams/MIN.png",
    "matchup": {
     "notes": {
-     "pts": "MIN gives up the 22nd-most points to forwards (40.6 a game, 28 games).",
+     "pts": "MIN gives up the 21st-most points to forwards (40.6 a game, 28 games).",
      "reb": "MIN gives up the 21st-most rebounds to forwards (17.1 a game, 28 games).",
      "ast": "MIN gives up the 29th-most assists to forwards (6.7 a game, 28 games)."
     },
@@ -6302,7 +6326,7 @@
     "stats": {
      "pts": {
       "value": 40.6,
-      "rank": 22,
+      "rank": 21,
       "of": 30,
       "color": "red"
      },
@@ -6319,11 +6343,11 @@
       "color": "red"
      }
     },
-    "score": 21,
+    "score": 22,
     "grade": "D",
     "color": "red",
-    "best": "reb",
-    "note": "MIN gives up the 21st-most rebounds to forwards (17.1 a game, 28 games)."
+    "best": "pts",
+    "note": "MIN gives up the 21st-most points to forwards (40.6 a game, 28 games)."
    },
    "injury": null,
    "status_note": null,
@@ -6380,6 +6404,7 @@
     }
    ],
    "score": 13.72,
+   "local_team": null,
    "stats": {
     "gp": 13,
     "min": 25.7,
@@ -6565,7 +6590,7 @@
    "opponent_logo": "img/teams/OKC.png",
    "matchup": {
     "notes": {
-     "pts": "OKC gives up the 25th-most points to guards (51.7 a game, 26 games).",
+     "pts": "OKC gives up the 27th-most points to guards (51.7 a game, 26 games).",
      "reb": "OKC gives up the 23rd-most rebounds to guards (14.0 a game, 26 games).",
      "ast": "OKC gives up the 26th-most assists to guards (13.8 a game, 26 games)."
     },
@@ -6574,7 +6599,7 @@
     "stats": {
      "pts": {
       "value": 51.7,
-      "rank": 25,
+      "rank": 27,
       "of": 30,
       "color": "red"
      },
@@ -6591,7 +6616,7 @@
       "color": "red"
      }
     },
-    "score": 18,
+    "score": 16,
     "grade": "F",
     "color": "red",
     "best": "reb",
@@ -6678,6 +6703,7 @@
     }
    ],
    "score": 13.69,
+   "local_team": null,
    "stats": {
     "gp": 22,
     "min": 18.4,
@@ -6954,12 +6980,13 @@
     }
    ],
    "score": 13.63,
+   "local_team": null,
    "stats": {
-    "gp": 18,
-    "min": 13.1,
-    "pts": 4.7,
+    "gp": 20,
+    "min": 13.4,
+    "pts": 4.8,
     "reb": 1.1,
-    "ast": 1.4
+    "ast": 1.6
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/3133635",
    "recent": {
@@ -7124,8 +7151,8 @@
    "opponent_logo": "img/teams/BKN.png",
    "matchup": {
     "notes": {
-     "pts": "BKN gives up the 18th-most points to guards (55.8 a game, 26 games).",
-     "reb": "BKN gives up the 15th-most rebounds to guards (15.0 a game, 26 games).",
+     "pts": "BKN gives up the 17th-most points to guards (55.8 a game, 26 games).",
+     "reb": "BKN gives up the 16th-most rebounds to guards (15.0 a game, 26 games).",
      "ast": "BKN gives up the 6th-most assists to guards (16.1 a game, 26 games)."
     },
     "group": "G",
@@ -7133,13 +7160,13 @@
     "stats": {
      "pts": {
       "value": 55.8,
-      "rank": 18,
+      "rank": 17,
       "of": 30,
       "color": "yellow"
      },
      "reb": {
       "value": 15.0,
-      "rank": 15,
+      "rank": 16,
       "of": 30,
       "color": "yellow"
      },
@@ -7237,6 +7264,7 @@
     }
    ],
    "score": 13.41,
+   "local_team": null,
    "stats": {
     "gp": 22,
     "min": 20.2,
@@ -7505,6 +7533,7 @@
     }
    ],
    "score": 13.15,
+   "local_team": null,
    "stats": {
     "gp": 3,
     "min": 7.3,
@@ -7690,16 +7719,16 @@
    "opponent_logo": "img/teams/CLE.png",
    "matchup": {
     "notes": {
-     "pts": "CLE gives up the 18th-most points to forwards (41.4 a game, 27 games).",
+     "pts": "CLE gives up the 19th-most points to forwards (41.4 a game, 27 games).",
      "reb": "CLE gives up the 29th-most rebounds to forwards (15.0 a game, 27 games).",
-     "ast": "CLE gives up the 19th-most assists to forwards (7.8 a game, 27 games)."
+     "ast": "CLE gives up the 20th-most assists to forwards (7.8 a game, 27 games)."
     },
     "group": "F",
     "games": 27,
     "stats": {
      "pts": {
       "value": 41.4,
-      "rank": 18,
+      "rank": 19,
       "of": 30,
       "color": "yellow"
      },
@@ -7711,16 +7740,16 @@
      },
      "ast": {
       "value": 7.8,
-      "rank": 19,
+      "rank": 20,
       "of": 30,
       "color": "yellow"
      }
     },
-    "score": 28,
+    "score": 25,
     "grade": "D",
     "color": "red",
     "best": "pts",
-    "note": "CLE gives up the 18th-most points to forwards (41.4 a game, 27 games)."
+    "note": "CLE gives up the 19th-most points to forwards (41.4 a game, 27 games)."
    },
    "injury": {
     "status": "Out",
@@ -7784,6 +7813,7 @@
     }
    ],
    "score": 10,
+   "local_team": null,
    "stats": {
     "gp": 17,
     "min": 25.6,
@@ -7924,7 +7954,7 @@
    "opponent_logo": "img/teams/OKC.png",
    "matchup": {
     "notes": {
-     "pts": "OKC gives up the 25th-most points to guards (51.7 a game, 26 games).",
+     "pts": "OKC gives up the 27th-most points to guards (51.7 a game, 26 games).",
      "reb": "OKC gives up the 23rd-most rebounds to guards (14.0 a game, 26 games).",
      "ast": "OKC gives up the 26th-most assists to guards (13.8 a game, 26 games)."
     },
@@ -7933,7 +7963,7 @@
     "stats": {
      "pts": {
       "value": 51.7,
-      "rank": 25,
+      "rank": 27,
       "of": 30,
       "color": "red"
      },
@@ -7950,7 +7980,7 @@
       "color": "red"
      }
     },
-    "score": 18,
+    "score": 16,
     "grade": "F",
     "color": "red",
     "best": "reb",
@@ -7984,13 +8014,13 @@
    "categories": [
     "Hometown"
    ],
-   "summary": "Plays near where he grew up.",
+   "summary": "Plays for his hometown team.",
    "tags": [
     {
      "category": "Hometown",
-     "kind": "high_school",
-     "confidence": "high",
-     "headline": "Plays near where he grew up.",
+     "kind": "local",
+     "confidence": "medium",
+     "headline": "Plays for his hometown team.",
      "detail": "Went to Providence Day School in Charlotte, North Carolina (under a mile away). Born in Charlotte, NC.",
      "miles": 0,
      "where": "here",
@@ -8007,6 +8037,11 @@
     }
    ],
    "score": 10,
+   "local_team": {
+    "label": "Charlotte, North Carolina",
+    "miles": 0,
+    "kind": "high_school"
+   },
    "stats": {
     "gp": 11,
     "min": 20.8,
@@ -8228,12 +8263,13 @@
     }
    ],
    "score": 10,
+   "local_team": null,
    "stats": {
-    "gp": 20,
-    "min": 31.4,
-    "pts": 7.9,
-    "reb": 6.5,
-    "ast": 4.4
+    "gp": 22,
+    "min": 31.3,
+    "pts": 8.2,
+    "reb": 6.4,
+    "ast": 4.5
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/3062679",
    "recent": {
@@ -8413,7 +8449,7 @@
    "opponent_logo": "img/teams/WAS.png",
    "matchup": {
     "notes": {
-     "pts": "WAS gives up the 19th-most points to guards (55.0 a game, 27 games).",
+     "pts": "WAS gives up the 18th-most points to guards (55.0 a game, 27 games).",
      "reb": "WAS gives up the 3rd-most rebounds to guards (17.1 a game, 27 games).",
      "ast": "WAS gives up the 1st-most assists to guards (18.0 a game, 27 games)."
     },
@@ -8422,7 +8458,7 @@
     "stats": {
      "pts": {
       "value": 55.0,
-      "rank": 19,
+      "rank": 18,
       "of": 30,
       "color": "yellow"
      },
@@ -8439,7 +8475,7 @@
       "color": "green"
      }
     },
-    "score": 77,
+    "score": 78,
     "grade": "B",
     "color": "green",
     "best": "ast",
@@ -8518,6 +8554,7 @@
     }
    ],
    "score": 10,
+   "local_team": null,
    "stats": {
     "gp": 4,
     "min": 18.3,
@@ -8793,11 +8830,12 @@
     }
    ],
    "score": 10,
+   "local_team": null,
    "stats": {
-    "gp": 11,
-    "min": 10.0,
-    "pts": 1.5,
-    "reb": 1.8,
+    "gp": 13,
+    "min": 9.1,
+    "pts": 1.3,
+    "reb": 1.6,
     "ast": 0.6
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4593034",
@@ -8902,8 +8940,8 @@
    "opponent_logo": "img/teams/BKN.png",
    "matchup": {
     "notes": {
-     "pts": "BKN gives up the 18th-most points to guards (55.8 a game, 26 games).",
-     "reb": "BKN gives up the 15th-most rebounds to guards (15.0 a game, 26 games).",
+     "pts": "BKN gives up the 17th-most points to guards (55.8 a game, 26 games).",
+     "reb": "BKN gives up the 16th-most rebounds to guards (15.0 a game, 26 games).",
      "ast": "BKN gives up the 6th-most assists to guards (16.1 a game, 26 games)."
     },
     "group": "G",
@@ -8911,13 +8949,13 @@
     "stats": {
      "pts": {
       "value": 55.8,
-      "rank": 18,
+      "rank": 17,
       "of": 30,
       "color": "yellow"
      },
      "reb": {
       "value": 15.0,
-      "rank": 15,
+      "rank": 16,
       "of": 30,
       "color": "yellow"
      },
@@ -8977,6 +9015,7 @@
     }
    ],
    "score": 10,
+   "local_team": null,
    "stats": {
     "gp": 21,
     "min": 25.6,
@@ -9203,6 +9242,7 @@
     }
    ],
    "score": 10,
+   "local_team": null,
    "stats": {
     "gp": 8,
     "min": 6.0,
@@ -9391,6 +9431,7 @@
     }
    ],
    "score": 10,
+   "local_team": null,
    "stats": {
     "gp": 22,
     "min": 29.6,
@@ -9562,8 +9603,8 @@
    "matchup": {
     "notes": {
      "pts": "CHI gives up the 6th-most points to guards (59.2 a game, 26 games).",
-     "reb": "CHI gives up the 11th-most rebounds to guards (15.7 a game, 26 games).",
-     "ast": "CHI gives up the 8th-most assists to guards (16.0 a game, 26 games)."
+     "reb": "CHI gives up the 10th-most rebounds to guards (15.7 a game, 26 games).",
+     "ast": "CHI gives up the 7th-most assists to guards (16.0 a game, 26 games)."
     },
     "group": "G",
     "games": 26,
@@ -9576,18 +9617,18 @@
      },
      "reb": {
       "value": 15.7,
-      "rank": 11,
+      "rank": 10,
       "of": 30,
-      "color": "yellow"
+      "color": "green"
      },
      "ast": {
       "value": 16.0,
-      "rank": 8,
+      "rank": 7,
       "of": 30,
       "color": "green"
      }
     },
-    "score": 75,
+    "score": 77,
     "grade": "B",
     "color": "green",
     "best": "pts",
@@ -9621,13 +9662,13 @@
    "categories": [
     "Hometown"
    ],
-   "summary": "Plays near where he grew up.",
+   "summary": "Plays for his hometown team.",
    "tags": [
     {
      "category": "Hometown",
-     "kind": "high_school",
-     "confidence": "high",
-     "headline": "Plays near where he grew up.",
+     "kind": "local",
+     "confidence": "medium",
+     "headline": "Plays for his hometown team.",
      "detail": "Went to Saint Augustine in New Orleans, Louisiana (under a mile away). Born in New Orleans, LA.",
      "miles": 0,
      "where": "here",
@@ -9644,6 +9685,11 @@
     }
    ],
    "score": 10,
+   "local_team": {
+    "label": "New Orleans, Louisiana",
+    "miles": 2,
+    "kind": "high_school"
+   },
    "stats": {
     "gp": 7,
     "min": 14.1,
@@ -9753,8 +9799,8 @@
    "opponent_logo": "img/teams/SAC.png",
    "matchup": {
     "notes": {
-     "pts": "SAC gives up the 11th-most points to guards (58.0 a game, 25 games).",
-     "reb": "SAC gives up the 16th-most rebounds to guards (14.9 a game, 25 games).",
+     "pts": "SAC gives up the 10th-most points to guards (58.0 a game, 25 games).",
+     "reb": "SAC gives up the 17th-most rebounds to guards (14.9 a game, 25 games).",
      "ast": "SAC gives up the 12th-most assists to guards (15.7 a game, 25 games)."
     },
     "group": "G",
@@ -9762,13 +9808,13 @@
     "stats": {
      "pts": {
       "value": 58.0,
-      "rank": 11,
+      "rank": 10,
       "of": 30,
-      "color": "yellow"
+      "color": "green"
      },
      "reb": {
       "value": 14.9,
-      "rank": 16,
+      "rank": 17,
       "of": 30,
       "color": "yellow"
      },
@@ -9783,7 +9829,7 @@
     "grade": "C",
     "color": "yellow",
     "best": "pts",
-    "note": "SAC gives up the 11th-most points to guards (58.0 a game, 25 games)."
+    "note": "SAC gives up the 10th-most points to guards (58.0 a game, 25 games)."
    },
    "injury": null,
    "status_note": null,
@@ -9858,6 +9904,7 @@
     }
    ],
    "score": 10,
+   "local_team": null,
    "stats": {
     "gp": 24,
     "min": 13.8,
@@ -9985,7 +10032,7 @@
     "notes": {
      "pts": "SAS gives up the 27th-most points to forwards (38.9 a game, 29 games).",
      "reb": "SAS gives up the 16th-most rebounds to forwards (18.0 a game, 29 games).",
-     "ast": "SAS gives up the 11th-most assists to forwards (8.4 a game, 29 games)."
+     "ast": "SAS gives up the 10th-most assists to forwards (8.4 a game, 29 games)."
     },
     "group": "F",
     "games": 29,
@@ -10004,16 +10051,16 @@
      },
      "ast": {
       "value": 8.4,
-      "rank": 11,
+      "rank": 10,
       "of": 30,
-      "color": "yellow"
+      "color": "green"
      }
     },
-    "score": 41,
+    "score": 43,
     "grade": "C",
     "color": "yellow",
     "best": "ast",
-    "note": "SAS gives up the 11th-most assists to forwards (8.4 a game, 29 games)."
+    "note": "SAS gives up the 10th-most assists to forwards (8.4 a game, 29 games)."
    },
    "injury": {
     "status": "Day-To-Day",
@@ -10069,13 +10116,13 @@
    "categories": [
     "Hometown"
    ],
-   "summary": "Plays near where he grew up.",
+   "summary": "Plays for his hometown team.",
    "tags": [
     {
      "category": "Hometown",
-     "kind": "high_school",
-     "confidence": "high",
-     "headline": "Plays near where he grew up.",
+     "kind": "local",
+     "confidence": "medium",
+     "headline": "Plays for his hometown team.",
      "detail": "Went to Miami Palmetto in Pinecrest, Florida (about 10 mi away). Born in Alameda, CA.",
      "miles": 10,
      "where": "here",
@@ -10092,6 +10139,11 @@
     }
    ],
    "score": 10,
+   "local_team": {
+    "label": "Pinecrest, Florida",
+    "miles": 11,
+    "kind": "high_school"
+   },
    "stats": {
     "gp": 13,
     "min": 13.8,
@@ -10277,7 +10329,7 @@
    "opponent_logo": "img/teams/LAC.png",
    "matchup": {
     "notes": {
-     "pts": "LAC gives up the 17th-most points to guards (55.9 a game, 25 games).",
+     "pts": "LAC gives up the 16th-most points to guards (55.9 a game, 25 games).",
      "reb": "LAC gives up the 21st-most rebounds to guards (14.3 a game, 25 games).",
      "ast": "LAC gives up the 14th-most assists to guards (15.2 a game, 25 games)."
     },
@@ -10286,7 +10338,7 @@
     "stats": {
      "pts": {
       "value": 55.9,
-      "rank": 17,
+      "rank": 16,
       "of": 30,
       "color": "yellow"
      },
@@ -10303,7 +10355,7 @@
       "color": "yellow"
      }
     },
-    "score": 44,
+    "score": 45,
     "grade": "C",
     "color": "yellow",
     "best": "ast",
@@ -10393,6 +10445,7 @@
     }
    ],
    "score": 10,
+   "local_team": null,
    "stats": {
     "gp": 3,
     "min": 2.0,
@@ -10472,7 +10525,7 @@
    "opponent_logo": "img/teams/LAC.png",
    "matchup": {
     "notes": {
-     "pts": "LAC gives up the 17th-most points to guards (55.9 a game, 25 games).",
+     "pts": "LAC gives up the 16th-most points to guards (55.9 a game, 25 games).",
      "reb": "LAC gives up the 21st-most rebounds to guards (14.3 a game, 25 games).",
      "ast": "LAC gives up the 14th-most assists to guards (15.2 a game, 25 games)."
     },
@@ -10481,7 +10534,7 @@
     "stats": {
      "pts": {
       "value": 55.9,
-      "rank": 17,
+      "rank": 16,
       "of": 30,
       "color": "yellow"
      },
@@ -10498,7 +10551,7 @@
       "color": "yellow"
      }
     },
-    "score": 44,
+    "score": 45,
     "grade": "C",
     "color": "yellow",
     "best": "ast",
@@ -10528,13 +10581,13 @@
    "categories": [
     "Hometown"
    ],
-   "summary": "Plays near where he grew up.",
+   "summary": "Plays for his hometown team.",
    "tags": [
     {
      "category": "Hometown",
-     "kind": "high_school",
-     "confidence": "high",
-     "headline": "Plays near where he grew up.",
+     "kind": "local",
+     "confidence": "medium",
+     "headline": "Plays for his hometown team.",
      "detail": "Went to Whitnall in Greenfield, Wisconsin (about 6 mi away). Born in Milwaukee, WI.",
      "miles": 6,
      "where": "here",
@@ -10551,12 +10604,17 @@
     }
    ],
    "score": 10,
+   "local_team": {
+    "label": "Greenfield, Wisconsin",
+    "miles": 7,
+    "kind": "high_school"
+   },
    "stats": {
-    "gp": 24,
-    "min": 31.9,
-    "pts": 21.7,
-    "reb": 4.2,
-    "ast": 4.7
+    "gp": 26,
+    "min": 31.6,
+    "pts": 20.9,
+    "reb": 4.0,
+    "ast": 4.6
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4395725",
    "recent": {
@@ -10786,7 +10844,7 @@
   }
  ],
  "warnings": [
-  "...and 5 more 'geocode' problems (same cause is likely)",
+  "...and 6 more 'geocode' problems (same cause is likely)",
   "Coordinates unavailable for Madrid, Spain (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Madrid%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP17+%3Fr+.+%3Fr+rdfs%3Alabel+%22Spain%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Coordinates unavailable for Saint-Cloud, France (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Saint-Cloud%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP17+%3Fr+.+%3Fr+rdfs%3Alabel+%22France%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)"
  ],
