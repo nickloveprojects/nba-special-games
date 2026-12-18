@@ -102,6 +102,20 @@ def hometown_tags(places: list[dict], game_loc, opp_loc, is_home: bool, arena_ci
     return []
 
 
+def local_team(places: list[dict], team_loc, radius: float):
+    """The place that makes his own team the hometown team: a hand-set hometown or a high school within `radius`
+    miles of the team's city. Birthplace alone is not enough (born there, raised elsewhere, is common).
+    Returns {'label', 'miles', 'kind'} or None."""
+    if team_loc is None:
+        return None
+    for pl in places:
+        if pl["kind"] in ("override", "high_school"):
+            d = _near(pl, team_loc, radius)
+            if d is not None and d <= radius:
+                return {"label": pl["label"], "miles": round(d), "kind": pl["kind"]}
+    return None
+
+
 # ------------------------------------------------------------------ home state
 STATES = {
     "AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado",

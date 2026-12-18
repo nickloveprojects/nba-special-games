@@ -289,6 +289,7 @@ def player_tags(conn, pl, tid, opp, is_home, game, slate_date, season, ov, warn)
     places = where_from(conn, p, prof, hov, warn)
     venue = game["_venue"]
     ht = rules.hometown_tags(places, venue, tuple(TEAMS[opp][2:]), is_home, game["arena_city"], config.HOMETOWN_RADIUS_MI)
+    local = rules.local_team(places, tuple(TEAMS[tid][2:]), config.HOMETOWN_RADIUS_MI)
     for tag in ht:
         src = []
         used = next((x for x in places if x["kind"] == tag["kind"]), None)
@@ -299,6 +300,8 @@ def player_tags(conn, pl, tid, opp, is_home, game, slate_date, season, ov, warn)
         tag["sources"] = src
         if used and used.get("lat") is not None:
             tag["_place"] = (used["lat"], used["lon"])
+        if local and is_home and tag["where"] == "here":     # his own team plays here, so every home game is a "hometown game"
+            tag.update(kind="local", headline="Plays for his hometown team.", confidence="medium")
     if not ht:      # no hometown-area game: still flag a game in a state he is from (high school, birth, or set by hand)
         ht = rules.home_state_tags(places, venue, game.get("arena_state", ""))
         for tag in ht:
@@ -332,7 +335,7 @@ def player_tags(conn, pl, tid, opp, is_home, game, slate_date, season, ov, warn)
             rv["_exit"] = ext["date"] if ext else None
             rv["sources"] = src or [{"label": "ESPN career history", "url": f"https://www.espn.com/nba/player/stats/_/id/{pl['player_id']}"}]
             tags.append(rv)
-    return tags, avg
+    return tags, avg, local
 
 
 # ---------------------------------------------------------------------- main
@@ -380,7 +383,7 @@ def run(target: date | None = None, include_preseason=False, notify=False) -> di
             for pl in roster:
                 if rules.norm_name(pl["name"]) in ov["ignore"]:
                     continue
-                tags, avg = player_tags(conn, pl, tid, opp, is_home, g, slate_date, season, ov, warn)
+                tags, avg, local = player_tags(conn, pl, tid, opp, is_home, g, slate_date, season, ov, warn)
                 tags += hist.get(pl["player_id"], [])
                 if alltime and avg and (avg.get("min") or 0) >= 10:
                     tags += milestones.tags_for(pl["name"], milestones.totals(pl["player_id"]), alltime)
@@ -408,6 +411,7 @@ def run(target: date | None = None, include_preseason=False, notify=False) -> di
                     "summary": " ".join(t["headline"] for t in tags[:2]),
                     "tags": [{k: v for k, v in t.items() if not k.startswith("_")} for t in tags],
                     "score": round(len(tags) * 10 + max((t.get("_score", 0) for t in tags), default=0), 2),
+                    "local_team": local,
                     "stats": avg, "espn_url": f"https://www.espn.com/nba/player/_/id/{pl['player_id']}",
                     "recent": None, "headshot": None, "team_logo": None, "opponent_logo": None})
     conn.commit()

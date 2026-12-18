@@ -131,3 +131,13 @@ def test_home_state_prefers_high_school_and_skips_other_states():
     assert t[0]["confidence"] == "high" and t[0]["headline"] == "Plays in Mississippi, where he went to high school."
     assert rules.home_state_tags([hs], None, "") == []
     assert rules.state_code("Toronto, Ontario") is None and rules.state_code("Akron, OH") == "OH"
+
+
+def test_local_team_needs_grown_up_place_near_own_team():
+    hs = {"kind": "high_school", "school": "Cedar Park", "label": "Cedar Park, TX", "lat": 30.5, "lon": -97.8}
+    birth = {"kind": "birthplace", "label": "Austin, TX", "lat": 30.27, "lon": -97.74}
+    austin = (30.27, -97.74)
+    assert rules.local_team([hs], austin, 25)["kind"] == "high_school"
+    assert rules.local_team([birth], austin, 25) is None          # born there only: not enough
+    assert rules.local_team([hs], (40.7, -74.0), 25) is None
+    assert rules.local_team([hs], None, 25) is None

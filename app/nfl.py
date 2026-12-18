@@ -457,10 +457,18 @@ def build_slates(today: date | None = None) -> list[dict]:
                     if p["dob"] and p["dob"][5:] == day[5:]:
                         tags.append(birthday_tag(p, [], d)[0])
                     hxy = None
+                    local_here = False
                     if not e["neutral"]:
                         ht = hometown_tag(conn, p, mi["abbr"] if side == "home" else oi["abbr"], warn)
+                        if side == "home":
+                            local_here = ht is not None
+                        else:
+                            own = hometown_tag(conn, p, mi["abbr"], warn)       # born near his own team's stadium?
+                            local_here = own is not None
                         if ht:
                             hxy = ht.pop("_place")
+                            if side == "home":    # his own team plays here, so every home game is a "hometown game"
+                                ht.update(kind="local", headline="Plays for his hometown team.", confidence="medium")
                             tags.append(ht)
                     if not any(t["category"] == "Hometown" for t in tags) and p["city"]:
                         st = rules.state_code(e.get("venue_state"))
@@ -499,6 +507,7 @@ def build_slates(today: date | None = None) -> list[dict]:
                         "opponent_color": oi["color"], "position": p["pos"], "jersey": p["jersey"], "home_away": side,
                         "game_id": e["game_id"], "game_kind": e["kind"], "tip": e["tip"], "tip_utc": e["tip_utc"],
                         "weather": wx[e["game_id"]], "weather_text": weather.label(wx[e["game_id"]]), "arena": e["arena"], "location": ", ".join(x for x in (e["venue_city"], e["venue_state"]) if x),
+                        "local_team": ({"label": f"{p['city']}, {p['state']}", "kind": "birthplace"} if local_here else None),
                         "categories": sorted({t["category"] for t in tags}, key=["Revenge", "Hometown", "Birthday", "Holiday", "History"].index),
                         "summary": _summary(tags[0], oi["short"]),
                         "score": float(sum(t["_score"] for t in tags)), "stats": {},
