@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-18T15:24:08Z",
+ "generated_at": "2026-12-18T18:04:32Z",
  "season": "2026-27",
  "games": 12,
  "entries": [
@@ -526,39 +526,13 @@
     "note": "TOR gives up the 24th-most rebounds to forwards (16.7 a game, 26 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "Green (left abdominal injury management) is questionable for Friday's game in Toronto, Luca Evans of the San Francisco Chronicle reports.",
-    "date": "2026-12-17T21:51Z"
+    "status": "Out",
+    "note": "Green (abdomen) has been ruled out for Friday's game against the Raptors.",
+    "date": "2026-12-18T17:50Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 5,
-      "lo": 2,
-      "hi": 10
-     },
-     {
-      "label": "Reb",
-      "proj": 4.5,
-      "lo": 1,
-      "hi": 8
-     },
-     {
-      "label": "Ast",
-      "proj": 5.3,
-      "lo": 2,
-      "hi": 10
-     }
-    ],
-    "games_used": 20,
-    "minutes": 26,
-    "sims": 1000,
-    "opp_factor": 0.98,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 3975,
@@ -4420,12 +4394,8 @@
     "best": "ast",
     "note": "ORL gives up the 8th-most assists to centers (3.1 a game, 25 games)."
    },
-   "injury": {
-    "status": "Out",
-    "note": "Wagner (left knee injury management) is probable for Friday's game against the Magic.",
-    "date": "2026-12-17T21:04Z"
-   },
-   "status_note": "Out",
+   "injury": null,
+   "status_note": null,
    "career": [
     {
      "kind": "revenge",
@@ -4438,7 +4408,33 @@
      "scope": ""
     }
    ],
-   "projection": null
+   "projection": {
+    "lines": [
+     {
+      "label": "Pts",
+      "proj": 9,
+      "lo": 3,
+      "hi": 16
+     },
+     {
+      "label": "Reb",
+      "proj": 2.9,
+      "lo": 0,
+      "hi": 6
+     },
+     {
+      "label": "Ast",
+      "proj": 1.5,
+      "lo": 0,
+      "hi": 4
+     }
+    ],
+    "games_used": 17,
+    "minutes": 16,
+    "sims": 1000,
+    "opp_factor": 0.99,
+    "locked": false
+   }
   },
   {
    "player_id": 3195,
