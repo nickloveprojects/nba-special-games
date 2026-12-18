@@ -122,6 +122,8 @@ svg.i{width:1.1em;height:1.1em;flex:none;fill:none;stroke:currentColor;stroke-wi
 .espn{display:inline-flex;align-items:center;gap:6px;flex:none;align-self:flex-start;font-weight:600;font-size:14px;color:var(--ink);
   text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:6px 10px;background:var(--surface)}
 .espn:hover{border-color:var(--ink)}
+.htm{display:inline-flex;align-items:center;gap:4px;font:600 12px var(--font-body);color:var(--muted);border:1px dashed var(--line);border-radius:999px;padding:2px 8px;white-space:nowrap}
+.htm svg{width:13px;height:13px}
 .acts{display:flex;gap:6px;flex:none;align-self:flex-start}
 button.espn{font:600 14px var(--font-body);cursor:pointer}
 .sharebtn[data-busy]{opacity:.6;pointer-events:none}
@@ -558,7 +560,7 @@ a.wx:hover{color:var(--ink)}
 <script>
 const CATS=["Revenge","Hometown","Birthday","Holiday","History","Milestone"];
 const KIND={trade:"Traded",waived:"Waived",free_agency:"Left in free agency",unknown:"Former team",
-  high_school:"Grew up here",override:"Hometown (set by hand)",birthplace:"Born here",state:"Home state",birthday:""};
+  high_school:"Grew up here",override:"Hometown (set by hand)",birthplace:"Born here",state:"Home state",local:"Plays for hometown team",birthday:""};
 const SURE={high:"Confirmed",medium:"Likely",low:"Unconfirmed"};
 const SPORTS={nba:{dir:"data",name:"NBA"},nfl:{dir:"data/nfl",name:"NFL"}};
 const GRADES=["A","B","C","D","F"];
@@ -870,7 +872,7 @@ function card(e){
     <div class="game"><div class="teams">${logo(e.team_logo,e.team)}${e.team} <span class="at">${e.home_away==="home"?"vs":"@"}</span> ${logo(e.opponent_logo,e.opponent)}${e.opponent}</div>
       <div class="when">${esc(e.tip)}, ${esc(e.arena||e.location)}${e.weather_text?` · <a class="wx" href="#/weather/${esc(e.game_id)}" title="Open the full weather report for this game">${esc(e.weather_text)} \u203a</a>`:""}</div></div>
     <div class="player"><div class="shot"${e.team_logo?` style="--lg:url('${esc(e.team_logo)}')"`:""}><span>${esc(initials(e.name))}</span>${e.headshot?`<img src="${esc(e.headshot)}" alt="" loading="lazy" onerror="this.remove()">`:""}</div>
-      <div class="who"><h2>${esc(e.name)}</h2><div class="id"><span class="pill"${pillFor(e)}>${logo(e.team_logo,"")}${esc(team)}</span>${pos?`<span class="pos">${esc(pos)}</span>`:""}${e.status_note?`<span class="snote" data-s="${esc(e.status_note.toLowerCase().replace(/[^a-z]+/g,"-"))}"${e.injury&&e.injury.note?` title="${esc(e.injury.note)}"`:""}>${esc(e.status_note)}</span>`:""}</div></div>
+      <div class="who"><h2>${esc(e.name)}</h2><div class="id"><span class="pill"${pillFor(e)}>${logo(e.team_logo,"")}${esc(team)}</span>${e.local_team?`<span class="htm" title="${esc(`Plays for the team near where he is from (${e.local_team.label}).`)}">${icon("Hometown")}Hometown team</span>`:""}${pos?`<span class="pos">${esc(pos)}</span>`:""}${e.status_note?`<span class="snote" data-s="${esc(e.status_note.toLowerCase().replace(/[^a-z]+/g,"-"))}"${e.injury&&e.injury.note?` title="${esc(e.injury.note)}"`:""}>${esc(e.status_note)}</span>`:""}</div></div>
       <div class="acts"><button type="button" class="espn sharebtn" data-share="${esc(e.player_id)}" title="Make a picture and post text to share this" aria-label="Share ${esc(e.name)}"><span>Share</span></button>${e.espn_url?`<a class="espn" href="${esc(e.espn_url)}" target="_blank" rel="noopener" aria-label="${esc(e.name)} on ESPN">${icon("link")}<span>ESPN</span></a>`:""}</div></div>
     <p class="why">${esc(why)}</p>
     ${mpRow(e)}
@@ -937,7 +939,7 @@ function setTheme(t){
 const HCOL={Revenge:"var(--red)",Hometown:"var(--green)",Birthday:"var(--yellow-line)",History:"var(--blue-line)",Holiday:"var(--violet)"};
 function drawHome(S){
   const out=e=>/out|doubtful|injured|suspend/i.test(e.status_note||"");
-  const pri=e=>(e.categories.includes("History")?100:0)+(e.categories.includes("Revenge")?10:0)+(e.tags.some(t=>t.category==="Hometown"&&t.confidence==="high"&&t.kind!=="state")?25:0)+(e.tags.some(t=>t.category==="Revenge"&&(parseInt(t.games_with_team)||0)>=250)?30:0)+(e.matchup?e.matchup.score:0)/8+(e.projection?3:0);
+  const pri=e=>(e.categories.includes("History")?100:0)+(e.categories.includes("Revenge")?10:0)+(e.tags.some(t=>t.category==="Hometown"&&t.confidence==="high"&&t.kind!=="state"&&t.kind!=="local")?25:0)+(e.tags.some(t=>t.category==="Revenge"&&(parseInt(t.games_with_team)||0)>=250)?30:0)+(e.matchup?e.matchup.score:0)/8+(e.projection?3:0);
   const all=[];
   for(const sp of Object.keys(S)){const {s,date,when}=S[sp];
     s.entries.forEach(e=>all.push({e,sp,date,when,link:`#/${sp}/${e.player_id}?d=${date}`}))}
@@ -971,7 +973,7 @@ function drawHome(S){
   const miles=t=>{if(/under a mile/.test(t.detail||""))return 0;const m=/about (\d+) mi/.exec(t.detail||"");return m?+m[1]:(t.miles!=null?t.miles:99)};
   const hp={};
   for(const x of all.filter(x=>!out(x.e))){
-    const t=x.e.tags.find(y=>y.category==="Hometown"&&y.confidence==="high"&&y.kind!=="state");if(!t) continue;
+    const t=x.e.tags.find(y=>y.category==="Hometown"&&y.confidence==="high"&&y.kind!=="state"&&y.kind!=="local");if(!t) continue;
     const c={x,t,m:miles(t),g:x.e.matchup?x.e.matchup.score:0},cur=hp[x.sp];
     if(!cur||c.m<cur.m||(c.m===cur.m&&c.g>cur.g)) hp[x.sp]=c;
   }
