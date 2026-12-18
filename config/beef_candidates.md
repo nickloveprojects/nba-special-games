@@ -1,41 +1,41 @@
-# Beef candidates (auto-generated 2026-12-17)
+# Beef candidates — run of 2026-12-18
 
-Window: NBA games Thu Dec 17 (3); NFL games Thu Dec 17 (49ers-Chargers) and Sat Dec 19 (Seahawks-Eagles, Bears-Bills).
-web/data had no NBA file for Fri Dec 18 at run time, so those games were not checked.
-1 candidate. Nothing here is added to config/rivalries.yaml or config/rivalries_nfl.yaml; paste only what you approve.
+Window: NBA games Dec 18-19, NFL games Dec 19-20 (no NBA file for Dec 20 existed). Nothing here has been added to config/rivalries*.yaml; approve and paste.
 
-**Injury note:** Damian Lillard is listed Out (calf) for tonight (Rip City Radio injury report, Dec 17: https://ripcityradio.iheart.com/content/2026-12-17-trail-blazers-vs-pacers-injury-report-dec-17/). Tyrese Haliburton is day-to-day (leg). They will not face each other tonight; TSN lists another Pacers-Trail Blazers meeting on Feb. 18 in Portland.
-
-## 1. Tyrese Haliburton vs Damian Lillard (NBA) - new
-- Game: Trail Blazers at Pacers, Thu 2026-12-17, 7:00 PM ET
+## 1. Amik Robertson vs. Justin Jefferson (NFL)
+- Game: Lions at Vikings, 2026-12-20 (1:00 PM ET window per web/data/nfl/2026-12-20.json: DET@MIN)
 - Kind: Feud
-- Reason (per sources): In the 2023 NBA Cup semifinal, Haliburton mimicked Lillard's "Dame Time" wrist celebration after a key 3-pointer against Lillard's Bucks. In October 2026 Haliburton said he regrets what their relationship has become.
-- Sources:
-  - ESPN story via TSN, Oct 9, 2026: https://www.tsn.ca/nba/article/haliburton-hopes-to-mend-fences-with-lillard-n1-50141686/
-  - theScore (no date shown on the page): https://www.thescore.com/nba/news/3619366
-- Note: the YAML month (2023-12) is when that season's Cup semifinals were played; the articles say only 2023.
+- Reason: During a Nov. 2, 2025 Lions-Vikings game, FOX cameras caught Robertson trash-talking Jefferson after a Lions sack; Robertson later told fans on X he stopped Jefferson on a crucial third down, that Jefferson's touchdown was much earlier, and that he'd see him again.
+- Sources: Sports Illustrated, Nov. 3, 2025 (fetched, confirmed): https://www.si.com/nfl/vikings/onsi/news/lions-cornerback-fires-back-at-fans-after-justin-jefferson-trash-talk
+  EssentiallySports (fetched, no publication date shown; used only as corroboration): https://www.essentiallysports.com/nfl-active-news-vikings-lions-star-amik-robertson-sets-record-straight-on-heated-exchange-with-justin-jefferson-after-loss-to-vikings
 
 ```yaml
-  - players: ["Tyrese Haliburton", "Damian Lillard"]
+  - players: ["Amik Robertson", "Justin Jefferson"]
     kind: Feud
-    date: "2023-12"
-    reason: "Haliburton mimicked Lillard's \"Dame Time\" celebration against the Bucks in the 2023 NBA Cup semifinal. In October 2026 Haliburton said he regrets what their relationship has become."
+    date: "2025-11-02"
+    reason: "Robertson was caught on camera trash-talking Jefferson during a Nov. 2, 2025 Lions-Vikings game, then told fans on X he stopped Jefferson on a crucial third down and would see him again."
     sources:
-      - {label: "ESPN via TSN", url: "https://www.tsn.ca/nba/article/haliburton-hopes-to-mend-fences-with-lillard-n1-50141686/"}
-      - {label: "theScore", url: "https://www.thescore.com/nba/news/3619366"}
+      - {label: "Sports Illustrated", url: "https://www.si.com/nfl/vikings/onsi/news/lions-cornerback-fires-back-at-fans-after-justin-jefferson-trash-talk"}
 ```
 
-## Looked at and rejected
-- DJ Moore vs Bears (Dec 19): first game against his former team, but AP (Dec 16) reports no grudges and names no Bears player: https://www.oleantimesherald.com/2026/12/16/bills-receiver-dj-moore-smiles-no-grudges-prepares-face-former-bears-team/
-- Keenan Allen vs Chargers (Dec 17): Chargers players spoke warmly of him; no dispute: https://sports.yahoo.com/nfl/articles/chargers-players-react-facing-keenan-222340400.html
-- C.J. Gardner-Johnson (Dec 19): the Bills released him on Nov 3, so he is not part of Bears-Bills as a Bill: https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-reverse-course-on-high-maintenance-c-j-gardner-johnson
-- Riq Woolen vs Seahawks (Dec 19): former team, but no second player in a dispute turned up.
-- Nothing found for Mavericks-76ers or Hawks-Nuggets.
+## 2. Cam Johnson vs. Austin Reaves (NBA) — weak, one-off incident
+- Game: Lakers at Nuggets, 2026-12-19 (LAL@DEN, 9:00 PM ET)
+- Kind: Altercation
+- Reason: ClutchPoints (Oct. 17, 2026) reports Johnson was ejected on a Flagrant 2 for elbowing Reaves in the face in a Nuggets-Lakers game on a Friday (article implies Oct. 16, 2026).
+- Source: ClutchPoints, Oct. 17, 2026 (fetched, confirmed): https://clutchpoints.com/nba/denver-nuggets/nuggets-cam-johnson-ejected-from-lakers-clash-after-elbowing-austin-reaves
+- Judgment call: single flagrant foul, no reported feud or comments. Include only if you want incident-level entries.
 
-## Claims I could not verify
-- Whether Lillard and Haliburton have spoken since Haliburton's October comments, or whether Lillard replied: I found nothing either way.
-- Lillard's status comes from one injury report; a second report (Blazers Edge) could not be opened.
-- Searches were a sample, not one per player pairing, so quiet games are not proof that no beef exists.
+```yaml
+  - players: ["Cam Johnson", "Austin Reaves"]
+    kind: Altercation
+    date: "2026-10"
+    reason: "Johnson was ejected on a Flagrant 2 for elbowing Reaves in the face in a Nuggets-Lakers game in October 2026."
+    sources:
+      - {label: "ClutchPoints", url: "https://clutchpoints.com/nba/denver-nuggets/nuggets-cam-johnson-ejected-from-lakers-clash-after-elbowing-austin-reaves"}
+```
 
-## Still unapplied
-- The Herro-Adebayo and Antetokounmpo-Herro entries on the beef-approved branch are not in main's config/rivalries.yaml.
+## Could not verify / not used
+- Exact game date of the Johnson-Reaves incident: the article says "Friday" and is dated Oct. 17, 2026; the Oct. 16 date is inferred, so the YAML uses "2026-10".
+- Current team rosters and ESPN spellings for all four players were not checked against ESPN this run (no entries for them in the day files). Confirm before pasting.
+- Search results naming only one player or only teams (e.g. Durant-Brooks Rockets/Suns, Diggs-Alexander-Nixon Texans/Packers, Chase-Ramsey Bengals/Steelers, Jokic-Dort, Jokic-McDaniels) were skipped: none involve a pair in this window's games, or were not fetched.
+- Coverage was partial: searches were grouped, not one per game. Games with no targeted search: OKC@CHA, GSW@TOR, UTA@BOS, SAC@NOP, CHI@SAS, POR@CHA, ORL@ATL, CHI@DAL; NFL IND@TEN, CLE@NYG, NO@TB, ATL@WSH, CIN@CAR, NYJ@ARI, DEN@LV, SEA@PHI, CHI@BUF, MIA@GB, JAX@HOU, DAL@LAR. Already listed pairs were not repeated.
