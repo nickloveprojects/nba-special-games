@@ -1,41 +1,53 @@
-# Beef candidates — run of 2026-12-18
+# Beef candidates (run: 2026-12-19)
 
-Window: NBA games Dec 18-19, NFL games Dec 19-20 (no NBA file for Dec 20 existed). Nothing here has been added to config/rivalries*.yaml; approve and paste.
+Window: games on 2026-12-19 through 2026-12-21 (14 NBA, 15 NFL). Nothing here has been added to `config/rivalries.yaml` or `config/rivalries_nfl.yaml`. Each item below is a candidate for you to approve.
 
-## 1. Amik Robertson vs. Justin Jefferson (NFL)
-- Game: Lions at Vikings, 2026-12-20 (1:00 PM ET window per web/data/nfl/2026-12-20.json: DET@MIN)
-- Kind: Feud
-- Reason: During a Nov. 2, 2025 Lions-Vikings game, FOX cameras caught Robertson trash-talking Jefferson after a Lions sack; Robertson later told fans on X he stopped Jefferson on a crucial third down, that Jefferson's touchdown was much earlier, and that he'd see him again.
-- Sources: Sports Illustrated, Nov. 3, 2025 (fetched, confirmed): https://www.si.com/nfl/vikings/onsi/news/lions-cornerback-fires-back-at-fans-after-justin-jefferson-trash-talk
-  EssentiallySports (fetched, no publication date shown; used only as corroboration): https://www.essentiallysports.com/nfl-active-news-vikings-lions-star-amik-robertson-sets-record-straight-on-heated-exchange-with-justin-jefferson-after-loss-to-vikings
+## NBA
 
-```yaml
-  - players: ["Amik Robertson", "Justin Jefferson"]
-    kind: Feud
-    date: "2025-11-02"
-    reason: "Robertson was caught on camera trash-talking Jefferson during a Nov. 2, 2025 Lions-Vikings game, then told fans on X he stopped Jefferson on a crucial third down and would see him again."
-    sources:
-      - {label: "Sports Illustrated", url: "https://www.si.com/nfl/vikings/onsi/news/lions-cornerback-fires-back-at-fans-after-justin-jefferson-trash-talk"}
-```
-
-## 2. Cam Johnson vs. Austin Reaves (NBA) — weak, one-off incident
-- Game: Lakers at Nuggets, 2026-12-19 (LAL@DEN, 9:00 PM ET)
-- Kind: Altercation
-- Reason: ClutchPoints (Oct. 17, 2026) reports Johnson was ejected on a Flagrant 2 for elbowing Reaves in the face in a Nuggets-Lakers game on a Friday (article implies Oct. 16, 2026).
-- Source: ClutchPoints, Oct. 17, 2026 (fetched, confirmed): https://clutchpoints.com/nba/denver-nuggets/nuggets-cam-johnson-ejected-from-lakers-clash-after-elbowing-austin-reaves
-- Judgment call: single flagrant foul, no reported feud or comments. Include only if you want incident-level entries.
+### 1. Goga Bitadze (Magic) vs. Dyson Daniels (Hawks)
+- **Game:** Magic at Hawks, Sat 2026-12-19, 7:00 PM ET
+- **Kind:** Altercation
+- **Reason (per articles):** Bitadze was ejected for a flagrant-2 foul on Hawks teammate Jock Landale in an April 1, 2026 Magic-Hawks game, and Daniels went after Bitadze and received a technical foul.
+- **Sources:**
+  - Bouncepass / basketball.com.au, published 2026-04-02: https://www.basketball.com.au/news/dyson-daniels-confronts-goga-bitadze-as-atlanta-hawks-beat-orlando-magic
+  - SI (Magic On SI), published 2026-04-02: https://www.si.com/nba/magic/onsi/news/why-goga-bitadze-was-ejected-orlando-magic-vs-atlanta-hawks
+  - SI (Magic On SI), published 2026-04-08, Quin Snyder called the play "dirty": https://www.si.com/nba/magic/onsi/news/hawks-coach-still-upset-at-this-dirty-play-from-this-magic-big-01knq2zvt36w
+- **Notes:** The Bouncepass article does not mention a technical on Daniels; the SI article does, so the YAML says only what both support. The primary beef is Bitadze vs. Landale (Landale's ankle injury ended his season). I put Daniels in the pair because the card needs a player pair and Daniels is the one who confronted Bitadze. Landale is on the Hawks 2026-27 roster, so a Bitadze-Landale entry is also possible if he is active.
 
 ```yaml
-  - players: ["Cam Johnson", "Austin Reaves"]
+  - players: ["Goga Bitadze", "Dyson Daniels"]
     kind: Altercation
-    date: "2026-10"
-    reason: "Johnson was ejected on a Flagrant 2 for elbowing Reaves in the face in a Nuggets-Lakers game in October 2026."
+    date: "2026-04-01"
+    reason: "Bitadze was ejected for a flagrant-2 foul on Hawks teammate Jock Landale in an April 1, 2026 Magic-Hawks game, and Daniels went after Bitadze, who was separated from Daniels by players and coaches."
     sources:
-      - {label: "ClutchPoints", url: "https://clutchpoints.com/nba/denver-nuggets/nuggets-cam-johnson-ejected-from-lakers-clash-after-elbowing-austin-reaves"}
+      - {label: "Bouncepass", url: "https://www.basketball.com.au/news/dyson-daniels-confronts-goga-bitadze-as-atlanta-hawks-beat-orlando-magic"}
+      - {label: "Sports Illustrated", url: "https://www.si.com/nba/magic/onsi/news/why-goga-bitadze-was-ejected-orlando-magic-vs-atlanta-hawks"}
 ```
 
-## Could not verify / not used
-- Exact game date of the Johnson-Reaves incident: the article says "Friday" and is dated Oct. 17, 2026; the Oct. 16 date is inferred, so the YAML uses "2026-10".
-- Current team rosters and ESPN spellings for all four players were not checked against ESPN this run (no entries for them in the day files). Confirm before pasting.
-- Search results naming only one player or only teams (e.g. Durant-Brooks Rockets/Suns, Diggs-Alexander-Nixon Texans/Packers, Chase-Ramsey Bengals/Steelers, Jokic-Dort, Jokic-McDaniels) were skipped: none involve a pair in this window's games, or were not fetched.
-- Coverage was partial: searches were grouped, not one per game. Games with no targeted search: OKC@CHA, GSW@TOR, UTA@BOS, SAC@NOP, CHI@SAS, POR@CHA, ORL@ATL, CHI@DAL; NFL IND@TEN, CLE@NYG, NO@TB, ATL@WSH, CIN@CAR, NYJ@ARI, DEN@LV, SEA@PHI, CHI@BUF, MIA@GB, JAX@HOU, DAL@LAR. Already listed pairs were not repeated.
+### 2. Desmond Bane (Magic) vs. Onyeka Okongwu (Hawks)
+- **Game:** Magic at Hawks, Sat 2026-12-19, 7:00 PM ET
+- **Kind:** Altercation
+- **Reason (per article):** Bane was ejected after a flagrant foul on Okongwu and spiking the ball at Okongwu's head, a technical foul; Bane said "I swiped at the ball, and it happened to hit him."
+- **Source:** CBS Sports, Robby Kalland, published 2025-11-05: https://www.cbssports.com/nba/news/magic-desmond-bane-ejected-spikes-ball-on-hawks-onyeka-okongwu
+- **Notes:** The article calls the game "Tuesday night" in one place and "Wednesday night" in another, so I dated the YAML `2025-11`. Only one outlet was confirmed; add a second source if you want one.
+
+```yaml
+  - players: ["Desmond Bane", "Onyeka Okongwu"]
+    kind: Altercation
+    date: "2025-11"
+    reason: "Bane was ejected after a flagrant foul on Okongwu and a technical for spiking the ball into Okongwu's head as he went to the ground in a November 2025 Magic-Hawks game."
+    sources:
+      - {label: "CBS Sports", url: "https://www.cbssports.com/nba/news/magic-desmond-bane-ejected-spikes-ball-on-hawks-onyeka-okongwu"}
+```
+
+## NFL
+No new candidates. Nothing found that named two specific players from a listed game and that I could confirm from a fetched article.
+
+## Claims I could not verify (not listed above)
+- **Luka Doncic (Lakers) vs. Peyton Watson (Nuggets) trash talk:** only found via Essentially Sports, Yardbarker and Sportskeeda ("leaked audio"); not confirmed in a primary outlet.
+- **Giannis Antetokounmpo (Heat) vs. Trey Lyles (Kings), March 2023 scuffle:** well reported (NBC Sports, CBS Sports), but I did not fetch the articles or confirm that Lyles is on the Kings now.
+- **Jaylen Brown vs. Isaiah Stewart (Dec 2025 double technicals):** confirmed by Boston.com, but Stewart is now on the Grizzlies, so it does not apply to Celtics-Pistons. Stewart already has an entry with Miles Bridges, who is on the Suns in tonight's Suns-Grizzlies game.
+- **Ryan Rollins (Bucks) vs. P.J. Washington (Mavericks), December 2025, $25K fines each:** Washington's team is not in a game in this window.
+- **Marlon Humphrey vs. Steelers linemen (Nov 2024):** the SI article does not describe a two-player feud.
+- **Kings-Bucks / Warriors-Rockets / Thunder-Spurs incidents:** the players involved are not in this window's games, or I could not confirm the current rosters.
+- **Current rosters:** ESPN roster pages were not fetchable in this run. I confirmed Hawks and Magic membership from SI and ESPN preview pages (the ESPN page does not mention Bitadze) and from the game data's entries.
