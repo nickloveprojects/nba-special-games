@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-18T18:04:32Z",
+ "generated_at": "2026-12-19T01:00:31Z",
  "season": "2026-27",
  "games": 12,
  "entries": [
@@ -249,11 +249,11 @@
     "note": "MEM gives up the 11th-most assists to centers (3.0 a game, 28 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "Adams (back) is questionable for Friday's game against Memphis.",
-    "date": "2026-12-17T23:17Z"
+    "status": "Out",
+    "note": "Adams (back) has been ruled out for Friday's game at Memphis.",
+    "date": "2026-12-18T23:47Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [
     {
      "kind": "revenge",
@@ -266,33 +266,7 @@
      "scope": ""
     }
    ],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 4,
-      "lo": 2,
-      "hi": 6
-     },
-     {
-      "label": "Reb",
-      "proj": 5.6,
-      "lo": 2,
-      "hi": 12
-     },
-     {
-      "label": "Ast",
-      "proj": 1.0,
-      "lo": 0,
-      "hi": 2
-     }
-    ],
-    "games_used": 11,
-    "minutes": 15,
-    "sims": 1000,
-    "opp_factor": 0.97,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 6589,
@@ -780,12 +754,8 @@
     "best": "pts",
     "note": "TOR gives up the 12th-most points to guards (57.7 a game, 26 games)."
    },
-   "injury": {
-    "status": "Day-To-Day",
-    "note": "Curry (right elbow soreness) is questionable for Friday's game against the Raptors.",
-    "date": "2026-12-17T21:35Z"
-   },
-   "status_note": "Day-To-Day",
+   "injury": null,
+   "status_note": null,
    "career": [],
    "projection": {
     "lines": [
@@ -812,7 +782,7 @@
     "minutes": 28,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -1074,7 +1044,7 @@
     "minutes": 32,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -1351,7 +1321,7 @@
     "minutes": 29,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -1551,36 +1521,14 @@
     "best": "reb",
     "note": "NYK gives up the 7th-most rebounds to forwards (19.1 a game, 27 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Out",
+    "note": "Davis (back) has been ruled out for Friday's game against the Knicks.",
+    "date": "2026-12-18T23:07Z"
+   },
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 24,
-      "lo": 13,
-      "hi": 36
-     },
-     {
-      "label": "Reb",
-      "proj": 12.2,
-      "lo": 7,
-      "hi": 16
-     },
-     {
-      "label": "Ast",
-      "proj": 2.7,
-      "lo": 1,
-      "hi": 6
-     }
-    ],
-    "games_used": 20,
-    "minutes": 35,
-    "sims": 1000,
-    "opp_factor": 0.99,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 6450,
@@ -2133,7 +2081,7 @@
     "minutes": 33,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -2361,7 +2309,7 @@
     "minutes": 31,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -2915,7 +2863,7 @@
     "minutes": 17,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -3203,7 +3151,7 @@
     "minutes": 14,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -3522,7 +3470,7 @@
     "minutes": 15,
     "sims": 1000,
     "opp_factor": 1.06,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -3981,7 +3929,7 @@
     "minutes": 21,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -4433,7 +4381,7 @@
     "minutes": 16,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -4732,7 +4680,7 @@
     "minutes": 13,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -5001,7 +4949,7 @@
     "minutes": 23,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -5573,7 +5521,7 @@
     "minutes": 24,
     "sims": 1000,
     "opp_factor": 1.05,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -6046,8 +5994,12 @@
     "best": "ast",
     "note": "WAS gives up the 1st-most assists to guards (18.0 a game, 27 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Out",
+    "note": "Shamet won't play Friday against the Wizards due to a right calf injury.",
+    "date": "2026-12-18T22:49Z"
+   },
+   "status_note": "Out",
    "career": [
     {
      "kind": "revenge",
@@ -6060,33 +6012,7 @@
      "scope": ""
     }
    ],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 12,
-      "lo": 5,
-      "hi": 19
-     },
-     {
-      "label": "Reb",
-      "proj": 3.0,
-      "lo": 1,
-      "hi": 7
-     },
-     {
-      "label": "Ast",
-      "proj": 2.0,
-      "lo": 0,
-      "hi": 3
-     }
-    ],
-    "games_used": 20,
-    "minutes": 30,
-    "sims": 1000,
-    "opp_factor": 1.0,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 4278077,
@@ -6657,7 +6583,7 @@
     "minutes": 23,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -6919,8 +6845,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "Green (adductor) is listed as doubtful for Friday's game against Cleveland.",
-    "date": "2026-12-17T22:07Z"
+    "note": "Green (adductor) has been ruled out for Friday's game against the Cavaliers.",
+    "date": "2026-12-18T18:12Z"
    },
    "status_note": "Out",
    "career": [
@@ -7218,7 +7144,7 @@
     "minutes": 13,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -7487,7 +7413,7 @@
     "minutes": 22,
     "sims": 1000,
     "opp_factor": 0.95,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -7984,8 +7910,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "White (left calf) is out for Friday's game against the Thunder.",
-    "date": "2026-12-17T22:18Z"
+    "note": "Head coach Charles Lee said that White (calf injury management), who has been ruled out for Friday's game against the Thunder, will play Saturday against Portland, Will Palaszczuk of Sports Radio WFNZ reports.",
+    "date": "2026-12-18T22:30Z"
    },
    "status_note": "Out",
    "career": [],
@@ -8218,7 +8144,7 @@
     "minutes": 21,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -8505,7 +8431,7 @@
     "minutes": 31,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -9197,7 +9123,7 @@
     "minutes": 28,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -9866,7 +9792,7 @@
     "minutes": 15,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -10059,39 +9985,13 @@
     "note": "SAS gives up the 10th-most assists to forwards (8.4 a game, 29 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "Essengue (neck) is probable to play Friday against the Spurs.",
-    "date": "2026-12-17T18:33Z"
+    "status": "Out",
+    "note": "Essengue (neck) is out for Friday's game against the Spurs.",
+    "date": "2026-12-18T23:48Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 6,
-      "lo": 3,
-      "hi": 9
-     },
-     {
-      "label": "Reb",
-      "proj": 2.8,
-      "lo": 1,
-      "hi": 5
-     },
-     {
-      "label": "Ast",
-      "proj": 0.7,
-      "lo": 0,
-      "hi": 2
-     }
-    ],
-    "games_used": 20,
-    "minutes": 14,
-    "sims": 1000,
-    "opp_factor": 0.97,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 2528210,
@@ -10396,7 +10296,7 @@
     "minutes": 13,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -10793,11 +10693,11 @@
     "note": "PHX gives up the 4th-most points to guards (59.3 a game, 26 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "Herro (foot) is listed as questionable for Friday's game against the Suns.",
-    "date": "2026-12-18T00:05Z"
+    "status": "Out",
+    "note": "Herro (foot) has been ruled out for Friday's game against the Suns.",
+    "date": "2026-12-19T00:09Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [
     {
      "kind": "hometown",
@@ -10810,33 +10710,7 @@
      "scope": ""
     }
    ],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 20,
-      "lo": 8,
-      "hi": 28
-     },
-     {
-      "label": "Reb",
-      "proj": 3.8,
-      "lo": 1,
-      "hi": 6
-     },
-     {
-      "label": "Ast",
-      "proj": 4.6,
-      "lo": 2,
-      "hi": 7
-     }
-    ],
-    "games_used": 20,
-    "minutes": 32,
-    "sims": 1000,
-    "opp_factor": 1.01,
-    "locked": false
-   }
+   "projection": null
   }
  ],
  "warnings": [
