@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "generated_at": "2026-12-18T18:05:26Z",
+ "generated_at": "2026-12-19T01:01:33Z",
  "season": "2026-27",
  "games": 4,
  "entries": [
@@ -1229,8 +1229,8 @@
    },
    "injury": {
     "status": "Day-To-Day",
-    "note": "Hachimura (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
-    "date": "2026-12-18T04:44Z"
+    "note": "Hachimura (trade pending) is listed as questionable for Saturday's game against the Lakers.",
+    "date": "2026-12-19T00:25Z"
    },
    "status_note": "Day-To-Day",
    "career": [
@@ -2021,8 +2021,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "White (left calf) is out for Friday's game against the Thunder.",
-    "date": "2026-12-17T22:18Z"
+    "note": "Head coach Charles Lee said that White (calf injury management), who has been ruled out for Friday's game against the Thunder, will play Saturday against Portland, Will Palaszczuk of Sports Radio WFNZ reports.",
+    "date": "2026-12-18T22:30Z"
    },
    "status_note": "Out",
    "career": [],
@@ -2944,11 +2944,11 @@
     "note": "ATL gives up the 1st-most points to centers (18.7 a game, 26 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "Carter accumulated 11 points (4-6 FG, 3-4 3Pt) and eight rebounds across 21 minutes during Wednesday's 130-112 loss to Cleveland.",
-    "date": "2026-12-18T17:33Z"
+    "status": "Out",
+    "note": "Carter has been ruled out for Friday's game in Brooklyn due to a sprained left ankle.",
+    "date": "2026-12-18T23:07Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [
     {
      "kind": "hometown",
@@ -2961,33 +2961,7 @@
      "scope": ""
     }
    ],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 12,
-      "lo": 7,
-      "hi": 19
-     },
-     {
-      "label": "Reb",
-      "proj": 9.0,
-      "lo": 7,
-      "hi": 11
-     },
-     {
-      "label": "Ast",
-      "proj": 1.6,
-      "lo": 0,
-      "hi": 3
-     }
-    ],
-    "games_used": 20,
-    "minutes": 31,
-    "sims": 1000,
-    "opp_factor": 1.05,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 4432107,
