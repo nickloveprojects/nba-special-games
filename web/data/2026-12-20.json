@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generated_at": "2026-12-19T17:35:35Z",
+ "generated_at": "2026-12-20T00:17:32Z",
  "season": "2026-27",
  "games": 10,
  "entries": [
@@ -769,8 +769,8 @@
    },
    "injury": {
     "status": "Day-To-Day",
-    "note": "Green (abdomen) has been ruled out for Friday's game against the Raptors.",
-    "date": "2026-12-19T04:47Z"
+    "note": "Green (abdomen) is questionable to face the Bucks on Sunday.",
+    "date": "2026-12-19T23:00Z"
    },
    "status_note": "Day-To-Day",
    "career": [],
@@ -1031,8 +1031,8 @@
    },
    "injury": {
     "status": "Day-To-Day",
-    "note": "Davis (back) has been ruled out for Friday's game against the Knicks.",
-    "date": "2026-12-19T04:49Z"
+    "note": "Davis (back) is questionable for Sunday's game in Brooklyn.",
+    "date": "2026-12-19T21:50Z"
    },
    "status_note": "Day-To-Day",
    "career": [],
@@ -1816,39 +1816,13 @@
     "note": "TOR gives up the 9th-most assists to centers (3.1 a game, 27 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "Adams (back) has been ruled out for Friday's game at Memphis.",
-    "date": "2026-12-19T05:11Z"
+    "status": "Out",
+    "note": "Adams (back) won't play Sunday in Toronto.",
+    "date": "2026-12-19T22:26Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 4,
-      "lo": 2,
-      "hi": 6
-     },
-     {
-      "label": "Reb",
-      "proj": 5.7,
-      "lo": 2,
-      "hi": 13
-     },
-     {
-      "label": "Ast",
-      "proj": 1.0,
-      "lo": 0,
-      "hi": 2
-     }
-    ],
-    "games_used": 11,
-    "minutes": 15,
-    "sims": 1000,
-    "opp_factor": 1.01,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 4066261,
@@ -3229,8 +3203,12 @@
     "best": "ast",
     "note": "MIL gives up the 5th-most assists to guards (16.6 a game, 29 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Day-To-Day",
+    "note": "Curry (elbow) is questionable for Sunday's game against the Bucks.",
+    "date": "2026-12-19T22:59Z"
+   },
+   "status_note": "Day-To-Day",
    "career": [],
    "projection": {
     "lines": [
@@ -4128,8 +4106,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "Wiggins (Achilles) won't play in Saturday's game against the Magic, Brad Rowland of the Locked On Podcast Network reports.",
-    "date": "2026-12-18T22:07Z"
+    "note": "Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Network reports.",
+    "date": "2026-12-19T21:43Z"
    },
    "status_note": "Out",
    "career": [
@@ -5566,8 +5544,8 @@
    },
    "injury": {
     "status": "Day-To-Day",
-    "note": "Mitchell (hamstring) won't play in Friday's game against the Clippers, Eric Nehm of The Athletic reports.",
-    "date": "2026-12-19T05:12Z"
+    "note": "Mitchell (hamstring) is probable for Sunday's game against the Kings.",
+    "date": "2026-12-19T21:42Z"
    },
    "status_note": "Day-To-Day",
    "career": [
@@ -6153,8 +6131,8 @@
    },
    "injury": {
     "status": "Day-To-Day",
-    "note": "Brooks (knee) has been ruled out for the remainder of Friday's game against Milwaukee, Duane Rankin of The Arizona Republic reports.",
-    "date": "2026-12-19T02:24Z"
+    "note": "Brooks (knee) is listed as doubtful for Sunday's game against the Grizzlies.",
+    "date": "2026-12-19T23:52Z"
    },
    "status_note": "Day-To-Day",
    "career": [
@@ -6680,8 +6658,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "Kennard (back) won't play in Friday's game against the Bucks, Duane Rankin of The Arizona Republic reports.",
-    "date": "2026-12-19T17:01Z"
+    "note": "Kennard (back) is questionable to play Sunday against the Grizzlies.",
+    "date": "2026-12-20T00:05Z"
    },
    "status_note": "Out",
    "career": [
@@ -7988,8 +7966,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "Green (adductor) has been ruled out for Friday's game against the Cavaliers.",
-    "date": "2026-12-18T18:12Z"
+    "note": "Green (adductor) is questionable for Sunday's game against the Celtics.",
+    "date": "2026-12-19T22:36Z"
    },
    "status_note": "Out",
    "career": [
@@ -12587,12 +12565,8 @@
     "best": "ast",
     "note": "GSW gives up the 7th-most assists to guards (16.0 a game, 27 games)."
    },
-   "injury": {
-    "status": "Day-To-Day",
-    "note": "Herro (foot) has been ruled out for Friday's game against the Suns.",
-    "date": "2026-12-19T05:03Z"
-   },
-   "status_note": "Day-To-Day",
+   "injury": null,
+   "status_note": null,
    "career": [
     {
      "kind": "hometown",
@@ -12641,7 +12615,7 @@
    "opponent": "IND",
    "opponent_name": "Pacers",
    "position": "F",
-   "jersey": "",
+   "jersey": "32",
    "home_away": "home",
    "game_id": "401910158",
    "game_kind": "Regular season",
