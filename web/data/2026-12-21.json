@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generated_at": "2026-12-20T17:45:01Z",
+ "generated_at": "2026-12-20T19:30:00Z",
  "season": "2026-27",
  "games": 10,
  "entries": [
@@ -3916,6 +3916,192 @@
    "projection": null
   },
   {
+   "player_id": 2991139,
+   "name": "Kris Dunn",
+   "team": "DEN",
+   "team_name": "Nuggets",
+   "opponent": "LAC",
+   "opponent_name": "Clippers",
+   "position": "G",
+   "jersey": "22",
+   "home_away": "away",
+   "game_id": "401910168",
+   "game_kind": "Regular season",
+   "tip": "10:30 PM ET",
+   "tip_utc": "2026-12-22T03:30:00+00:00",
+   "arena": "Intuit Dome",
+   "location": "Inglewood, CA",
+   "categories": [
+    "Revenge"
+   ],
+   "summary": "Faces the Clippers, who traded him on Dec 17, 2026.",
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "trade",
+     "confidence": "high",
+     "headline": "Faces the Clippers, who traded him on Dec 17, 2026.",
+     "how_left": "Traded to the Nuggets for Aaron Gordon and Zeke Nnaji (Dec 17, 2026).",
+     "detail": "Faces the Clippers, who traded him on Dec 17, 2026. Traded to the Nuggets for Aaron Gordon and Zeke Nnaji (Dec 17, 2026).",
+     "games_with_team": "181 games with the Clippers",
+     "when": "2026-12-17",
+     "sources": [
+      {
+       "label": "Basketball-Reference transactions",
+       "url": "https://www.basketball-reference.com/players/d/dunnkr01.html#all_transactions"
+      }
+     ]
+    }
+   ],
+   "score": 15.91,
+   "local_team": null,
+   "stats": {
+    "gp": 1,
+    "min": 16.0,
+    "pts": 5.0,
+    "reb": 1.0,
+    "ast": 2.0
+   },
+   "espn_url": "https://www.espn.com/nba/player/_/id/2991139",
+   "recent": {
+    "form": {
+     "games": [
+      {
+       "gid": "401910148",
+       "date": "2026-12-19",
+       "venue": "DEN",
+       "opp": "LAL",
+       "tm": "DEN",
+       "home": true,
+       "result": "L",
+       "score": "114-106",
+       "min": 16,
+       "pts": 5,
+       "reb": 1,
+       "ast": 2,
+       "playoff": false
+      },
+      {
+       "gid": "401910118",
+       "date": "2026-12-16",
+       "venue": "CHA",
+       "opp": "CHA",
+       "tm": "LAC",
+       "home": false,
+       "result": "L",
+       "score": "109-86",
+       "min": 16,
+       "pts": 0,
+       "reb": 2,
+       "ast": 3,
+       "playoff": false
+      },
+      {
+       "gid": "401910102",
+       "date": "2026-12-13",
+       "venue": "SAS",
+       "opp": "SAS",
+       "tm": "LAC",
+       "home": false,
+       "result": "L",
+       "score": "111-106 OT",
+       "min": 14,
+       "pts": 4,
+       "reb": 0,
+       "ast": 1,
+       "playoff": false
+      },
+      {
+       "gid": "401937117",
+       "date": "2026-12-10",
+       "venue": "LAC",
+       "opp": "HOU",
+       "tm": "LAC",
+       "home": true,
+       "result": "L",
+       "score": "127-113",
+       "min": 15,
+       "pts": 0,
+       "reb": 3,
+       "ast": 4,
+       "playoff": false
+      },
+      {
+       "gid": "401937100",
+       "date": "2026-12-06",
+       "venue": "MIN",
+       "opp": "MIN",
+       "tm": "LAC",
+       "home": false,
+       "result": "L",
+       "score": "105-104",
+       "min": 21,
+       "pts": 5,
+       "reb": 6,
+       "ast": 2,
+       "playoff": false
+      }
+     ],
+     "n": 5,
+     "pts": 2.8,
+     "reb": 2.4,
+     "ast": 2.4,
+     "min": 16.4
+    },
+    "vs": {
+     "opp": "LAC",
+     "games": [],
+     "n": 0,
+     "pts": 0,
+     "reb": 0,
+     "ast": 0,
+     "min": 0,
+     "note": "First meeting with the Clippers since he left."
+    }
+   },
+   "headshot": "img/players/2991139.png",
+   "team_logo": "img/teams/DEN.png",
+   "opponent_logo": "img/teams/LAC.png",
+   "matchup": {
+    "notes": {
+     "pts": "LAC gives up the 17th-most points to guards (56.0 a game, 26 games).",
+     "reb": "LAC gives up the 20th-most rebounds to guards (14.3 a game, 26 games).",
+     "ast": "LAC gives up the 14th-most assists to guards (15.1 a game, 26 games)."
+    },
+    "group": "G",
+    "games": 26,
+    "stats": {
+     "pts": {
+      "value": 56.0,
+      "rank": 17,
+      "of": 30,
+      "color": "yellow"
+     },
+     "reb": {
+      "value": 14.3,
+      "rank": 20,
+      "of": 30,
+      "color": "yellow"
+     },
+     "ast": {
+      "value": 15.1,
+      "rank": 14,
+      "of": 30,
+      "color": "yellow"
+     }
+    },
+    "score": 45,
+    "grade": "C",
+    "color": "yellow",
+    "best": "ast",
+    "note": "LAC gives up the 14th-most assists to guards (15.1 a game, 26 games)."
+   },
+   "injury": null,
+   "status_note": null,
+   "career": [],
+   "projection": null
+  },
+  {
    "player_id": 3936099,
    "name": "Derrick Jones Jr.",
    "team": "DEN",
@@ -3956,11 +4142,11 @@
    "score": 15.75,
    "local_team": null,
    "stats": {
-    "gp": 24,
-    "min": 27.8,
-    "pts": 10.8,
-    "reb": 4.4,
-    "ast": 1.1
+    "gp": 1,
+    "min": 21.0,
+    "pts": 12.0,
+    "reb": 3.0,
+    "ast": 1.0
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/3936099",
    "recent": {
@@ -4142,11 +4328,11 @@
    "score": 15.11,
    "local_team": null,
    "stats": {
-    "gp": 22,
-    "min": 29.7,
-    "pts": 14.0,
-    "reb": 6.2,
-    "ast": 1.6
+    "gp": 1,
+    "min": 33.0,
+    "pts": 9.0,
+    "reb": 6.0,
+    "ast": 0.0
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4066648",
    "recent": {
@@ -4543,192 +4729,6 @@
     "color": "yellow",
     "best": "ast",
     "note": "DEN gives up the 7th-most assists to guards (16.0 a game, 26 games)."
-   },
-   "injury": null,
-   "status_note": null,
-   "career": [],
-   "projection": null
-  },
-  {
-   "player_id": 2991139,
-   "name": "Kris Dunn",
-   "team": "DEN",
-   "team_name": "Nuggets",
-   "opponent": "LAC",
-   "opponent_name": "Clippers",
-   "position": "G",
-   "jersey": "22",
-   "home_away": "away",
-   "game_id": "401910168",
-   "game_kind": "Regular season",
-   "tip": "10:30 PM ET",
-   "tip_utc": "2026-12-22T03:30:00+00:00",
-   "arena": "Intuit Dome",
-   "location": "Inglewood, CA",
-   "categories": [
-    "Revenge"
-   ],
-   "summary": "Faces his former team, the Clippers (2024-25 to 2026-27).",
-   "tags": [
-    {
-     "category": "Revenge",
-     "kind": "unknown",
-     "confidence": "low",
-     "headline": "Faces his former team, the Clippers (2024-25 to 2026-27).",
-     "how_left": "How he left isn't confirmed yet.",
-     "detail": "Faces his former team, the Clippers (2024-25 to 2026-27). How he left isn't confirmed yet.",
-     "games_with_team": "181 games with the Clippers",
-     "when": "2027",
-     "sources": [
-      {
-       "label": "ESPN career history",
-       "url": "https://www.espn.com/nba/player/stats/_/id/2991139"
-      }
-     ]
-    }
-   ],
-   "score": 14.31,
-   "local_team": null,
-   "stats": {
-    "gp": 25,
-    "min": 23.7,
-    "pts": 6.1,
-    "reb": 3.8,
-    "ast": 3.7
-   },
-   "espn_url": "https://www.espn.com/nba/player/_/id/2991139",
-   "recent": {
-    "form": {
-     "games": [
-      {
-       "gid": "401910148",
-       "date": "2026-12-19",
-       "venue": "DEN",
-       "opp": "LAL",
-       "tm": "DEN",
-       "home": true,
-       "result": "L",
-       "score": "114-106",
-       "min": 16,
-       "pts": 5,
-       "reb": 1,
-       "ast": 2,
-       "playoff": false
-      },
-      {
-       "gid": "401910118",
-       "date": "2026-12-16",
-       "venue": "CHA",
-       "opp": "CHA",
-       "tm": "LAC",
-       "home": false,
-       "result": "L",
-       "score": "109-86",
-       "min": 16,
-       "pts": 0,
-       "reb": 2,
-       "ast": 3,
-       "playoff": false
-      },
-      {
-       "gid": "401910102",
-       "date": "2026-12-13",
-       "venue": "SAS",
-       "opp": "SAS",
-       "tm": "LAC",
-       "home": false,
-       "result": "L",
-       "score": "111-106 OT",
-       "min": 14,
-       "pts": 4,
-       "reb": 0,
-       "ast": 1,
-       "playoff": false
-      },
-      {
-       "gid": "401937117",
-       "date": "2026-12-10",
-       "venue": "LAC",
-       "opp": "HOU",
-       "tm": "LAC",
-       "home": true,
-       "result": "L",
-       "score": "127-113",
-       "min": 15,
-       "pts": 0,
-       "reb": 3,
-       "ast": 4,
-       "playoff": false
-      },
-      {
-       "gid": "401937100",
-       "date": "2026-12-06",
-       "venue": "MIN",
-       "opp": "MIN",
-       "tm": "LAC",
-       "home": false,
-       "result": "L",
-       "score": "105-104",
-       "min": 21,
-       "pts": 5,
-       "reb": 6,
-       "ast": 2,
-       "playoff": false
-      }
-     ],
-     "n": 5,
-     "pts": 2.8,
-     "reb": 2.4,
-     "ast": 2.4,
-     "min": 16.4
-    },
-    "vs": {
-     "opp": "LAC",
-     "games": [],
-     "n": 0,
-     "pts": 0,
-     "reb": 0,
-     "ast": 0,
-     "min": 0,
-     "note": "No games vs LAC in the last 3 seasons."
-    }
-   },
-   "headshot": "img/players/2991139.png",
-   "team_logo": "img/teams/DEN.png",
-   "opponent_logo": "img/teams/LAC.png",
-   "matchup": {
-    "notes": {
-     "pts": "LAC gives up the 17th-most points to guards (56.0 a game, 26 games).",
-     "reb": "LAC gives up the 20th-most rebounds to guards (14.3 a game, 26 games).",
-     "ast": "LAC gives up the 14th-most assists to guards (15.1 a game, 26 games)."
-    },
-    "group": "G",
-    "games": 26,
-    "stats": {
-     "pts": {
-      "value": 56.0,
-      "rank": 17,
-      "of": 30,
-      "color": "yellow"
-     },
-     "reb": {
-      "value": 14.3,
-      "rank": 20,
-      "of": 30,
-      "color": "yellow"
-     },
-     "ast": {
-      "value": 15.1,
-      "rank": 14,
-      "of": 30,
-      "color": "yellow"
-     }
-    },
-    "score": 45,
-    "grade": "C",
-    "color": "yellow",
-    "best": "ast",
-    "note": "LAC gives up the 14th-most assists to guards (15.1 a game, 26 games)."
    },
    "injury": null,
    "status_note": null,

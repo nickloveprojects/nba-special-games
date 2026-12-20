@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generated_at": "2026-12-20T17:42:38Z",
+ "generated_at": "2026-12-20T19:28:42Z",
  "season": "2026-27",
  "games": 10,
  "entries": [
@@ -768,39 +768,13 @@
     "note": "MIL gives up the 4th-most points to forwards (45.6 a game, 29 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "Green (abdomen) is questionable to face the Bucks on Sunday.",
-    "date": "2026-12-19T23:00Z"
+    "status": "Out",
+    "note": "Green (abdomen) has been ruled out for Sunday's game against the Bucks.",
+    "date": "2026-12-20T18:51Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 5,
-      "lo": 3,
-      "hi": 10
-     },
-     {
-      "label": "Reb",
-      "proj": 4.7,
-      "lo": 1,
-      "hi": 9
-     },
-     {
-      "label": "Ast",
-      "proj": 5.6,
-      "lo": 2,
-      "hi": 11
-     }
-    ],
-    "games_used": 20,
-    "minutes": 26,
-    "sims": 1000,
-    "opp_factor": 1.03,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 6583,
@@ -1029,12 +1003,8 @@
     "best": "pts",
     "note": "BKN gives up the 8th-most points to forwards (44.7 a game, 27 games)."
    },
-   "injury": {
-    "status": "Day-To-Day",
-    "note": "Davis (back) is questionable for Sunday's game in Brooklyn.",
-    "date": "2026-12-19T21:50Z"
-   },
-   "status_note": "Day-To-Day",
+   "injury": null,
+   "status_note": null,
    "career": [],
    "projection": {
     "lines": [
@@ -5542,12 +5512,8 @@
     "best": "ast",
     "note": "SAC gives up the 11th-most assists to guards (15.5 a game, 26 games)."
    },
-   "injury": {
-    "status": "Day-To-Day",
-    "note": "Mitchell (hamstring) is probable for Sunday's game against the Kings.",
-    "date": "2026-12-19T21:42Z"
-   },
-   "status_note": "Day-To-Day",
+   "injury": null,
+   "status_note": null,
    "career": [
     {
      "kind": "revenge",
@@ -6216,11 +6182,11 @@
    "score": 14.4,
    "local_team": null,
    "stats": {
-    "gp": 26,
+    "gp": 27,
     "min": 33.9,
-    "pts": 25.2,
-    "reb": 4.5,
-    "ast": 5.3
+    "pts": 25.3,
+    "reb": 4.4,
+    "ast": 5.2
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/3908809",
    "recent": {
@@ -6659,7 +6625,7 @@
    "injury": {
     "status": "Out",
     "note": "Kennard (back) is questionable to play Sunday against the Grizzlies.",
-    "date": "2026-12-20T17:16Z"
+    "date": "2026-12-20T19:15Z"
    },
    "status_note": "Out",
    "career": [
@@ -10821,11 +10787,11 @@
    "score": 10,
    "local_team": null,
    "stats": {
-    "gp": 21,
-    "min": 24.3,
-    "pts": 8.3,
+    "gp": 22,
+    "min": 24.6,
+    "pts": 8.2,
     "reb": 2.7,
-    "ast": 2.0
+    "ast": 2.1
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4066757",
    "recent": {
