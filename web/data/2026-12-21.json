@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generated_at": "2026-12-20T19:30:00Z",
+ "generated_at": "2026-12-20T22:42:29Z",
  "season": "2026-27",
  "games": 10,
  "entries": [
@@ -531,7 +531,7 @@
    "opponent_logo": "img/teams/LAC.png",
    "matchup": {
     "notes": {
-     "pts": "LAC gives up the 17th-most points to guards (56.0 a game, 26 games).",
+     "pts": "LAC gives up the 16th-most points to guards (56.0 a game, 26 games).",
      "reb": "LAC gives up the 20th-most rebounds to guards (14.3 a game, 26 games).",
      "ast": "LAC gives up the 14th-most assists to guards (15.1 a game, 26 games)."
     },
@@ -540,7 +540,7 @@
     "stats": {
      "pts": {
       "value": 56.0,
-      "rank": 17,
+      "rank": 16,
       "of": 30,
       "color": "yellow"
      },
@@ -557,7 +557,7 @@
       "color": "yellow"
      }
     },
-    "score": 45,
+    "score": 46,
     "grade": "C",
     "color": "yellow",
     "best": "ast",
@@ -1125,39 +1125,13 @@
     "note": "CHA gives up the 16th-most assists to centers (2.9 a game, 27 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "Embiid didn't practice Sunday due to a left ankle injury, Adam Aaronson of PhillyVoice.com reports.",
-    "date": "2026-12-20T17:13Z"
+    "status": "Out",
+    "note": "Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports.",
+    "date": "2026-12-20T22:08Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 20,
-      "lo": 13,
-      "hi": 29
-     },
-     {
-      "label": "Reb",
-      "proj": 7.9,
-      "lo": 3,
-      "hi": 10
-     },
-     {
-      "label": "Ast",
-      "proj": 4.2,
-      "lo": 1,
-      "hi": 9
-     }
-    ],
-    "games_used": 20,
-    "minutes": 32,
-    "sims": 1000,
-    "opp_factor": 0.97,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 4066261,
@@ -1642,37 +1616,37 @@
    "opponent_logo": "img/teams/BKN.png",
    "matchup": {
     "notes": {
-     "pts": "BKN gives up the 14th-most points to guards (56.4 a game, 27 games).",
-     "reb": "BKN gives up the 13th-most rebounds to guards (15.1 a game, 27 games).",
-     "ast": "BKN gives up the 6th-most assists to guards (16.1 a game, 27 games)."
+     "pts": "BKN gives up the 17th-most points to guards (55.8 a game, 28 games).",
+     "reb": "BKN gives up the 16th-most rebounds to guards (14.9 a game, 28 games).",
+     "ast": "BKN gives up the 9th-most assists to guards (15.9 a game, 28 games)."
     },
     "group": "G",
-    "games": 27,
+    "games": 28,
     "stats": {
      "pts": {
-      "value": 56.4,
-      "rank": 14,
+      "value": 55.8,
+      "rank": 17,
       "of": 30,
       "color": "yellow"
      },
      "reb": {
-      "value": 15.1,
-      "rank": 13,
+      "value": 14.9,
+      "rank": 16,
       "of": 30,
       "color": "yellow"
      },
      "ast": {
-      "value": 16.1,
-      "rank": 6,
+      "value": 15.9,
+      "rank": 9,
       "of": 30,
       "color": "green"
      }
     },
-    "score": 66,
-    "grade": "B",
+    "score": 55,
+    "grade": "C",
     "color": "yellow",
     "best": "ast",
-    "note": "BKN gives up the 6th-most assists to guards (16.1 a game, 27 games)."
+    "note": "BKN gives up the 9th-most assists to guards (15.9 a game, 28 games)."
    },
    "injury": {
     "status": "Out",
@@ -2821,7 +2795,7 @@
    "opponent": "DEN",
    "opponent_name": "Nuggets",
    "position": "F",
-   "jersey": "32",
+   "jersey": "",
    "home_away": "home",
    "game_id": "401910168",
    "game_kind": "Regular season",
@@ -3656,7 +3630,7 @@
    "matchup": {
     "notes": {
      "pts": "MEM gives up the 19th-most points to centers (13.4 a game, 29 games).",
-     "reb": "MEM gives up the 24th-most rebounds to centers (9.2 a game, 29 games).",
+     "reb": "MEM gives up the 23rd-most rebounds to centers (9.2 a game, 29 games).",
      "ast": "MEM gives up the 9th-most assists to centers (3.1 a game, 29 games)."
     },
     "group": "C",
@@ -3670,7 +3644,7 @@
      },
      "reb": {
       "value": 9.2,
-      "rank": 24,
+      "rank": 23,
       "of": 30,
       "color": "red"
      },
@@ -3681,7 +3655,7 @@
       "color": "green"
      }
     },
-    "score": 44,
+    "score": 45,
     "grade": "C",
     "color": "yellow",
     "best": "ast",
@@ -3737,7 +3711,7 @@
    "opponent": "DEN",
    "opponent_name": "Nuggets",
    "position": "F",
-   "jersey": "22",
+   "jersey": "",
    "home_away": "home",
    "game_id": "401910168",
    "game_kind": "Regular season",
@@ -4064,7 +4038,7 @@
    "opponent_logo": "img/teams/LAC.png",
    "matchup": {
     "notes": {
-     "pts": "LAC gives up the 17th-most points to guards (56.0 a game, 26 games).",
+     "pts": "LAC gives up the 16th-most points to guards (56.0 a game, 26 games).",
      "reb": "LAC gives up the 20th-most rebounds to guards (14.3 a game, 26 games).",
      "ast": "LAC gives up the 14th-most assists to guards (15.1 a game, 26 games)."
     },
@@ -4073,7 +4047,7 @@
     "stats": {
      "pts": {
       "value": 56.0,
-      "rank": 17,
+      "rank": 16,
       "of": 30,
       "color": "yellow"
      },
@@ -4090,7 +4064,7 @@
       "color": "yellow"
      }
     },
-    "score": 45,
+    "score": 46,
     "grade": "C",
     "color": "yellow",
     "best": "ast",
@@ -4699,8 +4673,8 @@
    "matchup": {
     "notes": {
      "pts": "DEN gives up the 23rd-most points to guards (52.7 a game, 26 games).",
-     "reb": "DEN gives up the 16th-most rebounds to guards (15.0 a game, 26 games).",
-     "ast": "DEN gives up the 7th-most assists to guards (16.0 a game, 26 games)."
+     "reb": "DEN gives up the 15th-most rebounds to guards (15.0 a game, 26 games).",
+     "ast": "DEN gives up the 6th-most assists to guards (16.0 a game, 26 games)."
     },
     "group": "G",
     "games": 26,
@@ -4713,22 +4687,22 @@
      },
      "reb": {
       "value": 15.0,
-      "rank": 16,
+      "rank": 15,
       "of": 30,
       "color": "yellow"
      },
      "ast": {
       "value": 16.0,
-      "rank": 7,
+      "rank": 6,
       "of": 30,
       "color": "green"
      }
     },
-    "score": 51,
+    "score": 53,
     "grade": "C",
     "color": "yellow",
     "best": "ast",
-    "note": "DEN gives up the 7th-most assists to guards (16.0 a game, 26 games)."
+    "note": "DEN gives up the 6th-most assists to guards (16.0 a game, 26 games)."
    },
    "injury": null,
    "status_note": null,
@@ -4917,7 +4891,7 @@
     "notes": {
      "pts": "MIA gives up the 1st-most points to guards (68.1 a game, 27 games).",
      "reb": "MIA gives up the 2nd-most rebounds to guards (17.3 a game, 27 games).",
-     "ast": "MIA gives up the 3rd-most assists to guards (17.9 a game, 27 games)."
+     "ast": "MIA gives up the 2nd-most assists to guards (17.9 a game, 27 games)."
     },
     "group": "G",
     "games": 27,
@@ -4936,12 +4910,12 @@
      },
      "ast": {
       "value": 17.9,
-      "rank": 3,
+      "rank": 2,
       "of": 30,
       "color": "green"
      }
     },
-    "score": 97,
+    "score": 98,
     "grade": "A",
     "color": "green",
     "best": "pts",
@@ -4985,7 +4959,7 @@
     "games_used": 18,
     "minutes": 29,
     "sims": 1000,
-    "opp_factor": 1.04,
+    "opp_factor": 1.05,
     "locked": false
    }
   },
@@ -7712,7 +7686,7 @@
       "label": "Pts",
       "proj": 20,
       "lo": 6,
-      "hi": 31
+      "hi": 32
      },
      {
       "label": "Reb",
@@ -9902,7 +9876,7 @@
    "matchup": {
     "notes": {
      "pts": "PHX gives up the 29th-most points to forwards (37.6 a game, 27 games).",
-     "reb": "PHX gives up the 26th-most rebounds to forwards (16.3 a game, 27 games).",
+     "reb": "PHX gives up the 27th-most rebounds to forwards (16.3 a game, 27 games).",
      "ast": "PHX gives up the 13th-most assists to forwards (8.3 a game, 27 games)."
     },
     "group": "F",
@@ -9916,7 +9890,7 @@
      },
      "reb": {
       "value": 16.3,
-      "rank": 26,
+      "rank": 27,
       "of": 30,
       "color": "red"
      },
@@ -9927,7 +9901,7 @@
       "color": "yellow"
      }
     },
-    "score": 25,
+    "score": 24,
     "grade": "D",
     "color": "red",
     "best": "ast",
@@ -10375,7 +10349,7 @@
    "opponent_logo": "img/teams/MEM.png",
    "matchup": {
     "notes": {
-     "pts": "MEM gives up the 16th-most points to guards (56.1 a game, 29 games).",
+     "pts": "MEM gives up the 15th-most points to guards (56.1 a game, 29 games).",
      "reb": "MEM gives up the 25th-most rebounds to guards (13.6 a game, 29 games).",
      "ast": "MEM gives up the 26th-most assists to guards (13.9 a game, 29 games)."
     },
@@ -10384,7 +10358,7 @@
     "stats": {
      "pts": {
       "value": 56.1,
-      "rank": 16,
+      "rank": 15,
       "of": 30,
       "color": "yellow"
      },
@@ -10401,11 +10375,11 @@
       "color": "red"
      }
     },
-    "score": 26,
+    "score": 28,
     "grade": "D",
     "color": "red",
     "best": "pts",
-    "note": "MEM gives up the 16th-most points to guards (56.1 a game, 29 games)."
+    "note": "MEM gives up the 15th-most points to guards (56.1 a game, 29 games)."
    },
    "injury": null,
    "status_note": null,
@@ -11793,7 +11767,7 @@
     "notes": {
      "pts": "LAL gives up the 6th-most points to guards (58.8 a game, 28 games).",
      "reb": "LAL gives up the 9th-most rebounds to guards (15.8 a game, 28 games).",
-     "ast": "LAL gives up the 2nd-most assists to guards (18.0 a game, 28 games)."
+     "ast": "LAL gives up the 1st-most assists to guards (18.0 a game, 28 games)."
     },
     "group": "G",
     "games": 28,
@@ -11812,16 +11786,16 @@
      },
      "ast": {
       "value": 18.0,
-      "rank": 2,
+      "rank": 1,
       "of": 30,
       "color": "green"
      }
     },
-    "score": 84,
+    "score": 85,
     "grade": "A",
     "color": "green",
     "best": "ast",
-    "note": "LAL gives up the 2nd-most assists to guards (18.0 a game, 28 games)."
+    "note": "LAL gives up the 1st-most assists to guards (18.0 a game, 28 games)."
    },
    "injury": {
     "status": "Out",
@@ -12345,7 +12319,7 @@
     "notes": {
      "pts": "DEN gives up the 21st-most points to centers (13.1 a game, 26 games).",
      "reb": "DEN gives up the 10th-most rebounds to centers (11.0 a game, 26 games).",
-     "ast": "DEN gives up the 3rd-most assists to centers (3.6 a game, 26 games)."
+     "ast": "DEN gives up the 4th-most assists to centers (3.6 a game, 26 games)."
     },
     "group": "C",
     "games": 26,
@@ -12364,16 +12338,16 @@
      },
      "ast": {
       "value": 3.6,
-      "rank": 3,
+      "rank": 4,
       "of": 30,
       "color": "green"
      }
     },
-    "score": 64,
+    "score": 63,
     "grade": "B",
     "color": "yellow",
     "best": "ast",
-    "note": "DEN gives up the 3rd-most assists to centers (3.6 a game, 26 games)."
+    "note": "DEN gives up the 4th-most assists to centers (3.6 a game, 26 games)."
    },
    "injury": null,
    "status_note": null,
@@ -12586,8 +12560,8 @@
    "matchup": {
     "notes": {
      "pts": "DEN gives up the 23rd-most points to guards (52.7 a game, 26 games).",
-     "reb": "DEN gives up the 16th-most rebounds to guards (15.0 a game, 26 games).",
-     "ast": "DEN gives up the 7th-most assists to guards (16.0 a game, 26 games)."
+     "reb": "DEN gives up the 15th-most rebounds to guards (15.0 a game, 26 games).",
+     "ast": "DEN gives up the 6th-most assists to guards (16.0 a game, 26 games)."
     },
     "group": "G",
     "games": 26,
@@ -12600,22 +12574,22 @@
      },
      "reb": {
       "value": 15.0,
-      "rank": 16,
+      "rank": 15,
       "of": 30,
       "color": "yellow"
      },
      "ast": {
       "value": 16.0,
-      "rank": 7,
+      "rank": 6,
       "of": 30,
       "color": "green"
      }
     },
-    "score": 51,
+    "score": 53,
     "grade": "C",
     "color": "yellow",
     "best": "ast",
-    "note": "DEN gives up the 7th-most assists to guards (16.0 a game, 26 games)."
+    "note": "DEN gives up the 6th-most assists to guards (16.0 a game, 26 games)."
    },
    "injury": null,
    "status_note": null,
@@ -12644,7 +12618,7 @@
     "games_used": 20,
     "minutes": 17,
     "sims": 1000,
-    "opp_factor": 0.99,
+    "opp_factor": 1.0,
     "locked": false
    }
   },

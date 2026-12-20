@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generated_at": "2026-12-20T19:28:42Z",
+ "generated_at": "2026-12-20T22:41:15Z",
  "season": "2026-27",
  "games": 10,
  "entries": [
@@ -1031,7 +1031,7 @@
     "minutes": 35,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -1304,7 +1304,7 @@
     "minutes": 33,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -3532,7 +3532,7 @@
     "minutes": 19,
     "sims": 1000,
     "opp_factor": 1.04,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -3874,7 +3874,7 @@
     "minutes": 29,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -4547,8 +4547,8 @@
    },
    "injury": {
     "status": "Day-To-Day",
-    "note": "Jackson (head) is listed as questionable for Sunday's game against the Pacers.",
-    "date": "2026-12-20T01:36Z"
+    "note": "Jackson (head) has been upgraded to probable for Sunday's game against Indiana, NBA writer Justin Russo reports.",
+    "date": "2026-12-20T20:26Z"
    },
    "status_note": "Day-To-Day",
    "career": [
@@ -5267,7 +5267,7 @@
     "minutes": 17,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -6096,11 +6096,11 @@
     "note": "MEM gives up the 14th-most rebounds to forwards (18.1 a game, 29 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "Brooks (knee) is listed as doubtful for Sunday's game against the Grizzlies.",
-    "date": "2026-12-19T23:52Z"
+    "status": "Out",
+    "note": "Brooks (knee) is listed as out for Sunday's game in Memphis, Duane Rankin of The Arizona Republic reports.",
+    "date": "2026-12-20T19:47Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [
     {
      "kind": "revenge",
@@ -6113,33 +6113,7 @@
      "scope": ""
     }
    ],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 18,
-      "lo": 5,
-      "hi": 31
-     },
-     {
-      "label": "Reb",
-      "proj": 3.1,
-      "lo": 2,
-      "hi": 4
-     },
-     {
-      "label": "Ast",
-      "proj": 2.0,
-      "lo": 0,
-      "hi": 4
-     }
-    ],
-    "games_used": 20,
-    "minutes": 28,
-    "sims": 1000,
-    "opp_factor": 0.99,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 3908809,
@@ -6622,12 +6596,8 @@
     "best": "pts",
     "note": "MEM gives up the 16th-most points to guards (56.1 a game, 29 games)."
    },
-   "injury": {
-    "status": "Out",
-    "note": "Kennard (back) is questionable to play Sunday against the Grizzlies.",
-    "date": "2026-12-20T19:15Z"
-   },
-   "status_note": "Out",
+   "injury": null,
+   "status_note": null,
    "career": [
     {
      "kind": "revenge",
@@ -7162,7 +7132,7 @@
     "minutes": 29,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -8216,7 +8186,7 @@
     "minutes": 15,
     "sims": 1000,
     "opp_factor": 1.05,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -8485,7 +8455,7 @@
     "minutes": 22,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -12581,7 +12551,7 @@
    "opponent": "IND",
    "opponent_name": "Pacers",
    "position": "F",
-   "jersey": "32",
+   "jersey": "",
    "home_away": "home",
    "game_id": "401910158",
    "game_kind": "Regular season",
@@ -13567,8 +13537,8 @@
   }
  ],
  "warnings": [
-  "...and 2 more 'geocode' problems (same cause is likely)",
-  "Coordinates unavailable for Mbour, Senegal (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Mbour%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP17+%3Fr+.+%3Fr+rdfs%3Alabel+%22Senegal%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "...and 3 more 'geocode' problems (same cause is likely)",
+  "Coordinates unavailable for Celina, TN (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Celina%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Tennessee%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Coordinates unavailable for Saint-Cloud, France (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Saint-Cloud%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP17+%3Fr+.+%3Fr+rdfs%3Alabel+%22France%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)"
  ],
  "matchups": [
