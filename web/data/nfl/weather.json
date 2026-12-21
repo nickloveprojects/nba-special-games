@@ -1,140 +1,7 @@
 {
  "week": 15,
- "generated_at": "2026-12-20T22:43:29+00:00",
+ "generated_at": "2026-12-21T00:56:35+00:00",
  "games": [
-  {
-   "id": "401873135",
-   "date": "2026-12-20",
-   "away": "NYJ",
-   "home": "ARI",
-   "away_logo": "img/nfl/teams/NYJ.png",
-   "home_logo": "img/nfl/teams/ARI.png",
-   "tip": "4:05 PM ET",
-   "tip_utc": "2026-12-20T21:05:00+00:00",
-   "arena": "State Farm Stadium",
-   "location": "Glendale, AZ",
-   "report": {
-    "indoor": false,
-    "roof": "retractable",
-    "hours": [
-     {
-      "utc": "2026-12-20T21:00Z",
-      "temp": 70,
-      "feels": 67,
-      "humidity": 29,
-      "rain": 0,
-      "precip_in": 0.0,
-      "wind": 1,
-      "gust": 5,
-      "dir": 28,
-      "dir_txt": "NNE",
-      "cloud": 0,
-      "cond": "Clear"
-     },
-     {
-      "utc": "2026-12-20T22:00Z",
-      "temp": 72,
-      "feels": 68,
-      "humidity": 24,
-      "rain": 0,
-      "precip_in": 0.0,
-      "wind": 2,
-      "gust": 5,
-      "dir": 92,
-      "dir_txt": "E",
-      "cloud": 0,
-      "cond": "Clear"
-     },
-     {
-      "utc": "2026-12-20T23:00Z",
-      "temp": 72,
-      "feels": 67,
-      "humidity": 24,
-      "rain": 0,
-      "precip_in": 0.0,
-      "wind": 4,
-      "gust": 5,
-      "dir": 141,
-      "dir_txt": "SE",
-      "cloud": 0,
-      "cond": "Clear"
-     },
-     {
-      "utc": "2026-12-21T00:00Z",
-      "temp": 68,
-      "feels": 63,
-      "humidity": 28,
-      "rain": 0,
-      "precip_in": 0.0,
-      "wind": 3,
-      "gust": 6,
-      "dir": 184,
-      "dir_txt": "S",
-      "cloud": 0,
-      "cond": "Clear"
-     }
-    ],
-    "effects": [
-     "Retractable roof. The home team decides whether to open it close to kickoff, and it is not announced ahead of time. These readings are what the weather is outside; nothing is adjusted in the projections."
-    ],
-    "impact": {
-     "pct": 0,
-     "level": "roof",
-     "drivers": []
-    },
-    "if_open": {
-     "pct": 0,
-     "level": "none",
-     "drivers": []
-    }
-   }
-  },
-  {
-   "id": "401873137",
-   "date": "2026-12-20",
-   "away": "DEN",
-   "home": "LV",
-   "away_logo": "img/nfl/teams/DEN.png",
-   "home_logo": "img/nfl/teams/LV.png",
-   "tip": "4:25 PM ET",
-   "tip_utc": "2026-12-20T21:25:00+00:00",
-   "arena": "Allegiant Stadium",
-   "location": "Las Vegas, NV",
-   "report": {
-    "indoor": true,
-    "roof": "fixed",
-    "hours": [],
-    "effects": [],
-    "impact": {
-     "pct": 0,
-     "level": "none",
-     "drivers": []
-    }
-   }
-  },
-  {
-   "id": "401873136",
-   "date": "2026-12-20",
-   "away": "DAL",
-   "home": "LAR",
-   "away_logo": "img/nfl/teams/DAL.png",
-   "home_logo": "img/nfl/teams/LAR.png",
-   "tip": "4:25 PM ET",
-   "tip_utc": "2026-12-20T21:25:00+00:00",
-   "arena": "SoFi Stadium",
-   "location": "Inglewood, CA",
-   "report": {
-    "indoor": true,
-    "roof": "canopy",
-    "hours": [],
-    "effects": [],
-    "impact": {
-     "pct": 0,
-     "level": "none",
-     "drivers": []
-    }
-   }
-  },
   {
    "id": "401873133",
    "date": "2026-12-20",
@@ -806,6 +673,139 @@
       "wind up to 10 mph",
       "73% chance of precipitation (not scored)"
      ]
+    }
+   }
+  },
+  {
+   "id": "401873135",
+   "date": "2026-12-20",
+   "away": "NYJ",
+   "home": "ARI",
+   "away_logo": "img/nfl/teams/NYJ.png",
+   "home_logo": "img/nfl/teams/ARI.png",
+   "tip": "4:05 PM ET",
+   "tip_utc": "2026-12-20T21:05:00+00:00",
+   "arena": "State Farm Stadium",
+   "location": "Glendale, AZ",
+   "report": {
+    "indoor": false,
+    "roof": "retractable",
+    "hours": [
+     {
+      "utc": "2026-12-20T21:00Z",
+      "temp": 70,
+      "feels": 67,
+      "humidity": 29,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 1,
+      "gust": 5,
+      "dir": 28,
+      "dir_txt": "NNE",
+      "cloud": 0,
+      "cond": "Clear"
+     },
+     {
+      "utc": "2026-12-20T22:00Z",
+      "temp": 72,
+      "feels": 68,
+      "humidity": 26,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 1,
+      "gust": 5,
+      "dir": 126,
+      "dir_txt": "SE",
+      "cloud": 0,
+      "cond": "Clear"
+     },
+     {
+      "utc": "2026-12-20T23:00Z",
+      "temp": 72,
+      "feels": 68,
+      "humidity": 24,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 1,
+      "gust": 4,
+      "dir": 171,
+      "dir_txt": "S",
+      "cloud": 0,
+      "cond": "Clear"
+     },
+     {
+      "utc": "2026-12-21T00:00Z",
+      "temp": 67,
+      "feels": 62,
+      "humidity": 25,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 3,
+      "gust": 4,
+      "dir": 183,
+      "dir_txt": "S",
+      "cloud": 0,
+      "cond": "Clear"
+     }
+    ],
+    "effects": [
+     "Retractable roof. The home team decides whether to open it close to kickoff, and it is not announced ahead of time. These readings are what the weather is outside; nothing is adjusted in the projections."
+    ],
+    "impact": {
+     "pct": 0,
+     "level": "roof",
+     "drivers": []
+    },
+    "if_open": {
+     "pct": 0,
+     "level": "none",
+     "drivers": []
+    }
+   }
+  },
+  {
+   "id": "401873137",
+   "date": "2026-12-20",
+   "away": "DEN",
+   "home": "LV",
+   "away_logo": "img/nfl/teams/DEN.png",
+   "home_logo": "img/nfl/teams/LV.png",
+   "tip": "4:25 PM ET",
+   "tip_utc": "2026-12-20T21:25:00+00:00",
+   "arena": "Allegiant Stadium",
+   "location": "Las Vegas, NV",
+   "report": {
+    "indoor": true,
+    "roof": "fixed",
+    "hours": [],
+    "effects": [],
+    "impact": {
+     "pct": 0,
+     "level": "none",
+     "drivers": []
+    }
+   }
+  },
+  {
+   "id": "401873136",
+   "date": "2026-12-20",
+   "away": "DAL",
+   "home": "LAR",
+   "away_logo": "img/nfl/teams/DAL.png",
+   "home_logo": "img/nfl/teams/LAR.png",
+   "tip": "4:25 PM ET",
+   "tip_utc": "2026-12-20T21:25:00+00:00",
+   "arena": "SoFi Stadium",
+   "location": "Inglewood, CA",
+   "report": {
+    "indoor": true,
+    "roof": "canopy",
+    "hours": [],
+    "effects": [],
+    "impact": {
+     "pct": 0,
+     "level": "none",
+     "drivers": []
     }
    }
   },
