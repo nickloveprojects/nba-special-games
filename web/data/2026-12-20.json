@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generated_at": "2026-12-20T22:41:15Z",
+ "generated_at": "2026-12-21T00:53:12Z",
  "season": "2026-27",
  "games": 10,
  "entries": [
@@ -293,7 +293,7 @@
     "minutes": 32,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -2079,7 +2079,7 @@
     "minutes": 34,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -2367,7 +2367,7 @@
     "minutes": 25,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -2655,7 +2655,7 @@
     "minutes": 14,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -3173,12 +3173,8 @@
     "best": "ast",
     "note": "MIL gives up the 5th-most assists to guards (16.6 a game, 29 games)."
    },
-   "injury": {
-    "status": "Day-To-Day",
-    "note": "Curry (elbow) is questionable for Sunday's game against the Bucks.",
-    "date": "2026-12-19T22:59Z"
-   },
-   "status_note": "Day-To-Day",
+   "injury": null,
+   "status_note": null,
    "career": [],
    "projection": {
     "lines": [
@@ -4330,7 +4326,7 @@
     "minutes": 26,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -5551,7 +5547,7 @@
     "minutes": 36,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -5835,7 +5831,7 @@
     "minutes": 22,
     "sims": 1000,
     "opp_factor": 0.97,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -6396,7 +6392,7 @@
     "minutes": 34,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -7386,7 +7382,7 @@
     "minutes": 13,
     "sims": 1000,
     "opp_factor": 1.04,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -7640,7 +7636,7 @@
     "minutes": 29,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -7900,12 +7896,8 @@
     "best": "reb",
     "note": "BOS gives up the 25th-most rebounds to guards (13.6 a game, 29 games)."
    },
-   "injury": {
-    "status": "Out",
-    "note": "Green (adductor) is questionable for Sunday's game against the Celtics.",
-    "date": "2026-12-19T22:36Z"
-   },
-   "status_note": "Out",
+   "injury": null,
+   "status_note": null,
    "career": [
     {
      "kind": "revenge",
@@ -7918,7 +7910,33 @@
      "scope": ""
     }
    ],
-   "projection": null
+   "projection": {
+    "lines": [
+     {
+      "label": "Pts",
+      "proj": 7,
+      "lo": 0,
+      "hi": 14
+     },
+     {
+      "label": "Reb",
+      "proj": 3.0,
+      "lo": 1,
+      "hi": 7
+     },
+     {
+      "label": "Ast",
+      "proj": 0.4,
+      "lo": 0,
+      "hi": 1
+     }
+    ],
+    "games_used": 20,
+    "minutes": 18,
+    "sims": 1000,
+    "opp_factor": 0.95,
+    "locked": false
+   }
   },
   {
    "player_id": 3150844,
@@ -10158,7 +10176,7 @@
     "minutes": 17,
     "sims": 1000,
     "opp_factor": 1.04,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -10419,7 +10437,7 @@
     "minutes": 22,
     "sims": 1000,
     "opp_factor": 1.04,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -10710,7 +10728,7 @@
     "minutes": 14,
     "sims": 1000,
     "opp_factor": 0.97,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -10997,7 +11015,7 @@
     "minutes": 26,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -11303,7 +11321,7 @@
     "minutes": 13,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -11992,7 +12010,7 @@
     "minutes": 15,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -12501,8 +12519,12 @@
     "best": "ast",
     "note": "GSW gives up the 7th-most assists to guards (16.0 a game, 27 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Out",
+    "note": "Herro (back) is listed as out for Sunday's game against the Warriors.",
+    "date": "2026-12-21T00:06Z"
+   },
+   "status_note": "Out",
    "career": [
     {
      "kind": "hometown",
@@ -12515,33 +12537,7 @@
      "scope": ""
     }
    ],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 20,
-      "lo": 8,
-      "hi": 28
-     },
-     {
-      "label": "Reb",
-      "proj": 3.6,
-      "lo": 1,
-      "hi": 6
-     },
-     {
-      "label": "Ast",
-      "proj": 4.8,
-      "lo": 2,
-      "hi": 7
-     }
-    ],
-    "games_used": 20,
-    "minutes": 32,
-    "sims": 1000,
-    "opp_factor": 0.99,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 3064290,
