@@ -1,0 +1,425 @@
+{
+ "date": "2026-12-24",
+ "sport": "nfl",
+ "week": 16,
+ "games": 1,
+ "entries": [
+  {
+   "player_id": 4432708,
+   "name": "Marvin Harrison Jr.",
+   "team": "HOU",
+   "team_name": "Texans",
+   "team_color": "#021018",
+   "team_alt": "#eb0028",
+   "opponent": "PHI",
+   "opponent_name": "Eagles",
+   "opponent_color": "#06424d",
+   "position": "WR",
+   "jersey": "18",
+   "home_away": "away",
+   "game_id": "401873140",
+   "game_kind": "Regular season",
+   "tip": "8:15 PM ET",
+   "tip_utc": "2026-12-25T01:15:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 51,
+    "wind": 15,
+    "gust": 29,
+    "rain": 98
+   },
+   "weather_text": "51\u00b0F, wind 15 mph, 98% rain",
+   "arena": "Lincoln Financial Field",
+   "location": "Philadelphia, PA",
+   "local_team": null,
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Hometown game.",
+   "score": 3.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4432708",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 3.8 rec, 45.4 yds, 0.4 TD",
+     "games": [
+      {
+       "date": "2026-12-20",
+       "home": true,
+       "opp": "JAX",
+       "result": "L",
+       "cells": [
+        "4",
+        "5",
+        "58",
+        "1"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "WSH",
+       "result": "L",
+       "cells": [
+        "5",
+        "8",
+        "38",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": false,
+       "opp": "PIT",
+       "result": "L",
+       "cells": [
+        "4",
+        "6",
+        "48",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-29",
+       "home": true,
+       "opp": "BAL",
+       "result": "W",
+       "cells": [
+        "4",
+        "4",
+        "63",
+        "1"
+       ]
+      },
+      {
+       "date": "2026-11-08",
+       "home": false,
+       "opp": "LAC",
+       "result": "W",
+       "cells": [
+        "2",
+        "3",
+        "20",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "PHI",
+     "n": 0,
+     "text": "",
+     "games": [],
+     "note": "No games vs PHI in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "PHI gives up the 2nd-most receiving yards to receivers (163.3 a game, 14 games).",
+     "rec": "PHI gives up the 8th-most catches to receivers (11.5 a game, 14 games)."
+    },
+    "group": "WR",
+    "games": 14,
+    "stats": {
+     "rec_yds": {
+      "value": 163.3,
+      "rank": 2,
+      "of": 32,
+      "color": "green"
+     },
+     "rec": {
+      "value": 11.5,
+      "rank": 8,
+      "of": 32,
+      "color": "green"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 87,
+    "grade": "A",
+    "color": "green",
+    "best": "rec_yds",
+    "note": "PHI gives up the 2nd-most receiving yards to receivers (163.3 a game, 14 games)."
+   },
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 3.2,
+      "lo": 1.8,
+      "hi": 4.5
+     },
+     {
+      "label": "Rec yds",
+      "proj": 40,
+      "lo": 14,
+      "hi": 66
+     }
+    ],
+    "games_used": 7,
+    "sims": 1000,
+    "weather_factor": 0.88,
+    "opp_factor": 1.07,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "birthplace",
+     "confidence": "high",
+     "headline": "Hometown game.",
+     "detail": "Born in Philadelphia, PA, about 4 miles from the stadium.",
+     "sources": [
+      {
+       "label": "Wikidata",
+       "url": "https://www.wikidata.org/wiki/Q1345"
+      }
+     ]
+    }
+   ],
+   "headshot": "img/nfl/players/4432708.png",
+   "team_logo": "img/nfl/teams/HOU.png",
+   "opponent_logo": "img/nfl/teams/PHI.png"
+  },
+  {
+   "player_id": 3929630,
+   "name": "Saquon Barkley",
+   "team": "PHI",
+   "team_name": "Eagles",
+   "team_color": "#06424d",
+   "team_alt": "#000000",
+   "opponent": "HOU",
+   "opponent_name": "Texans",
+   "opponent_color": "#021018",
+   "position": "RB",
+   "jersey": "26",
+   "home_away": "home",
+   "game_id": "401873140",
+   "game_kind": "Regular season",
+   "tip": "8:15 PM ET",
+   "tip_utc": "2026-12-25T01:15:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 51,
+    "wind": 15,
+    "gust": 29,
+    "rain": 98
+   },
+   "weather_text": "51\u00b0F, wind 15 mph, 98% rain",
+   "arena": "Lincoln Financial Field",
+   "location": "Philadelphia, PA",
+   "local_team": null,
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays in Pennsylvania, where he was born.",
+   "score": 1.0,
+   "stats": {},
+   "status_note": "Questionable",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/3929630",
+   "recent": {
+    "cols": [
+     "ATT",
+     "YDS",
+     "TD",
+     "REC",
+     "REC YDS"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 52.4 rush yds, 0.6 TD, 0.8 rec",
+     "games": [
+      {
+       "date": "2026-12-19",
+       "home": true,
+       "opp": "SEA",
+       "result": "L",
+       "cells": [
+        "11",
+        "37",
+        "0",
+        "2",
+        "19"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": true,
+       "opp": "IND",
+       "result": "L",
+       "cells": [
+        "10",
+        "43",
+        "0",
+        "1",
+        "8"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": false,
+       "opp": "ARI",
+       "result": "L",
+       "cells": [
+        "13",
+        "100",
+        "2",
+        "1",
+        "8"
+       ]
+      },
+      {
+       "date": "2026-11-26",
+       "home": false,
+       "opp": "DAL",
+       "result": "W",
+       "cells": [
+        "5",
+        "7",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-22",
+       "home": true,
+       "opp": "PIT",
+       "result": "W",
+       "cells": [
+        "17",
+        "75",
+        "1",
+        "0",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "HOU",
+     "n": 1,
+     "text": "avg 152 rush yds, 1 TD, 1 rec",
+     "games": [
+      {
+       "date": "2022-11-13",
+       "home": true,
+       "opp": "HOU",
+       "result": "W",
+       "cells": [
+        "35",
+        "152",
+        "1",
+        "1",
+        "8"
+       ]
+      }
+     ],
+     "note": "No games vs HOU in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rush_yds": "HOU gives up the 13th-most rushing yards to running backs (94.6 a game, 14 games).",
+     "rec_yds": "HOU gives up the 30th-most receiving yards to running backs (21.1 a game, 14 games)."
+    },
+    "group": "RB",
+    "games": 14,
+    "stats": {
+     "rush_yds": {
+      "value": 94.6,
+      "rank": 13,
+      "of": 32,
+      "color": "yellow"
+     },
+     "rec_yds": {
+      "value": 21.1,
+      "rank": 30,
+      "of": 32,
+      "color": "red"
+     }
+    },
+    "labels": {
+     "rush_yds": "RUSH YDS",
+     "rec_yds": "REC YDS"
+    },
+    "score": 34,
+    "grade": "D",
+    "color": "yellow",
+    "best": "rush_yds",
+    "note": "HOU gives up the 13th-most rushing yards to running backs (94.6 a game, 14 games)."
+   },
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rush yds",
+      "proj": 49,
+      "lo": 0,
+      "hi": 118
+     },
+     {
+      "label": "Rec",
+      "proj": 0.7,
+      "lo": 0.0,
+      "hi": 1.6
+     },
+     {
+      "label": "Rec yds",
+      "proj": 5,
+      "lo": 0,
+      "hi": 14
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 0.88,
+    "opp_factor": 1.04,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "medium",
+     "headline": "Plays in Pennsylvania, where he was born.",
+     "detail": "Born in Coplay, PA. Whether he grew up there is not confirmed.",
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/3929630.png",
+   "team_logo": "img/nfl/teams/PHI.png",
+   "opponent_logo": "img/nfl/teams/HOU.png"
+  }
+ ],
+ "matchups": [
+  {
+   "away": "HOU",
+   "home": "PHI",
+   "tip": "8:15 PM ET",
+   "away_logo": "img/nfl/teams/HOU.png",
+   "home_logo": "img/nfl/teams/PHI.png"
+  }
+ ],
+ "warnings": [
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Hamilton%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Ohio%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Waterloo%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Iowa%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Tuscaloosa%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Pinson%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Dothan%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (Wikidata unavailable (skipped after repeated failures))"
+ ],
+ "generated_at": "2026-12-22T19:58:18+00:00"
+}

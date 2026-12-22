@@ -1,0 +1,667 @@
+{
+ "date": "2026-12-26",
+ "sport": "nfl",
+ "week": 16,
+ "games": 2,
+ "entries": [
+  {
+   "player_id": 2976212,
+   "name": "Stefon Diggs",
+   "team": "WSH",
+   "team_name": "Commanders",
+   "team_color": "#5a1414",
+   "team_alt": "#ffb612",
+   "opponent": "MIN",
+   "opponent_name": "Vikings",
+   "opponent_color": "#4f2683",
+   "position": "WR",
+   "jersey": "3",
+   "home_away": "away",
+   "game_id": "401873147",
+   "game_kind": "Regular season",
+   "tip": "8:00 PM ET",
+   "tip_utc": "2026-12-27T01:00:00+00:00",
+   "weather": {
+    "indoor": true,
+    "roof": "fixed"
+   },
+   "weather_text": "Indoors",
+   "arena": "U.S. Bank Stadium",
+   "location": "Minneapolis, MN",
+   "local_team": {
+    "label": "Gaithersburg, MD",
+    "kind": "birthplace"
+   },
+   "categories": [
+    "Revenge"
+   ],
+   "summary": "Faces the Vikings, who traded him.",
+   "score": 5.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/2976212",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 4.6 rec, 52.6 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-12-20",
+       "home": true,
+       "opp": "ATL",
+       "result": "L",
+       "cells": [
+        "5",
+        "6",
+        "74",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": true,
+       "opp": "HOU",
+       "result": "W",
+       "cells": [
+        "4",
+        "5",
+        "48",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": false,
+       "opp": "TEN",
+       "result": "L",
+       "cells": [
+        "3",
+        "5",
+        "30",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-29",
+       "home": false,
+       "opp": "ARI",
+       "result": "W",
+       "cells": [
+        "7",
+        "7",
+        "66",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-23",
+       "home": true,
+       "opp": "CIN",
+       "result": "W",
+       "cells": [
+        "4",
+        "6",
+        "45",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "MIN",
+     "n": 2,
+     "text": "avg 11 rec, 111 yds, 0 TD",
+     "games": [
+      {
+       "date": "2024-09-22",
+       "home": false,
+       "opp": "MIN",
+       "result": "L",
+       "cells": [
+        "10",
+        "12",
+        "94",
+        "0"
+       ]
+      },
+      {
+       "date": "2022-11-13",
+       "home": true,
+       "opp": "MIN",
+       "result": "L",
+       "cells": [
+        "12",
+        "16",
+        "128",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs MIN in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "MIN gives up the 26th-most receiving yards to receivers (115.4 a game, 14 games).",
+     "rec": "MIN gives up the 22nd-most catches to receivers (8.7 a game, 14 games)."
+    },
+    "group": "WR",
+    "games": 14,
+    "stats": {
+     "rec_yds": {
+      "value": 115.4,
+      "rank": 26,
+      "of": 32,
+      "color": "red"
+     },
+     "rec": {
+      "value": 8.7,
+      "rank": 22,
+      "of": 32,
+      "color": "red"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 26,
+    "grade": "D",
+    "color": "red",
+    "best": "rec",
+    "note": "MIN gives up the 22nd-most catches to receivers (8.7 a game, 14 games)."
+   },
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 4.0,
+      "lo": 2.7,
+      "hi": 6.3
+     },
+     {
+      "label": "Rec yds",
+      "proj": 48,
+      "lo": 22,
+      "hi": 72
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 0.93,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "trade",
+     "confidence": "high",
+     "headline": "Traded by the Vikings.",
+     "detail": "Played for the Vikings in 2019 (17 games).",
+     "how_left": "Acquired WR Stefon Diggs and a 2020 seventh-round pick from the Vikings for the 2020 first, fifth and sixth-round picks and a 2021 fourth-round pick. (Mar 18, 2020)",
+     "sources": [
+      {
+       "label": "ESPN transactions",
+       "url": "https://www.espn.com/nfl/transactions"
+      }
+     ],
+     "when": "2020-03-18"
+    }
+   ],
+   "headshot": "img/nfl/players/2976212.png",
+   "team_logo": "img/nfl/teams/WSH.png",
+   "opponent_logo": "img/nfl/teams/MIN.png"
+  },
+  {
+   "player_id": 2573079,
+   "name": "Carson Wentz",
+   "team": "MIN",
+   "team_name": "Vikings",
+   "team_color": "#4f2683",
+   "team_alt": "#ffc62f",
+   "opponent": "WSH",
+   "opponent_name": "Commanders",
+   "opponent_color": "#5a1414",
+   "position": "QB",
+   "jersey": "11",
+   "home_away": "home",
+   "game_id": "401873147",
+   "game_kind": "Regular season",
+   "tip": "8:00 PM ET",
+   "tip_utc": "2026-12-27T01:00:00+00:00",
+   "weather": {
+    "indoor": true,
+    "roof": "fixed"
+   },
+   "weather_text": "Indoors",
+   "arena": "U.S. Bank Stadium",
+   "location": "Minneapolis, MN",
+   "local_team": null,
+   "categories": [
+    "Revenge"
+   ],
+   "summary": "Faces the Commanders, his former team.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "Questionable",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/2573079",
+   "recent": {
+    "cols": [
+     "C/ATT",
+     "YDS",
+     "TD",
+     "INT",
+     "RUSH"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 77.2 pass yds, 0.6 TD, 0.4 INT",
+     "games": [
+      {
+       "date": "2026-11-22",
+       "home": true,
+       "opp": "SF",
+       "result": "L",
+       "cells": [
+        "3/5",
+        "29",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-09",
+       "home": true,
+       "opp": "BUF",
+       "result": "L",
+       "cells": [
+        "8/25",
+        "81",
+        "0",
+        "2",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-09-27",
+       "home": false,
+       "opp": "TB",
+       "result": "W",
+       "cells": [
+        "0/0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-09-20",
+       "home": false,
+       "opp": "CHI",
+       "result": "W",
+       "cells": [
+        "11/20",
+        "143",
+        "0",
+        "0",
+        "6"
+       ]
+      },
+      {
+       "date": "2026-09-13",
+       "home": true,
+       "opp": "GB",
+       "result": "W",
+       "cells": [
+        "12/19",
+        "133",
+        "3",
+        "0",
+        "-1"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "WSH",
+     "n": 3,
+     "text": "avg 283 pass yds, 2.7 TD, 0.7 INT",
+     "games": [
+      {
+       "date": "2020-09-13",
+       "home": false,
+       "opp": "WSH",
+       "result": "L",
+       "cells": [
+        "24/42",
+        "270",
+        "2",
+        "2",
+        "2"
+       ]
+      },
+      {
+       "date": "2019-12-15",
+       "home": false,
+       "opp": "WSH",
+       "result": "W",
+       "cells": [
+        "30/43",
+        "266",
+        "3",
+        "0",
+        "9"
+       ]
+      },
+      {
+       "date": "2019-09-08",
+       "home": true,
+       "opp": "WSH",
+       "result": "W",
+       "cells": [
+        "28/39",
+        "313",
+        "3",
+        "0",
+        "5"
+       ]
+      }
+     ],
+     "note": "No games vs WSH in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "pass_yds": "WSH gives up the 5th-most passing yards to quarterbacks (235.2 a game, 14 games).",
+     "pass_td": "WSH gives up the 5th-most passing touchdowns to quarterbacks (1.7 a game, 14 games)."
+    },
+    "group": "QB",
+    "games": 14,
+    "stats": {
+     "pass_yds": {
+      "value": 235.2,
+      "rank": 5,
+      "of": 32,
+      "color": "green"
+     },
+     "pass_td": {
+      "value": 1.7,
+      "rank": 5,
+      "of": 32,
+      "color": "green"
+     }
+    },
+    "labels": {
+     "pass_yds": "PASS YDS",
+     "pass_td": "PASS TD"
+    },
+    "score": 87,
+    "grade": "A",
+    "color": "green",
+    "best": "pass_yds",
+    "note": "WSH gives up the 5th-most passing yards to quarterbacks (235.2 a game, 14 games)."
+   },
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Pass yds",
+      "proj": 81,
+      "lo": 0,
+      "hi": 187
+     },
+     {
+      "label": "Pass TD",
+      "proj": 0.6,
+      "lo": 0.0,
+      "hi": 3.7
+     },
+     {
+      "label": "Rush yds",
+      "proj": 1,
+      "lo": 0,
+      "hi": 9
+     }
+    ],
+    "games_used": 5,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 1.08,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "unknown",
+     "confidence": "low",
+     "headline": "Former Commanders player.",
+     "detail": "Played for the Commanders in 2022 (8 games).",
+     "how_left": "Played for the Commanders in 2022 (8 games). No trade or release is in ESPN's log, so how he left is not confirmed. His next signing was with the Rams (Nov 7, 2023).",
+     "sources": [],
+     "when": "2022"
+    }
+   ],
+   "headshot": "img/nfl/players/2573079.png",
+   "team_logo": "img/nfl/teams/MIN.png",
+   "opponent_logo": "img/nfl/teams/WSH.png"
+  },
+  {
+   "player_id": 11252,
+   "name": "Joe Flacco",
+   "team": "CIN",
+   "team_name": "Bengals",
+   "team_color": "#fb4f14",
+   "team_alt": "#000000",
+   "opponent": "IND",
+   "opponent_name": "Colts",
+   "opponent_color": "#003b75",
+   "position": "QB",
+   "jersey": "16",
+   "home_away": "away",
+   "game_id": "401873145",
+   "game_kind": "Regular season",
+   "tip": "4:30 PM ET",
+   "tip_utc": "2026-12-26T21:30:00+00:00",
+   "weather": {
+    "indoor": true,
+    "roof": "retractable"
+   },
+   "weather_text": "Retractable roof, open or closed unknown: not adjusted",
+   "arena": "Lucas Oil Stadium",
+   "location": "Indianapolis, IN",
+   "local_team": null,
+   "categories": [
+    "Revenge"
+   ],
+   "summary": "Faces the Colts, his former team.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/11252",
+   "recent": {
+    "cols": [
+     "C/ATT",
+     "YDS",
+     "TD",
+     "INT",
+     "RUSH"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 7 pass yds, 0 TD, 0 INT",
+     "games": [
+      {
+       "date": "2026-12-20",
+       "home": false,
+       "opp": "CAR",
+       "result": "L",
+       "cells": [
+        "1/3",
+        "12",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": false,
+       "opp": "CLE",
+       "result": "L",
+       "cells": [
+        "1/1",
+        "23",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-15",
+       "home": true,
+       "opp": "PIT",
+       "result": "W",
+       "cells": [
+        "0/0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-10-25",
+       "home": false,
+       "opp": "BAL",
+       "result": "W",
+       "cells": [
+        "0/0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-10-04",
+       "home": true,
+       "opp": "JAX",
+       "result": "L",
+       "cells": [
+        "0/0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "IND",
+     "n": 1,
+     "text": "avg 174 pass yds, 0 TD, 0 INT",
+     "games": [
+      {
+       "date": "2019-10-27",
+       "home": false,
+       "opp": "IND",
+       "result": "L",
+       "cells": [
+        "20/32",
+        "174",
+        "0",
+        "0",
+        "9"
+       ]
+      }
+     ],
+     "note": "No games vs IND in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "pass_yds": "IND gives up the 24th-most passing yards to quarterbacks (187.3 a game, 14 games).",
+     "pass_td": "IND gives up the 17th-most passing touchdowns to quarterbacks (1.3 a game, 14 games)."
+    },
+    "group": "QB",
+    "games": 14,
+    "stats": {
+     "pass_yds": {
+      "value": 187.3,
+      "rank": 24,
+      "of": 32,
+      "color": "red"
+     },
+     "pass_td": {
+      "value": 1.3,
+      "rank": 17,
+      "of": 32,
+      "color": "yellow"
+     }
+    },
+    "labels": {
+     "pass_yds": "PASS YDS",
+     "pass_td": "PASS TD"
+    },
+    "score": 37,
+    "grade": "D",
+    "color": "yellow",
+    "best": "pass_td",
+    "note": "IND gives up the 17th-most passing touchdowns to quarterbacks (1.3 a game, 14 games)."
+   },
+   "career": [],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "unknown",
+     "confidence": "low",
+     "headline": "Former Colts player.",
+     "detail": "Played for the Colts in 2024 (8 games).",
+     "how_left": "Played for the Colts in 2024 (8 games). No trade or release is in ESPN's log, so how he left is not confirmed. His next signing was with the Browns (Apr 22, 2025).",
+     "sources": [],
+     "when": "2024"
+    }
+   ],
+   "headshot": "img/nfl/players/11252.png",
+   "team_logo": "img/nfl/teams/CIN.png",
+   "opponent_logo": "img/nfl/teams/IND.png"
+  }
+ ],
+ "matchups": [
+  {
+   "away": "CIN",
+   "home": "IND",
+   "tip": "4:30 PM ET",
+   "away_logo": "img/nfl/teams/CIN.png",
+   "home_logo": "img/nfl/teams/IND.png"
+  },
+  {
+   "away": "WSH",
+   "home": "MIN",
+   "tip": "8:00 PM ET",
+   "away_logo": "img/nfl/teams/WSH.png",
+   "home_logo": "img/nfl/teams/MIN.png"
+  }
+ ],
+ "warnings": [
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Hamilton%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Ohio%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Waterloo%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Iowa%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Tuscaloosa%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Pinson%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Dothan%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (Wikidata unavailable (skipped after repeated failures))"
+ ],
+ "generated_at": "2026-12-22T20:00:15+00:00"
+}

@@ -1,16 +1,929 @@
 {
- "week": 15,
- "generated_at": "2026-12-22T03:27:59+00:00",
+ "week": 16,
+ "generated_at": "2026-12-22T20:02:23+00:00",
  "games": [
   {
-   "id": "401873139",
-   "date": "2026-12-21",
-   "away": "NE",
-   "home": "KC",
-   "away_logo": "img/nfl/teams/NE.png",
-   "home_logo": "img/nfl/teams/KC.png",
+   "id": "401873140",
+   "date": "2026-12-24",
+   "away": "HOU",
+   "home": "PHI",
+   "away_logo": "img/nfl/teams/HOU.png",
+   "home_logo": "img/nfl/teams/PHI.png",
    "tip": "8:15 PM ET",
-   "tip_utc": "2026-12-22T01:15:00+00:00",
+   "tip_utc": "2026-12-25T01:15:00+00:00",
+   "arena": "Lincoln Financial Field",
+   "location": "Philadelphia, PA",
+   "report": {
+    "indoor": false,
+    "roof": "open",
+    "hours": [
+     {
+      "utc": "2026-12-25T01:00Z",
+      "temp": 51,
+      "feels": 44,
+      "humidity": 84,
+      "rain": 98,
+      "precip_in": 0.18,
+      "wind": 15,
+      "gust": 29,
+      "dir": 322,
+      "dir_txt": "NW",
+      "cloud": 100,
+      "cond": "Rain"
+     },
+     {
+      "utc": "2026-12-25T02:00Z",
+      "temp": 48,
+      "feels": 41,
+      "humidity": 82,
+      "rain": 98,
+      "precip_in": 0.09,
+      "wind": 14,
+      "gust": 30,
+      "dir": 331,
+      "dir_txt": "NNW",
+      "cloud": 100,
+      "cond": "Light rain"
+     },
+     {
+      "utc": "2026-12-25T03:00Z",
+      "temp": 47,
+      "feels": 40,
+      "humidity": 86,
+      "rain": 98,
+      "precip_in": 0.14,
+      "wind": 14,
+      "gust": 32,
+      "dir": 321,
+      "dir_txt": "NW",
+      "cloud": 100,
+      "cond": "Rain"
+     },
+     {
+      "utc": "2026-12-25T04:00Z",
+      "temp": 47,
+      "feels": 40,
+      "humidity": 84,
+      "rain": 98,
+      "precip_in": 0.09,
+      "wind": 11,
+      "gust": 24,
+      "dir": 308,
+      "dir_txt": "NW",
+      "cloud": 100,
+      "cond": "Light rain"
+     }
+    ],
+    "effects": [
+     "Wind of 15 mph. In past games this much wind cut passing about 15%, and our projections trim passing and receiving yards.",
+     "Wet conditions likely. This is not factored into projections: we found no reliable effect to measure."
+    ],
+    "impact": {
+     "pct": 5,
+     "level": "moderate",
+     "drivers": [
+      "wind up to 15 mph",
+      "98% chance of precipitation (not scored)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "401873141",
+   "date": "2026-12-25",
+   "away": "GB",
+   "home": "CHI",
+   "away_logo": "img/nfl/teams/GB.png",
+   "home_logo": "img/nfl/teams/CHI.png",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2026-12-25T18:00:00+00:00",
+   "arena": "Soldier Field",
+   "location": "Chicago, IL",
+   "report": {
+    "indoor": false,
+    "roof": "open",
+    "hours": [
+     {
+      "utc": "2026-12-25T18:00Z",
+      "temp": 33,
+      "feels": 22,
+      "humidity": 49,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 14,
+      "gust": 31,
+      "dir": 218,
+      "dir_txt": "SW",
+      "cloud": 100,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-12-25T19:00Z",
+      "temp": 35,
+      "feels": 24,
+      "humidity": 48,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 13,
+      "gust": 32,
+      "dir": 224,
+      "dir_txt": "SW",
+      "cloud": 100,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-12-25T20:00Z",
+      "temp": 36,
+      "feels": 25,
+      "humidity": 49,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 14,
+      "gust": 32,
+      "dir": 218,
+      "dir_txt": "SW",
+      "cloud": 14,
+      "cond": "Clear"
+     },
+     {
+      "utc": "2026-12-25T21:00Z",
+      "temp": 37,
+      "feels": 25,
+      "humidity": 52,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 15,
+      "gust": 35,
+      "dir": 215,
+      "dir_txt": "SW",
+      "cloud": 16,
+      "cond": "Clear"
+     }
+    ],
+    "effects": [
+     "Breezy (14 mph). A small trim is applied to passing and receiving projections.",
+     "Cold (33\u00b0F). Passing projections are trimmed slightly."
+    ],
+    "impact": {
+     "pct": 10,
+     "level": "moderate",
+     "drivers": [
+      "wind up to 15 mph",
+      "cold, down to 33\u00b0F"
+     ]
+    }
+   }
+  },
+  {
+   "id": "401873142",
+   "date": "2026-12-25",
+   "away": "BUF",
+   "home": "DEN",
+   "away_logo": "img/nfl/teams/BUF.png",
+   "home_logo": "img/nfl/teams/DEN.png",
+   "tip": "4:30 PM ET",
+   "tip_utc": "2026-12-25T21:30:00+00:00",
+   "arena": "Empower Field at Mile High",
+   "location": "Denver, CO",
+   "report": {
+    "indoor": false,
+    "roof": "open",
+    "hours": [
+     {
+      "utc": "2026-12-25T21:00Z",
+      "temp": 48,
+      "feels": 40,
+      "humidity": 25,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 6,
+      "gust": 7,
+      "dir": 144,
+      "dir_txt": "SE",
+      "cloud": 6,
+      "cond": "Clear"
+     },
+     {
+      "utc": "2026-12-25T22:00Z",
+      "temp": 47,
+      "feels": 39,
+      "humidity": 27,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 5,
+      "gust": 9,
+      "dir": 162,
+      "dir_txt": "SSE",
+      "cloud": 100,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-12-25T23:00Z",
+      "temp": 45,
+      "feels": 38,
+      "humidity": 30,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 3,
+      "gust": 4,
+      "dir": 168,
+      "dir_txt": "SSE",
+      "cloud": 100,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-12-26T00:00Z",
+      "temp": 43,
+      "feels": 36,
+      "humidity": 35,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 3,
+      "gust": 3,
+      "dir": 129,
+      "dir_txt": "SE",
+      "cloud": 92,
+      "cond": "Overcast"
+     }
+    ],
+    "effects": [
+     "No weather concerns. Nothing is adjusted in the projections."
+    ],
+    "impact": {
+     "pct": 0,
+     "level": "none",
+     "drivers": []
+    }
+   }
+  },
+  {
+   "id": "401873143",
+   "date": "2026-12-25",
+   "away": "LAR",
+   "home": "SEA",
+   "away_logo": "img/nfl/teams/LAR.png",
+   "home_logo": "img/nfl/teams/SEA.png",
+   "tip": "8:15 PM ET",
+   "tip_utc": "2026-12-26T01:15:00+00:00",
+   "arena": "Lumen Field",
+   "location": "Seattle, WA",
+   "report": {
+    "indoor": false,
+    "roof": "open",
+    "hours": [
+     {
+      "utc": "2026-12-26T01:00Z",
+      "temp": 42,
+      "feels": 38,
+      "humidity": 90,
+      "rain": 14,
+      "precip_in": 0.0,
+      "wind": 3,
+      "gust": 3,
+      "dir": 153,
+      "dir_txt": "SSE",
+      "cloud": 100,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-12-26T02:00Z",
+      "temp": 41,
+      "feels": 37,
+      "humidity": 90,
+      "rain": 14,
+      "precip_in": 0.0,
+      "wind": 4,
+      "gust": 2,
+      "dir": 173,
+      "dir_txt": "S",
+      "cloud": 100,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-12-26T03:00Z",
+      "temp": 41,
+      "feels": 36,
+      "humidity": 92,
+      "rain": 14,
+      "precip_in": 0.0,
+      "wind": 4,
+      "gust": 3,
+      "dir": 170,
+      "dir_txt": "S",
+      "cloud": 12,
+      "cond": "Clear"
+     },
+     {
+      "utc": "2026-12-26T04:00Z",
+      "temp": 40,
+      "feels": 36,
+      "humidity": 94,
+      "rain": 14,
+      "precip_in": 0.0,
+      "wind": 3,
+      "gust": 2,
+      "dir": 188,
+      "dir_txt": "S",
+      "cloud": 12,
+      "cond": "Clear"
+     }
+    ],
+    "effects": [
+     "No weather concerns. Nothing is adjusted in the projections."
+    ],
+    "impact": {
+     "pct": 0,
+     "level": "none",
+     "drivers": []
+    }
+   }
+  },
+  {
+   "id": "401873145",
+   "date": "2026-12-26",
+   "away": "CIN",
+   "home": "IND",
+   "away_logo": "img/nfl/teams/CIN.png",
+   "home_logo": "img/nfl/teams/IND.png",
+   "tip": "4:30 PM ET",
+   "tip_utc": "2026-12-26T21:30:00+00:00",
+   "arena": "Lucas Oil Stadium",
+   "location": "Indianapolis, IN",
+   "report": {
+    "indoor": false,
+    "roof": "retractable",
+    "hours": [
+     {
+      "utc": "2026-12-26T21:00Z",
+      "temp": 47,
+      "feels": 40,
+      "humidity": 63,
+      "rain": 5,
+      "precip_in": 0.0,
+      "wind": 8,
+      "gust": 17,
+      "dir": 230,
+      "dir_txt": "SW",
+      "cloud": 100,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-12-26T22:00Z",
+      "temp": 46,
+      "feels": 39,
+      "humidity": 67,
+      "rain": 5,
+      "precip_in": 0.0,
+      "wind": 7,
+      "gust": 16,
+      "dir": 228,
+      "dir_txt": "SW",
+      "cloud": 100,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-12-26T23:00Z",
+      "temp": 45,
+      "feels": 39,
+      "humidity": 72,
+      "rain": 5,
+      "precip_in": 0.0,
+      "wind": 6,
+      "gust": 16,
+      "dir": 222,
+      "dir_txt": "SW",
+      "cloud": 100,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-12-27T00:00Z",
+      "temp": 44,
+      "feels": 40,
+      "humidity": 75,
+      "rain": 5,
+      "precip_in": 0.0,
+      "wind": 4,
+      "gust": 14,
+      "dir": 213,
+      "dir_txt": "SSW",
+      "cloud": 100,
+      "cond": "Overcast"
+     }
+    ],
+    "effects": [
+     "Retractable roof. The home team decides whether to open it close to kickoff, and it is not announced ahead of time. These readings are what the weather is outside; nothing is adjusted in the projections."
+    ],
+    "impact": {
+     "pct": 0,
+     "level": "roof",
+     "drivers": []
+    },
+    "if_open": {
+     "pct": 1,
+     "level": "minor",
+     "drivers": [
+      "wind up to 8 mph"
+     ]
+    }
+   }
+  },
+  {
+   "id": "401873147",
+   "date": "2026-12-26",
+   "away": "WSH",
+   "home": "MIN",
+   "away_logo": "img/nfl/teams/WSH.png",
+   "home_logo": "img/nfl/teams/MIN.png",
+   "tip": "8:00 PM ET",
+   "tip_utc": "2026-12-27T01:00:00+00:00",
+   "arena": "U.S. Bank Stadium",
+   "location": "Minneapolis, MN",
+   "report": {
+    "indoor": true,
+    "roof": "fixed",
+    "hours": [],
+    "effects": [],
+    "impact": {
+     "pct": 0,
+     "level": "none",
+     "drivers": []
+    }
+   }
+  },
+  {
+   "id": "401873146",
+   "date": "2026-12-27",
+   "away": "TB",
+   "home": "ATL",
+   "away_logo": "img/nfl/teams/TB.png",
+   "home_logo": "img/nfl/teams/ATL.png",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2026-12-27T18:00:00+00:00",
+   "arena": "Mercedes-Benz Stadium",
+   "location": "Atlanta, GA",
+   "report": {
+    "indoor": false,
+    "roof": "retractable",
+    "hours": [
+     {
+      "utc": "2026-12-27T18:00Z",
+      "temp": 56,
+      "feels": 49,
+      "humidity": 56,
+      "rain": 33,
+      "precip_in": 0.0,
+      "wind": 10,
+      "gust": 20,
+      "dir": 218,
+      "dir_txt": "SW",
+      "cloud": 40,
+      "cond": "Mostly clear"
+     },
+     {
+      "utc": "2026-12-27T19:00Z",
+      "temp": 56,
+      "feels": 51,
+      "humidity": 59,
+      "rain": 18,
+      "precip_in": 0.0,
+      "wind": 9,
+      "gust": 21,
+      "dir": 227,
+      "dir_txt": "SW",
+      "cloud": 50,
+      "cond": "Partly cloudy"
+     },
+     {
+      "utc": "2026-12-27T20:00Z",
+      "temp": 56,
+      "feels": 51,
+      "humidity": 65,
+      "rain": 18,
+      "precip_in": 0.0,
+      "wind": 8,
+      "gust": 22,
+      "dir": 241,
+      "dir_txt": "WSW",
+      "cloud": 62,
+      "cond": "Partly cloudy"
+     },
+     {
+      "utc": "2026-12-27T21:00Z",
+      "temp": 55,
+      "feels": 50,
+      "humidity": 71,
+      "rain": 18,
+      "precip_in": 0.0,
+      "wind": 7,
+      "gust": 23,
+      "dir": 254,
+      "dir_txt": "WSW",
+      "cloud": 68,
+      "cond": "Partly cloudy"
+     }
+    ],
+    "effects": [
+     "Retractable roof. The home team decides whether to open it close to kickoff, and it is not announced ahead of time. These readings are what the weather is outside; nothing is adjusted in the projections."
+    ],
+    "impact": {
+     "pct": 0,
+     "level": "roof",
+     "drivers": []
+    },
+    "if_open": {
+     "pct": 2,
+     "level": "minor",
+     "drivers": [
+      "wind up to 10 mph"
+     ]
+    }
+   }
+  },
+  {
+   "id": "401873150",
+   "date": "2026-12-27",
+   "away": "LAC",
+   "home": "MIA",
+   "away_logo": "img/nfl/teams/LAC.png",
+   "home_logo": "img/nfl/teams/MIA.png",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2026-12-27T18:00:00+00:00",
+   "arena": "Hard Rock Stadium",
+   "location": "Miami Gardens, FL",
+   "report": {
+    "indoor": false,
+    "roof": "open",
+    "hours": [
+     {
+      "utc": "2026-12-27T18:00Z",
+      "temp": 80,
+      "feels": 84,
+      "humidity": 65,
+      "rain": 17,
+      "precip_in": 0.0,
+      "wind": 6,
+      "gust": 5,
+      "dir": 50,
+      "dir_txt": "NE",
+      "cloud": 79,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-12-27T19:00Z",
+      "temp": 80,
+      "feels": 83,
+      "humidity": 65,
+      "rain": 16,
+      "precip_in": 0.01,
+      "wind": 6,
+      "gust": 5,
+      "dir": 44,
+      "dir_txt": "NE",
+      "cloud": 88,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-12-27T20:00Z",
+      "temp": 79,
+      "feels": 82,
+      "humidity": 66,
+      "rain": 16,
+      "precip_in": 0.01,
+      "wind": 7,
+      "gust": 6,
+      "dir": 37,
+      "dir_txt": "NE",
+      "cloud": 95,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-12-27T21:00Z",
+      "temp": 78,
+      "feels": 82,
+      "humidity": 68,
+      "rain": 16,
+      "precip_in": 0.01,
+      "wind": 7,
+      "gust": 8,
+      "dir": 29,
+      "dir_txt": "NNE",
+      "cloud": 98,
+      "cond": "Overcast"
+     }
+    ],
+    "effects": [
+     "No weather concerns. Nothing is adjusted in the projections."
+    ],
+    "impact": {
+     "pct": 0,
+     "level": "none",
+     "drivers": []
+    }
+   }
+  },
+  {
+   "id": "401873148",
+   "date": "2026-12-27",
+   "away": "ARI",
+   "home": "NO",
+   "away_logo": "img/nfl/teams/ARI.png",
+   "home_logo": "img/nfl/teams/NO.png",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2026-12-27T18:00:00+00:00",
+   "arena": "Caesars Superdome",
+   "location": "New Orleans, LA",
+   "report": {
+    "indoor": true,
+    "roof": "fixed",
+    "hours": [],
+    "effects": [],
+    "impact": {
+     "pct": 0,
+     "level": "none",
+     "drivers": []
+    }
+   }
+  },
+  {
+   "id": "401873151",
+   "date": "2026-12-27",
+   "away": "NE",
+   "home": "NYJ",
+   "away_logo": "img/nfl/teams/NE.png",
+   "home_logo": "img/nfl/teams/NYJ.png",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2026-12-27T18:00:00+00:00",
+   "arena": "MetLife Stadium",
+   "location": "East Rutherford, NJ",
+   "report": {
+    "indoor": false,
+    "roof": "open",
+    "hours": [
+     {
+      "utc": "2026-12-27T18:00Z",
+      "temp": 49,
+      "feels": 44,
+      "humidity": 55,
+      "rain": 3,
+      "precip_in": 0.0,
+      "wind": 3,
+      "gust": 5,
+      "dir": 235,
+      "dir_txt": "SW",
+      "cloud": 100,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-12-27T19:00Z",
+      "temp": 49,
+      "feels": 44,
+      "humidity": 54,
+      "rain": 12,
+      "precip_in": 0.0,
+      "wind": 2,
+      "gust": 4,
+      "dir": 204,
+      "dir_txt": "SSW",
+      "cloud": 100,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-12-27T20:00Z",
+      "temp": 49,
+      "feels": 44,
+      "humidity": 54,
+      "rain": 12,
+      "precip_in": 0.0,
+      "wind": 3,
+      "gust": 4,
+      "dir": 157,
+      "dir_txt": "SSE",
+      "cloud": 100,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-12-27T21:00Z",
+      "temp": 49,
+      "feels": 43,
+      "humidity": 55,
+      "rain": 12,
+      "precip_in": 0.0,
+      "wind": 4,
+      "gust": 5,
+      "dir": 139,
+      "dir_txt": "SE",
+      "cloud": 100,
+      "cond": "Overcast"
+     }
+    ],
+    "effects": [
+     "No weather concerns. Nothing is adjusted in the projections."
+    ],
+    "impact": {
+     "pct": 0,
+     "level": "none",
+     "drivers": []
+    }
+   }
+  },
+  {
+   "id": "401873144",
+   "date": "2026-12-27",
+   "away": "CAR",
+   "home": "PIT",
+   "away_logo": "img/nfl/teams/CAR.png",
+   "home_logo": "img/nfl/teams/PIT.png",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2026-12-27T18:00:00+00:00",
+   "arena": "Acrisure Stadium",
+   "location": "Pittsburgh, PA",
+   "report": {
+    "indoor": false,
+    "roof": "open",
+    "hours": [
+     {
+      "utc": "2026-12-27T18:00Z",
+      "temp": 40,
+      "feels": 35,
+      "humidity": 94,
+      "rain": 19,
+      "precip_in": 0.07,
+      "wind": 6,
+      "gust": 14,
+      "dir": 56,
+      "dir_txt": "NE",
+      "cloud": 100,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-12-27T19:00Z",
+      "temp": 40,
+      "feels": 35,
+      "humidity": 94,
+      "rain": 20,
+      "precip_in": 0.06,
+      "wind": 5,
+      "gust": 12,
+      "dir": 52,
+      "dir_txt": "NE",
+      "cloud": 100,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-12-27T20:00Z",
+      "temp": 40,
+      "feels": 36,
+      "humidity": 95,
+      "rain": 20,
+      "precip_in": 0.06,
+      "wind": 4,
+      "gust": 10,
+      "dir": 47,
+      "dir_txt": "NE",
+      "cloud": 100,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-12-27T21:00Z",
+      "temp": 40,
+      "feels": 36,
+      "humidity": 95,
+      "rain": 20,
+      "precip_in": 0.06,
+      "wind": 3,
+      "gust": 8,
+      "dir": 39,
+      "dir_txt": "NE",
+      "cloud": 100,
+      "cond": "Overcast"
+     }
+    ],
+    "effects": [
+     "Wet conditions likely. This is not factored into projections: we found no reliable effect to measure."
+    ],
+    "impact": {
+     "pct": 0,
+     "level": "none",
+     "drivers": []
+    }
+   }
+  },
+  {
+   "id": "401873149",
+   "date": "2026-12-27",
+   "away": "CLE",
+   "home": "BAL",
+   "away_logo": "img/nfl/teams/CLE.png",
+   "home_logo": "img/nfl/teams/BAL.png",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2026-12-27T18:00:00+00:00",
+   "arena": "M&T Bank Stadium",
+   "location": "Baltimore, MD",
+   "report": {
+    "indoor": false,
+    "roof": "open",
+    "hours": [
+     {
+      "utc": "2026-12-27T18:00Z",
+      "temp": 50,
+      "feels": 43,
+      "humidity": 56,
+      "rain": 7,
+      "precip_in": 0.0,
+      "wind": 7,
+      "gust": 11,
+      "dir": 128,
+      "dir_txt": "SE",
+      "cloud": 98,
+      "cond": "Overcast"
+     },
+     {
+      "utc": "2026-12-27T19:00Z",
+      "temp": 49,
+      "feels": 43,
+      "humidity": 58,
+      "rain": 25,
+      "precip_in": 0.0,
+      "wind": 8,
+      "gust": 12,
+      "dir": 126,
+      "dir_txt": "SE",
+      "cloud": 66,
+      "cond": "Partly cloudy"
+     },
+     {
+      "utc": "2026-12-27T20:00Z",
+      "temp": 48,
+      "feels": 42,
+      "humidity": 61,
+      "rain": 25,
+      "precip_in": 0.0,
+      "wind": 8,
+      "gust": 13,
+      "dir": 127,
+      "dir_txt": "SE",
+      "cloud": 23,
+      "cond": "Mostly clear"
+     },
+     {
+      "utc": "2026-12-27T21:00Z",
+      "temp": 48,
+      "feels": 41,
+      "humidity": 64,
+      "rain": 25,
+      "precip_in": 0.0,
+      "wind": 8,
+      "gust": 15,
+      "dir": 131,
+      "dir_txt": "SE",
+      "cloud": 2,
+      "cond": "Clear"
+     }
+    ],
+    "effects": [
+     "No weather concerns. Nothing is adjusted in the projections."
+    ],
+    "impact": {
+     "pct": 2,
+     "level": "minor",
+     "drivers": [
+      "wind up to 8 mph"
+     ]
+    }
+   }
+  },
+  {
+   "id": "401873152",
+   "date": "2026-12-27",
+   "away": "TEN",
+   "home": "LV",
+   "away_logo": "img/nfl/teams/TEN.png",
+   "home_logo": "img/nfl/teams/LV.png",
+   "tip": "4:05 PM ET",
+   "tip_utc": "2026-12-27T21:05:00+00:00",
+   "arena": "Allegiant Stadium",
+   "location": "Las Vegas, NV",
+   "report": {
+    "indoor": true,
+    "roof": "fixed",
+    "hours": [],
+    "effects": [],
+    "impact": {
+     "pct": 0,
+     "level": "none",
+     "drivers": []
+    }
+   }
+  },
+  {
+   "id": "401873153",
+   "date": "2026-12-27",
+   "away": "SF",
+   "home": "KC",
+   "away_logo": "img/nfl/teams/SF.png",
+   "home_logo": "img/nfl/teams/KC.png",
+   "tip": "4:25 PM ET",
+   "tip_utc": "2026-12-27T21:25:00+00:00",
    "arena": "Arrowhead Stadium",
    "location": "Kansas City, MO",
    "report": {
@@ -18,71 +931,181 @@
     "roof": "open",
     "hours": [
      {
-      "utc": "2026-12-22T01:00Z",
-      "temp": 56,
-      "feels": 47,
-      "humidity": 74,
+      "utc": "2026-12-27T21:00Z",
+      "temp": 44,
+      "feels": 37,
+      "humidity": 66,
       "rain": 0,
       "precip_in": 0.0,
-      "wind": 20,
-      "gust": 47,
-      "dir": 177,
-      "dir_txt": "S",
-      "cloud": 8,
-      "cond": "Clear"
-     },
-     {
-      "utc": "2026-12-22T02:00Z",
-      "temp": 56,
-      "feels": 47,
-      "humidity": 83,
-      "rain": 0,
-      "precip_in": 0.0,
-      "wind": 20,
-      "gust": 40,
-      "dir": 182,
-      "dir_txt": "S",
-      "cloud": 77,
+      "wind": 7,
+      "gust": 9,
+      "dir": 298,
+      "dir_txt": "WNW",
+      "cloud": 79,
       "cond": "Partly cloudy"
      },
      {
-      "utc": "2026-12-22T03:00Z",
-      "temp": 56,
-      "feels": 49,
-      "humidity": 85,
+      "utc": "2026-12-27T22:00Z",
+      "temp": 42,
+      "feels": 36,
+      "humidity": 71,
       "rain": 0,
       "precip_in": 0.0,
-      "wind": 17,
-      "gust": 30,
-      "dir": 186,
-      "dir_txt": "S",
+      "wind": 6,
+      "gust": 8,
+      "dir": 310,
+      "dir_txt": "NW",
+      "cloud": 66,
+      "cond": "Partly cloudy"
+     },
+     {
+      "utc": "2026-12-27T23:00Z",
+      "temp": 39,
+      "feels": 33,
+      "humidity": 79,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 5,
+      "gust": 7,
+      "dir": 329,
+      "dir_txt": "NNW",
+      "cloud": 52,
+      "cond": "Partly cloudy"
+     },
+     {
+      "utc": "2026-12-28T00:00Z",
+      "temp": 36,
+      "feels": 31,
+      "humidity": 86,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 5,
+      "gust": 6,
+      "dir": 347,
+      "dir_txt": "NNW",
+      "cloud": 39,
+      "cond": "Mostly clear"
+     }
+    ],
+    "effects": [
+     "No weather concerns. Nothing is adjusted in the projections."
+    ],
+    "impact": {
+     "pct": 3,
+     "level": "minor",
+     "drivers": [
+      "cold, down to 36\u00b0F"
+     ]
+    }
+   }
+  },
+  {
+   "id": "401873154",
+   "date": "2026-12-27",
+   "away": "JAX",
+   "home": "DAL",
+   "away_logo": "img/nfl/teams/JAX.png",
+   "home_logo": "img/nfl/teams/DAL.png",
+   "tip": "8:20 PM ET",
+   "tip_utc": "2026-12-28T01:20:00+00:00",
+   "arena": "AT&T Stadium",
+   "location": "Arlington, TX",
+   "report": {
+    "indoor": false,
+    "roof": "retractable",
+    "hours": [
+     {
+      "utc": "2026-12-28T01:00Z",
+      "temp": 57,
+      "feels": 50,
+      "humidity": 32,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 6,
+      "gust": 13,
+      "dir": 58,
+      "dir_txt": "ENE",
       "cloud": 23,
       "cond": "Mostly clear"
      },
      {
-      "utc": "2026-12-22T04:00Z",
-      "temp": 57,
-      "feels": 52,
-      "humidity": 86,
+      "utc": "2026-12-28T02:00Z",
+      "temp": 56,
+      "feels": 49,
+      "humidity": 35,
       "rain": 0,
       "precip_in": 0.0,
-      "wind": 16,
-      "gust": 37,
-      "dir": 198,
-      "dir_txt": "SSW",
-      "cloud": 100,
-      "cond": "Overcast"
+      "wind": 6,
+      "gust": 14,
+      "dir": 62,
+      "dir_txt": "ENE",
+      "cloud": 10,
+      "cond": "Clear"
+     },
+     {
+      "utc": "2026-12-28T03:00Z",
+      "temp": 55,
+      "feels": 48,
+      "humidity": 37,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 6,
+      "gust": 14,
+      "dir": 67,
+      "dir_txt": "ENE",
+      "cloud": 0,
+      "cond": "Clear"
+     },
+     {
+      "utc": "2026-12-28T04:00Z",
+      "temp": 54,
+      "feels": 47,
+      "humidity": 39,
+      "rain": 0,
+      "precip_in": 0.0,
+      "wind": 5,
+      "gust": 14,
+      "dir": 71,
+      "dir_txt": "ENE",
+      "cloud": 0,
+      "cond": "Clear"
      }
     ],
     "effects": [
-     "Wind of 20 mph. In past games this much wind cut passing about 15%, and our projections trim passing and receiving yards."
+     "Retractable roof. The home team decides whether to open it close to kickoff, and it is not announced ahead of time. These readings are what the weather is outside; nothing is adjusted in the projections."
     ],
     "impact": {
-     "pct": 12,
-     "level": "strong",
-     "drivers": [
-      "wind up to 20 mph"
-     ]
+     "pct": 0,
+     "level": "roof",
+     "drivers": []
+    },
+    "if_open": {
+     "pct": 0,
+     "level": "none",
+     "drivers": []
+    }
+   }
+  },
+  {
+   "id": "401873155",
+   "date": "2026-12-28",
+   "away": "NYG",
+   "home": "DET",
+   "away_logo": "img/nfl/teams/NYG.png",
+   "home_logo": "img/nfl/teams/DET.png",
+   "tip": "8:15 PM ET",
+   "tip_utc": "2026-12-29T01:15:00+00:00",
+   "arena": "Ford Field",
+   "location": "Detroit, MI",
+   "report": {
+    "indoor": true,
+    "roof": "fixed",
+    "hours": [],
+    "effects": [],
+    "impact": {
+     "pct": 0,
+     "level": "none",
+     "drivers": []
     }
    }
   }
