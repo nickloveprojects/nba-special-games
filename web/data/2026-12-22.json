@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "generated_at": "2026-12-22T03:26:47Z",
+ "generated_at": "2026-12-22T19:53:21Z",
  "season": "2026-27",
  "games": 3,
  "entries": [
@@ -234,7 +234,7 @@
    "matchup": {
     "notes": {
      "pts": "DAL gives up the 19th-most points to forwards (40.9 a game, 27 games).",
-     "reb": "DAL gives up the 23rd-most rebounds to forwards (16.7 a game, 27 games).",
+     "reb": "DAL gives up the 24th-most rebounds to forwards (16.7 a game, 27 games).",
      "ast": "DAL gives up the 18th-most assists to forwards (7.9 a game, 27 games)."
     },
     "group": "F",
@@ -248,7 +248,7 @@
      },
      "reb": {
       "value": 16.7,
-      "rank": 23,
+      "rank": 24,
       "of": 30,
       "color": "red"
      },
@@ -259,9 +259,9 @@
       "color": "yellow"
      }
     },
-    "score": 34,
+    "score": 33,
     "grade": "D",
-    "color": "yellow",
+    "color": "red",
     "best": "ast",
     "note": "DAL gives up the 18th-most assists to forwards (7.9 a game, 27 games)."
    },
@@ -1063,7 +1063,7 @@
     "games_used": 20,
     "minutes": 30,
     "sims": 1000,
-    "opp_factor": 1.0,
+    "opp_factor": 1.01,
     "locked": false
    }
   },
@@ -1108,11 +1108,11 @@
    "score": 30,
    "local_team": null,
    "stats": {
-    "gp": 15,
-    "min": 27.8,
-    "pts": 28.7,
-    "reb": 3.7,
-    "ast": 4.0
+    "gp": 16,
+    "min": 28.0,
+    "pts": 28.9,
+    "reb": 3.6,
+    "ast": 4.1
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/3975",
    "recent": {
@@ -1324,8 +1324,12 @@
     "best": "reb",
     "note": "DAL gives up the 5th-most rebounds to guards (16.3 a game, 27 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Day-To-Day",
+    "note": "Curry (elbow) is questionable to face the Mavs on Tuesday.",
+    "date": "2026-12-22T15:02Z"
+   },
+   "status_note": "Day-To-Day",
    "career": [],
    "projection": {
     "lines": [
@@ -1416,11 +1420,11 @@
    "score": 24.58,
    "local_team": null,
    "stats": {
-    "gp": 20,
-    "min": 15.7,
+    "gp": 21,
+    "min": 15.9,
     "pts": 11.0,
     "reb": 2.0,
-    "ast": 2.1
+    "ast": 2.0
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4397040",
    "recent": {
@@ -1736,16 +1740,16 @@
    "opponent_logo": "img/teams/OKC.png",
    "matchup": {
     "notes": {
-     "pts": "OKC gives up the 27th-most points to guards (52.0 a game, 28 games).",
+     "pts": "OKC gives up the 26th-most points to guards (52.0 a game, 28 games).",
      "reb": "OKC gives up the 22nd-most rebounds to guards (13.9 a game, 28 games).",
-     "ast": "OKC gives up the 24th-most assists to guards (14.1 a game, 28 games)."
+     "ast": "OKC gives up the 25th-most assists to guards (14.1 a game, 28 games)."
     },
     "group": "G",
     "games": 28,
     "stats": {
      "pts": {
       "value": 52.0,
-      "rank": 27,
+      "rank": 26,
       "of": 30,
       "color": "red"
      },
@@ -1757,7 +1761,7 @@
      },
      "ast": {
       "value": 14.1,
-      "rank": 24,
+      "rank": 25,
       "of": 30,
       "color": "red"
      }
@@ -1988,8 +1992,8 @@
    "opponent_logo": "img/teams/DAL.png",
    "matchup": {
     "notes": {
-     "pts": "DAL gives up the 26th-most points to centers (12.7 a game, 27 games).",
-     "reb": "DAL gives up the 18th-most rebounds to centers (9.8 a game, 27 games).",
+     "pts": "DAL gives up the 25th-most points to centers (12.7 a game, 27 games).",
+     "reb": "DAL gives up the 16th-most rebounds to centers (9.8 a game, 27 games).",
      "ast": "DAL gives up the 18th-most assists to centers (2.8 a game, 27 games)."
     },
     "group": "C",
@@ -1997,13 +2001,13 @@
     "stats": {
      "pts": {
       "value": 12.7,
-      "rank": 26,
+      "rank": 25,
       "of": 30,
       "color": "red"
      },
      "reb": {
       "value": 9.8,
-      "rank": 18,
+      "rank": 16,
       "of": 30,
       "color": "yellow"
      },
@@ -2014,11 +2018,11 @@
       "color": "yellow"
      }
     },
-    "score": 32,
+    "score": 36,
     "grade": "D",
-    "color": "red",
+    "color": "yellow",
     "best": "reb",
-    "note": "DAL gives up the 18th-most rebounds to centers (9.8 a game, 27 games)."
+    "note": "DAL gives up the 16th-most rebounds to centers (9.8 a game, 27 games)."
    },
    "injury": {
     "status": "Out",

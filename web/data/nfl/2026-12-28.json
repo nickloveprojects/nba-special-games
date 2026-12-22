@@ -1,0 +1,603 @@
+{
+ "date": "2026-12-28",
+ "sport": "nfl",
+ "week": 16,
+ "games": 1,
+ "entries": [
+  {
+   "player_id": 4429148,
+   "name": "Theo Johnson",
+   "team": "NYG",
+   "team_name": "Giants",
+   "team_color": "#003c7f",
+   "team_alt": "#c9243f",
+   "opponent": "DET",
+   "opponent_name": "Lions",
+   "opponent_color": "#0076b6",
+   "position": "TE",
+   "jersey": "84",
+   "home_away": "away",
+   "game_id": "401873155",
+   "game_kind": "Regular season",
+   "tip": "8:15 PM ET",
+   "tip_utc": "2026-12-29T01:15:00+00:00",
+   "weather": {
+    "indoor": true,
+    "roof": "fixed"
+   },
+   "weather_text": "Indoors",
+   "arena": "Ford Field",
+   "location": "Detroit, MI",
+   "local_team": null,
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Hometown game.",
+   "score": 3.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4429148",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 0.8 rec, 11.6 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-12-20",
+       "home": true,
+       "opp": "CLE",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-22",
+       "home": true,
+       "opp": "JAX",
+       "result": "W",
+       "cells": [
+        "1",
+        "1",
+        "15",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-12",
+       "home": true,
+       "opp": "WSH",
+       "result": "L",
+       "cells": [
+        "1",
+        "3",
+        "8",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-08",
+       "home": false,
+       "opp": "PHI",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-10-11",
+       "home": false,
+       "opp": "WSH",
+       "result": "T",
+       "cells": [
+        "2",
+        "3",
+        "35",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "DET",
+     "n": 1,
+     "text": "avg 3 rec, 77 yds, 0 TD",
+     "games": [
+      {
+       "date": "2025-11-23",
+       "home": false,
+       "opp": "DET",
+       "result": "L",
+       "cells": [
+        "3",
+        "5",
+        "77",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs DET in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "DET gives up the 3rd-most receiving yards to tight ends (64 a game, 14 games).",
+     "rec": "DET gives up the 2nd-most catches to tight ends (6.4 a game, 14 games)."
+    },
+    "group": "TE",
+    "games": 14,
+    "stats": {
+     "rec_yds": {
+      "value": 64.0,
+      "rank": 3,
+      "of": 32,
+      "color": "green"
+     },
+     "rec": {
+      "value": 6.4,
+      "rank": 2,
+      "of": 32,
+      "color": "green"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 95,
+    "grade": "A",
+    "color": "green",
+    "best": "rec",
+    "note": "DET gives up the 2nd-most catches to tight ends (6.4 a game, 14 games)."
+   },
+   "career": [
+    {
+     "label": "Hometown games",
+     "text": " In his hometown area: 1 time (avg 3 rec, 77 yds, 0 TD).",
+     "scope": "since 2024"
+    }
+   ],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "birthplace",
+     "confidence": "high",
+     "headline": "Hometown game.",
+     "detail": "Born in Windsor, ON, about 2 miles from the stadium.",
+     "sources": [
+      {
+       "label": "Wikidata",
+       "url": "https://www.wikidata.org/wiki/Q182625"
+      }
+     ]
+    }
+   ],
+   "headshot": "img/nfl/players/4429148.png",
+   "team_logo": "img/nfl/teams/NYG.png",
+   "opponent_logo": "img/nfl/teams/DET.png"
+  },
+  {
+   "player_id": 5123663,
+   "name": "Isaac TeSlaa",
+   "team": "DET",
+   "team_name": "Lions",
+   "team_color": "#0076b6",
+   "team_alt": "#bbbbbb",
+   "opponent": "NYG",
+   "opponent_name": "Giants",
+   "opponent_color": "#003c7f",
+   "position": "WR",
+   "jersey": "18",
+   "home_away": "home",
+   "game_id": "401873155",
+   "game_kind": "Regular season",
+   "tip": "8:15 PM ET",
+   "tip_utc": "2026-12-29T01:15:00+00:00",
+   "weather": {
+    "indoor": true,
+    "roof": "fixed"
+   },
+   "weather_text": "Indoors",
+   "arena": "Ford Field",
+   "location": "Detroit, MI",
+   "local_team": null,
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays in Michigan, where he was born.",
+   "score": 1.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/5123663",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 0.6 rec, 9.6 yds, 0.2 TD",
+     "games": [
+      {
+       "date": "2026-12-20",
+       "home": false,
+       "opp": "MIN",
+       "result": "W",
+       "cells": [
+        "1",
+        "2",
+        "8",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": true,
+       "opp": "TEN",
+       "result": "W",
+       "cells": [
+        "1",
+        "1",
+        "2",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": false,
+       "opp": "ATL",
+       "result": "W",
+       "cells": [
+        "1",
+        "1",
+        "38",
+        "1"
+       ]
+      },
+      {
+       "date": "2026-11-26",
+       "home": true,
+       "opp": "CHI",
+       "result": "L",
+       "cells": [
+        "0",
+        "1",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-22",
+       "home": true,
+       "opp": "TB",
+       "result": "W",
+       "cells": [
+        "0",
+        "3",
+        "0",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "NYG",
+     "n": 1,
+     "text": "avg 0 rec, 0 yds, 0 TD",
+     "games": [
+      {
+       "date": "2025-11-23",
+       "home": true,
+       "opp": "NYG",
+       "result": "W",
+       "cells": [
+        "0",
+        "1",
+        "0",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs NYG in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "NYG gives up the 29th-most receiving yards to receivers (106.7 a game, 14 games).",
+     "rec": "NYG gives up the 30th-most catches to receivers (8 a game, 14 games)."
+    },
+    "group": "WR",
+    "games": 14,
+    "stats": {
+     "rec_yds": {
+      "value": 106.7,
+      "rank": 29,
+      "of": 32,
+      "color": "red"
+     },
+     "rec": {
+      "value": 8.0,
+      "rank": 30,
+      "of": 32,
+      "color": "red"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 8,
+    "grade": "F",
+    "color": "red",
+    "best": "rec_yds",
+    "note": "NYG gives up the 29th-most receiving yards to receivers (106.7 a game, 14 games)."
+   },
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 0.9,
+      "lo": 0.0,
+      "hi": 1.2
+     },
+     {
+      "label": "Rec yds",
+      "proj": 11,
+      "lo": 0,
+      "hi": 53
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 0.9,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "medium",
+     "headline": "Plays in Michigan, where he was born.",
+     "detail": "Born in Hudsonville, MI. Whether he grew up there is not confirmed.",
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/5123663.png",
+   "team_logo": "img/nfl/teams/DET.png",
+   "opponent_logo": "img/nfl/teams/NYG.png"
+  },
+  {
+   "player_id": 3915486,
+   "name": "Tyler Conklin",
+   "team": "DET",
+   "team_name": "Lions",
+   "team_color": "#0076b6",
+   "team_alt": "#bbbbbb",
+   "opponent": "NYG",
+   "opponent_name": "Giants",
+   "opponent_color": "#003c7f",
+   "position": "TE",
+   "jersey": "83",
+   "home_away": "home",
+   "game_id": "401873155",
+   "game_kind": "Regular season",
+   "tip": "8:15 PM ET",
+   "tip_utc": "2026-12-29T01:15:00+00:00",
+   "weather": {
+    "indoor": true,
+    "roof": "fixed"
+   },
+   "weather_text": "Indoors",
+   "arena": "Ford Field",
+   "location": "Detroit, MI",
+   "local_team": null,
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays in Michigan, where he was born.",
+   "score": 1.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/3915486",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 0.8 rec, 10.6 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-12-20",
+       "home": false,
+       "opp": "MIN",
+       "result": "W",
+       "cells": [
+        "1",
+        "1",
+        "15",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": true,
+       "opp": "TEN",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": false,
+       "opp": "ATL",
+       "result": "W",
+       "cells": [
+        "1",
+        "1",
+        "11",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-26",
+       "home": true,
+       "opp": "CHI",
+       "result": "L",
+       "cells": [
+        "1",
+        "1",
+        "9",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-22",
+       "home": true,
+       "opp": "TB",
+       "result": "W",
+       "cells": [
+        "1",
+        "1",
+        "18",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "NYG",
+     "n": 3,
+     "text": "avg 0.3 rec, 1 yds, 0 TD",
+     "games": [
+      {
+       "date": "2025-09-28",
+       "home": false,
+       "opp": "NYG",
+       "result": "L",
+       "cells": [
+        "1",
+        "1",
+        "3",
+        "0"
+       ]
+      },
+      {
+       "date": "2023-10-29",
+       "home": false,
+       "opp": "NYG",
+       "result": "W",
+       "cells": [
+        "0",
+        "2",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2019-10-06",
+       "home": false,
+       "opp": "NYG",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs NYG in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "NYG gives up the 17th-most receiving yards to tight ends (46.9 a game, 14 games).",
+     "rec": "NYG gives up the 14th-most catches to tight ends (5 a game, 14 games)."
+    },
+    "group": "TE",
+    "games": 14,
+    "stats": {
+     "rec_yds": {
+      "value": 46.9,
+      "rank": 17,
+      "of": 32,
+      "color": "yellow"
+     },
+     "rec": {
+      "value": 5.0,
+      "rank": 14,
+      "of": 32,
+      "color": "yellow"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 53,
+    "grade": "C",
+    "color": "yellow",
+    "best": "rec",
+    "note": "NYG gives up the 14th-most catches to tight ends (5 a game, 14 games)."
+   },
+   "career": [],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "medium",
+     "headline": "Plays in Michigan, where he was born.",
+     "detail": "Born in Chesterfield, MI. Whether he grew up there is not confirmed.",
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/3915486.png",
+   "team_logo": "img/nfl/teams/DET.png",
+   "opponent_logo": "img/nfl/teams/NYG.png"
+  }
+ ],
+ "matchups": [
+  {
+   "away": "NYG",
+   "home": "DET",
+   "tip": "8:15 PM ET",
+   "away_logo": "img/nfl/teams/NYG.png",
+   "home_logo": "img/nfl/teams/DET.png"
+  }
+ ],
+ "warnings": [
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Hamilton%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Ohio%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Waterloo%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Iowa%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Tuscaloosa%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Pinson%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Dothan%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (Wikidata unavailable (skipped after repeated failures))"
+ ],
+ "generated_at": "2026-12-22T20:01:51+00:00"
+}

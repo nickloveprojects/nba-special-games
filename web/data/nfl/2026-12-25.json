@@ -1,0 +1,6370 @@
+{
+ "date": "2026-12-25",
+ "sport": "nfl",
+ "week": 16,
+ "games": 3,
+ "entries": [
+  {
+   "player_id": 2977187,
+   "name": "Cooper Kupp",
+   "team": "SEA",
+   "team_name": "Seahawks",
+   "team_color": "#002a5c",
+   "team_alt": "#69be28",
+   "opponent": "LAR",
+   "opponent_name": "Rams",
+   "opponent_color": "#003594",
+   "position": "WR",
+   "jersey": "10",
+   "home_away": "home",
+   "game_id": "401873143",
+   "game_kind": "Regular season",
+   "tip": "8:15 PM ET",
+   "tip_utc": "2026-12-26T01:15:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 42,
+    "wind": 3,
+    "gust": 3,
+    "rain": 14
+   },
+   "weather_text": "42\u00b0F, wind 3 mph",
+   "arena": "Lumen Field",
+   "location": "Seattle, WA",
+   "local_team": null,
+   "categories": [
+    "Revenge",
+    "Hometown"
+   ],
+   "summary": "Faces the Rams, who released him.",
+   "score": 5.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/2977187",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 2.6 rec, 26.4 yds, 0.8 TD",
+     "games": [
+      {
+       "date": "2026-12-19",
+       "home": false,
+       "opp": "PHI",
+       "result": "W",
+       "cells": [
+        "6",
+        "7",
+        "46",
+        "1"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": true,
+       "opp": "NYG",
+       "result": "W",
+       "cells": [
+        "1",
+        "1",
+        "2",
+        "1"
+       ]
+      },
+      {
+       "date": "2026-12-07",
+       "home": true,
+       "opp": "DAL",
+       "result": "W",
+       "cells": [
+        "1",
+        "1",
+        "12",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-29",
+       "home": false,
+       "opp": "SF",
+       "result": "L",
+       "cells": [
+        "4",
+        "5",
+        "38",
+        "1"
+       ]
+      },
+      {
+       "date": "2026-11-15",
+       "home": false,
+       "opp": "LV",
+       "result": "W",
+       "cells": [
+        "1",
+        "1",
+        "34",
+        "1"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "LAR",
+     "n": 3,
+     "text": "avg 3.3 rec, 32.7 yds, 0.3 TD",
+     "games": [
+      {
+       "date": "2026-01-25",
+       "home": true,
+       "opp": "LAR",
+       "result": "W",
+       "cells": [
+        "4",
+        "6",
+        "36",
+        "1"
+       ]
+      },
+      {
+       "date": "2025-12-18",
+       "home": true,
+       "opp": "LAR",
+       "result": "W",
+       "cells": [
+        "3",
+        "4",
+        "39",
+        "0"
+       ]
+      },
+      {
+       "date": "2025-11-16",
+       "home": false,
+       "opp": "LAR",
+       "result": "L",
+       "cells": [
+        "3",
+        "7",
+        "23",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs LAR in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "LAR gives up the 28th-most receiving yards to receivers (114.4 a game, 14 games).",
+     "rec": "LAR gives up the 24th-most catches to receivers (8.6 a game, 14 games)."
+    },
+    "group": "WR",
+    "games": 14,
+    "stats": {
+     "rec_yds": {
+      "value": 114.4,
+      "rank": 28,
+      "of": 32,
+      "color": "red"
+     },
+     "rec": {
+      "value": 8.6,
+      "rank": 24,
+      "of": 32,
+      "color": "red"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 19,
+    "grade": "F",
+    "color": "red",
+    "best": "rec",
+    "note": "LAR gives up the 24th-most catches to receivers (8.6 a game, 14 games)."
+   },
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 2.3,
+      "lo": 0.9,
+      "hi": 5.2
+     },
+     {
+      "label": "Rec yds",
+      "proj": 25,
+      "lo": 0,
+      "hi": 50
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 0.93,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "waived",
+     "confidence": "high",
+     "headline": "Released by the Rams.",
+     "detail": "Played for the Rams from 2019 to 2024 (89 games).",
+     "how_left": "Released WR Cooper Kupp. (Mar 12, 2025)",
+     "sources": [
+      {
+       "label": "ESPN transactions",
+       "url": "https://www.espn.com/nfl/transactions"
+      }
+     ],
+     "when": "2025-03-12"
+    },
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "medium",
+     "headline": "Plays in Washington, where he was born.",
+     "detail": "Born in Yakima, WA. Whether he grew up there is not confirmed.",
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/2977187.png",
+   "team_logo": "img/nfl/teams/SEA.png",
+   "opponent_logo": "img/nfl/teams/LAR.png"
+  },
+  {
+   "player_id": 3929914,
+   "name": "Adam Prentice",
+   "team": "DEN",
+   "team_name": "Broncos",
+   "team_color": "#0a2343",
+   "team_alt": "#fc4c02",
+   "opponent": "BUF",
+   "opponent_name": "Bills",
+   "opponent_color": "#00338d",
+   "position": "RB",
+   "jersey": "46",
+   "home_away": "home",
+   "game_id": "401873142",
+   "game_kind": "Regular season",
+   "tip": "4:30 PM ET",
+   "tip_utc": "2026-12-25T21:30:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 48,
+    "wind": 6,
+    "gust": 7,
+    "rain": 0
+   },
+   "weather_text": "48\u00b0F, wind 6 mph",
+   "arena": "Empower Field at Mile High",
+   "location": "Denver, CO",
+   "local_team": null,
+   "categories": [
+    "Holiday"
+   ],
+   "summary": "Christmas game.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/3929914",
+   "recent": {
+    "cols": [
+     "ATT",
+     "YDS",
+     "TD",
+     "REC",
+     "REC YDS"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 3.2 rush yds, 0 TD, 0 rec",
+     "games": [
+      {
+       "date": "2026-12-20",
+       "home": false,
+       "opp": "LV",
+       "result": "W",
+       "cells": [
+        "1",
+        "6",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "NYJ",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": true,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "1",
+        "3",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-27",
+       "home": false,
+       "opp": "PIT",
+       "result": "L",
+       "cells": [
+        "1",
+        "4",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-22",
+       "home": true,
+       "opp": "LV",
+       "result": "W",
+       "cells": [
+        "1",
+        "3",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "BUF",
+     "n": 2,
+     "text": "avg 0 rush yds, 0 TD, 0.5 rec",
+     "games": [
+      {
+       "date": "2026-01-17",
+       "home": true,
+       "opp": "BUF",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2021-11-25",
+       "home": true,
+       "opp": "BUF",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "1",
+        "10"
+       ]
+      }
+     ],
+     "note": "No games vs BUF in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rush_yds": "BUF gives up the 26th-most rushing yards to running backs (72.4 a game, 14 games).",
+     "rec_yds": "BUF gives up the 8th-most receiving yards to running backs (34.1 a game, 14 games)."
+    },
+    "group": "RB",
+    "games": 14,
+    "stats": {
+     "rush_yds": {
+      "value": 72.4,
+      "rank": 26,
+      "of": 32,
+      "color": "red"
+     },
+     "rec_yds": {
+      "value": 34.1,
+      "rank": 8,
+      "of": 32,
+      "color": "green"
+     }
+    },
+    "labels": {
+     "rush_yds": "RUSH YDS",
+     "rec_yds": "REC YDS"
+    },
+    "score": 48,
+    "grade": "C",
+    "color": "yellow",
+    "best": "rec_yds",
+    "note": "BUF gives up the 8th-most receiving yards to running backs (34.1 a game, 14 games)."
+   },
+   "career": [
+    {
+     "label": "Christmas games",
+     "text": " On Christmas: 1 time (avg 3 rush yds, 0 TD, 0 rec).",
+     "scope": "since 2021"
+    }
+   ],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Holiday",
+     "kind": "holiday",
+     "label": "Christmas",
+     "confidence": "high",
+     "headline": "Christmas game.",
+     "detail": "Has played on Christmas 1 time (avg 3 rush yds, 0 TD, 0 rec).",
+     "lines": [
+      {
+       "text": "Has played on Christmas 1 time (avg 3 rush yds, 0 TD, 0 rec)."
+      },
+      {
+       "text": "Has faced the Bills 2 times in his career (avg 0 rush yds, 0 TD, 0.5 rec)."
+      }
+     ],
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/3929914.png",
+   "team_logo": "img/nfl/teams/DEN.png",
+   "opponent_logo": "img/nfl/teams/BUF.png"
+  },
+  {
+   "player_id": 3911853,
+   "name": "Adam Trautman",
+   "team": "DEN",
+   "team_name": "Broncos",
+   "team_color": "#0a2343",
+   "team_alt": "#fc4c02",
+   "opponent": "BUF",
+   "opponent_name": "Bills",
+   "opponent_color": "#00338d",
+   "position": "TE",
+   "jersey": "82",
+   "home_away": "home",
+   "game_id": "401873142",
+   "game_kind": "Regular season",
+   "tip": "4:30 PM ET",
+   "tip_utc": "2026-12-25T21:30:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 48,
+    "wind": 6,
+    "gust": 7,
+    "rain": 0
+   },
+   "weather_text": "48\u00b0F, wind 6 mph",
+   "arena": "Empower Field at Mile High",
+   "location": "Denver, CO",
+   "local_team": null,
+   "categories": [
+    "Holiday"
+   ],
+   "summary": "Christmas game.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/3911853",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 1.8 rec, 20 yds, 0.2 TD",
+     "games": [
+      {
+       "date": "2026-12-20",
+       "home": false,
+       "opp": "LV",
+       "result": "W",
+       "cells": [
+        "3",
+        "3",
+        "53",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "NYJ",
+       "result": "W",
+       "cells": [
+        "3",
+        "3",
+        "29",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": true,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "0",
+        "1",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-27",
+       "home": false,
+       "opp": "PIT",
+       "result": "L",
+       "cells": [
+        "2",
+        "2",
+        "17",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-22",
+       "home": true,
+       "opp": "LV",
+       "result": "W",
+       "cells": [
+        "1",
+        "1",
+        "1",
+        "1"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "BUF",
+     "n": 3,
+     "text": "avg 1 rec, 5.7 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-01-17",
+       "home": true,
+       "opp": "BUF",
+       "result": "W",
+       "cells": [
+        "0",
+        "2",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2025-01-12",
+       "home": false,
+       "opp": "BUF",
+       "result": "L",
+       "cells": [
+        "1",
+        "1",
+        "2",
+        "0"
+       ]
+      },
+      {
+       "date": "2023-11-13",
+       "home": false,
+       "opp": "BUF",
+       "result": "W",
+       "cells": [
+        "2",
+        "2",
+        "15",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs BUF in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "BUF gives up the 12th-most receiving yards to tight ends (55.4 a game, 14 games).",
+     "rec": "BUF gives up the 15th-most catches to tight ends (4.9 a game, 14 games)."
+    },
+    "group": "TE",
+    "games": 14,
+    "stats": {
+     "rec_yds": {
+      "value": 55.4,
+      "rank": 12,
+      "of": 32,
+      "color": "yellow"
+     },
+     "rec": {
+      "value": 4.9,
+      "rank": 15,
+      "of": 32,
+      "color": "yellow"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 60,
+    "grade": "B",
+    "color": "yellow",
+    "best": "rec_yds",
+    "note": "BUF gives up the 12th-most receiving yards to tight ends (55.4 a game, 14 games)."
+   },
+   "career": [
+    {
+     "label": "Christmas games",
+     "text": " On Christmas: 2 times (avg 2 rec, 34.5 yds, 0 TD).",
+     "scope": "since 2020"
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 1.4,
+      "lo": 0.0,
+      "hi": 2.7
+     },
+     {
+      "label": "Rec yds",
+      "proj": 16,
+      "lo": 0,
+      "hi": 54
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 1.0,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Holiday",
+     "kind": "holiday",
+     "label": "Christmas",
+     "confidence": "high",
+     "headline": "Christmas game.",
+     "detail": "Has played on Christmas 2 times (avg 2 rec, 34.5 yds, 0 TD).",
+     "lines": [
+      {
+       "text": "Has played on Christmas 2 times (avg 2 rec, 34.5 yds, 0 TD)."
+      },
+      {
+       "text": "Has faced the Bills 3 times in his career (avg 1 rec, 5.7 yds, 0 TD)."
+      }
+     ],
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/3911853.png",
+   "team_logo": "img/nfl/teams/DEN.png",
+   "opponent_logo": "img/nfl/teams/BUF.png"
+  },
+  {
+   "player_id": 4426338,
+   "name": "Bo Nix",
+   "team": "DEN",
+   "team_name": "Broncos",
+   "team_color": "#0a2343",
+   "team_alt": "#fc4c02",
+   "opponent": "BUF",
+   "opponent_name": "Bills",
+   "opponent_color": "#00338d",
+   "position": "QB",
+   "jersey": "10",
+   "home_away": "home",
+   "game_id": "401873142",
+   "game_kind": "Regular season",
+   "tip": "4:30 PM ET",
+   "tip_utc": "2026-12-25T21:30:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 48,
+    "wind": 6,
+    "gust": 7,
+    "rain": 0
+   },
+   "weather_text": "48\u00b0F, wind 6 mph",
+   "arena": "Empower Field at Mile High",
+   "location": "Denver, CO",
+   "local_team": null,
+   "categories": [
+    "Holiday"
+   ],
+   "summary": "Christmas game.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4426338",
+   "recent": {
+    "cols": [
+     "C/ATT",
+     "YDS",
+     "TD",
+     "INT",
+     "RUSH"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 258.4 pass yds, 1.6 TD, 1.2 INT",
+     "games": [
+      {
+       "date": "2026-12-20",
+       "home": false,
+       "opp": "LV",
+       "result": "W",
+       "cells": [
+        "30/42",
+        "326",
+        "3",
+        "2",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "NYJ",
+       "result": "W",
+       "cells": [
+        "24/37",
+        "314",
+        "1",
+        "1",
+        "6"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": true,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "23/27",
+        "258",
+        "3",
+        "0",
+        "1"
+       ]
+      },
+      {
+       "date": "2026-11-27",
+       "home": false,
+       "opp": "PIT",
+       "result": "L",
+       "cells": [
+        "22/40",
+        "169",
+        "0",
+        "2",
+        "7"
+       ]
+      },
+      {
+       "date": "2026-11-22",
+       "home": true,
+       "opp": "LV",
+       "result": "W",
+       "cells": [
+        "19/35",
+        "225",
+        "1",
+        "1",
+        "5"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "BUF",
+     "n": 2,
+     "text": "avg 211.5 pass yds, 2 TD, 0.5 INT",
+     "games": [
+      {
+       "date": "2026-01-17",
+       "home": true,
+       "opp": "BUF",
+       "result": "W",
+       "cells": [
+        "26/46",
+        "279",
+        "3",
+        "1",
+        "29"
+       ]
+      },
+      {
+       "date": "2025-01-12",
+       "home": false,
+       "opp": "BUF",
+       "result": "L",
+       "cells": [
+        "13/22",
+        "144",
+        "1",
+        "0",
+        "43"
+       ]
+      }
+     ],
+     "note": "No games vs BUF in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "pass_yds": "BUF gives up the 2nd-most passing yards to quarterbacks (251.5 a game, 14 games).",
+     "pass_td": "BUF gives up the 11th-most passing touchdowns to quarterbacks (1.5 a game, 14 games)."
+    },
+    "group": "QB",
+    "games": 14,
+    "stats": {
+     "pass_yds": {
+      "value": 251.5,
+      "rank": 2,
+      "of": 32,
+      "color": "green"
+     },
+     "pass_td": {
+      "value": 1.5,
+      "rank": 11,
+      "of": 32,
+      "color": "green"
+     }
+    },
+    "labels": {
+     "pass_yds": "PASS YDS",
+     "pass_td": "PASS TD"
+    },
+    "score": 82,
+    "grade": "A",
+    "color": "green",
+    "best": "pass_yds",
+    "note": "BUF gives up the 2nd-most passing yards to quarterbacks (251.5 a game, 14 games)."
+   },
+   "career": [
+    {
+     "label": "Christmas games",
+     "text": " On Christmas: 1 time (avg 182 pass yds, 1 TD, 1 INT).",
+     "scope": "since 2024"
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Pass yds",
+      "proj": 272,
+      "lo": 104,
+      "hi": 388
+     },
+     {
+      "label": "Pass TD",
+      "proj": 1.6,
+      "lo": 0.0,
+      "hi": 3.2
+     },
+     {
+      "label": "Rush yds",
+      "proj": 10,
+      "lo": 0,
+      "hi": 9
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 1.12,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Holiday",
+     "kind": "holiday",
+     "label": "Christmas",
+     "confidence": "high",
+     "headline": "Christmas game.",
+     "detail": "Has played on Christmas 1 time (avg 182 pass yds, 1 TD, 1 INT).",
+     "lines": [
+      {
+       "text": "Has played on Christmas 1 time (avg 182 pass yds, 1 TD, 1 INT)."
+      },
+      {
+       "text": "Has faced the Bills 2 times in his career (avg 211.5 pass yds, 2 TD, 0.5 INT)."
+      }
+     ],
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/4426338.png",
+   "team_logo": "img/nfl/teams/DEN.png",
+   "opponent_logo": "img/nfl/teams/BUF.png"
+  },
+  {
+   "player_id": 16339,
+   "name": "Brandon McManus",
+   "team": "LAR",
+   "team_name": "Rams",
+   "team_color": "#003594",
+   "team_alt": "#ffd100",
+   "opponent": "SEA",
+   "opponent_name": "Seahawks",
+   "opponent_color": "#002a5c",
+   "position": "K",
+   "jersey": "19",
+   "home_away": "away",
+   "game_id": "401873143",
+   "game_kind": "Regular season",
+   "tip": "8:15 PM ET",
+   "tip_utc": "2026-12-26T01:15:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 42,
+    "wind": 3,
+    "gust": 3,
+    "rain": 14
+   },
+   "weather_text": "42\u00b0F, wind 3 mph",
+   "arena": "Lumen Field",
+   "location": "Seattle, WA",
+   "local_team": null,
+   "categories": [
+    "Holiday"
+   ],
+   "summary": "Christmas game.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/16339",
+   "recent": {
+    "cols": [
+     "FG",
+     "XP"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 2.4 FG, 2 XP",
+     "games": [
+      {
+       "date": "2026-12-20",
+       "home": true,
+       "opp": "DAL",
+       "result": "W",
+       "cells": [
+        "1/1",
+        "3/4"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "SF",
+       "result": "L",
+       "cells": [
+        "4/4",
+        "0/0"
+       ]
+      },
+      {
+       "date": "2026-12-03",
+       "home": true,
+       "opp": "KC",
+       "result": "L",
+       "cells": [
+        "1/2",
+        "1/1"
+       ]
+      },
+      {
+       "date": "2026-11-25",
+       "home": true,
+       "opp": "GB",
+       "result": "W",
+       "cells": [
+        "4/4",
+        "2/2"
+       ]
+      },
+      {
+       "date": "2026-11-15",
+       "home": false,
+       "opp": "ARI",
+       "result": "W",
+       "cells": [
+        "2/2",
+        "4/4"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "SEA",
+     "n": 2,
+     "text": "avg 3 FG, 2 XP",
+     "games": [
+      {
+       "date": "2024-12-15",
+       "home": false,
+       "opp": "SEA",
+       "result": "W",
+       "cells": [
+        "3/3",
+        "3/3"
+       ]
+      },
+      {
+       "date": "2022-09-12",
+       "home": false,
+       "opp": "SEA",
+       "result": "L",
+       "cells": [
+        "3/4",
+        "1/1"
+       ]
+      }
+     ],
+     "note": "No games vs SEA in the last 8 seasons."
+    }
+   },
+   "matchup": null,
+   "career": [
+    {
+     "label": "Christmas games",
+     "text": " On Christmas: 1 time (avg 2 FG, 0 XP).",
+     "scope": "since 2019"
+    }
+   ],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Holiday",
+     "kind": "holiday",
+     "label": "Christmas",
+     "confidence": "high",
+     "headline": "Christmas game.",
+     "detail": "Has played on Christmas 1 time (avg 2 FG, 0 XP).",
+     "lines": [
+      {
+       "text": "Has played on Christmas 1 time (avg 2 FG, 0 XP)."
+      },
+      {
+       "text": "Has faced the Seahawks 2 times in his career (avg 3 FG, 2 XP)."
+      }
+     ],
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/16339.png",
+   "team_logo": "img/nfl/teams/LAR.png",
+   "opponent_logo": "img/nfl/teams/SEA.png"
+  },
+  {
+   "player_id": 4248528,
+   "name": "Christian Watson",
+   "team": "GB",
+   "team_name": "Packers",
+   "team_color": "#204e32",
+   "team_alt": "#ffb612",
+   "opponent": "CHI",
+   "opponent_name": "Bears",
+   "opponent_color": "#0b1c3a",
+   "position": "WR",
+   "jersey": "9",
+   "home_away": "away",
+   "game_id": "401873141",
+   "game_kind": "Regular season",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2026-12-25T18:00:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 33,
+    "wind": 14,
+    "gust": 31,
+    "rain": 0
+   },
+   "weather_text": "33\u00b0F, wind 14 mph",
+   "arena": "Soldier Field",
+   "location": "Chicago, IL",
+   "local_team": null,
+   "categories": [
+    "Holiday"
+   ],
+   "summary": "Christmas game.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4248528",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 4.6 rec, 61.8 yds, 0.8 TD",
+     "games": [
+      {
+       "date": "2026-12-20",
+       "home": true,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "6",
+        "11",
+        "56",
+        "1"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": true,
+       "opp": "BUF",
+       "result": "L",
+       "cells": [
+        "6",
+        "11",
+        "48",
+        "1"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": false,
+       "opp": "NO",
+       "result": "W",
+       "cells": [
+        "4",
+        "7",
+        "103",
+        "1"
+       ]
+      },
+      {
+       "date": "2026-11-25",
+       "home": false,
+       "opp": "LAR",
+       "result": "L",
+       "cells": [
+        "4",
+        "4",
+        "65",
+        "1"
+       ]
+      },
+      {
+       "date": "2026-11-15",
+       "home": true,
+       "opp": "MIN",
+       "result": "L",
+       "cells": [
+        "3",
+        "5",
+        "37",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "CHI",
+     "n": 5,
+     "text": "avg 3 rec, 57 yds, 1 TD",
+     "games": [
+      {
+       "date": "2026-10-11",
+       "home": true,
+       "opp": "CHI",
+       "result": "W",
+       "cells": [
+        "6",
+        "8",
+        "143",
+        "2"
+       ]
+      },
+      {
+       "date": "2026-01-10",
+       "home": false,
+       "opp": "CHI",
+       "result": "L",
+       "cells": [
+        "3",
+        "7",
+        "36",
+        "1"
+       ]
+      },
+      {
+       "date": "2025-12-20",
+       "home": false,
+       "opp": "CHI",
+       "result": "L",
+       "cells": [
+        "2",
+        "6",
+        "17",
+        "0"
+       ]
+      },
+      {
+       "date": "2025-12-07",
+       "home": true,
+       "opp": "CHI",
+       "result": "W",
+       "cells": [
+        "4",
+        "4",
+        "89",
+        "2"
+       ]
+      },
+      {
+       "date": "2025-01-05",
+       "home": true,
+       "opp": "CHI",
+       "result": "L",
+       "cells": [
+        "0",
+        "1",
+        "0",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs CHI in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "CHI gives up the 4th-most receiving yards to receivers (158.6 a game, 14 games).",
+     "rec": "CHI gives up the 13th-most catches to receivers (10.4 a game, 14 games)."
+    },
+    "group": "WR",
+    "games": 14,
+    "stats": {
+     "rec_yds": {
+      "value": 158.6,
+      "rank": 4,
+      "of": 32,
+      "color": "green"
+     },
+     "rec": {
+      "value": 10.4,
+      "rank": 13,
+      "of": 32,
+      "color": "yellow"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 76,
+    "grade": "B",
+    "color": "green",
+    "best": "rec_yds",
+    "note": "CHI gives up the 4th-most receiving yards to receivers (158.6 a game, 14 games)."
+   },
+   "career": [
+    {
+     "label": "Christmas games",
+     "text": " On Christmas: 1 time (avg 6 rec, 49 yds, 0 TD).",
+     "scope": "since 2022"
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 4.9,
+      "lo": 2.8,
+      "hi": 6.5
+     },
+     {
+      "label": "Rec yds",
+      "proj": 76,
+      "lo": 39,
+      "hi": 153
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 0.92,
+    "opp_factor": 1.02,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Holiday",
+     "kind": "holiday",
+     "label": "Christmas",
+     "confidence": "high",
+     "headline": "Christmas game.",
+     "detail": "Has played on Christmas 1 time (avg 6 rec, 49 yds, 0 TD).",
+     "lines": [
+      {
+       "text": "Has played on Christmas 1 time (avg 6 rec, 49 yds, 0 TD)."
+      },
+      {
+       "text": "Has faced the Bears 8 times in his career (avg 3.1 rec, 61.5 yds, 0.8 TD)."
+      }
+     ],
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/4248528.png",
+   "team_logo": "img/nfl/teams/GB.png",
+   "opponent_logo": "img/nfl/teams/CHI.png"
+  },
+  {
+   "player_id": 4242557,
+   "name": "Colby Parkinson",
+   "team": "LAR",
+   "team_name": "Rams",
+   "team_color": "#003594",
+   "team_alt": "#ffd100",
+   "opponent": "SEA",
+   "opponent_name": "Seahawks",
+   "opponent_color": "#002a5c",
+   "position": "TE",
+   "jersey": "84",
+   "home_away": "away",
+   "game_id": "401873143",
+   "game_kind": "Regular season",
+   "tip": "8:15 PM ET",
+   "tip_utc": "2026-12-26T01:15:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 42,
+    "wind": 3,
+    "gust": 3,
+    "rain": 14
+   },
+   "weather_text": "42\u00b0F, wind 3 mph",
+   "arena": "Lumen Field",
+   "location": "Seattle, WA",
+   "local_team": null,
+   "categories": [
+    "Revenge"
+   ],
+   "summary": "Faces the Seahawks, his former team.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4242557",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 4 rec, 30.6 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-12-20",
+       "home": true,
+       "opp": "DAL",
+       "result": "W",
+       "cells": [
+        "8",
+        "10",
+        "71",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "SF",
+       "result": "L",
+       "cells": [
+        "4",
+        "6",
+        "43",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-03",
+       "home": true,
+       "opp": "KC",
+       "result": "L",
+       "cells": [
+        "4",
+        "4",
+        "29",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-25",
+       "home": true,
+       "opp": "GB",
+       "result": "W",
+       "cells": [
+        "2",
+        "2",
+        "-1",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-15",
+       "home": false,
+       "opp": "ARI",
+       "result": "W",
+       "cells": [
+        "2",
+        "2",
+        "11",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "SEA",
+     "n": 5,
+     "text": "avg 1.6 rec, 20.6 yds, 0.2 TD",
+     "games": [
+      {
+       "date": "2026-01-25",
+       "home": false,
+       "opp": "SEA",
+       "result": "L",
+       "cells": [
+        "3",
+        "4",
+        "62",
+        "0"
+       ]
+      },
+      {
+       "date": "2025-12-18",
+       "home": false,
+       "opp": "SEA",
+       "result": "L",
+       "cells": [
+        "2",
+        "4",
+        "21",
+        "0"
+       ]
+      },
+      {
+       "date": "2025-11-16",
+       "home": true,
+       "opp": "SEA",
+       "result": "W",
+       "cells": [
+        "2",
+        "2",
+        "14",
+        "1"
+       ]
+      },
+      {
+       "date": "2025-01-05",
+       "home": true,
+       "opp": "SEA",
+       "result": "L",
+       "cells": [
+        "1",
+        "1",
+        "6",
+        "0"
+       ]
+      },
+      {
+       "date": "2024-11-03",
+       "home": false,
+       "opp": "SEA",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs SEA in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "SEA gives up the 19th-most receiving yards to tight ends (46.1 a game, 14 games).",
+     "rec": "SEA gives up the 10th-most catches to tight ends (5.3 a game, 14 games)."
+    },
+    "group": "TE",
+    "games": 14,
+    "stats": {
+     "rec_yds": {
+      "value": 46.1,
+      "rank": 19,
+      "of": 32,
+      "color": "yellow"
+     },
+     "rec": {
+      "value": 5.3,
+      "rank": 10,
+      "of": 32,
+      "color": "green"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 56,
+    "grade": "C",
+    "color": "yellow",
+    "best": "rec",
+    "note": "SEA gives up the 10th-most catches to tight ends (5.3 a game, 14 games)."
+   },
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 3.9,
+      "lo": 1.0,
+      "hi": 8.0
+     },
+     {
+      "label": "Rec yds",
+      "proj": 30,
+      "lo": 0,
+      "hi": 83
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 1.04,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "unknown",
+     "confidence": "low",
+     "headline": "Former Seahawks player.",
+     "detail": "Played for the Seahawks from 2020 to 2023 (47 games).",
+     "how_left": "Played for the Seahawks from 2020 to 2023 (47 games). No trade or release is in ESPN's log, so how he left is not confirmed. His next signing was with the Rams (Mar 15, 2024).",
+     "sources": [],
+     "when": "2023"
+    }
+   ],
+   "headshot": "img/nfl/players/4242557.png",
+   "team_logo": "img/nfl/teams/LAR.png",
+   "opponent_logo": "img/nfl/teams/SEA.png"
+  },
+  {
+   "player_id": 3128429,
+   "name": "Courtland Sutton",
+   "team": "DEN",
+   "team_name": "Broncos",
+   "team_color": "#0a2343",
+   "team_alt": "#fc4c02",
+   "opponent": "BUF",
+   "opponent_name": "Bills",
+   "opponent_color": "#00338d",
+   "position": "WR",
+   "jersey": "14",
+   "home_away": "home",
+   "game_id": "401873142",
+   "game_kind": "Regular season",
+   "tip": "4:30 PM ET",
+   "tip_utc": "2026-12-25T21:30:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 48,
+    "wind": 6,
+    "gust": 7,
+    "rain": 0
+   },
+   "weather_text": "48\u00b0F, wind 6 mph",
+   "arena": "Empower Field at Mile High",
+   "location": "Denver, CO",
+   "local_team": null,
+   "categories": [
+    "Holiday"
+   ],
+   "summary": "Christmas game.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/3128429",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 0.8 rec, 9 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-12-20",
+       "home": false,
+       "opp": "LV",
+       "result": "W",
+       "cells": [
+        "1",
+        "1",
+        "26",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "NYJ",
+       "result": "W",
+       "cells": [
+        "2",
+        "6",
+        "15",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": true,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-27",
+       "home": false,
+       "opp": "PIT",
+       "result": "L",
+       "cells": [
+        "1",
+        "8",
+        "4",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-22",
+       "home": true,
+       "opp": "LV",
+       "result": "W",
+       "cells": [
+        "0",
+        "2",
+        "0",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "BUF",
+     "n": 4,
+     "text": "avg 4.5 rec, 52 yds, 0.2 TD",
+     "games": [
+      {
+       "date": "2026-01-17",
+       "home": true,
+       "opp": "BUF",
+       "result": "W",
+       "cells": [
+        "4",
+        "9",
+        "53",
+        "0"
+       ]
+      },
+      {
+       "date": "2025-01-12",
+       "home": false,
+       "opp": "BUF",
+       "result": "L",
+       "cells": [
+        "5",
+        "9",
+        "75",
+        "0"
+       ]
+      },
+      {
+       "date": "2023-11-13",
+       "home": false,
+       "opp": "BUF",
+       "result": "W",
+       "cells": [
+        "8",
+        "11",
+        "53",
+        "1"
+       ]
+      },
+      {
+       "date": "2019-11-24",
+       "home": false,
+       "opp": "BUF",
+       "result": "L",
+       "cells": [
+        "1",
+        "8",
+        "27",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs BUF in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "BUF gives up the 20th-most receiving yards to receivers (128.4 a game, 14 games).",
+     "rec": "BUF gives up the 21st-most catches to receivers (9 a game, 14 games)."
+    },
+    "group": "WR",
+    "games": 14,
+    "stats": {
+     "rec_yds": {
+      "value": 128.4,
+      "rank": 20,
+      "of": 32,
+      "color": "yellow"
+     },
+     "rec": {
+      "value": 9.0,
+      "rank": 21,
+      "of": 32,
+      "color": "yellow"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 37,
+    "grade": "D",
+    "color": "yellow",
+    "best": "rec_yds",
+    "note": "BUF gives up the 20th-most receiving yards to receivers (128.4 a game, 14 games)."
+   },
+   "career": [
+    {
+     "label": "Christmas games",
+     "text": " On Christmas: 2 times (avg 4.5 rec, 52 yds, 0 TD).",
+     "scope": "since 2019"
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 1.8,
+      "lo": 0.0,
+      "hi": 4.4
+     },
+     {
+      "label": "Rec yds",
+      "proj": 23,
+      "lo": 0,
+      "hi": 62
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 0.95,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Holiday",
+     "kind": "holiday",
+     "label": "Christmas",
+     "confidence": "high",
+     "headline": "Christmas game.",
+     "detail": "Has played on Christmas 2 times (avg 4.5 rec, 52 yds, 0 TD).",
+     "lines": [
+      {
+       "text": "Has played on Christmas 2 times (avg 4.5 rec, 52 yds, 0 TD)."
+      },
+      {
+       "text": "Has faced the Bills 4 times in his career (avg 4.5 rec, 52 yds, 0.2 TD)."
+      }
+     ],
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/3128429.png",
+   "team_logo": "img/nfl/teams/DEN.png",
+   "opponent_logo": "img/nfl/teams/BUF.png"
+  },
+  {
+   "player_id": 4259545,
+   "name": "D'Andre Swift",
+   "team": "CHI",
+   "team_name": "Bears",
+   "team_color": "#0b1c3a",
+   "team_alt": "#e64100",
+   "opponent": "GB",
+   "opponent_name": "Packers",
+   "opponent_color": "#204e32",
+   "position": "RB",
+   "jersey": "4",
+   "home_away": "home",
+   "game_id": "401873141",
+   "game_kind": "Regular season",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2026-12-25T18:00:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 33,
+    "wind": 14,
+    "gust": 31,
+    "rain": 0
+   },
+   "weather_text": "33\u00b0F, wind 14 mph",
+   "arena": "Soldier Field",
+   "location": "Chicago, IL",
+   "local_team": null,
+   "categories": [
+    "Holiday"
+   ],
+   "summary": "Christmas game.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4259545",
+   "recent": {
+    "cols": [
+     "ATT",
+     "YDS",
+     "TD",
+     "REC",
+     "REC YDS"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 41.4 rush yds, 0.6 TD, 2.6 rec",
+     "games": [
+      {
+       "date": "2026-12-19",
+       "home": false,
+       "opp": "BUF",
+       "result": "L",
+       "cells": [
+        "9",
+        "25",
+        "1",
+        "4",
+        "40"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": true,
+       "opp": "JAX",
+       "result": "W",
+       "cells": [
+        "12",
+        "35",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-26",
+       "home": false,
+       "opp": "DET",
+       "result": "W",
+       "cells": [
+        "9",
+        "65",
+        "1",
+        "7",
+        "97"
+       ]
+      },
+      {
+       "date": "2026-11-22",
+       "home": true,
+       "opp": "NO",
+       "result": "W",
+       "cells": [
+        "13",
+        "51",
+        "1",
+        "2",
+        "8"
+       ]
+      },
+      {
+       "date": "2026-11-08",
+       "home": true,
+       "opp": "TB",
+       "result": "W",
+       "cells": [
+        "12",
+        "31",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "GB",
+     "n": 5,
+     "text": "avg 56.6 rush yds, 0.6 TD, 2.2 rec",
+     "games": [
+      {
+       "date": "2026-10-11",
+       "home": false,
+       "opp": "GB",
+       "result": "L",
+       "cells": [
+        "9",
+        "43",
+        "1",
+        "4",
+        "30"
+       ]
+      },
+      {
+       "date": "2026-01-10",
+       "home": true,
+       "opp": "GB",
+       "result": "W",
+       "cells": [
+        "13",
+        "54",
+        "1",
+        "2",
+        "38"
+       ]
+      },
+      {
+       "date": "2025-12-20",
+       "home": true,
+       "opp": "GB",
+       "result": "W",
+       "cells": [
+        "13",
+        "58",
+        "0",
+        "2",
+        "12"
+       ]
+      },
+      {
+       "date": "2025-12-07",
+       "home": false,
+       "opp": "GB",
+       "result": "L",
+       "cells": [
+        "13",
+        "63",
+        "0",
+        "3",
+        "19"
+       ]
+      },
+      {
+       "date": "2025-01-05",
+       "home": false,
+       "opp": "GB",
+       "result": "W",
+       "cells": [
+        "20",
+        "65",
+        "1",
+        "0",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs GB in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rush_yds": "GB gives up the 1st-most rushing yards to running backs (109.8 a game, 14 games).",
+     "rec_yds": "GB gives up the 23rd-most receiving yards to running backs (26.2 a game, 14 games)."
+    },
+    "group": "RB",
+    "games": 14,
+    "stats": {
+     "rush_yds": {
+      "value": 109.8,
+      "rank": 1,
+      "of": 32,
+      "color": "green"
+     },
+     "rec_yds": {
+      "value": 26.2,
+      "rank": 23,
+      "of": 32,
+      "color": "red"
+     }
+    },
+    "labels": {
+     "rush_yds": "RUSH YDS",
+     "rec_yds": "REC YDS"
+    },
+    "score": 65,
+    "grade": "B",
+    "color": "yellow",
+    "best": "rush_yds",
+    "note": "GB gives up the 1st-most rushing yards to running backs (109.8 a game, 14 games)."
+   },
+   "career": [
+    {
+     "label": "Christmas games",
+     "text": " On Christmas: 1 time (avg 92 rush yds, 1 TD, 0 rec).",
+     "scope": "since 2020"
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rush yds",
+      "proj": 55,
+      "lo": 23,
+      "hi": 88
+     },
+     {
+      "label": "Rec",
+      "proj": 2.5,
+      "lo": 0.0,
+      "hi": 6.3
+     },
+     {
+      "label": "Rec yds",
+      "proj": 20,
+      "lo": 0,
+      "hi": 89
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 0.92,
+    "opp_factor": 1.13,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Holiday",
+     "kind": "holiday",
+     "label": "Christmas",
+     "confidence": "high",
+     "headline": "Christmas game.",
+     "detail": "Has played on Christmas 1 time (avg 92 rush yds, 1 TD, 0 rec).",
+     "lines": [
+      {
+       "text": "Has played on Christmas 1 time (avg 92 rush yds, 1 TD, 0 rec)."
+      },
+      {
+       "text": "Has faced the Packers 12 times in his career (avg 41 rush yds, 0.5 TD, 3.3 rec)."
+      }
+     ],
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/4259545.png",
+   "team_logo": "img/nfl/teams/CHI.png",
+   "opponent_logo": "img/nfl/teams/GB.png"
+  },
+  {
+   "player_id": 2975863,
+   "name": "Eric Saubert",
+   "team": "SEA",
+   "team_name": "Seahawks",
+   "team_color": "#002a5c",
+   "team_alt": "#69be28",
+   "opponent": "LAR",
+   "opponent_name": "Rams",
+   "opponent_color": "#003594",
+   "position": "TE",
+   "jersey": "81",
+   "home_away": "home",
+   "game_id": "401873143",
+   "game_kind": "Regular season",
+   "tip": "8:15 PM ET",
+   "tip_utc": "2026-12-26T01:15:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 42,
+    "wind": 3,
+    "gust": 3,
+    "rain": 14
+   },
+   "weather_text": "42\u00b0F, wind 3 mph",
+   "arena": "Lumen Field",
+   "location": "Seattle, WA",
+   "local_team": null,
+   "categories": [
+    "Holiday"
+   ],
+   "summary": "Christmas game.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/2975863",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 0.4 rec, 2.4 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-12-19",
+       "home": false,
+       "opp": "PHI",
+       "result": "W",
+       "cells": [
+        "1",
+        "2",
+        "2",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": true,
+       "opp": "NYG",
+       "result": "W",
+       "cells": [
+        "1",
+        "1",
+        "10",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-07",
+       "home": true,
+       "opp": "DAL",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-29",
+       "home": false,
+       "opp": "SF",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-15",
+       "home": false,
+       "opp": "LV",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "LAR",
+     "n": 5,
+     "text": "avg 0.4 rec, 8.2 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-01-25",
+       "home": true,
+       "opp": "LAR",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2025-12-18",
+       "home": true,
+       "opp": "LAR",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2024-12-12",
+       "home": true,
+       "opp": "LAR",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2024-09-22",
+       "home": false,
+       "opp": "LAR",
+       "result": "L",
+       "cells": [
+        "2",
+        "2",
+        "41",
+        "0"
+       ]
+      },
+      {
+       "date": "2023-10-29",
+       "home": true,
+       "opp": "LAR",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs LAR in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "LAR gives up the 27th-most receiving yards to tight ends (39.4 a game, 14 games).",
+     "rec": "LAR gives up the 22nd-most catches to tight ends (4.4 a game, 14 games)."
+    },
+    "group": "TE",
+    "games": 14,
+    "stats": {
+     "rec_yds": {
+      "value": 39.4,
+      "rank": 27,
+      "of": 32,
+      "color": "red"
+     },
+     "rec": {
+      "value": 4.4,
+      "rank": 22,
+      "of": 32,
+      "color": "red"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 24,
+    "grade": "D",
+    "color": "red",
+    "best": "rec",
+    "note": "LAR gives up the 22nd-most catches to tight ends (4.4 a game, 14 games)."
+   },
+   "career": [
+    {
+     "label": "Christmas games",
+     "text": " On Christmas: 1 time (avg 0 rec, 0 yds, 0 TD).",
+     "scope": "since 2019"
+    }
+   ],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Holiday",
+     "kind": "holiday",
+     "label": "Christmas",
+     "confidence": "high",
+     "headline": "Christmas game.",
+     "detail": "Has played on Christmas 1 time (avg 0 rec, 0 yds, 0 TD).",
+     "lines": [
+      {
+       "text": "Has played on Christmas 1 time (avg 0 rec, 0 yds, 0 TD)."
+      },
+      {
+       "text": "Has faced the Rams 6 times in his career (avg 0.3 rec, 6.8 yds, 0 TD)."
+      },
+      {
+       "text": "On Christmas against the Rams: 1 time (avg 0 rec, 0 yds, 0 TD)."
+      }
+     ],
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/2975863.png",
+   "team_logo": "img/nfl/teams/SEA.png",
+   "opponent_logo": "img/nfl/teams/LAR.png"
+  },
+  {
+   "player_id": 3051876,
+   "name": "Evan Engram",
+   "team": "DEN",
+   "team_name": "Broncos",
+   "team_color": "#0a2343",
+   "team_alt": "#fc4c02",
+   "opponent": "BUF",
+   "opponent_name": "Bills",
+   "opponent_color": "#00338d",
+   "position": "TE",
+   "jersey": "1",
+   "home_away": "home",
+   "game_id": "401873142",
+   "game_kind": "Regular season",
+   "tip": "4:30 PM ET",
+   "tip_utc": "2026-12-25T21:30:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 48,
+    "wind": 6,
+    "gust": 7,
+    "rain": 0
+   },
+   "weather_text": "48\u00b0F, wind 6 mph",
+   "arena": "Empower Field at Mile High",
+   "location": "Denver, CO",
+   "local_team": null,
+   "categories": [
+    "Holiday"
+   ],
+   "summary": "Christmas game.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/3051876",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 1.8 rec, 26.2 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-12-20",
+       "home": false,
+       "opp": "LV",
+       "result": "W",
+       "cells": [
+        "2",
+        "3",
+        "30",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "NYJ",
+       "result": "W",
+       "cells": [
+        "1",
+        "2",
+        "27",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": true,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-27",
+       "home": false,
+       "opp": "PIT",
+       "result": "L",
+       "cells": [
+        "0",
+        "2",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-22",
+       "home": true,
+       "opp": "LV",
+       "result": "W",
+       "cells": [
+        "6",
+        "8",
+        "74",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "BUF",
+     "n": 3,
+     "text": "avg 3.7 rec, 27.7 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-01-17",
+       "home": true,
+       "opp": "BUF",
+       "result": "W",
+       "cells": [
+        "1",
+        "3",
+        "7",
+        "0"
+       ]
+      },
+      {
+       "date": "2023-10-08",
+       "home": true,
+       "opp": "BUF",
+       "result": "W",
+       "cells": [
+        "4",
+        "8",
+        "28",
+        "0"
+       ]
+      },
+      {
+       "date": "2019-09-15",
+       "home": true,
+       "opp": "BUF",
+       "result": "L",
+       "cells": [
+        "6",
+        "8",
+        "48",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs BUF in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "BUF gives up the 12th-most receiving yards to tight ends (55.4 a game, 14 games).",
+     "rec": "BUF gives up the 15th-most catches to tight ends (4.9 a game, 14 games)."
+    },
+    "group": "TE",
+    "games": 14,
+    "stats": {
+     "rec_yds": {
+      "value": 55.4,
+      "rank": 12,
+      "of": 32,
+      "color": "yellow"
+     },
+     "rec": {
+      "value": 4.9,
+      "rank": 15,
+      "of": 32,
+      "color": "yellow"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 60,
+    "grade": "B",
+    "color": "yellow",
+    "best": "rec_yds",
+    "note": "BUF gives up the 12th-most receiving yards to tight ends (55.4 a game, 14 games)."
+   },
+   "career": [
+    {
+     "label": "Christmas games",
+     "text": " On Christmas: 1 time (avg 4 rec, 21 yds, 0 TD).",
+     "scope": "since 2019"
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 2.0,
+      "lo": 0.0,
+      "hi": 6.6
+     },
+     {
+      "label": "Rec yds",
+      "proj": 24,
+      "lo": 0,
+      "hi": 89
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 1.0,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Holiday",
+     "kind": "holiday",
+     "label": "Christmas",
+     "confidence": "high",
+     "headline": "Christmas game.",
+     "detail": "Has played on Christmas 1 time (avg 4 rec, 21 yds, 0 TD).",
+     "lines": [
+      {
+       "text": "Has played on Christmas 1 time (avg 4 rec, 21 yds, 0 TD)."
+      },
+      {
+       "text": "Has faced the Bills 3 times in his career (avg 3.7 rec, 27.7 yds, 0 TD)."
+      }
+     ],
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/3051876.png",
+   "team_logo": "img/nfl/teams/DEN.png",
+   "opponent_logo": "img/nfl/teams/BUF.png"
+  },
+  {
+   "player_id": 4037235,
+   "name": "Greg Dortch",
+   "team": "BUF",
+   "team_name": "Bills",
+   "team_color": "#00338d",
+   "team_alt": "#d50a0a",
+   "opponent": "DEN",
+   "opponent_name": "Broncos",
+   "opponent_color": "#0a2343",
+   "position": "WR",
+   "jersey": "19",
+   "home_away": "away",
+   "game_id": "401873142",
+   "game_kind": "Regular season",
+   "tip": "4:30 PM ET",
+   "tip_utc": "2026-12-25T21:30:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 48,
+    "wind": 6,
+    "gust": 7,
+    "rain": 0
+   },
+   "weather_text": "48\u00b0F, wind 6 mph",
+   "arena": "Empower Field at Mile High",
+   "location": "Denver, CO",
+   "local_team": null,
+   "categories": [
+    "Holiday"
+   ],
+   "summary": "Christmas game.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4037235",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 0 rec, 0 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-12-19",
+       "home": true,
+       "opp": "CHI",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "GB",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": false,
+       "opp": "NE",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-26",
+       "home": true,
+       "opp": "KC",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-22",
+       "home": true,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "DEN",
+     "n": 1,
+     "text": "avg 0 rec, 0 yds, 0 TD",
+     "games": [
+      {
+       "date": "2022-12-18",
+       "home": false,
+       "opp": "DEN",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs DEN in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "DEN gives up the 30th-most receiving yards to receivers (100.9 a game, 14 games).",
+     "rec": "DEN gives up the 28th-most catches to receivers (8.2 a game, 14 games)."
+    },
+    "group": "WR",
+    "games": 14,
+    "stats": {
+     "rec_yds": {
+      "value": 100.9,
+      "rank": 30,
+      "of": 32,
+      "color": "red"
+     },
+     "rec": {
+      "value": 8.2,
+      "rank": 28,
+      "of": 32,
+      "color": "red"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 10,
+    "grade": "F",
+    "color": "red",
+    "best": "rec",
+    "note": "DEN gives up the 28th-most catches to receivers (8.2 a game, 14 games)."
+   },
+   "career": [
+    {
+     "label": "Christmas games",
+     "text": " On Christmas: 1 time (avg 10 rec, 98 yds, 0 TD).",
+     "scope": "since 2021"
+    }
+   ],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Holiday",
+     "kind": "holiday",
+     "label": "Christmas",
+     "confidence": "high",
+     "headline": "Christmas game.",
+     "detail": "Has played on Christmas 1 time (avg 10 rec, 98 yds, 0 TD).",
+     "lines": [
+      {
+       "text": "Has played on Christmas 1 time (avg 10 rec, 98 yds, 0 TD)."
+      },
+      {
+       "text": "Has faced the Broncos 1 time in his career (avg 0 rec, 0 yds, 0 TD)."
+      }
+     ],
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/4037235.png",
+   "team_logo": "img/nfl/teams/BUF.png",
+   "opponent_logo": "img/nfl/teams/DEN.png"
+  },
+  {
+   "player_id": 4034862,
+   "name": "Jack Stoll",
+   "team": "LAR",
+   "team_name": "Rams",
+   "team_color": "#003594",
+   "team_alt": "#ffd100",
+   "opponent": "SEA",
+   "opponent_name": "Seahawks",
+   "opponent_color": "#002a5c",
+   "position": "TE",
+   "jersey": "43",
+   "home_away": "away",
+   "game_id": "401873143",
+   "game_kind": "Regular season",
+   "tip": "8:15 PM ET",
+   "tip_utc": "2026-12-26T01:15:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 42,
+    "wind": 3,
+    "gust": 3,
+    "rain": 14
+   },
+   "weather_text": "42\u00b0F, wind 3 mph",
+   "arena": "Lumen Field",
+   "location": "Seattle, WA",
+   "local_team": null,
+   "categories": [
+    "Holiday"
+   ],
+   "summary": "Christmas game.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4034862",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 0 rec, 0 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-12-20",
+       "home": true,
+       "opp": "DAL",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "SF",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-03",
+       "home": true,
+       "opp": "KC",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-10-11",
+       "home": false,
+       "opp": "SEA",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2025-12-28",
+       "home": false,
+       "opp": "TEN",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "SEA",
+     "n": 3,
+     "text": "avg 0.7 rec, 7 yds, 0.3 TD",
+     "games": [
+      {
+       "date": "2026-10-11",
+       "home": false,
+       "opp": "SEA",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2025-09-21",
+       "home": false,
+       "opp": "SEA",
+       "result": "L",
+       "cells": [
+        "2",
+        "3",
+        "21",
+        "1"
+       ]
+      },
+      {
+       "date": "2023-12-18",
+       "home": false,
+       "opp": "SEA",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs SEA in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "SEA gives up the 19th-most receiving yards to tight ends (46.1 a game, 14 games).",
+     "rec": "SEA gives up the 10th-most catches to tight ends (5.3 a game, 14 games)."
+    },
+    "group": "TE",
+    "games": 14,
+    "stats": {
+     "rec_yds": {
+      "value": 46.1,
+      "rank": 19,
+      "of": 32,
+      "color": "yellow"
+     },
+     "rec": {
+      "value": 5.3,
+      "rank": 10,
+      "of": 32,
+      "color": "green"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 56,
+    "grade": "C",
+    "color": "yellow",
+    "best": "rec",
+    "note": "SEA gives up the 10th-most catches to tight ends (5.3 a game, 14 games)."
+   },
+   "career": [
+    {
+     "label": "Christmas games",
+     "text": " On Christmas: 1 time (avg 0 rec, 0 yds, 0 TD).",
+     "scope": "since 2021"
+    }
+   ],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Holiday",
+     "kind": "holiday",
+     "label": "Christmas",
+     "confidence": "high",
+     "headline": "Christmas game.",
+     "detail": "Has played on Christmas 1 time (avg 0 rec, 0 yds, 0 TD).",
+     "lines": [
+      {
+       "text": "Has played on Christmas 1 time (avg 0 rec, 0 yds, 0 TD)."
+      },
+      {
+       "text": "Has faced the Seahawks 3 times in his career (avg 0.7 rec, 7 yds, 0.3 TD)."
+      }
+     ],
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/4034862.png",
+   "team_logo": "img/nfl/teams/LAR.png",
+   "opponent_logo": "img/nfl/teams/SEA.png"
+  },
+  {
+   "player_id": 4372016,
+   "name": "Jaylen Waddle",
+   "team": "DEN",
+   "team_name": "Broncos",
+   "team_color": "#0a2343",
+   "team_alt": "#fc4c02",
+   "opponent": "BUF",
+   "opponent_name": "Bills",
+   "opponent_color": "#00338d",
+   "position": "WR",
+   "jersey": "17",
+   "home_away": "home",
+   "game_id": "401873142",
+   "game_kind": "Regular season",
+   "tip": "4:30 PM ET",
+   "tip_utc": "2026-12-25T21:30:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 48,
+    "wind": 6,
+    "gust": 7,
+    "rain": 0
+   },
+   "weather_text": "48\u00b0F, wind 6 mph",
+   "arena": "Empower Field at Mile High",
+   "location": "Denver, CO",
+   "local_team": null,
+   "categories": [
+    "Holiday"
+   ],
+   "summary": "Christmas game.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4372016",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 4 rec, 45.8 yds, 0.2 TD",
+     "games": [
+      {
+       "date": "2026-12-20",
+       "home": false,
+       "opp": "LV",
+       "result": "W",
+       "cells": [
+        "3",
+        "8",
+        "14",
+        "1"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "NYJ",
+       "result": "W",
+       "cells": [
+        "4",
+        "4",
+        "57",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": true,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "5",
+        "5",
+        "44",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-27",
+       "home": false,
+       "opp": "PIT",
+       "result": "L",
+       "cells": [
+        "5",
+        "8",
+        "53",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-22",
+       "home": true,
+       "opp": "LV",
+       "result": "W",
+       "cells": [
+        "3",
+        "6",
+        "61",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "BUF",
+     "n": 5,
+     "text": "avg 4 rec, 41.2 yds, 0.6 TD",
+     "games": [
+      {
+       "date": "2025-11-09",
+       "home": true,
+       "opp": "BUF",
+       "result": "W",
+       "cells": [
+        "5",
+        "7",
+        "84",
+        "1"
+       ]
+      },
+      {
+       "date": "2025-09-18",
+       "home": false,
+       "opp": "BUF",
+       "result": "L",
+       "cells": [
+        "5",
+        "6",
+        "39",
+        "1"
+       ]
+      },
+      {
+       "date": "2024-11-03",
+       "home": false,
+       "opp": "BUF",
+       "result": "L",
+       "cells": [
+        "2",
+        "2",
+        "-4",
+        "1"
+       ]
+      },
+      {
+       "date": "2024-09-12",
+       "home": true,
+       "opp": "BUF",
+       "result": "L",
+       "cells": [
+        "4",
+        "4",
+        "41",
+        "0"
+       ]
+      },
+      {
+       "date": "2023-10-01",
+       "home": false,
+       "opp": "BUF",
+       "result": "L",
+       "cells": [
+        "4",
+        "5",
+        "46",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs BUF in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "BUF gives up the 20th-most receiving yards to receivers (128.4 a game, 14 games).",
+     "rec": "BUF gives up the 21st-most catches to receivers (9 a game, 14 games)."
+    },
+    "group": "WR",
+    "games": 14,
+    "stats": {
+     "rec_yds": {
+      "value": 128.4,
+      "rank": 20,
+      "of": 32,
+      "color": "yellow"
+     },
+     "rec": {
+      "value": 9.0,
+      "rank": 21,
+      "of": 32,
+      "color": "yellow"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 37,
+    "grade": "D",
+    "color": "yellow",
+    "best": "rec_yds",
+    "note": "BUF gives up the 20th-most receiving yards to receivers (128.4 a game, 14 games)."
+   },
+   "career": [
+    {
+     "label": "Christmas games",
+     "text": " On Christmas: 1 time (avg 5 rec, 143 yds, 1 TD).",
+     "scope": "since 2021"
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 3.4,
+      "lo": 1.9,
+      "hi": 4.8
+     },
+     {
+      "label": "Rec yds",
+      "proj": 41,
+      "lo": 8,
+      "hi": 69
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 0.95,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Holiday",
+     "kind": "holiday",
+     "label": "Christmas",
+     "confidence": "high",
+     "headline": "Christmas game.",
+     "detail": "Has played on Christmas 1 time (avg 5 rec, 143 yds, 1 TD).",
+     "lines": [
+      {
+       "text": "Has played on Christmas 1 time (avg 5 rec, 143 yds, 1 TD)."
+      },
+      {
+       "text": "Has faced the Bills 10 times in his career (avg 4 rec, 54.3 yds, 0.4 TD)."
+      }
+     ],
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/4372016.png",
+   "team_logo": "img/nfl/teams/DEN.png",
+   "opponent_logo": "img/nfl/teams/BUF.png"
+  },
+  {
+   "player_id": 2973405,
+   "name": "Kalif Raymond",
+   "team": "CHI",
+   "team_name": "Bears",
+   "team_color": "#0b1c3a",
+   "team_alt": "#e64100",
+   "opponent": "GB",
+   "opponent_name": "Packers",
+   "opponent_color": "#204e32",
+   "position": "WR",
+   "jersey": "14",
+   "home_away": "home",
+   "game_id": "401873141",
+   "game_kind": "Regular season",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2026-12-25T18:00:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 33,
+    "wind": 14,
+    "gust": 31,
+    "rain": 0
+   },
+   "weather_text": "33\u00b0F, wind 14 mph",
+   "arena": "Soldier Field",
+   "location": "Chicago, IL",
+   "local_team": null,
+   "categories": [
+    "Holiday"
+   ],
+   "summary": "Christmas game.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/2973405",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 2.6 rec, 28.6 yds, 0.2 TD",
+     "games": [
+      {
+       "date": "2026-12-19",
+       "home": false,
+       "opp": "BUF",
+       "result": "L",
+       "cells": [
+        "3",
+        "6",
+        "46",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "4",
+        "7",
+        "55",
+        "1"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": true,
+       "opp": "JAX",
+       "result": "W",
+       "cells": [
+        "2",
+        "4",
+        "8",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-26",
+       "home": false,
+       "opp": "DET",
+       "result": "W",
+       "cells": [
+        "3",
+        "5",
+        "20",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-22",
+       "home": true,
+       "opp": "NO",
+       "result": "W",
+       "cells": [
+        "1",
+        "4",
+        "14",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "GB",
+     "n": 5,
+     "text": "avg 2.4 rec, 24.4 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-10-11",
+       "home": false,
+       "opp": "GB",
+       "result": "L",
+       "cells": [
+        "3",
+        "4",
+        "6",
+        "0"
+       ]
+      },
+      {
+       "date": "2025-09-07",
+       "home": false,
+       "opp": "GB",
+       "result": "L",
+       "cells": [
+        "2",
+        "3",
+        "16",
+        "0"
+       ]
+      },
+      {
+       "date": "2024-11-03",
+       "home": false,
+       "opp": "GB",
+       "result": "W",
+       "cells": [
+        "1",
+        "1",
+        "12",
+        "0"
+       ]
+      },
+      {
+       "date": "2023-11-23",
+       "home": true,
+       "opp": "GB",
+       "result": "L",
+       "cells": [
+        "5",
+        "5",
+        "90",
+        "0"
+       ]
+      },
+      {
+       "date": "2023-09-28",
+       "home": false,
+       "opp": "GB",
+       "result": "W",
+       "cells": [
+        "1",
+        "1",
+        "-2",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs GB in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "GB gives up the 13th-most receiving yards to receivers (142 a game, 14 games).",
+     "rec": "GB gives up the 3rd-most catches to receivers (12.5 a game, 14 games)."
+    },
+    "group": "WR",
+    "games": 14,
+    "stats": {
+     "rec_yds": {
+      "value": 142.0,
+      "rank": 13,
+      "of": 32,
+      "color": "yellow"
+     },
+     "rec": {
+      "value": 12.5,
+      "rank": 3,
+      "of": 32,
+      "color": "green"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 77,
+    "grade": "B",
+    "color": "green",
+    "best": "rec",
+    "note": "GB gives up the 3rd-most catches to receivers (12.5 a game, 14 games)."
+   },
+   "career": [
+    {
+     "label": "Christmas games",
+     "text": " On Christmas: 1 time (avg 1 rec, 5 yds, 0 TD).",
+     "scope": "since 2019"
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 2.8,
+      "lo": 1.1,
+      "hi": 4.4
+     },
+     {
+      "label": "Rec yds",
+      "proj": 28,
+      "lo": 1,
+      "hi": 69
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 0.92,
+    "opp_factor": 1.12,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Holiday",
+     "kind": "holiday",
+     "label": "Christmas",
+     "confidence": "high",
+     "headline": "Christmas game.",
+     "detail": "Has played on Christmas 1 time (avg 1 rec, 5 yds, 0 TD).",
+     "lines": [
+      {
+       "text": "Has played on Christmas 1 time (avg 1 rec, 5 yds, 0 TD)."
+      },
+      {
+       "text": "Has faced the Packers 10 times in his career (avg 2.5 rec, 32.4 yds, 0.1 TD)."
+      }
+     ],
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/2973405.png",
+   "team_logo": "img/nfl/teams/CHI.png",
+   "opponent_logo": "img/nfl/teams/GB.png"
+  },
+  {
+   "player_id": 4430737,
+   "name": "Kyren Williams",
+   "team": "LAR",
+   "team_name": "Rams",
+   "team_color": "#003594",
+   "team_alt": "#ffd100",
+   "opponent": "SEA",
+   "opponent_name": "Seahawks",
+   "opponent_color": "#002a5c",
+   "position": "RB",
+   "jersey": "23",
+   "home_away": "away",
+   "game_id": "401873143",
+   "game_kind": "Regular season",
+   "tip": "8:15 PM ET",
+   "tip_utc": "2026-12-26T01:15:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 42,
+    "wind": 3,
+    "gust": 3,
+    "rain": 14
+   },
+   "weather_text": "42\u00b0F, wind 3 mph",
+   "arena": "Lumen Field",
+   "location": "Seattle, WA",
+   "local_team": null,
+   "categories": [
+    "Holiday"
+   ],
+   "summary": "Christmas game.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4430737",
+   "recent": {
+    "cols": [
+     "ATT",
+     "YDS",
+     "TD",
+     "REC",
+     "REC YDS"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 30.4 rush yds, 0.4 TD, 2 rec",
+     "games": [
+      {
+       "date": "2026-12-20",
+       "home": true,
+       "opp": "DAL",
+       "result": "W",
+       "cells": [
+        "6",
+        "34",
+        "1",
+        "3",
+        "15"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "SF",
+       "result": "L",
+       "cells": [
+        "6",
+        "35",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-03",
+       "home": true,
+       "opp": "KC",
+       "result": "L",
+       "cells": [
+        "4",
+        "14",
+        "0",
+        "1",
+        "1"
+       ]
+      },
+      {
+       "date": "2026-11-25",
+       "home": true,
+       "opp": "GB",
+       "result": "W",
+       "cells": [
+        "12",
+        "46",
+        "1",
+        "4",
+        "19"
+       ]
+      },
+      {
+       "date": "2026-11-15",
+       "home": false,
+       "opp": "ARI",
+       "result": "W",
+       "cells": [
+        "12",
+        "23",
+        "0",
+        "2",
+        "9"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "SEA",
+     "n": 5,
+     "text": "avg 64.2 rush yds, 0.8 TD, 1.4 rec",
+     "games": [
+      {
+       "date": "2026-01-25",
+       "home": false,
+       "opp": "SEA",
+       "result": "L",
+       "cells": [
+        "10",
+        "39",
+        "1",
+        "2",
+        "22"
+       ]
+      },
+      {
+       "date": "2025-12-18",
+       "home": false,
+       "opp": "SEA",
+       "result": "L",
+       "cells": [
+        "23",
+        "70",
+        "0",
+        "3",
+        "15"
+       ]
+      },
+      {
+       "date": "2025-11-16",
+       "home": true,
+       "opp": "SEA",
+       "result": "W",
+       "cells": [
+        "12",
+        "91",
+        "1",
+        "1",
+        "5"
+       ]
+      },
+      {
+       "date": "2024-11-03",
+       "home": false,
+       "opp": "SEA",
+       "result": "W",
+       "cells": [
+        "22",
+        "69",
+        "0",
+        "1",
+        "26"
+       ]
+      },
+      {
+       "date": "2023-09-10",
+       "home": false,
+       "opp": "SEA",
+       "result": "W",
+       "cells": [
+        "15",
+        "52",
+        "2",
+        "0",
+        "2"
+       ]
+      }
+     ],
+     "note": "No games vs SEA in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rush_yds": "SEA gives up the 29th-most rushing yards to running backs (63.3 a game, 14 games).",
+     "rec_yds": "SEA gives up the 26th-most receiving yards to running backs (25.5 a game, 14 games)."
+    },
+    "group": "RB",
+    "games": 14,
+    "stats": {
+     "rush_yds": {
+      "value": 63.3,
+      "rank": 29,
+      "of": 32,
+      "color": "red"
+     },
+     "rec_yds": {
+      "value": 25.5,
+      "rank": 26,
+      "of": 32,
+      "color": "red"
+     }
+    },
+    "labels": {
+     "rush_yds": "RUSH YDS",
+     "rec_yds": "REC YDS"
+    },
+    "score": 15,
+    "grade": "F",
+    "color": "red",
+    "best": "rec_yds",
+    "note": "SEA gives up the 26th-most receiving yards to running backs (25.5 a game, 14 games)."
+   },
+   "career": [
+    {
+     "label": "Christmas games",
+     "text": " On Christmas: 1 time (avg 18 rush yds, 0 TD, 1 rec).",
+     "scope": "since 2022"
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rush yds",
+      "proj": 36,
+      "lo": 6,
+      "hi": 52
+     },
+     {
+      "label": "Rec",
+      "proj": 2.3,
+      "lo": 0.0,
+      "hi": 4.3
+     },
+     {
+      "label": "Rec yds",
+      "proj": 13,
+      "lo": 0,
+      "hi": 30
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 0.86,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Holiday",
+     "kind": "holiday",
+     "label": "Christmas",
+     "confidence": "high",
+     "headline": "Christmas game.",
+     "detail": "Has played on Christmas 1 time (avg 18 rush yds, 0 TD, 1 rec).",
+     "lines": [
+      {
+       "text": "Has played on Christmas 1 time (avg 18 rush yds, 0 TD, 1 rec)."
+      },
+      {
+       "text": "Has faced the Seahawks 7 times in his career (avg 47.1 rush yds, 0.5 TD, 1 rec)."
+      }
+     ],
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/4430737.png",
+   "team_logo": "img/nfl/teams/LAR.png",
+   "opponent_logo": "img/nfl/teams/SEA.png"
+  },
+  {
+   "player_id": 4686472,
+   "name": "Marvin Mims Jr.",
+   "team": "DEN",
+   "team_name": "Broncos",
+   "team_color": "#0a2343",
+   "team_alt": "#fc4c02",
+   "opponent": "BUF",
+   "opponent_name": "Bills",
+   "opponent_color": "#00338d",
+   "position": "WR",
+   "jersey": "19",
+   "home_away": "home",
+   "game_id": "401873142",
+   "game_kind": "Regular season",
+   "tip": "4:30 PM ET",
+   "tip_utc": "2026-12-25T21:30:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 48,
+    "wind": 6,
+    "gust": 7,
+    "rain": 0
+   },
+   "weather_text": "48\u00b0F, wind 6 mph",
+   "arena": "Empower Field at Mile High",
+   "location": "Denver, CO",
+   "local_team": null,
+   "categories": [
+    "Holiday"
+   ],
+   "summary": "Christmas game.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4686472",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 0.8 rec, 15.4 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-12-20",
+       "home": false,
+       "opp": "LV",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "NYJ",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": true,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "3",
+        "3",
+        "41",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-27",
+       "home": false,
+       "opp": "PIT",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-22",
+       "home": true,
+       "opp": "LV",
+       "result": "W",
+       "cells": [
+        "1",
+        "2",
+        "36",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "BUF",
+     "n": 3,
+     "text": "avg 3.3 rec, 35 yds, 0.3 TD",
+     "games": [
+      {
+       "date": "2026-01-17",
+       "home": true,
+       "opp": "BUF",
+       "result": "W",
+       "cells": [
+        "8",
+        "8",
+        "93",
+        "1"
+       ]
+      },
+      {
+       "date": "2025-01-12",
+       "home": false,
+       "opp": "BUF",
+       "result": "L",
+       "cells": [
+        "2",
+        "4",
+        "12",
+        "0"
+       ]
+      },
+      {
+       "date": "2023-11-13",
+       "home": false,
+       "opp": "BUF",
+       "result": "W",
+       "cells": [
+        "0",
+        "1",
+        "0",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs BUF in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "BUF gives up the 20th-most receiving yards to receivers (128.4 a game, 14 games).",
+     "rec": "BUF gives up the 21st-most catches to receivers (9 a game, 14 games)."
+    },
+    "group": "WR",
+    "games": 14,
+    "stats": {
+     "rec_yds": {
+      "value": 128.4,
+      "rank": 20,
+      "of": 32,
+      "color": "yellow"
+     },
+     "rec": {
+      "value": 9.0,
+      "rank": 21,
+      "of": 32,
+      "color": "yellow"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 37,
+    "grade": "D",
+    "color": "yellow",
+    "best": "rec_yds",
+    "note": "BUF gives up the 20th-most receiving yards to receivers (128.4 a game, 14 games)."
+   },
+   "career": [
+    {
+     "label": "Christmas games",
+     "text": " On Christmas: 1 time (avg 3 rec, 10 yds, 0 TD).",
+     "scope": "since 2023"
+    }
+   ],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Holiday",
+     "kind": "holiday",
+     "label": "Christmas",
+     "confidence": "high",
+     "headline": "Christmas game.",
+     "detail": "Has played on Christmas 1 time (avg 3 rec, 10 yds, 0 TD).",
+     "lines": [
+      {
+       "text": "Has played on Christmas 1 time (avg 3 rec, 10 yds, 0 TD)."
+      },
+      {
+       "text": "Has faced the Bills 3 times in his career (avg 3.3 rec, 35 yds, 0.3 TD)."
+      }
+     ],
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/4686472.png",
+   "team_logo": "img/nfl/teams/DEN.png",
+   "opponent_logo": "img/nfl/teams/BUF.png"
+  },
+  {
+   "player_id": 4568490,
+   "name": "RJ Harvey",
+   "team": "DEN",
+   "team_name": "Broncos",
+   "team_color": "#0a2343",
+   "team_alt": "#fc4c02",
+   "opponent": "BUF",
+   "opponent_name": "Bills",
+   "opponent_color": "#00338d",
+   "position": "RB",
+   "jersey": "12",
+   "home_away": "home",
+   "game_id": "401873142",
+   "game_kind": "Regular season",
+   "tip": "4:30 PM ET",
+   "tip_utc": "2026-12-25T21:30:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 48,
+    "wind": 6,
+    "gust": 7,
+    "rain": 0
+   },
+   "weather_text": "48\u00b0F, wind 6 mph",
+   "arena": "Empower Field at Mile High",
+   "location": "Denver, CO",
+   "local_team": null,
+   "categories": [
+    "Holiday"
+   ],
+   "summary": "Christmas game.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4568490",
+   "recent": {
+    "cols": [
+     "ATT",
+     "YDS",
+     "TD",
+     "REC",
+     "REC YDS"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 16.2 rush yds, 0.6 TD, 4.6 rec",
+     "games": [
+      {
+       "date": "2026-12-20",
+       "home": false,
+       "opp": "LV",
+       "result": "W",
+       "cells": [
+        "6",
+        "18",
+        "0",
+        "6",
+        "39"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "NYJ",
+       "result": "W",
+       "cells": [
+        "2",
+        "15",
+        "0",
+        "7",
+        "66"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": true,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "4",
+        "17",
+        "1",
+        "5",
+        "49"
+       ]
+      },
+      {
+       "date": "2026-10-25",
+       "home": false,
+       "opp": "ARI",
+       "result": "W",
+       "cells": [
+        "3",
+        "6",
+        "1",
+        "2",
+        "54"
+       ]
+      },
+      {
+       "date": "2026-10-15",
+       "home": true,
+       "opp": "SEA",
+       "result": "W",
+       "cells": [
+        "6",
+        "25",
+        "1",
+        "3",
+        "31"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "BUF",
+     "n": 1,
+     "text": "avg 20 rush yds, 0 TD, 5 rec",
+     "games": [
+      {
+       "date": "2026-01-17",
+       "home": true,
+       "opp": "BUF",
+       "result": "W",
+       "cells": [
+        "6",
+        "20",
+        "0",
+        "5",
+        "46"
+       ]
+      }
+     ],
+     "note": "No games vs BUF in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rush_yds": "BUF gives up the 26th-most rushing yards to running backs (72.4 a game, 14 games).",
+     "rec_yds": "BUF gives up the 8th-most receiving yards to running backs (34.1 a game, 14 games)."
+    },
+    "group": "RB",
+    "games": 14,
+    "stats": {
+     "rush_yds": {
+      "value": 72.4,
+      "rank": 26,
+      "of": 32,
+      "color": "red"
+     },
+     "rec_yds": {
+      "value": 34.1,
+      "rank": 8,
+      "of": 32,
+      "color": "green"
+     }
+    },
+    "labels": {
+     "rush_yds": "RUSH YDS",
+     "rec_yds": "REC YDS"
+    },
+    "score": 48,
+    "grade": "C",
+    "color": "yellow",
+    "best": "rec_yds",
+    "note": "BUF gives up the 8th-most receiving yards to running backs (34.1 a game, 14 games)."
+   },
+   "career": [
+    {
+     "label": "Christmas games",
+     "text": " On Christmas: 1 time (avg 43 rush yds, 1 TD, 5 rec).",
+     "scope": "since 2025"
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rush yds",
+      "proj": 17,
+      "lo": 3,
+      "hi": 26
+     },
+     {
+      "label": "Rec",
+      "proj": 4.8,
+      "lo": 1.9,
+      "hi": 6.6
+     },
+     {
+      "label": "Rec yds",
+      "proj": 42,
+      "lo": 16,
+      "hi": 69
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 0.91,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Holiday",
+     "kind": "holiday",
+     "label": "Christmas",
+     "confidence": "high",
+     "headline": "Christmas game.",
+     "detail": "Has played on Christmas 1 time (avg 43 rush yds, 1 TD, 5 rec).",
+     "lines": [
+      {
+       "text": "Has played on Christmas 1 time (avg 43 rush yds, 1 TD, 5 rec)."
+      },
+      {
+       "text": "Has faced the Bills 1 time in his career (avg 20 rush yds, 0 TD, 5 rec)."
+      }
+     ],
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/4568490.png",
+   "team_logo": "img/nfl/teams/DEN.png",
+   "opponent_logo": "img/nfl/teams/BUF.png"
+  },
+  {
+   "player_id": 4243003,
+   "name": "Ronnie Rivers",
+   "team": "LAR",
+   "team_name": "Rams",
+   "team_color": "#003594",
+   "team_alt": "#ffd100",
+   "opponent": "SEA",
+   "opponent_name": "Seahawks",
+   "opponent_color": "#002a5c",
+   "position": "RB",
+   "jersey": "20",
+   "home_away": "away",
+   "game_id": "401873143",
+   "game_kind": "Regular season",
+   "tip": "8:15 PM ET",
+   "tip_utc": "2026-12-26T01:15:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 42,
+    "wind": 3,
+    "gust": 3,
+    "rain": 14
+   },
+   "weather_text": "42\u00b0F, wind 3 mph",
+   "arena": "Lumen Field",
+   "location": "Seattle, WA",
+   "local_team": null,
+   "categories": [
+    "Holiday"
+   ],
+   "summary": "Christmas game.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4243003",
+   "recent": {
+    "cols": [
+     "ATT",
+     "YDS",
+     "TD",
+     "REC",
+     "REC YDS"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 16.2 rush yds, 0 TD, 0 rec",
+     "games": [
+      {
+       "date": "2026-12-20",
+       "home": true,
+       "opp": "DAL",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "SF",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-03",
+       "home": true,
+       "opp": "KC",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-25",
+       "home": true,
+       "opp": "GB",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-15",
+       "home": false,
+       "opp": "ARI",
+       "result": "W",
+       "cells": [
+        "15",
+        "81",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "SEA",
+     "n": 5,
+     "text": "avg 9.6 rush yds, 0 TD, 0.8 rec",
+     "games": [
+      {
+       "date": "2026-01-25",
+       "home": false,
+       "opp": "SEA",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2025-12-18",
+       "home": false,
+       "opp": "SEA",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2025-11-16",
+       "home": true,
+       "opp": "SEA",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2025-01-05",
+       "home": true,
+       "opp": "SEA",
+       "result": "L",
+       "cells": [
+        "12",
+        "48",
+        "0",
+        "4",
+        "34"
+       ]
+      },
+      {
+       "date": "2024-11-03",
+       "home": false,
+       "opp": "SEA",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs SEA in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rush_yds": "SEA gives up the 29th-most rushing yards to running backs (63.3 a game, 14 games).",
+     "rec_yds": "SEA gives up the 26th-most receiving yards to running backs (25.5 a game, 14 games)."
+    },
+    "group": "RB",
+    "games": 14,
+    "stats": {
+     "rush_yds": {
+      "value": 63.3,
+      "rank": 29,
+      "of": 32,
+      "color": "red"
+     },
+     "rec_yds": {
+      "value": 25.5,
+      "rank": 26,
+      "of": 32,
+      "color": "red"
+     }
+    },
+    "labels": {
+     "rush_yds": "RUSH YDS",
+     "rec_yds": "REC YDS"
+    },
+    "score": 15,
+    "grade": "F",
+    "color": "red",
+    "best": "rec_yds",
+    "note": "SEA gives up the 26th-most receiving yards to running backs (25.5 a game, 14 games)."
+   },
+   "career": [
+    {
+     "label": "Christmas games",
+     "text": " On Christmas: 1 time (avg 0 rush yds, 0 TD, 0 rec).",
+     "scope": "since 2022"
+    }
+   ],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Holiday",
+     "kind": "holiday",
+     "label": "Christmas",
+     "confidence": "high",
+     "headline": "Christmas game.",
+     "detail": "Has played on Christmas 1 time (avg 0 rush yds, 0 TD, 0 rec).",
+     "lines": [
+      {
+       "text": "Has played on Christmas 1 time (avg 0 rush yds, 0 TD, 0 rec)."
+      },
+      {
+       "text": "Has faced the Seahawks 8 times in his career (avg 6 rush yds, 0 TD, 0.5 rec)."
+      }
+     ],
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/4243003.png",
+   "team_logo": "img/nfl/teams/LAR.png",
+   "opponent_logo": "img/nfl/teams/SEA.png"
+  },
+  {
+   "player_id": 4243315,
+   "name": "Salvon Ahmed",
+   "team": "CHI",
+   "team_name": "Bears",
+   "team_color": "#0b1c3a",
+   "team_alt": "#e64100",
+   "opponent": "GB",
+   "opponent_name": "Packers",
+   "opponent_color": "#204e32",
+   "position": "RB",
+   "jersey": "36",
+   "home_away": "home",
+   "game_id": "401873141",
+   "game_kind": "Regular season",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2026-12-25T18:00:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 33,
+    "wind": 14,
+    "gust": 31,
+    "rain": 0
+   },
+   "weather_text": "33\u00b0F, wind 14 mph",
+   "arena": "Soldier Field",
+   "location": "Chicago, IL",
+   "local_team": null,
+   "categories": [
+    "Holiday"
+   ],
+   "summary": "Christmas game.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4243315",
+   "recent": {
+    "cols": [
+     "ATT",
+     "YDS",
+     "TD",
+     "REC",
+     "REC YDS"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 24.6 rush yds, 0 TD, 0.6 rec",
+     "games": [
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "4",
+        "15",
+        "0",
+        "1",
+        "5"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": true,
+       "opp": "JAX",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-26",
+       "home": false,
+       "opp": "DET",
+       "result": "W",
+       "cells": [
+        "3",
+        "50",
+        "0",
+        "2",
+        "17"
+       ]
+      },
+      {
+       "date": "2026-11-22",
+       "home": true,
+       "opp": "NO",
+       "result": "W",
+       "cells": [
+        "6",
+        "33",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-08",
+       "home": true,
+       "opp": "TB",
+       "result": "W",
+       "cells": [
+        "5",
+        "25",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "GB",
+     "n": 1,
+     "text": "avg 0 rush yds, 0 TD, 0 rec",
+     "games": [
+      {
+       "date": "2022-12-25",
+       "home": true,
+       "opp": "GB",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs GB in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rush_yds": "GB gives up the 1st-most rushing yards to running backs (109.8 a game, 14 games).",
+     "rec_yds": "GB gives up the 23rd-most receiving yards to running backs (26.2 a game, 14 games)."
+    },
+    "group": "RB",
+    "games": 14,
+    "stats": {
+     "rush_yds": {
+      "value": 109.8,
+      "rank": 1,
+      "of": 32,
+      "color": "green"
+     },
+     "rec_yds": {
+      "value": 26.2,
+      "rank": 23,
+      "of": 32,
+      "color": "red"
+     }
+    },
+    "labels": {
+     "rush_yds": "RUSH YDS",
+     "rec_yds": "REC YDS"
+    },
+    "score": 65,
+    "grade": "B",
+    "color": "yellow",
+    "best": "rush_yds",
+    "note": "GB gives up the 1st-most rushing yards to running backs (109.8 a game, 14 games)."
+   },
+   "career": [
+    {
+     "label": "Christmas games",
+     "text": " On Christmas: 1 time (avg 0 rush yds, 0 TD, 0 rec).",
+     "scope": "since 2021"
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rush yds",
+      "proj": 21,
+      "lo": 0,
+      "hi": 52
+     },
+     {
+      "label": "Rec",
+      "proj": 0.6,
+      "lo": 0.0,
+      "hi": 1.8
+     },
+     {
+      "label": "Rec yds",
+      "proj": 4,
+      "lo": 0,
+      "hi": 17
+     }
+    ],
+    "games_used": 5,
+    "sims": 1000,
+    "weather_factor": 0.92,
+    "opp_factor": 1.13,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Holiday",
+     "kind": "holiday",
+     "label": "Christmas",
+     "confidence": "high",
+     "headline": "Christmas game.",
+     "detail": "Has played on Christmas 1 time (avg 0 rush yds, 0 TD, 0 rec).",
+     "lines": [
+      {
+       "text": "Has played on Christmas 1 time (avg 0 rush yds, 0 TD, 0 rec)."
+      },
+      {
+       "text": "Has faced the Packers 1 time in his career (avg 0 rush yds, 0 TD, 0 rec)."
+      },
+      {
+       "text": "On Christmas against the Packers: 1 time (avg 0 rush yds, 0 TD, 0 rec)."
+      }
+     ],
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/4243315.png",
+   "team_logo": "img/nfl/teams/CHI.png",
+   "opponent_logo": "img/nfl/teams/GB.png"
+  },
+  {
+   "player_id": 3912547,
+   "name": "Sam Darnold",
+   "team": "SEA",
+   "team_name": "Seahawks",
+   "team_color": "#002a5c",
+   "team_alt": "#69be28",
+   "opponent": "LAR",
+   "opponent_name": "Rams",
+   "opponent_color": "#003594",
+   "position": "QB",
+   "jersey": "14",
+   "home_away": "home",
+   "game_id": "401873143",
+   "game_kind": "Regular season",
+   "tip": "8:15 PM ET",
+   "tip_utc": "2026-12-26T01:15:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 42,
+    "wind": 3,
+    "gust": 3,
+    "rain": 14
+   },
+   "weather_text": "42\u00b0F, wind 3 mph",
+   "arena": "Lumen Field",
+   "location": "Seattle, WA",
+   "local_team": null,
+   "categories": [
+    "Holiday"
+   ],
+   "summary": "Christmas game.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/3912547",
+   "recent": {
+    "cols": [
+     "C/ATT",
+     "YDS",
+     "TD",
+     "INT",
+     "RUSH"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 198.2 pass yds, 2.2 TD, 0.6 INT",
+     "games": [
+      {
+       "date": "2026-12-19",
+       "home": false,
+       "opp": "PHI",
+       "result": "W",
+       "cells": [
+        "21/28",
+        "221",
+        "2",
+        "0",
+        "-1"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": true,
+       "opp": "NYG",
+       "result": "W",
+       "cells": [
+        "14/18",
+        "234",
+        "5",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-07",
+       "home": true,
+       "opp": "DAL",
+       "result": "W",
+       "cells": [
+        "10/14",
+        "137",
+        "0",
+        "0",
+        "8"
+       ]
+      },
+      {
+       "date": "2026-11-29",
+       "home": false,
+       "opp": "SF",
+       "result": "L",
+       "cells": [
+        "19/27",
+        "211",
+        "2",
+        "2",
+        "26"
+       ]
+      },
+      {
+       "date": "2026-11-02",
+       "home": true,
+       "opp": "CHI",
+       "result": "L",
+       "cells": [
+        "17/34",
+        "188",
+        "2",
+        "1",
+        "20"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "LAR",
+     "n": 5,
+     "text": "avg 276 pass yds, 1.6 TD, 1.4 INT",
+     "games": [
+      {
+       "date": "2026-01-25",
+       "home": true,
+       "opp": "LAR",
+       "result": "W",
+       "cells": [
+        "25/36",
+        "346",
+        "3",
+        "0",
+        "9"
+       ]
+      },
+      {
+       "date": "2025-12-18",
+       "home": true,
+       "opp": "LAR",
+       "result": "W",
+       "cells": [
+        "22/34",
+        "270",
+        "2",
+        "2",
+        "7"
+       ]
+      },
+      {
+       "date": "2025-11-16",
+       "home": false,
+       "opp": "LAR",
+       "result": "L",
+       "cells": [
+        "29/44",
+        "279",
+        "0",
+        "4",
+        "11"
+       ]
+      },
+      {
+       "date": "2025-01-13",
+       "home": false,
+       "opp": "LAR",
+       "result": "L",
+       "cells": [
+        "25/40",
+        "245",
+        "1",
+        "1",
+        "19"
+       ]
+      },
+      {
+       "date": "2024-10-24",
+       "home": false,
+       "opp": "LAR",
+       "result": "L",
+       "cells": [
+        "18/25",
+        "240",
+        "2",
+        "0",
+        "6"
+       ]
+      }
+     ],
+     "note": "No games vs LAR in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "pass_yds": "LAR gives up the 18th-most passing yards to quarterbacks (198.2 a game, 14 games).",
+     "pass_td": "LAR gives up the 27th-most passing touchdowns to quarterbacks (0.9 a game, 14 games)."
+    },
+    "group": "QB",
+    "games": 14,
+    "stats": {
+     "pass_yds": {
+      "value": 198.2,
+      "rank": 18,
+      "of": 32,
+      "color": "yellow"
+     },
+     "pass_td": {
+      "value": 0.9,
+      "rank": 27,
+      "of": 32,
+      "color": "red"
+     }
+    },
+    "labels": {
+     "pass_yds": "PASS YDS",
+     "pass_td": "PASS TD"
+    },
+    "score": 31,
+    "grade": "D",
+    "color": "red",
+    "best": "pass_yds",
+    "note": "LAR gives up the 18th-most passing yards to quarterbacks (198.2 a game, 14 games)."
+   },
+   "career": [
+    {
+     "label": "Christmas games",
+     "text": " On Christmas: 1 time (avg 81 pass yds, 1 TD, 1 INT).",
+     "scope": "since 2019"
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Pass yds",
+      "proj": 213,
+      "lo": 114,
+      "hi": 287
+     },
+     {
+      "label": "Pass TD",
+      "proj": 1.7,
+      "lo": 0.0,
+      "hi": 4.1
+     },
+     {
+      "label": "Rush yds",
+      "proj": 7,
+      "lo": 0,
+      "hi": 23
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 0.99,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Holiday",
+     "kind": "holiday",
+     "label": "Christmas",
+     "confidence": "high",
+     "headline": "Christmas game.",
+     "detail": "Has played on Christmas 1 time (avg 81 pass yds, 1 TD, 1 INT).",
+     "lines": [
+      {
+       "text": "Has played on Christmas 1 time (avg 81 pass yds, 1 TD, 1 INT)."
+      },
+      {
+       "text": "Has faced the Rams 7 times in his career (avg 253.7 pass yds, 1.4 TD, 1 INT)."
+      }
+     ],
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/3912547.png",
+   "team_logo": "img/nfl/teams/SEA.png",
+   "opponent_logo": "img/nfl/teams/LAR.png"
+  },
+  {
+   "player_id": 4431280,
+   "name": "Troy Franklin",
+   "team": "DEN",
+   "team_name": "Broncos",
+   "team_color": "#0a2343",
+   "team_alt": "#fc4c02",
+   "opponent": "BUF",
+   "opponent_name": "Bills",
+   "opponent_color": "#00338d",
+   "position": "WR",
+   "jersey": "11",
+   "home_away": "home",
+   "game_id": "401873142",
+   "game_kind": "Regular season",
+   "tip": "4:30 PM ET",
+   "tip_utc": "2026-12-25T21:30:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 48,
+    "wind": 6,
+    "gust": 7,
+    "rain": 0
+   },
+   "weather_text": "48\u00b0F, wind 6 mph",
+   "arena": "Empower Field at Mile High",
+   "location": "Denver, CO",
+   "local_team": null,
+   "categories": [
+    "Holiday"
+   ],
+   "summary": "Christmas game.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4431280",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 1.4 rec, 19.6 yds, 0.2 TD",
+     "games": [
+      {
+       "date": "2026-12-20",
+       "home": false,
+       "opp": "LV",
+       "result": "W",
+       "cells": [
+        "4",
+        "5",
+        "46",
+        "1"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "NYJ",
+       "result": "W",
+       "cells": [
+        "1",
+        "1",
+        "37",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": true,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "1",
+        "3",
+        "14",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-27",
+       "home": false,
+       "opp": "PIT",
+       "result": "L",
+       "cells": [
+        "1",
+        "1",
+        "1",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-22",
+       "home": true,
+       "opp": "LV",
+       "result": "W",
+       "cells": [
+        "0",
+        "2",
+        "0",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "BUF",
+     "n": 2,
+     "text": "avg 1 rec, 27 yds, 0.5 TD",
+     "games": [
+      {
+       "date": "2026-01-17",
+       "home": true,
+       "opp": "BUF",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2025-01-12",
+       "home": false,
+       "opp": "BUF",
+       "result": "L",
+       "cells": [
+        "2",
+        "3",
+        "54",
+        "1"
+       ]
+      }
+     ],
+     "note": "No games vs BUF in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "BUF gives up the 20th-most receiving yards to receivers (128.4 a game, 14 games).",
+     "rec": "BUF gives up the 21st-most catches to receivers (9 a game, 14 games)."
+    },
+    "group": "WR",
+    "games": 14,
+    "stats": {
+     "rec_yds": {
+      "value": 128.4,
+      "rank": 20,
+      "of": 32,
+      "color": "yellow"
+     },
+     "rec": {
+      "value": 9.0,
+      "rank": 21,
+      "of": 32,
+      "color": "yellow"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 37,
+    "grade": "D",
+    "color": "yellow",
+    "best": "rec_yds",
+    "note": "BUF gives up the 20th-most receiving yards to receivers (128.4 a game, 14 games)."
+   },
+   "career": [
+    {
+     "label": "Christmas games",
+     "text": " On Christmas: 1 time (avg 4 rec, 17 yds, 0 TD).",
+     "scope": "since 2024"
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 1.5,
+      "lo": 0.0,
+      "hi": 3.8
+     },
+     {
+      "label": "Rec yds",
+      "proj": 18,
+      "lo": 0,
+      "hi": 53
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 0.95,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Holiday",
+     "kind": "holiday",
+     "label": "Christmas",
+     "confidence": "high",
+     "headline": "Christmas game.",
+     "detail": "Has played on Christmas 1 time (avg 4 rec, 17 yds, 0 TD).",
+     "lines": [
+      {
+       "text": "Has played on Christmas 1 time (avg 4 rec, 17 yds, 0 TD)."
+      },
+      {
+       "text": "Has faced the Bills 2 times in his career (avg 1 rec, 27 yds, 0.5 TD)."
+      }
+     ],
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/4431280.png",
+   "team_logo": "img/nfl/teams/DEN.png",
+   "opponent_logo": "img/nfl/teams/BUF.png"
+  },
+  {
+   "player_id": 4360797,
+   "name": "Tutu Atwell",
+   "team": "LAR",
+   "team_name": "Rams",
+   "team_color": "#003594",
+   "team_alt": "#ffd100",
+   "opponent": "SEA",
+   "opponent_name": "Seahawks",
+   "opponent_color": "#002a5c",
+   "position": "WR",
+   "jersey": "8",
+   "home_away": "away",
+   "game_id": "401873143",
+   "game_kind": "Regular season",
+   "tip": "8:15 PM ET",
+   "tip_utc": "2026-12-26T01:15:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 42,
+    "wind": 3,
+    "gust": 3,
+    "rain": 14
+   },
+   "weather_text": "42\u00b0F, wind 3 mph",
+   "arena": "Lumen Field",
+   "location": "Seattle, WA",
+   "local_team": null,
+   "categories": [
+    "Holiday"
+   ],
+   "summary": "Christmas game.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4360797",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 1 rec, 18 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-12-20",
+       "home": true,
+       "opp": "DAL",
+       "result": "W",
+       "cells": [
+        "0",
+        "1",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "SF",
+       "result": "L",
+       "cells": [
+        "3",
+        "5",
+        "48",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-03",
+       "home": true,
+       "opp": "KC",
+       "result": "L",
+       "cells": [
+        "1",
+        "1",
+        "11",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-25",
+       "home": true,
+       "opp": "GB",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-15",
+       "home": false,
+       "opp": "ARI",
+       "result": "W",
+       "cells": [
+        "1",
+        "2",
+        "31",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "SEA",
+     "n": 5,
+     "text": "avg 2.6 rec, 37.8 yds, 0 TD",
+     "games": [
+      {
+       "date": "2025-12-18",
+       "home": false,
+       "opp": "SEA",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2025-01-05",
+       "home": true,
+       "opp": "SEA",
+       "result": "L",
+       "cells": [
+        "5",
+        "8",
+        "37",
+        "0"
+       ]
+      },
+      {
+       "date": "2024-11-03",
+       "home": false,
+       "opp": "SEA",
+       "result": "W",
+       "cells": [
+        "1",
+        "3",
+        "16",
+        "0"
+       ]
+      },
+      {
+       "date": "2023-11-19",
+       "home": true,
+       "opp": "SEA",
+       "result": "W",
+       "cells": [
+        "1",
+        "3",
+        "17",
+        "0"
+       ]
+      },
+      {
+       "date": "2023-09-10",
+       "home": false,
+       "opp": "SEA",
+       "result": "W",
+       "cells": [
+        "6",
+        "8",
+        "119",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs SEA in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "SEA gives up the 32nd-most receiving yards to receivers (91.5 a game, 14 games).",
+     "rec": "SEA gives up the 32nd-most catches to receivers (7.8 a game, 14 games)."
+    },
+    "group": "WR",
+    "games": 14,
+    "stats": {
+     "rec_yds": {
+      "value": 91.5,
+      "rank": 32,
+      "of": 32,
+      "color": "red"
+     },
+     "rec": {
+      "value": 7.8,
+      "rank": 32,
+      "of": 32,
+      "color": "red"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 0,
+    "grade": "F",
+    "color": "red",
+    "best": "rec_yds",
+    "note": "SEA gives up the 32nd-most receiving yards to receivers (91.5 a game, 14 games)."
+   },
+   "career": [
+    {
+     "label": "Christmas games",
+     "text": " On Christmas: 1 time (avg 2 rec, 14 yds, 0 TD).",
+     "scope": "since 2021"
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 1.1,
+      "lo": 0.0,
+      "hi": 2.9
+     },
+     {
+      "label": "Rec yds",
+      "proj": 15,
+      "lo": 0,
+      "hi": 46
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 0.89,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Holiday",
+     "kind": "holiday",
+     "label": "Christmas",
+     "confidence": "high",
+     "headline": "Christmas game.",
+     "detail": "Has played on Christmas 1 time (avg 2 rec, 14 yds, 0 TD).",
+     "lines": [
+      {
+       "text": "Has played on Christmas 1 time (avg 2 rec, 14 yds, 0 TD)."
+      },
+      {
+       "text": "Has faced the Seahawks 8 times in his career (avg 2.1 rec, 33 yds, 0 TD)."
+      }
+     ],
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/4360797.png",
+   "team_logo": "img/nfl/teams/LAR.png",
+   "opponent_logo": "img/nfl/teams/SEA.png"
+  },
+  {
+   "player_id": 4362748,
+   "name": "Tyler Badie",
+   "team": "DEN",
+   "team_name": "Broncos",
+   "team_color": "#0a2343",
+   "team_alt": "#fc4c02",
+   "opponent": "BUF",
+   "opponent_name": "Bills",
+   "opponent_color": "#00338d",
+   "position": "RB",
+   "jersey": "28",
+   "home_away": "home",
+   "game_id": "401873142",
+   "game_kind": "Regular season",
+   "tip": "4:30 PM ET",
+   "tip_utc": "2026-12-25T21:30:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 48,
+    "wind": 6,
+    "gust": 7,
+    "rain": 0
+   },
+   "weather_text": "48\u00b0F, wind 6 mph",
+   "arena": "Empower Field at Mile High",
+   "location": "Denver, CO",
+   "local_team": null,
+   "categories": [
+    "Holiday"
+   ],
+   "summary": "Christmas game.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4362748",
+   "recent": {
+    "cols": [
+     "ATT",
+     "YDS",
+     "TD",
+     "REC",
+     "REC YDS"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 8.2 rush yds, 0 TD, 0 rec",
+     "games": [
+      {
+       "date": "2026-12-20",
+       "home": false,
+       "opp": "LV",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "NYJ",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": true,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "8",
+        "24",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-27",
+       "home": false,
+       "opp": "PIT",
+       "result": "L",
+       "cells": [
+        "1",
+        "11",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-10-15",
+       "home": true,
+       "opp": "SEA",
+       "result": "W",
+       "cells": [
+        "1",
+        "6",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "BUF",
+     "n": 2,
+     "text": "avg 4 rush yds, 0 TD, 0.5 rec",
+     "games": [
+      {
+       "date": "2026-01-17",
+       "home": true,
+       "opp": "BUF",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "1",
+        "7"
+       ]
+      },
+      {
+       "date": "2025-01-12",
+       "home": false,
+       "opp": "BUF",
+       "result": "L",
+       "cells": [
+        "2",
+        "8",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs BUF in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rush_yds": "BUF gives up the 26th-most rushing yards to running backs (72.4 a game, 14 games).",
+     "rec_yds": "BUF gives up the 8th-most receiving yards to running backs (34.1 a game, 14 games)."
+    },
+    "group": "RB",
+    "games": 14,
+    "stats": {
+     "rush_yds": {
+      "value": 72.4,
+      "rank": 26,
+      "of": 32,
+      "color": "red"
+     },
+     "rec_yds": {
+      "value": 34.1,
+      "rank": 8,
+      "of": 32,
+      "color": "green"
+     }
+    },
+    "labels": {
+     "rush_yds": "RUSH YDS",
+     "rec_yds": "REC YDS"
+    },
+    "score": 48,
+    "grade": "C",
+    "color": "yellow",
+    "best": "rec_yds",
+    "note": "BUF gives up the 8th-most receiving yards to running backs (34.1 a game, 14 games)."
+   },
+   "career": [
+    {
+     "label": "Christmas games",
+     "text": " On Christmas: 1 time (avg 0 rush yds, 0 TD, 0 rec).",
+     "scope": "since 2024"
+    }
+   ],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Holiday",
+     "kind": "holiday",
+     "label": "Christmas",
+     "confidence": "high",
+     "headline": "Christmas game.",
+     "detail": "Has played on Christmas 1 time (avg 0 rush yds, 0 TD, 0 rec).",
+     "lines": [
+      {
+       "text": "Has played on Christmas 1 time (avg 0 rush yds, 0 TD, 0 rec)."
+      },
+      {
+       "text": "Has faced the Bills 2 times in his career (avg 4 rush yds, 0 TD, 0.5 rec)."
+      }
+     ],
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/4362748.png",
+   "team_logo": "img/nfl/teams/DEN.png",
+   "opponent_logo": "img/nfl/teams/BUF.png"
+  },
+  {
+   "player_id": 2573401,
+   "name": "Tyler Higbee",
+   "team": "LAR",
+   "team_name": "Rams",
+   "team_color": "#003594",
+   "team_alt": "#ffd100",
+   "opponent": "SEA",
+   "opponent_name": "Seahawks",
+   "opponent_color": "#002a5c",
+   "position": "TE",
+   "jersey": "89",
+   "home_away": "away",
+   "game_id": "401873143",
+   "game_kind": "Regular season",
+   "tip": "8:15 PM ET",
+   "tip_utc": "2026-12-26T01:15:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 42,
+    "wind": 3,
+    "gust": 3,
+    "rain": 14
+   },
+   "weather_text": "42\u00b0F, wind 3 mph",
+   "arena": "Lumen Field",
+   "location": "Seattle, WA",
+   "local_team": null,
+   "categories": [
+    "Holiday"
+   ],
+   "summary": "Christmas game.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/2573401",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 2 rec, 21 yds, 0.2 TD",
+     "games": [
+      {
+       "date": "2026-12-20",
+       "home": true,
+       "opp": "DAL",
+       "result": "W",
+       "cells": [
+        "1",
+        "1",
+        "4",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "SF",
+       "result": "L",
+       "cells": [
+        "3",
+        "9",
+        "37",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-03",
+       "home": true,
+       "opp": "KC",
+       "result": "L",
+       "cells": [
+        "2",
+        "3",
+        "33",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-25",
+       "home": true,
+       "opp": "GB",
+       "result": "W",
+       "cells": [
+        "1",
+        "3",
+        "14",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-15",
+       "home": false,
+       "opp": "ARI",
+       "result": "W",
+       "cells": [
+        "3",
+        "4",
+        "17",
+        "1"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "SEA",
+     "n": 5,
+     "text": "avg 2.2 rec, 29.4 yds, 0.2 TD",
+     "games": [
+      {
+       "date": "2026-01-25",
+       "home": false,
+       "opp": "SEA",
+       "result": "L",
+       "cells": [
+        "1",
+        "1",
+        "12",
+        "0"
+       ]
+      },
+      {
+       "date": "2025-11-16",
+       "home": true,
+       "opp": "SEA",
+       "result": "W",
+       "cells": [
+        "1",
+        "2",
+        "23",
+        "0"
+       ]
+      },
+      {
+       "date": "2025-01-05",
+       "home": true,
+       "opp": "SEA",
+       "result": "L",
+       "cells": [
+        "5",
+        "7",
+        "46",
+        "1"
+       ]
+      },
+      {
+       "date": "2023-11-19",
+       "home": true,
+       "opp": "SEA",
+       "result": "W",
+       "cells": [
+        "1",
+        "3",
+        "17",
+        "0"
+       ]
+      },
+      {
+       "date": "2023-09-10",
+       "home": false,
+       "opp": "SEA",
+       "result": "W",
+       "cells": [
+        "3",
+        "3",
+        "49",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs SEA in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "SEA gives up the 19th-most receiving yards to tight ends (46.1 a game, 14 games).",
+     "rec": "SEA gives up the 10th-most catches to tight ends (5.3 a game, 14 games)."
+    },
+    "group": "TE",
+    "games": 14,
+    "stats": {
+     "rec_yds": {
+      "value": 46.1,
+      "rank": 19,
+      "of": 32,
+      "color": "yellow"
+     },
+     "rec": {
+      "value": 5.3,
+      "rank": 10,
+      "of": 32,
+      "color": "green"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 56,
+    "grade": "C",
+    "color": "yellow",
+    "best": "rec",
+    "note": "SEA gives up the 10th-most catches to tight ends (5.3 a game, 14 games)."
+   },
+   "career": [
+    {
+     "label": "Christmas games",
+     "text": " On Christmas: 1 time (avg 9 rec, 94 yds, 2 TD).",
+     "scope": "since 2019"
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 2.5,
+      "lo": 1.2,
+      "hi": 3.6
+     },
+     {
+      "label": "Rec yds",
+      "proj": 24,
+      "lo": 0,
+      "hi": 43
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 1.04,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Holiday",
+     "kind": "holiday",
+     "label": "Christmas",
+     "confidence": "high",
+     "headline": "Christmas game.",
+     "detail": "Has played on Christmas 1 time (avg 9 rec, 94 yds, 2 TD).",
+     "lines": [
+      {
+       "text": "Has played on Christmas 1 time (avg 9 rec, 94 yds, 2 TD)."
+      },
+      {
+       "text": "Has faced the Seahawks 13 times in his career (avg 2.8 rec, 36.1 yds, 0.2 TD)."
+      }
+     ],
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/2573401.png",
+   "team_logo": "img/nfl/teams/LAR.png",
+   "opponent_logo": "img/nfl/teams/SEA.png"
+  },
+  {
+   "player_id": 14163,
+   "name": "Tyrod Taylor",
+   "team": "GB",
+   "team_name": "Packers",
+   "team_color": "#204e32",
+   "team_alt": "#ffb612",
+   "opponent": "CHI",
+   "opponent_name": "Bears",
+   "opponent_color": "#0b1c3a",
+   "position": "QB",
+   "jersey": "6",
+   "home_away": "away",
+   "game_id": "401873141",
+   "game_kind": "Regular season",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2026-12-25T18:00:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 33,
+    "wind": 14,
+    "gust": 31,
+    "rain": 0
+   },
+   "weather_text": "33\u00b0F, wind 14 mph",
+   "arena": "Soldier Field",
+   "location": "Chicago, IL",
+   "local_team": null,
+   "categories": [
+    "Holiday"
+   ],
+   "summary": "Christmas game.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/14163",
+   "recent": {
+    "cols": [
+     "C/ATT",
+     "YDS",
+     "TD",
+     "INT",
+     "RUSH"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 4 pass yds, 0 TD, 0.2 INT",
+     "games": [
+      {
+       "date": "2026-12-20",
+       "home": true,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "1/1",
+        "11",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-15",
+       "home": true,
+       "opp": "MIN",
+       "result": "L",
+       "cells": [
+        "1/2",
+        "3",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-08",
+       "home": false,
+       "opp": "NE",
+       "result": "W",
+       "cells": [
+        "0/0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-10-11",
+       "home": true,
+       "opp": "CHI",
+       "result": "W",
+       "cells": [
+        "0/0",
+        "0",
+        "0",
+        "0",
+        "-2"
+       ]
+      },
+      {
+       "date": "2025-12-07",
+       "home": true,
+       "opp": "MIA",
+       "result": "L",
+       "cells": [
+        "1/4",
+        "6",
+        "0",
+        "1",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "CHI",
+     "n": 2,
+     "text": "avg 5.5 pass yds, 0 TD, 0.5 INT",
+     "games": [
+      {
+       "date": "2026-10-11",
+       "home": true,
+       "opp": "CHI",
+       "result": "W",
+       "cells": [
+        "0/0",
+        "0",
+        "0",
+        "0",
+        "-2"
+       ]
+      },
+      {
+       "date": "2022-10-02",
+       "home": true,
+       "opp": "CHI",
+       "result": "W",
+       "cells": [
+        "1/3",
+        "11",
+        "0",
+        "1",
+        "30"
+       ]
+      }
+     ],
+     "note": "No games vs CHI in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "pass_yds": "CHI gives up the 10th-most passing yards to quarterbacks (216.9 a game, 14 games).",
+     "pass_td": "CHI gives up the 20th-most passing touchdowns to quarterbacks (1.2 a game, 14 games)."
+    },
+    "group": "QB",
+    "games": 14,
+    "stats": {
+     "pass_yds": {
+      "value": 216.9,
+      "rank": 10,
+      "of": 32,
+      "color": "green"
+     },
+     "pass_td": {
+      "value": 1.2,
+      "rank": 20,
+      "of": 32,
+      "color": "yellow"
+     }
+    },
+    "labels": {
+     "pass_yds": "PASS YDS",
+     "pass_td": "PASS TD"
+    },
+    "score": 55,
+    "grade": "C",
+    "color": "yellow",
+    "best": "pass_yds",
+    "note": "CHI gives up the 10th-most passing yards to quarterbacks (216.9 a game, 14 games)."
+   },
+   "career": [
+    {
+     "label": "Christmas games",
+     "text": " On Christmas: 1 time (avg 133 pass yds, 1 TD, 1 INT).",
+     "scope": "since 2019"
+    }
+   ],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Holiday",
+     "kind": "holiday",
+     "label": "Christmas",
+     "confidence": "high",
+     "headline": "Christmas game.",
+     "detail": "Has played on Christmas 1 time (avg 133 pass yds, 1 TD, 1 INT).",
+     "lines": [
+      {
+       "text": "Has played on Christmas 1 time (avg 133 pass yds, 1 TD, 1 INT)."
+      },
+      {
+       "text": "Has faced the Bears 2 times in his career (avg 5.5 pass yds, 0 TD, 0.5 INT)."
+      }
+     ],
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/14163.png",
+   "team_logo": "img/nfl/teams/GB.png",
+   "opponent_logo": "img/nfl/teams/CHI.png"
+  },
+  {
+   "player_id": 2985659,
+   "name": "Wil Lutz",
+   "team": "DEN",
+   "team_name": "Broncos",
+   "team_color": "#0a2343",
+   "team_alt": "#fc4c02",
+   "opponent": "BUF",
+   "opponent_name": "Bills",
+   "opponent_color": "#00338d",
+   "position": "K",
+   "jersey": "3",
+   "home_away": "home",
+   "game_id": "401873142",
+   "game_kind": "Regular season",
+   "tip": "4:30 PM ET",
+   "tip_utc": "2026-12-25T21:30:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 48,
+    "wind": 6,
+    "gust": 7,
+    "rain": 0
+   },
+   "weather_text": "48\u00b0F, wind 6 mph",
+   "arena": "Empower Field at Mile High",
+   "location": "Denver, CO",
+   "local_team": null,
+   "categories": [
+    "Holiday"
+   ],
+   "summary": "Christmas game.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/2985659",
+   "recent": {
+    "cols": [
+     "FG",
+     "XP"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 1.6 FG, 3 XP",
+     "games": [
+      {
+       "date": "2026-12-20",
+       "home": false,
+       "opp": "LV",
+       "result": "W",
+       "cells": [
+        "1/1",
+        "4/4"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "NYJ",
+       "result": "W",
+       "cells": [
+        "3/3",
+        "1/1"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": true,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "2/2",
+        "5/5"
+       ]
+      },
+      {
+       "date": "2026-11-27",
+       "home": false,
+       "opp": "PIT",
+       "result": "L",
+       "cells": [
+        "1/2",
+        "0/0"
+       ]
+      },
+      {
+       "date": "2026-11-22",
+       "home": true,
+       "opp": "LV",
+       "result": "W",
+       "cells": [
+        "1/1",
+        "5/5"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "BUF",
+     "n": 3,
+     "text": "avg 2.7 FG, 1.3 XP",
+     "games": [
+      {
+       "date": "2026-01-17",
+       "home": true,
+       "opp": "BUF",
+       "result": "W",
+       "cells": [
+        "4/4",
+        "3/3"
+       ]
+      },
+      {
+       "date": "2025-01-12",
+       "home": false,
+       "opp": "BUF",
+       "result": "L",
+       "cells": [
+        "0/1",
+        "1/1"
+       ]
+      },
+      {
+       "date": "2023-11-13",
+       "home": false,
+       "opp": "BUF",
+       "result": "W",
+       "cells": [
+        "4/4",
+        "0/1"
+       ]
+      }
+     ],
+     "note": "No games vs BUF in the last 8 seasons."
+    }
+   },
+   "matchup": null,
+   "career": [
+    {
+     "label": "Christmas games",
+     "text": " On Christmas: 2 times (avg 1.5 FG, 4.5 XP).",
+     "scope": "since 2019"
+    }
+   ],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Holiday",
+     "kind": "holiday",
+     "label": "Christmas",
+     "confidence": "high",
+     "headline": "Christmas game.",
+     "detail": "Has played on Christmas 2 times (avg 1.5 FG, 4.5 XP).",
+     "lines": [
+      {
+       "text": "Has played on Christmas 2 times (avg 1.5 FG, 4.5 XP)."
+      },
+      {
+       "text": "Has faced the Bills 3 times in his career (avg 2.7 FG, 1.3 XP)."
+      }
+     ],
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/2985659.png",
+   "team_logo": "img/nfl/teams/DEN.png",
+   "opponent_logo": "img/nfl/teams/BUF.png"
+  }
+ ],
+ "matchups": [
+  {
+   "away": "GB",
+   "home": "CHI",
+   "tip": "1:00 PM ET",
+   "away_logo": "img/nfl/teams/GB.png",
+   "home_logo": "img/nfl/teams/CHI.png"
+  },
+  {
+   "away": "BUF",
+   "home": "DEN",
+   "tip": "4:30 PM ET",
+   "away_logo": "img/nfl/teams/BUF.png",
+   "home_logo": "img/nfl/teams/DEN.png"
+  },
+  {
+   "away": "LAR",
+   "home": "SEA",
+   "tip": "8:15 PM ET",
+   "away_logo": "img/nfl/teams/LAR.png",
+   "home_logo": "img/nfl/teams/SEA.png"
+  }
+ ],
+ "warnings": [
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Hamilton%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Ohio%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Waterloo%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Iowa%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Tuscaloosa%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Pinson%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Dothan%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (Wikidata unavailable (skipped after repeated failures))"
+ ],
+ "generated_at": "2026-12-22T20:00:03+00:00"
+}
