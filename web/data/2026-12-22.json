@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "generated_at": "2026-12-22T02:59:40Z",
+ "generated_at": "2026-12-22T03:26:47Z",
  "season": "2026-27",
  "games": 3,
  "entries": [
@@ -235,7 +235,7 @@
     "notes": {
      "pts": "DAL gives up the 19th-most points to forwards (40.9 a game, 27 games).",
      "reb": "DAL gives up the 23rd-most rebounds to forwards (16.7 a game, 27 games).",
-     "ast": "DAL gives up the 17th-most assists to forwards (7.9 a game, 27 games)."
+     "ast": "DAL gives up the 18th-most assists to forwards (7.9 a game, 27 games)."
     },
     "group": "F",
     "games": 27,
@@ -254,16 +254,16 @@
      },
      "ast": {
       "value": 7.9,
-      "rank": 17,
+      "rank": 18,
       "of": 30,
       "color": "yellow"
      }
     },
-    "score": 36,
+    "score": 34,
     "grade": "D",
     "color": "yellow",
     "best": "ast",
-    "note": "DAL gives up the 17th-most assists to forwards (7.9 a game, 27 games)."
+    "note": "DAL gives up the 18th-most assists to forwards (7.9 a game, 27 games)."
    },
    "injury": {
     "status": "Day-To-Day",
@@ -497,7 +497,7 @@
     "notes": {
      "pts": "WAS gives up the 14th-most points to forwards (42.2 a game, 29 games).",
      "reb": "WAS gives up the 20th-most rebounds to forwards (16.9 a game, 29 games).",
-     "ast": "WAS gives up the 21st-most assists to forwards (7.7 a game, 29 games)."
+     "ast": "WAS gives up the 22nd-most assists to forwards (7.7 a game, 29 games)."
     },
     "group": "F",
     "games": 29,
@@ -516,13 +516,13 @@
      },
      "ast": {
       "value": 7.7,
-      "rank": 21,
+      "rank": 22,
       "of": 30,
       "color": "red"
      }
     },
-    "score": 40,
-    "grade": "C",
+    "score": 39,
+    "grade": "D",
     "color": "yellow",
     "best": "pts",
     "note": "WAS gives up the 14th-most points to forwards (42.2 a game, 29 games)."
@@ -762,7 +762,7 @@
    "matchup": {
     "notes": {
      "pts": "TOR gives up the 10th-most points to guards (57.6 a game, 28 games).",
-     "reb": "TOR gives up the 17th-most rebounds to guards (14.8 a game, 28 games).",
+     "reb": "TOR gives up the 16th-most rebounds to guards (14.8 a game, 28 games).",
      "ast": "TOR gives up the 16th-most assists to guards (14.9 a game, 28 games)."
     },
     "group": "G",
@@ -776,7 +776,7 @@
      },
      "reb": {
       "value": 14.8,
-      "rank": 17,
+      "rank": 16,
       "of": 30,
       "color": "yellow"
      },
@@ -787,7 +787,7 @@
       "color": "yellow"
      }
     },
-    "score": 54,
+    "score": 55,
     "grade": "C",
     "color": "yellow",
     "best": "pts",
@@ -1737,7 +1737,7 @@
    "matchup": {
     "notes": {
      "pts": "OKC gives up the 27th-most points to guards (52.0 a game, 28 games).",
-     "reb": "OKC gives up the 23rd-most rebounds to guards (13.9 a game, 28 games).",
+     "reb": "OKC gives up the 22nd-most rebounds to guards (13.9 a game, 28 games).",
      "ast": "OKC gives up the 24th-most assists to guards (14.1 a game, 28 games)."
     },
     "group": "G",
@@ -1751,7 +1751,7 @@
      },
      "reb": {
       "value": 13.9,
-      "rank": 23,
+      "rank": 22,
       "of": 30,
       "color": "red"
      },
@@ -1762,11 +1762,11 @@
       "color": "red"
      }
     },
-    "score": 18,
-    "grade": "F",
+    "score": 20,
+    "grade": "D",
     "color": "red",
     "best": "reb",
-    "note": "OKC gives up the 23rd-most rebounds to guards (13.9 a game, 28 games)."
+    "note": "OKC gives up the 22nd-most rebounds to guards (13.9 a game, 28 games)."
    },
    "injury": null,
    "status_note": null,
@@ -1989,7 +1989,7 @@
    "matchup": {
     "notes": {
      "pts": "DAL gives up the 26th-most points to centers (12.7 a game, 27 games).",
-     "reb": "DAL gives up the 19th-most rebounds to centers (9.8 a game, 27 games).",
+     "reb": "DAL gives up the 18th-most rebounds to centers (9.8 a game, 27 games).",
      "ast": "DAL gives up the 18th-most assists to centers (2.8 a game, 27 games)."
     },
     "group": "C",
@@ -2003,7 +2003,7 @@
      },
      "reb": {
       "value": 9.8,
-      "rank": 19,
+      "rank": 18,
       "of": 30,
       "color": "yellow"
      },
@@ -2014,11 +2014,11 @@
       "color": "yellow"
      }
     },
-    "score": 31,
+    "score": 32,
     "grade": "D",
     "color": "red",
-    "best": "ast",
-    "note": "DAL gives up the 18th-most assists to centers (2.8 a game, 27 games)."
+    "best": "reb",
+    "note": "DAL gives up the 18th-most rebounds to centers (9.8 a game, 27 games)."
    },
    "injury": {
     "status": "Out",
@@ -2265,7 +2265,7 @@
    "opponent_logo": "img/teams/TOR.png",
    "matchup": {
     "notes": {
-     "pts": "TOR gives up the 28th-most points to forwards (38.4 a game, 28 games).",
+     "pts": "TOR gives up the 27th-most points to forwards (38.4 a game, 28 games).",
      "reb": "TOR gives up the 28th-most rebounds to forwards (16.2 a game, 28 games).",
      "ast": "TOR gives up the 29th-most assists to forwards (6.7 a game, 28 games)."
     },
@@ -2274,7 +2274,7 @@
     "stats": {
      "pts": {
       "value": 38.4,
-      "rank": 28,
+      "rank": 27,
       "of": 30,
       "color": "red"
      },
@@ -2291,11 +2291,11 @@
       "color": "red"
      }
     },
-    "score": 6,
+    "score": 7,
     "grade": "F",
     "color": "red",
     "best": "pts",
-    "note": "TOR gives up the 28th-most points to forwards (38.4 a game, 28 games)."
+    "note": "TOR gives up the 27th-most points to forwards (38.4 a game, 28 games)."
    },
    "injury": {
     "status": "Out",
