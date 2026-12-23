@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "generated_at": "2026-12-22T19:53:21Z",
+ "generated_at": "2026-12-23T01:52:07Z",
  "season": "2026-27",
  "games": 3,
  "entries": [
@@ -266,39 +266,13 @@
     "note": "DAL gives up the 18th-most assists to forwards (7.9 a game, 27 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "Green (abdomen) is questionable for Tuesday's game against the Mavericks, Anthony Slater of ESPN.com reports.",
-    "date": "2026-12-22T01:23Z"
+    "status": "Out",
+    "note": "Green (left abdominal injury management) is out for Tuesday's game against the Mavericks.",
+    "date": "2026-12-22T20:23Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 5,
-      "lo": 2,
-      "hi": 10
-     },
-     {
-      "label": "Reb",
-      "proj": 4.5,
-      "lo": 1,
-      "hi": 8
-     },
-     {
-      "label": "Ast",
-      "proj": 5.5,
-      "lo": 2,
-      "hi": 11
-     }
-    ],
-    "games_used": 20,
-    "minutes": 26,
-    "sims": 1000,
-    "opp_factor": 0.99,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 6450,
@@ -821,7 +795,7 @@
     "minutes": 33,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -1064,7 +1038,7 @@
     "minutes": 30,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -1325,39 +1299,13 @@
     "note": "DAL gives up the 5th-most rebounds to guards (16.3 a game, 27 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "Curry (elbow) is questionable to face the Mavs on Tuesday.",
-    "date": "2026-12-22T15:02Z"
+    "status": "Out",
+    "note": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
+    "date": "2026-12-22T20:21Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 27,
-      "lo": 18,
-      "hi": 42
-     },
-     {
-      "label": "Reb",
-      "proj": 3.6,
-      "lo": 1,
-      "hi": 7
-     },
-     {
-      "label": "Ast",
-      "proj": 4.3,
-      "lo": 1,
-      "hi": 7
-     }
-    ],
-    "games_used": 16,
-    "minutes": 29,
-    "sims": 1000,
-    "opp_factor": 1.01,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 4397040,
@@ -1800,7 +1748,7 @@
     "minutes": 28,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
