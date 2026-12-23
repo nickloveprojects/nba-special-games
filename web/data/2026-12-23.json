@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "generated_at": "2026-12-22T19:57:32Z",
+ "generated_at": "2026-12-23T01:54:55Z",
  "season": "2026-27",
  "games": 15,
  "entries": [
@@ -265,36 +265,14 @@
     "best": "reb",
     "note": "HOU gives up the 9th-most rebounds to forwards (18.4 a game, 29 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Out",
+    "note": "James (back) won't play in Wednesday's game against the Rockets.",
+    "date": "2026-12-22T22:14Z"
+   },
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 18,
-      "lo": 11,
-      "hi": 24
-     },
-     {
-      "label": "Reb",
-      "proj": 6.0,
-      "lo": 3,
-      "hi": 8
-     },
-     {
-      "label": "Ast",
-      "proj": 6.4,
-      "lo": 4,
-      "hi": 10
-     }
-    ],
-    "games_used": 20,
-    "minutes": 33,
-    "sims": 1000,
-    "opp_factor": 0.99,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 3978,
@@ -2044,39 +2022,13 @@
     "note": "LAC gives up the 3rd-most points to forwards (46.1 a game, 28 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "Green (abdomen) is questionable for Tuesday's game against the Mavericks, Anthony Slater of ESPN.com reports.",
-    "date": "2026-12-22T01:23Z"
+    "status": "Out",
+    "note": "Green (left abdominal injury management) is out for Tuesday's game against the Mavericks.",
+    "date": "2026-12-22T20:23Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 5,
-      "lo": 3,
-      "hi": 10
-     },
-     {
-      "label": "Reb",
-      "proj": 4.8,
-      "lo": 1,
-      "hi": 10
-     },
-     {
-      "label": "Ast",
-      "proj": 5.6,
-      "lo": 2,
-      "hi": 11
-     }
-    ],
-    "games_used": 20,
-    "minutes": 26,
-    "sims": 1000,
-    "opp_factor": 1.02,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 3157465,
@@ -5434,39 +5386,13 @@
     "note": "LAC gives up the 13th-most assists to guards (15.5 a game, 28 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "Curry (elbow) is questionable to face the Mavs on Tuesday.",
-    "date": "2026-12-22T15:02Z"
+    "status": "Out",
+    "note": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
+    "date": "2026-12-22T20:21Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 27,
-      "lo": 18,
-      "hi": 42
-     },
-     {
-      "label": "Reb",
-      "proj": 3.5,
-      "lo": 1,
-      "hi": 7
-     },
-     {
-      "label": "Ast",
-      "proj": 4.3,
-      "lo": 2,
-      "hi": 7
-     }
-    ],
-    "games_used": 16,
-    "minutes": 29,
-    "sims": 1000,
-    "opp_factor": 1.01,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 2993874,
@@ -6906,12 +6832,8 @@
     "best": "reb",
     "note": "ATL gives up the 20th-most rebounds to forwards (16.9 a game, 28 games)."
    },
-   "injury": {
-    "status": "Day-To-Day",
-    "note": "Collins (right hamstring soreness) is questionable for Tuesday's game against the Thunder.",
-    "date": "2026-12-22T18:48Z"
-   },
-   "status_note": "Day-To-Day",
+   "injury": null,
+   "status_note": null,
    "career": [
     {
      "kind": "revenge",
@@ -7151,8 +7073,8 @@
    },
    "injury": {
     "status": "Day-To-Day",
-    "note": "Williams (knee) has been ruled out for the remainder of Monday's game against Brooklyn.",
-    "date": "2026-12-22T02:29Z"
+    "note": "Williams (knee) is questionable for Wednesday's game in Boston.",
+    "date": "2026-12-22T22:10Z"
    },
    "status_note": "Day-To-Day",
    "career": [
@@ -14252,8 +14174,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "Herro (back) has been ruled out for Monday's game against the Spurs.",
-    "date": "2026-12-21T19:18Z"
+    "note": "Herro (back) is listed as questionable for Wednesday's game against the Timberwolves.",
+    "date": "2026-12-22T22:55Z"
    },
    "status_note": "Out",
    "career": [
@@ -14728,8 +14650,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "Peat (ankle) has been ruled out for Monday's game against Minnesota due to left ankle bone edema.",
-    "date": "2026-12-21T19:37Z"
+    "note": "Peat (ankle) has been ruled out for Wednesday's game against Pacers.",
+    "date": "2026-12-23T00:20Z"
    },
    "status_note": "Out",
    "career": [
