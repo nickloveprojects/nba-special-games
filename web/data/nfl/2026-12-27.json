@@ -23,12 +23,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 42,
-    "wind": 6,
-    "gust": 17,
-    "rain": 23
+    "temp": 44,
+    "wind": 8,
+    "gust": 13,
+    "rain": 12
    },
-   "weather_text": "42\u00b0F, wind 6 mph",
+   "weather_text": "44\u00b0F, wind 8 mph",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "local_team": null,
@@ -200,12 +200,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 48,
-    "wind": 6,
-    "gust": 7,
-    "rain": 8
+    "temp": 46,
+    "wind": 8,
+    "gust": 20,
+    "rain": 1
    },
-   "weather_text": "48\u00b0F, wind 6 mph",
+   "weather_text": "46\u00b0F, wind 8 mph",
    "arena": "M&T Bank Stadium",
    "location": "Baltimore, MD",
    "local_team": null,
@@ -301,34 +301,34 @@
    },
    "matchup": {
     "notes": {
-     "rec_yds": "BAL gives up the 11th-most receiving yards to tight ends (55.8 a game, 14 games).",
-     "rec": "BAL gives up the 11th-most catches to tight ends (5.2 a game, 14 games)."
+     "rec_yds": "BAL gives up the 13th-most receiving yards to tight ends (54.1 a game, 14 games).",
+     "rec": "BAL gives up the 13th-most catches to tight ends (5 a game, 14 games)."
     },
     "group": "TE",
     "games": 14,
     "stats": {
      "rec_yds": {
-      "value": 55.8,
-      "rank": 11,
+      "value": 54.1,
+      "rank": 13,
       "of": 32,
-      "color": "green"
+      "color": "yellow"
      },
      "rec": {
-      "value": 5.2,
-      "rank": 11,
+      "value": 5.0,
+      "rank": 13,
       "of": 32,
-      "color": "green"
+      "color": "yellow"
      }
     },
     "labels": {
      "rec_yds": "REC YDS",
      "rec": "REC"
     },
-    "score": 68,
+    "score": 61,
     "grade": "B",
-    "color": "green",
+    "color": "yellow",
     "best": "rec_yds",
-    "note": "BAL gives up the 11th-most receiving yards to tight ends (55.8 a game, 14 games)."
+    "note": "BAL gives up the 13th-most receiving yards to tight ends (54.1 a game, 14 games)."
    },
    "career": [],
    "projection": null,
@@ -555,11 +555,11 @@
    "weather": {
     "indoor": false,
     "temp": 81,
-    "wind": 2,
-    "gust": 2,
-    "rain": 18
+    "wind": 5,
+    "gust": 5,
+    "rain": 56
    },
-   "weather_text": "81\u00b0F, wind 2 mph",
+   "weather_text": "81\u00b0F, wind 5 mph, 56% rain",
    "arena": "Hard Rock Stadium",
    "location": "Miami Gardens, FL",
    "local_team": null,
@@ -750,12 +750,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 42,
-    "wind": 6,
-    "gust": 17,
-    "rain": 23
+    "temp": 44,
+    "wind": 8,
+    "gust": 13,
+    "rain": 12
    },
-   "weather_text": "42\u00b0F, wind 6 mph",
+   "weather_text": "44\u00b0F, wind 8 mph",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "local_team": {
@@ -877,11 +877,11 @@
    "weather": {
     "indoor": false,
     "temp": 81,
-    "wind": 2,
-    "gust": 2,
-    "rain": 18
+    "wind": 5,
+    "gust": 5,
+    "rain": 56
    },
-   "weather_text": "81\u00b0F, wind 2 mph",
+   "weather_text": "81\u00b0F, wind 5 mph, 56% rain",
    "arena": "Hard Rock Stadium",
    "location": "Miami Gardens, FL",
    "local_team": null,
@@ -990,7 +990,7 @@
    "matchup": {
     "notes": {
      "rec_yds": "MIA gives up the 28th-most receiving yards to tight ends (39.1 a game, 14 games).",
-     "rec": "MIA gives up the 27th-most catches to tight ends (3.9 a game, 14 games)."
+     "rec": "MIA gives up the 26th-most catches to tight ends (3.9 a game, 14 games)."
     },
     "group": "TE",
     "games": 14,
@@ -1003,7 +1003,7 @@
      },
      "rec": {
       "value": 3.9,
-      "rank": 27,
+      "rank": 26,
       "of": 32,
       "color": "red"
      }
@@ -1012,11 +1012,11 @@
      "rec_yds": "REC YDS",
      "rec": "REC"
     },
-    "score": 15,
+    "score": 16,
     "grade": "F",
     "color": "red",
     "best": "rec",
-    "note": "MIA gives up the 27th-most catches to tight ends (3.9 a game, 14 games)."
+    "note": "MIA gives up the 26th-most catches to tight ends (3.9 a game, 14 games)."
    },
    "career": [
     {
@@ -1084,12 +1084,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 48,
-    "wind": 1,
-    "gust": 1,
-    "rain": 2
+    "temp": 46,
+    "wind": 5,
+    "gust": 10,
+    "rain": 1
    },
-   "weather_text": "48\u00b0F, wind 1 mph",
+   "weather_text": "46\u00b0F, wind 5 mph",
    "arena": "MetLife Stadium",
    "location": "East Rutherford, NJ",
    "local_team": null,
@@ -1305,12 +1305,12 @@
    "tip_utc": "2026-12-27T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 45,
-    "wind": 6,
-    "gust": 8,
+    "temp": 47,
+    "wind": 9,
+    "gust": 14,
     "rain": 0
    },
-   "weather_text": "45\u00b0F, wind 6 mph",
+   "weather_text": "47\u00b0F, wind 9 mph",
    "arena": "Arrowhead Stadium",
    "location": "Kansas City, MO",
    "local_team": null,
@@ -1471,12 +1471,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 48,
-    "wind": 6,
-    "gust": 7,
-    "rain": 8
+    "temp": 46,
+    "wind": 8,
+    "gust": 20,
+    "rain": 1
    },
-   "weather_text": "48\u00b0F, wind 6 mph",
+   "weather_text": "46\u00b0F, wind 8 mph",
    "arena": "M&T Bank Stadium",
    "location": "Baltimore, MD",
    "local_team": null,
@@ -1611,15 +1611,15 @@
     "lines": [
      {
       "label": "Pass yds",
-      "proj": 243,
-      "lo": 148,
-      "hi": 332
+      "proj": 236,
+      "lo": 144,
+      "hi": 322
      },
      {
       "label": "Pass TD",
-      "proj": 1.0,
+      "proj": 0.9,
       "lo": 0.0,
-      "hi": 2.9
+      "hi": 2.8
      },
      {
       "label": "Rush yds",
@@ -1630,7 +1630,7 @@
     ],
     "games_used": 5,
     "sims": 1000,
-    "weather_factor": 1.0,
+    "weather_factor": 0.97,
     "opp_factor": 0.93,
     "locked": false
    },
@@ -1669,12 +1669,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 42,
-    "wind": 6,
-    "gust": 17,
-    "rain": 23
+    "temp": 44,
+    "wind": 8,
+    "gust": 13,
+    "rain": 12
    },
-   "weather_text": "42\u00b0F, wind 6 mph",
+   "weather_text": "44\u00b0F, wind 8 mph",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "local_team": null,
@@ -1844,18 +1844,18 @@
       "label": "Rec",
       "proj": 2.2,
       "lo": 0.9,
-      "hi": 3.8
+      "hi": 3.7
      },
      {
       "label": "Rec yds",
-      "proj": 13,
+      "proj": 12,
       "lo": 0,
-      "hi": 30
+      "hi": 29
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 1.0,
+    "weather_factor": 0.97,
     "opp_factor": 1.04,
     "locked": false
    },
@@ -1894,12 +1894,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 48,
-    "wind": 6,
-    "gust": 7,
-    "rain": 8
+    "temp": 46,
+    "wind": 8,
+    "gust": 20,
+    "rain": 1
    },
-   "weather_text": "48\u00b0F, wind 6 mph",
+   "weather_text": "46\u00b0F, wind 8 mph",
    "arena": "M&T Bank Stadium",
    "location": "Baltimore, MD",
    "local_team": null,
@@ -2170,7 +2170,7 @@
    },
    "matchup": {
     "notes": {
-     "rec_yds": "DAL gives up the 18th-most receiving yards to tight ends (46.5 a game, 14 games).",
+     "rec_yds": "DAL gives up the 17th-most receiving yards to tight ends (46.5 a game, 14 games).",
      "rec": "DAL gives up the 17th-most catches to tight ends (4.7 a game, 14 games)."
     },
     "group": "TE",
@@ -2178,7 +2178,7 @@
     "stats": {
      "rec_yds": {
       "value": 46.5,
-      "rank": 18,
+      "rank": 17,
       "of": 32,
       "color": "yellow"
      },
@@ -2193,11 +2193,11 @@
      "rec_yds": "REC YDS",
      "rec": "REC"
     },
-    "score": 47,
+    "score": 48,
     "grade": "C",
     "color": "yellow",
-    "best": "rec",
-    "note": "DAL gives up the 17th-most catches to tight ends (4.7 a game, 14 games)."
+    "best": "rec_yds",
+    "note": "DAL gives up the 17th-most receiving yards to tight ends (46.5 a game, 14 games)."
    },
    "career": [],
    "projection": {
@@ -2218,7 +2218,7 @@
     "games_used": 10,
     "sims": 1000,
     "weather_factor": 1.0,
-    "opp_factor": 0.98,
+    "opp_factor": 0.99,
     "locked": false
    },
    "tags": [
@@ -2352,7 +2352,7 @@
    "matchup": {
     "notes": {
      "rec_yds": "JAX gives up the 31st-most receiving yards to tight ends (32.8 a game, 14 games).",
-     "rec": "JAX gives up the 27th-most catches to tight ends (3.9 a game, 14 games)."
+     "rec": "JAX gives up the 26th-most catches to tight ends (3.9 a game, 14 games)."
     },
     "group": "TE",
     "games": 14,
@@ -2365,7 +2365,7 @@
      },
      "rec": {
       "value": 3.9,
-      "rank": 27,
+      "rank": 26,
       "of": 32,
       "color": "red"
      }
@@ -2374,11 +2374,11 @@
      "rec_yds": "REC YDS",
      "rec": "REC"
     },
-    "score": 10,
+    "score": 11,
     "grade": "F",
     "color": "red",
     "best": "rec",
-    "note": "JAX gives up the 27th-most catches to tight ends (3.9 a game, 14 games)."
+    "note": "JAX gives up the 26th-most catches to tight ends (3.9 a game, 14 games)."
    },
    "career": [],
    "projection": {
@@ -2435,12 +2435,12 @@
    "tip_utc": "2026-12-27T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 45,
-    "wind": 6,
-    "gust": 8,
+    "temp": 47,
+    "wind": 9,
+    "gust": 14,
     "rain": 0
    },
-   "weather_text": "45\u00b0F, wind 6 mph",
+   "weather_text": "47\u00b0F, wind 9 mph",
    "arena": "Arrowhead Stadium",
    "location": "Kansas City, MO",
    "local_team": null,
@@ -2615,15 +2615,15 @@
     "lines": [
      {
       "label": "Pass yds",
-      "proj": 242,
-      "lo": 175,
-      "hi": 361
+      "proj": 234,
+      "lo": 169,
+      "hi": 350
      },
      {
       "label": "Pass TD",
       "proj": 2.0,
       "lo": 0.8,
-      "hi": 3.3
+      "hi": 3.2
      },
      {
       "label": "Rush yds",
@@ -2634,7 +2634,7 @@
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 1.0,
+    "weather_factor": 0.97,
     "opp_factor": 0.88,
     "locked": false
    },
@@ -3023,21 +3023,21 @@
    },
    "matchup": {
     "notes": {
-     "rec_yds": "TB gives up the 7th-most receiving yards to tight ends (60.5 a game, 14 games).",
-     "rec": "TB gives up the 8th-most catches to tight ends (5.4 a game, 14 games)."
+     "rec_yds": "TB gives up the 8th-most receiving yards to tight ends (59.1 a game, 14 games).",
+     "rec": "TB gives up the 9th-most catches to tight ends (5.2 a game, 14 games)."
     },
     "group": "TE",
     "games": 14,
     "stats": {
      "rec_yds": {
-      "value": 60.5,
-      "rank": 7,
+      "value": 59.1,
+      "rank": 8,
       "of": 32,
       "color": "green"
      },
      "rec": {
-      "value": 5.4,
-      "rank": 8,
+      "value": 5.2,
+      "rank": 9,
       "of": 32,
       "color": "green"
      }
@@ -3046,11 +3046,11 @@
      "rec_yds": "REC YDS",
      "rec": "REC"
     },
-    "score": 79,
+    "score": 76,
     "grade": "B",
     "color": "green",
     "best": "rec_yds",
-    "note": "TB gives up the 7th-most receiving yards to tight ends (60.5 a game, 14 games)."
+    "note": "TB gives up the 8th-most receiving yards to tight ends (59.1 a game, 14 games)."
    },
    "career": [],
    "projection": null,
@@ -3209,7 +3209,7 @@
    },
    "matchup": {
     "notes": {
-     "rec_yds": "LV gives up the 13th-most receiving yards to tight ends (55.1 a game, 14 games).",
+     "rec_yds": "LV gives up the 12th-most receiving yards to tight ends (55.1 a game, 14 games).",
      "rec": "LV gives up the 7th-most catches to tight ends (5.9 a game, 14 games)."
     },
     "group": "TE",
@@ -3217,7 +3217,7 @@
     "stats": {
      "rec_yds": {
       "value": 55.1,
-      "rank": 13,
+      "rank": 12,
       "of": 32,
       "color": "yellow"
      },
@@ -3232,7 +3232,7 @@
      "rec_yds": "REC YDS",
      "rec": "REC"
     },
-    "score": 71,
+    "score": 73,
     "grade": "B",
     "color": "green",
     "best": "rec",
@@ -3257,7 +3257,7 @@
     "games_used": 10,
     "sims": 1000,
     "weather_factor": 1.0,
-    "opp_factor": 1.1,
+    "opp_factor": 1.11,
     "locked": false
    },
    "tags": [
@@ -4010,12 +4010,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 42,
-    "wind": 6,
-    "gust": 17,
-    "rain": 23
+    "temp": 44,
+    "wind": 8,
+    "gust": 13,
+    "rain": 12
    },
-   "weather_text": "42\u00b0F, wind 6 mph",
+   "weather_text": "44\u00b0F, wind 8 mph",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "local_team": null,
@@ -4144,20 +4144,20 @@
     "lines": [
      {
       "label": "Rec",
-      "proj": 1.7,
+      "proj": 1.6,
       "lo": 0.0,
-      "hi": 6.3
+      "hi": 6.1
      },
      {
       "label": "Rec yds",
-      "proj": 22,
+      "proj": 21,
       "lo": 0,
-      "hi": 65
+      "hi": 63
      }
     ],
     "games_used": 5,
     "sims": 1000,
-    "weather_factor": 1.0,
+    "weather_factor": 0.97,
     "opp_factor": 1.15,
     "locked": false
    },
@@ -4874,7 +4874,7 @@
    },
    "matchup": {
     "notes": {
-     "rec_yds": "DAL gives up the 18th-most receiving yards to tight ends (46.5 a game, 14 games).",
+     "rec_yds": "DAL gives up the 17th-most receiving yards to tight ends (46.5 a game, 14 games).",
      "rec": "DAL gives up the 17th-most catches to tight ends (4.7 a game, 14 games)."
     },
     "group": "TE",
@@ -4882,7 +4882,7 @@
     "stats": {
      "rec_yds": {
       "value": 46.5,
-      "rank": 18,
+      "rank": 17,
       "of": 32,
       "color": "yellow"
      },
@@ -4897,11 +4897,11 @@
      "rec_yds": "REC YDS",
      "rec": "REC"
     },
-    "score": 47,
+    "score": 48,
     "grade": "C",
     "color": "yellow",
-    "best": "rec",
-    "note": "DAL gives up the 17th-most catches to tight ends (4.7 a game, 14 games)."
+    "best": "rec_yds",
+    "note": "DAL gives up the 17th-most receiving yards to tight ends (46.5 a game, 14 games)."
    },
    "career": [],
    "projection": null,
@@ -5339,12 +5339,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 42,
-    "wind": 6,
-    "gust": 17,
-    "rain": 23
+    "temp": 44,
+    "wind": 8,
+    "gust": 13,
+    "rain": 12
    },
-   "weather_text": "42\u00b0F, wind 6 mph",
+   "weather_text": "44\u00b0F, wind 8 mph",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "local_team": null,
@@ -5498,5 +5498,5 @@
   "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Dothan%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Some birthplaces could not be located (Wikidata unavailable (skipped after repeated failures))"
  ],
- "generated_at": "2026-12-23T01:57:08+00:00"
+ "generated_at": "2026-12-23T19:39:18+00:00"
 }
