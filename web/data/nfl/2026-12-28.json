@@ -133,21 +133,21 @@
    },
    "matchup": {
     "notes": {
-     "rec_yds": "DET gives up the 3rd-most receiving yards to tight ends (64 a game, 14 games).",
-     "rec": "DET gives up the 2nd-most catches to tight ends (6.4 a game, 14 games)."
+     "rec_yds": "DET gives up the 5th-most receiving yards to tight ends (62.9 a game, 14 games).",
+     "rec": "DET gives up the 1st-most catches to tight ends (6.3 a game, 14 games)."
     },
     "group": "TE",
     "games": 14,
     "stats": {
      "rec_yds": {
-      "value": 64.0,
-      "rank": 3,
+      "value": 62.9,
+      "rank": 5,
       "of": 32,
       "color": "green"
      },
      "rec": {
-      "value": 6.4,
-      "rank": 2,
+      "value": 6.3,
+      "rank": 1,
       "of": 32,
       "color": "green"
      }
@@ -156,11 +156,11 @@
      "rec_yds": "REC YDS",
      "rec": "REC"
     },
-    "score": 95,
+    "score": 94,
     "grade": "A",
     "color": "green",
     "best": "rec",
-    "note": "DET gives up the 2nd-most catches to tight ends (6.4 a game, 14 games)."
+    "note": "DET gives up the 1st-most catches to tight ends (6.3 a game, 14 games)."
    },
    "career": [
     {
@@ -536,20 +536,20 @@
    },
    "matchup": {
     "notes": {
-     "rec_yds": "NYG gives up the 17th-most receiving yards to tight ends (46.9 a game, 14 games).",
-     "rec": "NYG gives up the 14th-most catches to tight ends (5 a game, 14 games)."
+     "rec_yds": "NYG gives up the 17th-most receiving yards to tight ends (46.5 a game, 14 games).",
+     "rec": "NYG gives up the 14th-most catches to tight ends (4.9 a game, 14 games)."
     },
     "group": "TE",
     "games": 14,
     "stats": {
      "rec_yds": {
-      "value": 46.9,
+      "value": 46.5,
       "rank": 17,
       "of": 32,
       "color": "yellow"
      },
      "rec": {
-      "value": 5.0,
+      "value": 4.9,
       "rank": 14,
       "of": 32,
       "color": "yellow"
@@ -563,7 +563,7 @@
     "grade": "C",
     "color": "yellow",
     "best": "rec",
-    "note": "NYG gives up the 14th-most catches to tight ends (5 a game, 14 games)."
+    "note": "NYG gives up the 14th-most catches to tight ends (4.9 a game, 14 games)."
    },
    "career": [],
    "projection": null,
@@ -599,5 +599,5 @@
   "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Dothan%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Some birthplaces could not be located (Wikidata unavailable (skipped after repeated failures))"
  ],
- "generated_at": "2026-12-23T01:57:08+00:00"
+ "generated_at": "2026-12-23T19:39:19+00:00"
 }

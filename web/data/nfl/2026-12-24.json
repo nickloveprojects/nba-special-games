@@ -23,12 +23,12 @@
    "tip_utc": "2026-12-25T01:15:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 52,
-    "wind": 15,
-    "gust": 30,
-    "rain": 99
+    "temp": 56,
+    "wind": 14,
+    "gust": 27,
+    "rain": 88
    },
-   "weather_text": "52\u00b0F, wind 15 mph, 99% rain",
+   "weather_text": "56\u00b0F, wind 14 mph, 88% rain",
    "arena": "Lincoln Financial Field",
    "location": "Philadelphia, PA",
    "local_team": null,
@@ -157,20 +157,20 @@
     "lines": [
      {
       "label": "Rec",
-      "proj": 3.2,
-      "lo": 1.8,
-      "hi": 4.5
+      "proj": 3.6,
+      "lo": 2.0,
+      "hi": 5.0
      },
      {
       "label": "Rec yds",
-      "proj": 40,
-      "lo": 14,
-      "hi": 66
+      "proj": 44,
+      "lo": 16,
+      "hi": 73
      }
     ],
     "games_used": 7,
     "sims": 1000,
-    "weather_factor": 0.88,
+    "weather_factor": 0.97,
     "opp_factor": 1.07,
     "locked": false
    },
@@ -212,12 +212,12 @@
    "tip_utc": "2026-12-25T01:15:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 52,
-    "wind": 15,
-    "gust": 30,
-    "rain": 99
+    "temp": 56,
+    "wind": 14,
+    "gust": 27,
+    "rain": 88
    },
-   "weather_text": "52\u00b0F, wind 15 mph, 99% rain",
+   "weather_text": "56\u00b0F, wind 14 mph, 88% rain",
    "arena": "Lincoln Financial Field",
    "location": "Philadelphia, PA",
    "local_team": null,
@@ -372,20 +372,20 @@
      },
      {
       "label": "Rec",
-      "proj": 0.7,
+      "proj": 0.8,
       "lo": 0.0,
-      "hi": 1.6
+      "hi": 1.8
      },
      {
       "label": "Rec yds",
       "proj": 5,
       "lo": 0,
-      "hi": 14
+      "hi": 15
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.88,
+    "weather_factor": 0.97,
     "opp_factor": 1.04,
     "locked": false
    },
@@ -421,5 +421,5 @@
   "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Dothan%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Some birthplaces could not be located (Wikidata unavailable (skipped after repeated failures))"
  ],
- "generated_at": "2026-12-23T01:55:24+00:00"
+ "generated_at": "2026-12-23T19:36:48+00:00"
 }
