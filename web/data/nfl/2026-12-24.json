@@ -23,12 +23,12 @@
    "tip_utc": "2026-12-25T01:15:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 56,
-    "wind": 17,
-    "gust": 34,
-    "rain": 100
+    "temp": 61,
+    "wind": 9,
+    "gust": 16,
+    "rain": 76
    },
-   "weather_text": "56\u00b0F, wind 17 mph, 100% rain",
+   "weather_text": "61\u00b0F, wind 9 mph, 76% rain",
    "arena": "Lincoln Financial Field",
    "location": "Philadelphia, PA",
    "local_team": null,
@@ -157,20 +157,20 @@
     "lines": [
      {
       "label": "Rec",
-      "proj": 3.2,
-      "lo": 1.8,
-      "hi": 4.6
+      "proj": 3.6,
+      "lo": 2.0,
+      "hi": 5.0
      },
      {
       "label": "Rec yds",
-      "proj": 40,
-      "lo": 14,
-      "hi": 66
+      "proj": 44,
+      "lo": 16,
+      "hi": 73
      }
     ],
     "games_used": 7,
     "sims": 1000,
-    "weather_factor": 0.88,
+    "weather_factor": 0.97,
     "opp_factor": 1.07,
     "locked": false
    },
@@ -192,216 +192,6 @@
    "headshot": "img/nfl/players/4432708.png",
    "team_logo": "img/nfl/teams/HOU.png",
    "opponent_logo": "img/nfl/teams/PHI.png"
-  },
-  {
-   "player_id": 3929630,
-   "name": "Saquon Barkley",
-   "team": "PHI",
-   "team_name": "Eagles",
-   "team_color": "#06424d",
-   "team_alt": "#000000",
-   "opponent": "HOU",
-   "opponent_name": "Texans",
-   "opponent_color": "#021018",
-   "position": "RB",
-   "jersey": "26",
-   "home_away": "home",
-   "game_id": "401873140",
-   "game_kind": "Regular season",
-   "tip": "8:15 PM ET",
-   "tip_utc": "2026-12-25T01:15:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 56,
-    "wind": 17,
-    "gust": 34,
-    "rain": 100
-   },
-   "weather_text": "56\u00b0F, wind 17 mph, 100% rain",
-   "arena": "Lincoln Financial Field",
-   "location": "Philadelphia, PA",
-   "local_team": null,
-   "categories": [
-    "Hometown"
-   ],
-   "summary": "Plays in Pennsylvania, where he was born.",
-   "score": 1.0,
-   "stats": {},
-   "status_note": "Questionable",
-   "espn_url": "https://www.espn.com/nfl/player/_/id/3929630",
-   "recent": {
-    "cols": [
-     "ATT",
-     "YDS",
-     "TD",
-     "REC",
-     "REC YDS"
-    ],
-    "form": {
-     "n": 5,
-     "text": "avg 52.4 rush yds, 0.6 TD, 0.8 rec",
-     "games": [
-      {
-       "date": "2026-12-19",
-       "home": true,
-       "opp": "SEA",
-       "result": "L",
-       "cells": [
-        "11",
-        "37",
-        "0",
-        "2",
-        "19"
-       ]
-      },
-      {
-       "date": "2026-12-13",
-       "home": true,
-       "opp": "IND",
-       "result": "L",
-       "cells": [
-        "10",
-        "43",
-        "0",
-        "1",
-        "8"
-       ]
-      },
-      {
-       "date": "2026-12-06",
-       "home": false,
-       "opp": "ARI",
-       "result": "L",
-       "cells": [
-        "13",
-        "100",
-        "2",
-        "1",
-        "8"
-       ]
-      },
-      {
-       "date": "2026-11-26",
-       "home": false,
-       "opp": "DAL",
-       "result": "W",
-       "cells": [
-        "5",
-        "7",
-        "0",
-        "0",
-        "0"
-       ]
-      },
-      {
-       "date": "2026-11-22",
-       "home": true,
-       "opp": "PIT",
-       "result": "W",
-       "cells": [
-        "17",
-        "75",
-        "1",
-        "0",
-        "0"
-       ]
-      }
-     ]
-    },
-    "vs": {
-     "opp": "HOU",
-     "n": 1,
-     "text": "avg 152 rush yds, 1 TD, 1 rec",
-     "games": [
-      {
-       "date": "2022-11-13",
-       "home": true,
-       "opp": "HOU",
-       "result": "W",
-       "cells": [
-        "35",
-        "152",
-        "1",
-        "1",
-        "8"
-       ]
-      }
-     ],
-     "note": "No games vs HOU in the last 8 seasons."
-    }
-   },
-   "matchup": {
-    "notes": {
-     "rush_yds": "HOU gives up the 13th-most rushing yards to running backs (94.6 a game, 14 games).",
-     "rec_yds": "HOU gives up the 30th-most receiving yards to running backs (21.1 a game, 14 games)."
-    },
-    "group": "RB",
-    "games": 14,
-    "stats": {
-     "rush_yds": {
-      "value": 94.6,
-      "rank": 13,
-      "of": 32,
-      "color": "yellow"
-     },
-     "rec_yds": {
-      "value": 21.1,
-      "rank": 30,
-      "of": 32,
-      "color": "red"
-     }
-    },
-    "labels": {
-     "rush_yds": "RUSH YDS",
-     "rec_yds": "REC YDS"
-    },
-    "score": 34,
-    "grade": "D",
-    "color": "yellow",
-    "best": "rush_yds",
-    "note": "HOU gives up the 13th-most rushing yards to running backs (94.6 a game, 14 games)."
-   },
-   "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Rush yds",
-      "proj": 49,
-      "lo": 0,
-      "hi": 118
-     },
-     {
-      "label": "Rec",
-      "proj": 0.7,
-      "lo": 0.0,
-      "hi": 1.6
-     },
-     {
-      "label": "Rec yds",
-      "proj": 5,
-      "lo": 0,
-      "hi": 14
-     }
-    ],
-    "games_used": 10,
-    "sims": 1000,
-    "weather_factor": 0.88,
-    "opp_factor": 1.04,
-    "locked": false
-   },
-   "tags": [
-    {
-     "category": "Hometown",
-     "kind": "state",
-     "confidence": "medium",
-     "headline": "Plays in Pennsylvania, where he was born.",
-     "detail": "Born in Coplay, PA. Whether he grew up there is not confirmed.",
-     "sources": []
-    }
-   ],
-   "headshot": "img/nfl/players/3929630.png",
-   "team_logo": "img/nfl/teams/PHI.png",
-   "opponent_logo": "img/nfl/teams/HOU.png"
   }
  ],
  "matchups": [
@@ -421,5 +211,5 @@
   "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Dothan%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Some birthplaces could not be located (Wikidata unavailable (skipped after repeated failures))"
  ],
- "generated_at": "2026-12-24T02:06:10+00:00"
+ "generated_at": "2026-12-24T19:32:52+00:00"
 }
