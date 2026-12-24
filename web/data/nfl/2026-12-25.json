@@ -23,12 +23,12 @@
    "tip_utc": "2026-12-26T01:15:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 45,
-    "wind": 11,
-    "gust": 23,
-    "rain": 14
+    "temp": 42,
+    "wind": 5,
+    "gust": 16,
+    "rain": 2
    },
-   "weather_text": "45\u00b0F, wind 11 mph",
+   "weather_text": "42\u00b0F, wind 5 mph",
    "arena": "Lumen Field",
    "location": "Seattle, WA",
    "local_team": null,
@@ -195,20 +195,20 @@
     "lines": [
      {
       "label": "Rec",
-      "proj": 2.2,
-      "lo": 0.8,
-      "hi": 5.0
+      "proj": 2.3,
+      "lo": 0.9,
+      "hi": 5.2
      },
      {
       "label": "Rec yds",
-      "proj": 24,
+      "proj": 25,
       "lo": 0,
-      "hi": 48
+      "hi": 50
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.97,
+    "weather_factor": 1.0,
     "opp_factor": 0.93,
     "locked": false
    },
@@ -260,12 +260,12 @@
    "tip_utc": "2026-12-25T21:30:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 56,
-    "wind": 3,
-    "gust": 11,
+    "temp": 58,
+    "wind": 7,
+    "gust": 17,
     "rain": 0
    },
-   "weather_text": "56\u00b0F, wind 3 mph",
+   "weather_text": "58\u00b0F, wind 7 mph",
    "arena": "Empower Field at Mile High",
    "location": "Denver, CO",
    "local_team": null,
@@ -393,7 +393,7 @@
    },
    "matchup": {
     "notes": {
-     "rush_yds": "BUF gives up the 26th-most rushing yards to running backs (72.4 a game, 14 games).",
+     "rush_yds": "BUF gives up the 25th-most rushing yards to running backs (72.4 a game, 14 games).",
      "rec_yds": "BUF gives up the 8th-most receiving yards to running backs (34.1 a game, 14 games)."
     },
     "group": "RB",
@@ -401,7 +401,7 @@
     "stats": {
      "rush_yds": {
       "value": 72.4,
-      "rank": 26,
+      "rank": 25,
       "of": 32,
       "color": "red"
      },
@@ -416,7 +416,7 @@
      "rush_yds": "RUSH YDS",
      "rec_yds": "REC YDS"
     },
-    "score": 48,
+    "score": 50,
     "grade": "C",
     "color": "yellow",
     "best": "rec_yds",
@@ -472,12 +472,12 @@
    "tip_utc": "2026-12-25T21:30:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 56,
-    "wind": 3,
-    "gust": 11,
+    "temp": 58,
+    "wind": 7,
+    "gust": 17,
     "rain": 0
    },
-   "weather_text": "56\u00b0F, wind 3 mph",
+   "weather_text": "58\u00b0F, wind 7 mph",
    "arena": "Empower Field at Mile High",
    "location": "Denver, CO",
    "local_team": null,
@@ -708,12 +708,12 @@
    "tip_utc": "2026-12-25T21:30:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 56,
-    "wind": 3,
-    "gust": 11,
+    "temp": 58,
+    "wind": 7,
+    "gust": 17,
     "rain": 0
    },
-   "weather_text": "56\u00b0F, wind 3 mph",
+   "weather_text": "58\u00b0F, wind 7 mph",
    "arena": "Empower Field at Mile High",
    "location": "Denver, CO",
    "local_team": null,
@@ -881,9 +881,9 @@
     "lines": [
      {
       "label": "Pass yds",
-      "proj": 272,
-      "lo": 104,
-      "hi": 388
+      "proj": 274,
+      "lo": 105,
+      "hi": 391
      },
      {
       "label": "Pass TD",
@@ -901,7 +901,7 @@
     "games_used": 10,
     "sims": 1000,
     "weather_factor": 1.0,
-    "opp_factor": 1.12,
+    "opp_factor": 1.13,
     "locked": false
    },
    "tags": [
@@ -946,12 +946,12 @@
    "tip_utc": "2026-12-26T01:15:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 45,
-    "wind": 11,
-    "gust": 23,
-    "rain": 14
+    "temp": 42,
+    "wind": 5,
+    "gust": 16,
+    "rain": 2
    },
-   "weather_text": "45\u00b0F, wind 11 mph",
+   "weather_text": "42\u00b0F, wind 5 mph",
    "arena": "Lumen Field",
    "location": "Seattle, WA",
    "local_team": null,
@@ -1104,12 +1104,12 @@
    "tip_utc": "2026-12-25T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 25,
+    "temp": 26,
     "wind": 16,
-    "gust": 31,
+    "gust": 30,
     "rain": 0
    },
-   "weather_text": "25\u00b0F, wind 16 mph",
+   "weather_text": "26\u00b0F, wind 16 mph",
    "arena": "Soldier Field",
    "location": "Chicago, IL",
    "local_team": null,
@@ -1119,7 +1119,7 @@
    "summary": "Christmas game.",
    "score": 2.0,
    "stats": {},
-   "status_note": "Questionable",
+   "status_note": "",
    "espn_url": "https://www.espn.com/nfl/player/_/id/4248528",
    "recent": {
     "cols": [
@@ -1305,7 +1305,7 @@
     "lines": [
      {
       "label": "Rec",
-      "proj": 4.4,
+      "proj": 4.5,
       "lo": 2.5,
       "hi": 5.9
      },
@@ -1364,12 +1364,12 @@
    "tip_utc": "2026-12-26T01:15:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 45,
-    "wind": 11,
-    "gust": 23,
-    "rain": 14
+    "temp": 42,
+    "wind": 5,
+    "gust": 16,
+    "rain": 2
    },
-   "weather_text": "45\u00b0F, wind 11 mph",
+   "weather_text": "42\u00b0F, wind 5 mph",
    "arena": "Lumen Field",
    "location": "Seattle, WA",
    "local_team": null,
@@ -1559,20 +1559,20 @@
     "lines": [
      {
       "label": "Rec",
-      "proj": 3.8,
+      "proj": 3.9,
       "lo": 1.0,
-      "hi": 7.7
+      "hi": 8.0
      },
      {
       "label": "Rec yds",
-      "proj": 29,
+      "proj": 30,
       "lo": 0,
-      "hi": 80
+      "hi": 83
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.97,
+    "weather_factor": 1.0,
     "opp_factor": 1.04,
     "locked": false
    },
@@ -1611,12 +1611,12 @@
    "tip_utc": "2026-12-25T21:30:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 56,
-    "wind": 3,
-    "gust": 11,
+    "temp": 58,
+    "wind": 7,
+    "gust": 17,
     "rain": 0
    },
-   "weather_text": "56\u00b0F, wind 3 mph",
+   "weather_text": "58\u00b0F, wind 7 mph",
    "arena": "Empower Field at Mile High",
    "location": "Denver, CO",
    "local_team": null,
@@ -1859,12 +1859,12 @@
    "tip_utc": "2026-12-25T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 25,
+    "temp": 26,
     "wind": 16,
-    "gust": 31,
+    "gust": 30,
     "rain": 0
    },
-   "weather_text": "25\u00b0F, wind 16 mph",
+   "weather_text": "26\u00b0F, wind 16 mph",
    "arena": "Soldier Field",
    "location": "Chicago, IL",
    "local_team": null,
@@ -2091,7 +2091,7 @@
     "games_used": 10,
     "sims": 1000,
     "weather_factor": 0.84,
-    "opp_factor": 1.13,
+    "opp_factor": 1.14,
     "locked": false
    },
    "tags": [
@@ -2136,12 +2136,12 @@
    "tip_utc": "2026-12-26T01:15:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 45,
-    "wind": 11,
-    "gust": 23,
-    "rain": 14
+    "temp": 42,
+    "wind": 5,
+    "gust": 16,
+    "rain": 2
    },
-   "weather_text": "45\u00b0F, wind 11 mph",
+   "weather_text": "42\u00b0F, wind 5 mph",
    "arena": "Lumen Field",
    "location": "Seattle, WA",
    "local_team": null,
@@ -2379,12 +2379,12 @@
    "tip_utc": "2026-12-25T21:30:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 56,
-    "wind": 3,
-    "gust": 11,
+    "temp": 58,
+    "wind": 7,
+    "gust": 17,
     "rain": 0
    },
-   "weather_text": "56\u00b0F, wind 3 mph",
+   "weather_text": "58\u00b0F, wind 7 mph",
    "arena": "Empower Field at Mile High",
    "location": "Denver, CO",
    "local_team": null,
@@ -2615,12 +2615,12 @@
    "tip_utc": "2026-12-25T21:30:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 56,
-    "wind": 3,
-    "gust": 11,
+    "temp": 58,
+    "wind": 7,
+    "gust": 17,
     "rain": 0
    },
-   "weather_text": "56\u00b0F, wind 3 mph",
+   "weather_text": "58\u00b0F, wind 7 mph",
    "arena": "Empower Field at Mile High",
    "location": "Denver, CO",
    "local_team": null,
@@ -2728,21 +2728,21 @@
    },
    "matchup": {
     "notes": {
-     "rec_yds": "DEN gives up the 30th-most receiving yards to receivers (100.9 a game, 14 games).",
-     "rec": "DEN gives up the 28th-most catches to receivers (8.2 a game, 14 games)."
+     "rec_yds": "DEN gives up the 30th-most receiving yards to receivers (99.3 a game, 14 games).",
+     "rec": "DEN gives up the 29th-most catches to receivers (8.1 a game, 14 games)."
     },
     "group": "WR",
     "games": 14,
     "stats": {
      "rec_yds": {
-      "value": 100.9,
+      "value": 99.3,
       "rank": 30,
       "of": 32,
       "color": "red"
      },
      "rec": {
-      "value": 8.2,
-      "rank": 28,
+      "value": 8.1,
+      "rank": 29,
       "of": 32,
       "color": "red"
      }
@@ -2751,11 +2751,11 @@
      "rec_yds": "REC YDS",
      "rec": "REC"
     },
-    "score": 10,
+    "score": 8,
     "grade": "F",
     "color": "red",
     "best": "rec",
-    "note": "DEN gives up the 28th-most catches to receivers (8.2 a game, 14 games)."
+    "note": "DEN gives up the 29th-most catches to receivers (8.1 a game, 14 games)."
    },
    "career": [
     {
@@ -2807,12 +2807,12 @@
    "tip_utc": "2026-12-26T01:15:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 45,
-    "wind": 11,
-    "gust": 23,
-    "rain": 14
+    "temp": 42,
+    "wind": 5,
+    "gust": 16,
+    "rain": 2
    },
-   "weather_text": "45\u00b0F, wind 11 mph",
+   "weather_text": "42\u00b0F, wind 5 mph",
    "arena": "Lumen Field",
    "location": "Seattle, WA",
    "local_team": null,
@@ -3023,12 +3023,12 @@
    "tip_utc": "2026-12-25T21:30:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 56,
-    "wind": 3,
-    "gust": 11,
+    "temp": 58,
+    "wind": 7,
+    "gust": 17,
     "rain": 0
    },
-   "weather_text": "56\u00b0F, wind 3 mph",
+   "weather_text": "58\u00b0F, wind 7 mph",
    "arena": "Empower Field at Mile High",
    "location": "Denver, CO",
    "local_team": null,
@@ -3283,12 +3283,12 @@
    "tip_utc": "2026-12-25T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 25,
+    "temp": 26,
     "wind": 16,
-    "gust": 31,
+    "gust": 30,
     "rain": 0
    },
-   "weather_text": "25\u00b0F, wind 16 mph",
+   "weather_text": "26\u00b0F, wind 16 mph",
    "arena": "Soldier Field",
    "location": "Chicago, IL",
    "local_team": null,
@@ -3543,12 +3543,12 @@
    "tip_utc": "2026-12-26T01:15:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 45,
-    "wind": 11,
-    "gust": 23,
-    "rain": 14
+    "temp": 42,
+    "wind": 5,
+    "gust": 16,
+    "rain": 2
    },
-   "weather_text": "45\u00b0F, wind 11 mph",
+   "weather_text": "42\u00b0F, wind 5 mph",
    "arena": "Lumen Field",
    "location": "Seattle, WA",
    "local_team": null,
@@ -3715,21 +3715,21 @@
    },
    "matchup": {
     "notes": {
-     "rush_yds": "SEA gives up the 29th-most rushing yards to running backs (63.3 a game, 14 games).",
-     "rec_yds": "SEA gives up the 26th-most receiving yards to running backs (25.5 a game, 14 games)."
+     "rush_yds": "SEA gives up the 29th-most rushing yards to running backs (60.6 a game, 14 games).",
+     "rec_yds": "SEA gives up the 27th-most receiving yards to running backs (24.1 a game, 14 games)."
     },
     "group": "RB",
     "games": 14,
     "stats": {
      "rush_yds": {
-      "value": 63.3,
+      "value": 60.6,
       "rank": 29,
       "of": 32,
       "color": "red"
      },
      "rec_yds": {
-      "value": 25.5,
-      "rank": 26,
+      "value": 24.1,
+      "rank": 27,
       "of": 32,
       "color": "red"
      }
@@ -3738,11 +3738,11 @@
      "rush_yds": "RUSH YDS",
      "rec_yds": "REC YDS"
     },
-    "score": 15,
+    "score": 13,
     "grade": "F",
     "color": "red",
     "best": "rec_yds",
-    "note": "SEA gives up the 26th-most receiving yards to running backs (25.5 a game, 14 games)."
+    "note": "SEA gives up the 27th-most receiving yards to running backs (24.1 a game, 14 games)."
    },
    "career": [
     {
@@ -3755,27 +3755,27 @@
     "lines": [
      {
       "label": "Rush yds",
-      "proj": 36,
+      "proj": 35,
       "lo": 6,
       "hi": 52
      },
      {
       "label": "Rec",
-      "proj": 2.2,
+      "proj": 2.3,
       "lo": 0.0,
-      "hi": 4.2
+      "hi": 4.3
      },
      {
       "label": "Rec yds",
-      "proj": 12,
+      "proj": 13,
       "lo": 0,
       "hi": 29
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.97,
-    "opp_factor": 0.86,
+    "weather_factor": 1.0,
+    "opp_factor": 0.85,
     "locked": false
    },
    "tags": [
@@ -3820,12 +3820,12 @@
    "tip_utc": "2026-12-25T21:30:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 56,
-    "wind": 3,
-    "gust": 11,
+    "temp": 58,
+    "wind": 7,
+    "gust": 17,
     "rain": 0
    },
-   "weather_text": "56\u00b0F, wind 3 mph",
+   "weather_text": "58\u00b0F, wind 7 mph",
    "arena": "Empower Field at Mile High",
    "location": "Denver, CO",
    "local_team": null,
@@ -4036,12 +4036,12 @@
    "tip_utc": "2026-12-25T21:30:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 56,
-    "wind": 3,
-    "gust": 11,
+    "temp": 58,
+    "wind": 7,
+    "gust": 17,
     "rain": 0
    },
-   "weather_text": "56\u00b0F, wind 3 mph",
+   "weather_text": "58\u00b0F, wind 7 mph",
    "arena": "Empower Field at Mile High",
    "location": "Denver, CO",
    "local_team": null,
@@ -4156,7 +4156,7 @@
    },
    "matchup": {
     "notes": {
-     "rush_yds": "BUF gives up the 26th-most rushing yards to running backs (72.4 a game, 14 games).",
+     "rush_yds": "BUF gives up the 25th-most rushing yards to running backs (72.4 a game, 14 games).",
      "rec_yds": "BUF gives up the 8th-most receiving yards to running backs (34.1 a game, 14 games)."
     },
     "group": "RB",
@@ -4164,7 +4164,7 @@
     "stats": {
      "rush_yds": {
       "value": 72.4,
-      "rank": 26,
+      "rank": 25,
       "of": 32,
       "color": "red"
      },
@@ -4179,7 +4179,7 @@
      "rush_yds": "RUSH YDS",
      "rec_yds": "REC YDS"
     },
-    "score": 48,
+    "score": 50,
     "grade": "C",
     "color": "yellow",
     "best": "rec_yds",
@@ -4198,7 +4198,7 @@
       "label": "Rush yds",
       "proj": 17,
       "lo": 3,
-      "hi": 26
+      "hi": 27
      },
      {
       "label": "Rec",
@@ -4216,7 +4216,7 @@
     "games_used": 10,
     "sims": 1000,
     "weather_factor": 1.0,
-    "opp_factor": 0.91,
+    "opp_factor": 0.92,
     "locked": false
    },
    "tags": [
@@ -4261,12 +4261,12 @@
    "tip_utc": "2026-12-26T01:15:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 45,
-    "wind": 11,
-    "gust": 23,
-    "rain": 14
+    "temp": 42,
+    "wind": 5,
+    "gust": 16,
+    "rain": 2
    },
-   "weather_text": "45\u00b0F, wind 11 mph",
+   "weather_text": "42\u00b0F, wind 5 mph",
    "arena": "Lumen Field",
    "location": "Seattle, WA",
    "local_team": null,
@@ -4433,21 +4433,21 @@
    },
    "matchup": {
     "notes": {
-     "rush_yds": "SEA gives up the 29th-most rushing yards to running backs (63.3 a game, 14 games).",
-     "rec_yds": "SEA gives up the 26th-most receiving yards to running backs (25.5 a game, 14 games)."
+     "rush_yds": "SEA gives up the 29th-most rushing yards to running backs (60.6 a game, 14 games).",
+     "rec_yds": "SEA gives up the 27th-most receiving yards to running backs (24.1 a game, 14 games)."
     },
     "group": "RB",
     "games": 14,
     "stats": {
      "rush_yds": {
-      "value": 63.3,
+      "value": 60.6,
       "rank": 29,
       "of": 32,
       "color": "red"
      },
      "rec_yds": {
-      "value": 25.5,
-      "rank": 26,
+      "value": 24.1,
+      "rank": 27,
       "of": 32,
       "color": "red"
      }
@@ -4456,11 +4456,11 @@
      "rush_yds": "RUSH YDS",
      "rec_yds": "REC YDS"
     },
-    "score": 15,
+    "score": 13,
     "grade": "F",
     "color": "red",
     "best": "rec_yds",
-    "note": "SEA gives up the 26th-most receiving yards to running backs (25.5 a game, 14 games)."
+    "note": "SEA gives up the 27th-most receiving yards to running backs (24.1 a game, 14 games)."
    },
    "career": [
     {
@@ -4512,12 +4512,12 @@
    "tip_utc": "2026-12-25T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 25,
+    "temp": 26,
     "wind": 16,
-    "gust": 31,
+    "gust": 30,
     "rain": 0
    },
-   "weather_text": "25\u00b0F, wind 16 mph",
+   "weather_text": "26\u00b0F, wind 16 mph",
    "arena": "Soldier Field",
    "location": "Chicago, IL",
    "local_team": null,
@@ -4692,7 +4692,7 @@
     "games_used": 5,
     "sims": 1000,
     "weather_factor": 0.84,
-    "opp_factor": 1.13,
+    "opp_factor": 1.14,
     "locked": false
    },
    "tags": [
@@ -4740,12 +4740,12 @@
    "tip_utc": "2026-12-26T01:15:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 45,
-    "wind": 11,
-    "gust": 23,
-    "rain": 14
+    "temp": 42,
+    "wind": 5,
+    "gust": 16,
+    "rain": 2
    },
-   "weather_text": "45\u00b0F, wind 11 mph",
+   "weather_text": "42\u00b0F, wind 5 mph",
    "arena": "Lumen Field",
    "location": "Seattle, WA",
    "local_team": null,
@@ -4912,21 +4912,21 @@
    },
    "matchup": {
     "notes": {
-     "pass_yds": "LAR gives up the 18th-most passing yards to quarterbacks (198.2 a game, 14 games).",
-     "pass_td": "LAR gives up the 27th-most passing touchdowns to quarterbacks (0.9 a game, 14 games)."
+     "pass_yds": "LAR gives up the 17th-most passing yards to quarterbacks (198.2 a game, 14 games).",
+     "pass_td": "LAR gives up the 26th-most passing touchdowns to quarterbacks (0.9 a game, 14 games)."
     },
     "group": "QB",
     "games": 14,
     "stats": {
      "pass_yds": {
       "value": 198.2,
-      "rank": 18,
+      "rank": 17,
       "of": 32,
       "color": "yellow"
      },
      "pass_td": {
       "value": 0.9,
-      "rank": 27,
+      "rank": 26,
       "of": 32,
       "color": "red"
      }
@@ -4935,11 +4935,11 @@
      "pass_yds": "PASS YDS",
      "pass_td": "PASS TD"
     },
-    "score": 31,
+    "score": 34,
     "grade": "D",
-    "color": "red",
+    "color": "yellow",
     "best": "pass_yds",
-    "note": "LAR gives up the 18th-most passing yards to quarterbacks (198.2 a game, 14 games)."
+    "note": "LAR gives up the 17th-most passing yards to quarterbacks (198.2 a game, 14 games)."
    },
    "career": [
     {
@@ -4952,15 +4952,15 @@
     "lines": [
      {
       "label": "Pass yds",
-      "proj": 207,
-      "lo": 111,
-      "hi": 278
+      "proj": 214,
+      "lo": 115,
+      "hi": 288
      },
      {
       "label": "Pass TD",
       "proj": 1.7,
       "lo": 0.0,
-      "hi": 4.0
+      "hi": 4.1
      },
      {
       "label": "Rush yds",
@@ -4971,7 +4971,7 @@
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.97,
+    "weather_factor": 1.0,
     "opp_factor": 0.99,
     "locked": false
    },
@@ -5017,12 +5017,12 @@
    "tip_utc": "2026-12-25T21:30:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 56,
-    "wind": 3,
-    "gust": 11,
+    "temp": 58,
+    "wind": 7,
+    "gust": 17,
     "rain": 0
    },
-   "weather_text": "56\u00b0F, wind 3 mph",
+   "weather_text": "58\u00b0F, wind 7 mph",
    "arena": "Empower Field at Mile High",
    "location": "Denver, CO",
    "local_team": null,
@@ -5241,12 +5241,12 @@
    "tip_utc": "2026-12-26T01:15:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 45,
-    "wind": 11,
-    "gust": 23,
-    "rain": 14
+    "temp": 42,
+    "wind": 5,
+    "gust": 16,
+    "rain": 2
    },
-   "weather_text": "45\u00b0F, wind 11 mph",
+   "weather_text": "42\u00b0F, wind 5 mph",
    "arena": "Lumen Field",
    "location": "Seattle, WA",
    "local_team": null,
@@ -5444,18 +5444,18 @@
       "label": "Rec",
       "proj": 1.1,
       "lo": 0.0,
-      "hi": 2.8
+      "hi": 2.9
      },
      {
       "label": "Rec yds",
-      "proj": 14,
+      "proj": 15,
       "lo": 0,
-      "hi": 44
+      "hi": 46
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.97,
+    "weather_factor": 1.0,
     "opp_factor": 0.89,
     "locked": false
    },
@@ -5501,12 +5501,12 @@
    "tip_utc": "2026-12-25T21:30:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 56,
-    "wind": 3,
-    "gust": 11,
+    "temp": 58,
+    "wind": 7,
+    "gust": 17,
     "rain": 0
    },
-   "weather_text": "56\u00b0F, wind 3 mph",
+   "weather_text": "58\u00b0F, wind 7 mph",
    "arena": "Empower Field at Mile High",
    "location": "Denver, CO",
    "local_team": null,
@@ -5634,7 +5634,7 @@
    },
    "matchup": {
     "notes": {
-     "rush_yds": "BUF gives up the 26th-most rushing yards to running backs (72.4 a game, 14 games).",
+     "rush_yds": "BUF gives up the 25th-most rushing yards to running backs (72.4 a game, 14 games).",
      "rec_yds": "BUF gives up the 8th-most receiving yards to running backs (34.1 a game, 14 games)."
     },
     "group": "RB",
@@ -5642,7 +5642,7 @@
     "stats": {
      "rush_yds": {
       "value": 72.4,
-      "rank": 26,
+      "rank": 25,
       "of": 32,
       "color": "red"
      },
@@ -5657,7 +5657,7 @@
      "rush_yds": "RUSH YDS",
      "rec_yds": "REC YDS"
     },
-    "score": 48,
+    "score": 50,
     "grade": "C",
     "color": "yellow",
     "best": "rec_yds",
@@ -5713,12 +5713,12 @@
    "tip_utc": "2026-12-26T01:15:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 45,
-    "wind": 11,
-    "gust": 23,
-    "rain": 14
+    "temp": 42,
+    "wind": 5,
+    "gust": 16,
+    "rain": 2
    },
-   "weather_text": "45\u00b0F, wind 11 mph",
+   "weather_text": "42\u00b0F, wind 5 mph",
    "arena": "Lumen Field",
    "location": "Seattle, WA",
    "local_team": null,
@@ -5914,20 +5914,20 @@
     "lines": [
      {
       "label": "Rec",
-      "proj": 2.4,
+      "proj": 2.5,
       "lo": 1.2,
-      "hi": 3.5
+      "hi": 3.6
      },
      {
       "label": "Rec yds",
-      "proj": 23,
+      "proj": 24,
       "lo": 0,
-      "hi": 42
+      "hi": 43
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.97,
+    "weather_factor": 1.0,
     "opp_factor": 1.04,
     "locked": false
    },
@@ -5973,12 +5973,12 @@
    "tip_utc": "2026-12-25T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 25,
+    "temp": 26,
     "wind": 16,
-    "gust": 31,
+    "gust": 30,
     "rain": 0
    },
-   "weather_text": "25\u00b0F, wind 16 mph",
+   "weather_text": "26\u00b0F, wind 16 mph",
    "arena": "Soldier Field",
    "location": "Chicago, IL",
    "local_team": null,
@@ -6185,12 +6185,12 @@
    "tip_utc": "2026-12-25T21:30:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 56,
-    "wind": 3,
-    "gust": 11,
+    "temp": 58,
+    "wind": 7,
+    "gust": 17,
     "rain": 0
    },
-   "weather_text": "56\u00b0F, wind 3 mph",
+   "weather_text": "58\u00b0F, wind 7 mph",
    "arena": "Empower Field at Mile High",
    "location": "Denver, CO",
    "local_team": null,
@@ -6366,5 +6366,5 @@
   "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Dothan%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Some birthplaces could not be located (Wikidata unavailable (skipped after repeated failures))"
  ],
- "generated_at": "2026-12-24T02:06:52+00:00"
+ "generated_at": "2026-12-24T19:33:29+00:00"
 }
