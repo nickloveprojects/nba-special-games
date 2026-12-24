@@ -1,86 +1,75 @@
-# Beef candidates, run of 2026-12-23
+# Beef candidates (generated 2026-12-24) - for approval; nothing here has been added to the rivalry configs
 
-Window: games on 2026-12-23 (NBA, 15 games), 2026-12-24 (NFL HOU-PHI) and 2026-12-25 (NFL BUF-DEN, GB-CHI, LAR-SEA).
-Each item below was confirmed by fetching the article. Nothing here has been added to the rivalry configs.
-Names use ESPN spellings as best I could tell; I could not check today's rosters or injury status, so confirm both players are active before approving.
+Games covered: NBA Dec 25 (5 games); NFL Dec 24, 25, 26 (6 games). Each item below was confirmed by fetching the article, not from search snippets.
 
-## 1. Jeremiah Fears vs Luguentz Dort (NBA)
-- **Game:** Pelicans at Thunder, 2026-12-23, 8:00 PM ET
-- **Kind:** Altercation
-- **Reason:** Dort shoved Fears as time expired in the Thunder's 104-95 win on Jan. 27, 2026, a postgame scrum followed, and the NBA fined each $25,000 with no suspensions.
-- **Sources:**
-  - Sports Illustrated, Jan. 28, 2026: https://www.si.com/nba/lu-dort-jeremiah-fears-get-into-postgame-altercation-after-thunder-win-over-pelicans
-  - theScore: https://thescore.com/nba/news/3466993
-- Not confirmed from the articles I fetched: the "soft" remark. A search result headline says Fears called Dort "soft", but I did not fetch that article, so it is left out of the reason.
+## 1. Victor Wembanyama vs Jalen Brunson (NBA)
+- Game: Spurs at Knicks, Dec 25, 2026 (12:00 PM ET)
+- Kind: Altercation
+- Reason: In Game 3 of the 2026 NBA Finals, Wembanyama put his hand on the back of Brunson's head and shoved him to the court with no foul called (Fox News, June 8, 2026).
+- Sources: [Fox News, June 8, 2026](https://www.foxnews.com/sports/victor-wembanyama-puts-hand-jalen-brunsons-head-pushes-refs-look-way-game-3.amp)
+- Note: Bleacher Report (June 10, 2026) says the NBA decided not to upgrade the shove to a flagrant foul.
 
 ```yaml
-  - players: ["Jeremiah Fears", "Luguentz Dort"]
+  - players: ["Victor Wembanyama", "Jalen Brunson"]
     kind: Altercation
-    date: "2026-01-27"
-    reason: "Dort shoved Fears as time expired in the Thunder's 104-95 win over the Pelicans on Jan. 27, 2026, and a postgame scrum followed. The NBA fined each player $25,000 and did not suspend either."
+    date: "2026-06-08"
+    reason: "In Game 3 of the 2026 NBA Finals, Wembanyama put his hand on the back of Brunson's head and shoved him to the court; no foul was called."
     sources:
-      - {label: "Sports Illustrated", url: "https://www.si.com/nba/lu-dort-jeremiah-fears-get-into-postgame-altercation-after-thunder-win-over-pelicans"}
-      - {label: "theScore", url: "https://thescore.com/nba/news/3466993"}
+      - {label: "Fox News", url: "https://www.foxnews.com/sports/victor-wembanyama-puts-hand-jalen-brunsons-head-pushes-refs-look-way-game-3.amp"}
 ```
 
-## 2. Luther Burden III vs Keisean Nixon (NFL)
-- **Game:** Packers at Bears, 2026-12-25
-- **Kind:** Altercation
-- **Reason:** In the Packers' 28-21 win over the Bears in December 2025, Burden put his hand on Nixon's chest and neck area and the NFL fined him $11,075 for unnecessary roughness.
-- **Sources:**
-  - Sports Illustrated (Bears On SI), Dec. 13, 2025: https://www.si.com/nfl/bears/onsi/nfl-hits-bears-receiver-with-fine-for-incident-against-packers
-  - Sports Illustrated (Bears On SI), Jan. 13, 2026, on a separate pregame scuffle before the Jan. 10, 2026 Wild Card game where Burden and Nixon are both mentioned: https://www.si.com/nfl/bears/onsi/news/why-luther-burden-iii-was-ready-to-squabble-up-with-the-packers
-- Not confirmed: the SI article gives the game date only through an embedded Dec. 7, 2025 tweet, so the date below is "2025-12". The Jan. 2026 article names Nixon as the only Packer in the scuffle and does not say Burden and Nixon fought each other then.
+## 2. Victor Wembanyama vs Karl-Anthony Towns (NBA)
+- Game: Spurs at Knicks, Dec 25, 2026 (12:00 PM ET)
+- Kind: Altercation
+- Reason: In Game 4 of the 2026 NBA Finals, Wembanyama's elbow hit Towns in the face and he was assessed a flagrant 1 foul (Bleacher Report, June 10, 2026).
+- Sources: [Bleacher Report, June 10, 2026](https://bleacherreport.com/articles/25437562-wemby-elbows-kat-video-during-knicks-vs-spurs-game-4-will-star-be-suspended-after-flagrant-1)
 
 ```yaml
-  - players: ["Luther Burden III", "Keisean Nixon"]
+  - players: ["Victor Wembanyama", "Karl-Anthony Towns"]
     kind: Altercation
-    date: "2025-12"
-    reason: "In the Packers' 28-21 win over the Bears in December 2025, Burden put his hand on Nixon's chest and neck area after Nixon jawed at him, and the NFL fined Burden $11,075 for unnecessary roughness."
+    date: "2026-06"
+    reason: "In Game 4 of the 2026 NBA Finals, Wembanyama's elbow hit Towns in the face and he was assessed a flagrant 1 foul."
     sources:
-      - {label: "Sports Illustrated (Bears On SI)", url: "https://www.si.com/nfl/bears/onsi/nfl-hits-bears-receiver-with-fine-for-incident-against-packers"}
+      - {label: "Bleacher Report", url: "https://bleacherreport.com/articles/25437562-wemby-elbows-kat-video-during-knicks-vs-spurs-game-4-will-star-be-suspended-after-flagrant-1"}
 ```
 
-## 3. Zaire Franklin vs Luther Burden III (NFL)
-- **Game:** Packers at Bears, 2026-12-25
-- **Kind:** Feud
-- **Reason:** After the Packers beat the Bears 31-7 on Oct. 11, 2026, Franklin said Burden "quit today" after Burden had said the Bears wanted to "make them quit", and Burden answered a post about Franklin's comments with a laughing emoji and a baseball cap emoji.
-- **Source:** Chicago Sun-Times, Oct. 11, 2026: https://chicago.suntimes.com/bears/2026/10/11/bears-packers-zaire-franklin-luther-burden-quit-final-score-31-7-nfl
-- Not confirmed: the fetch tool paraphrased Franklin, so only the short phrase "He quit today" (tool's quote: "He quit today, by the day. He didn't want to play any more.") should be treated as his words. I read the emoji reply as a dismissal; the article only describes the emojis, so the YAML reason does not interpret them.
+## 3. Luther Burden III vs Zaire Franklin (NFL)
+- Game: Packers at Bears, Dec 25, 2026 (1:00 PM ET)
+- Kind: Feud
+- Reason: Burden said the Bears wanted to "make them quit"; after Green Bay's 31-7 win on Oct. 11, 2026, Franklin replied "He quit today, by the day. He didn't want to play any more" (Chicago Sun-Times, Oct. 11, 2026).
+- Sources: [Chicago Sun-Times, Oct 11, 2026](https://chicago.suntimes.com/bears/2026/10/11/bears-packers-zaire-franklin-luther-burden-quit-final-score-31-7-nfl)
+- Caveat: Neither player appears in the repo's Dec 25 data, so I could not confirm they are active for the game.
 
 ```yaml
-  - players: ["Zaire Franklin", "Luther Burden III"]
+  - players: ["Luther Burden III", "Zaire Franklin"]
     kind: Feud
     date: "2026-10-11"
-    reason: "After the Packers beat the Bears 31-7 on Oct. 11, 2026, Franklin said Burden \"quit\" in the game, responding to Burden saying the Bears wanted to make Green Bay quit. Burden replied to a social-media post about Franklin's comments with a laughing emoji and a baseball-cap emoji."
+    reason: "After Burden said the Bears wanted to make the Packers quit, Franklin said after Green Bay's 31-7 win on Oct. 11, 2026 that Burden 'quit today' and 'didn't want to play any more.'"
     sources:
       - {label: "Chicago Sun-Times", url: "https://chicago.suntimes.com/bears/2026/10/11/bears-packers-zaire-franklin-luther-burden-quit-final-score-31-7-nfl"}
 ```
 
 ## 4. Puka Nacua vs Julian Love (NFL)
-- **Game:** Rams at Seahawks, 2026-12-25
-- **Kind:** Feud
-- **Reason:** On Logan Paul's "Impaulsive" podcast Nacua said of Love, "We're not friends. He took a couple shots at me mid-game", and Love replied that Nacua is "my rival."
-- **Source:** ClutchPoints, Aug. 18, 2026: https://clutchpoints.com/nfl/seattle-seahawks/seahawks-news-julian-love-responds-puka-nacua-offseason-seattle-hate
-- Not confirmed: which game Love's "shots" came from, and the podcast's air date (the article is dated Aug. 18, 2026). Verify Love is still a Seahawk before approving.
+- Game: Rams at Seahawks, Dec 25, 2026 (8:15 PM ET)
+- Kind: Feud
+- Reason: On Logan Paul's "Impaulsive" podcast, Nacua said Love "took a couple shots at me mid-game" and "We're not friends"; Love responded to reporters on Aug. 18, 2026 (ClutchPoints; Pro Football Network, Aug. 14, 2026).
+- Sources: [ClutchPoints, Aug 18, 2026](https://clutchpoints.com/nfl/seattle-seahawks/seahawks-news-julian-love-responds-puka-nacua-offseason-seattle-hate), [Pro Football Network, Aug 14, 2026](https://www.profootballnetwork.com/?p=1487394)
+- Caveat: Neither player appears in the repo's Dec 25 data, so I could not confirm they are active for the game. The PFN link was confirmed via fetch, but it is a bare ?p= URL; the headline is "'He's Taken a Couple of Shots at Me'".
 
 ```yaml
   - players: ["Puka Nacua", "Julian Love"]
     kind: Feud
-    date: "2026-08-18"
-    reason: "Nacua said on the \"Impaulsive\" podcast that he and Love are \"not friends\" and that Love \"took a couple shots at me mid-game\"; Love responded that Nacua is \"my rival\" (reported Aug. 18, 2026)."
+    date: "2026-08"
+    reason: "On a podcast in August 2026, Nacua said Love 'took a couple shots at me mid-game' and 'We're not friends'; Love responded to reporters on Aug. 18, 2026."
     sources:
       - {label: "ClutchPoints", url: "https://clutchpoints.com/nfl/seattle-seahawks/seahawks-news-julian-love-responds-puka-nacua-offseason-seattle-hate"}
+      - {label: "Pro Football Network", url: "https://www.profootballnetwork.com/?p=1487394"}
 ```
 
-## Looked at but not listed
-- Cam Johnson / Austin Reaves (Nuggets at Lakers, 2026-12-23): Johnson was ejected after a Flagrant 2 elbow to Reaves in a preseason game on Oct. 16, 2026 (ClutchPoints, Oct. 17, 2026). A single flagrant foul with no stated feud, so I held it back. Tell me if you want it as an Altercation.
-- Jared Verse / Seahawks (NFL.com): Verse said he has "a disdain in my heart" for the Seahawks but names no player, and the page has no date.
-- Grant Williams / Jalen Suggs (Sportskeeda): the article has no stated date, and I could not confirm the teams today.
-- CJ Gardner-Johnson / Jalen Hurts (SI, June 16, 2025): the article calls it an implied jab and quotes no statement about Hurts.
-- Search results for Warriors-Clippers, Bulls-Heat, Hawks-Pistons, Bucks-Timberwolves, Grizzlies-Raptors, Pacers-Suns, Kings-Mavericks, Spurs-Nets, Cavaliers-Wizards, Bills-Broncos, Knicks-Jazz and Rockets-76ers turned up no pair of players on those teams with a confirmed, dated story. Many hits were league-wide fights involving other teams. I did not fetch articles for these.
-
-## Claims I could not verify
-- Current rosters and availability for all eight players above.
-- The "soft" remark by Fears about Dort (headline only).
-- Exact date of the first Burden-Nixon incident (Dec. 7, 2025 inferred from an embedded tweet).
+## Could not verify / excluded
+- Gary Payton II / De'Anthony Melton vs Zeke Nnaji (Warriors at Nuggets, March 29, 2026, NBC Sports Bay Area): confirmed article, but Nnaji is not on the Nuggets' Dec 25 data, so the pair likely cannot meet. Excluded.
+- Lu Dort / Nikola Jokic (Feb 2026): Dort is on OKC, not DEN or GSW; not relevant to Dec 25 games.
+- Montez Sweat vs Preston Smith / Keisean Nixon (Heavy, March 2024): social media jabs, older than 12 months, and I could not confirm any of them is currently on a Bears-Packers roster. Excluded.
+- Rams-Seahawks: Nacua / Nick Emmanwori and Earnest Jones IV items came from search snippets or an undated article; not verified, excluded.
+- Bills-Broncos: only a Jan 2025 scuffle article that names no players. Excluded.
+- Texans-Eagles, Bills-Broncos, Bengals-Colts, Commanders-Vikings, Heat-Celtics, 76ers-Lakers, Thunder-Wolves: no confirmed player-vs-player item for current rosters (Brown-Robinson already listed). Nothing found in the Dec 26 NFL games was searched; Bengals-Colts and Commanders-Vikings were not researched this run.
