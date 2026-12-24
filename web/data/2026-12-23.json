@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "generated_at": "2026-12-23T19:34:38Z",
+ "generated_at": "2026-12-24T02:04:51Z",
  "season": "2026-27",
  "games": 15,
  "entries": [
@@ -902,7 +902,7 @@
     "minutes": 34,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -1210,7 +1210,7 @@
     "minutes": 33,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -1757,7 +1757,7 @@
     "minutes": 32,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -2023,8 +2023,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "Green (left abdominal injury management) is out for Tuesday's game against the Mavericks.",
-    "date": "2026-12-22T20:23Z"
+    "note": "Green (left abdominal injury management) is questionable for Wednesday's game against the Clippers",
+    "date": "2026-12-23T20:52Z"
    },
    "status_note": "Out",
    "career": [],
@@ -2315,7 +2315,7 @@
     "minutes": 30,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -2603,7 +2603,7 @@
     "minutes": 30,
     "sims": 1000,
     "opp_factor": 0.96,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -2891,7 +2891,7 @@
     "minutes": 34,
     "sims": 1000,
     "opp_factor": 1.05,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -3400,7 +3400,7 @@
     "minutes": 14,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -3834,7 +3834,7 @@
     "minutes": 30,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -4062,7 +4062,7 @@
     "minutes": 15,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -5114,8 +5114,8 @@
    },
    "injury": {
     "status": "Day-To-Day",
-    "note": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
-    "date": "2026-12-23T15:01Z"
+    "note": "Curry (right elbow injury management) is questionable for Wednesday's game against the Clippers.",
+    "date": "2026-12-23T20:50Z"
    },
    "status_note": "Day-To-Day",
    "career": [],
@@ -5888,7 +5888,7 @@
     "minutes": 16,
     "sims": 1000,
     "opp_factor": 1.03,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -6127,7 +6127,7 @@
     "minutes": 30,
     "sims": 1000,
     "opp_factor": 0.96,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -6624,7 +6624,7 @@
     "minutes": 27,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -6824,12 +6824,8 @@
     "best": "ast",
     "note": "BOS gives up the 25th-most assists to centers (2.4 a game, 30 games)."
    },
-   "injury": {
-    "status": "Day-To-Day",
-    "note": "Williams (knee) is questionable for Wednesday's game in Boston.",
-    "date": "2026-12-22T22:10Z"
-   },
-   "status_note": "Day-To-Day",
+   "injury": null,
+   "status_note": null,
    "career": [
     {
      "kind": "revenge",
@@ -6867,7 +6863,7 @@
     "minutes": 16,
     "sims": 1000,
     "opp_factor": 0.92,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -7166,7 +7162,7 @@
     "minutes": 29,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -7435,7 +7431,7 @@
     "minutes": 30,
     "sims": 1000,
     "opp_factor": 1.04,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -8222,7 +8218,7 @@
     "minutes": 17,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -8753,7 +8749,7 @@
     "minutes": 22,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -8998,12 +8994,8 @@
     "best": "pts",
     "note": "PHX gives up the 7th-most points to guards (58.6 a game, 29 games)."
    },
-   "injury": {
-    "status": "Day-To-Day",
-    "note": "Oubre (illness) is questionable for Wednesday's game against the Suns.",
-    "date": "2026-12-23T19:18Z"
-   },
-   "status_note": "Day-To-Day",
+   "injury": null,
+   "status_note": null,
    "career": [
     {
      "kind": "revenge",
@@ -9041,7 +9033,7 @@
     "minutes": 28,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -9340,7 +9332,7 @@
     "minutes": 26,
     "sims": 1000,
     "opp_factor": 1.03,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -9639,7 +9631,7 @@
     "minutes": 15,
     "sims": 1000,
     "opp_factor": 1.04,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -10361,8 +10353,12 @@
     "best": "reb",
     "note": "ORL gives up the 16th-most rebounds to guards (14.8 a game, 28 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Day-To-Day",
+    "note": "Allen won't return to Wednesday's game against the Magic due to a right knee injury. He'll finish with zero points (0-4 FG, 0-1 3Pt), one rebound, one assist and one steal in eight minutes.",
+    "date": "2026-12-24T01:33Z"
+   },
+   "status_note": "Day-To-Day",
    "career": [],
    "projection": {
     "lines": [
@@ -10389,7 +10385,7 @@
     "minutes": 31,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -10909,7 +10905,7 @@
     "minutes": 13,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -11200,7 +11196,7 @@
     "minutes": 13,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -11487,7 +11483,7 @@
     "minutes": 31,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -12255,7 +12251,7 @@
     "minutes": 29,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -12664,7 +12660,7 @@
     "minutes": 14,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -12955,7 +12951,7 @@
     "minutes": 22,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -13375,7 +13371,7 @@
     "minutes": 15,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -13677,7 +13673,7 @@
     "minutes": 12,
     "sims": 1000,
     "opp_factor": 0.97,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -14214,7 +14210,7 @@
     "minutes": 21,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -14407,8 +14403,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "Peat (ankle) has been ruled out for Wednesday's game against Pacers.",
-    "date": "2026-12-23T00:20Z"
+    "note": "Peat (ankle) remains week-to-week in his recover from a left ankle boney edema, Hayden Cilley of ClutchPoints.com reports.",
+    "date": "2026-12-24T00:29Z"
    },
    "status_note": "Out",
    "career": [
@@ -14698,7 +14694,7 @@
     "minutes": 23,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -16979,8 +16975,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "Melton (knee) has been ruled out for Tuesday's game against the Mavericks.",
-    "date": "2026-12-23T02:39Z"
+    "note": "Melton (left knee injury management) is out for Wednesday's game against the Clippers.",
+    "date": "2026-12-23T20:54Z"
    },
    "status_note": "Out",
    "career": [
