@@ -23,12 +23,12 @@
    "tip_utc": "2026-12-26T01:15:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 43,
-    "wind": 12,
+    "temp": 45,
+    "wind": 11,
     "gust": 23,
-    "rain": 19
+    "rain": 14
    },
-   "weather_text": "43\u00b0F, wind 12 mph",
+   "weather_text": "45\u00b0F, wind 11 mph",
    "arena": "Lumen Field",
    "location": "Seattle, WA",
    "local_team": null,
@@ -260,12 +260,12 @@
    "tip_utc": "2026-12-25T21:30:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 47,
-    "wind": 0,
-    "gust": 2,
+    "temp": 56,
+    "wind": 3,
+    "gust": 11,
     "rain": 0
    },
-   "weather_text": "47\u00b0F, wind 0 mph",
+   "weather_text": "56\u00b0F, wind 3 mph",
    "arena": "Empower Field at Mile High",
    "location": "Denver, CO",
    "local_team": null,
@@ -472,12 +472,12 @@
    "tip_utc": "2026-12-25T21:30:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 47,
-    "wind": 0,
-    "gust": 2,
+    "temp": 56,
+    "wind": 3,
+    "gust": 11,
     "rain": 0
    },
-   "weather_text": "47\u00b0F, wind 0 mph",
+   "weather_text": "56\u00b0F, wind 3 mph",
    "arena": "Empower Field at Mile High",
    "location": "Denver, CO",
    "local_team": null,
@@ -708,12 +708,12 @@
    "tip_utc": "2026-12-25T21:30:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 47,
-    "wind": 0,
-    "gust": 2,
+    "temp": 56,
+    "wind": 3,
+    "gust": 11,
     "rain": 0
    },
-   "weather_text": "47\u00b0F, wind 0 mph",
+   "weather_text": "56\u00b0F, wind 3 mph",
    "arena": "Empower Field at Mile High",
    "location": "Denver, CO",
    "local_team": null,
@@ -946,12 +946,12 @@
    "tip_utc": "2026-12-26T01:15:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 43,
-    "wind": 12,
+    "temp": 45,
+    "wind": 11,
     "gust": 23,
-    "rain": 19
+    "rain": 14
    },
-   "weather_text": "43\u00b0F, wind 12 mph",
+   "weather_text": "45\u00b0F, wind 11 mph",
    "arena": "Lumen Field",
    "location": "Seattle, WA",
    "local_team": null,
@@ -1104,12 +1104,12 @@
    "tip_utc": "2026-12-25T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 32,
-    "wind": 14,
-    "gust": 33,
+    "temp": 25,
+    "wind": 16,
+    "gust": 31,
     "rain": 0
    },
-   "weather_text": "32\u00b0F, wind 14 mph",
+   "weather_text": "25\u00b0F, wind 16 mph",
    "arena": "Soldier Field",
    "location": "Chicago, IL",
    "local_team": null,
@@ -1305,20 +1305,20 @@
     "lines": [
      {
       "label": "Rec",
-      "proj": 4.9,
-      "lo": 2.8,
-      "hi": 6.5
+      "proj": 4.4,
+      "lo": 2.5,
+      "hi": 5.9
      },
      {
       "label": "Rec yds",
-      "proj": 76,
-      "lo": 39,
-      "hi": 153
+      "proj": 69,
+      "lo": 35,
+      "hi": 139
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.92,
+    "weather_factor": 0.84,
     "opp_factor": 1.02,
     "locked": false
    },
@@ -1364,12 +1364,12 @@
    "tip_utc": "2026-12-26T01:15:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 43,
-    "wind": 12,
+    "temp": 45,
+    "wind": 11,
     "gust": 23,
-    "rain": 19
+    "rain": 14
    },
-   "weather_text": "43\u00b0F, wind 12 mph",
+   "weather_text": "45\u00b0F, wind 11 mph",
    "arena": "Lumen Field",
    "location": "Seattle, WA",
    "local_team": null,
@@ -1611,12 +1611,12 @@
    "tip_utc": "2026-12-25T21:30:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 47,
-    "wind": 0,
-    "gust": 2,
+    "temp": 56,
+    "wind": 3,
+    "gust": 11,
     "rain": 0
    },
-   "weather_text": "47\u00b0F, wind 0 mph",
+   "weather_text": "56\u00b0F, wind 3 mph",
    "arena": "Empower Field at Mile High",
    "location": "Denver, CO",
    "local_team": null,
@@ -1859,12 +1859,12 @@
    "tip_utc": "2026-12-25T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 32,
-    "wind": 14,
-    "gust": 33,
+    "temp": 25,
+    "wind": 16,
+    "gust": 31,
     "rain": 0
    },
-   "weather_text": "32\u00b0F, wind 14 mph",
+   "weather_text": "25\u00b0F, wind 16 mph",
    "arena": "Soldier Field",
    "location": "Chicago, IL",
    "local_team": null,
@@ -2077,20 +2077,20 @@
      },
      {
       "label": "Rec",
-      "proj": 2.5,
+      "proj": 2.3,
       "lo": 0.0,
-      "hi": 6.3
+      "hi": 5.7
      },
      {
       "label": "Rec yds",
-      "proj": 20,
+      "proj": 18,
       "lo": 0,
-      "hi": 89
+      "hi": 81
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.92,
+    "weather_factor": 0.84,
     "opp_factor": 1.13,
     "locked": false
    },
@@ -2136,12 +2136,12 @@
    "tip_utc": "2026-12-26T01:15:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 43,
-    "wind": 12,
+    "temp": 45,
+    "wind": 11,
     "gust": 23,
-    "rain": 19
+    "rain": 14
    },
-   "weather_text": "43\u00b0F, wind 12 mph",
+   "weather_text": "45\u00b0F, wind 11 mph",
    "arena": "Lumen Field",
    "location": "Seattle, WA",
    "local_team": null,
@@ -2379,12 +2379,12 @@
    "tip_utc": "2026-12-25T21:30:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 47,
-    "wind": 0,
-    "gust": 2,
+    "temp": 56,
+    "wind": 3,
+    "gust": 11,
     "rain": 0
    },
-   "weather_text": "47\u00b0F, wind 0 mph",
+   "weather_text": "56\u00b0F, wind 3 mph",
    "arena": "Empower Field at Mile High",
    "location": "Denver, CO",
    "local_team": null,
@@ -2615,12 +2615,12 @@
    "tip_utc": "2026-12-25T21:30:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 47,
-    "wind": 0,
-    "gust": 2,
+    "temp": 56,
+    "wind": 3,
+    "gust": 11,
     "rain": 0
    },
-   "weather_text": "47\u00b0F, wind 0 mph",
+   "weather_text": "56\u00b0F, wind 3 mph",
    "arena": "Empower Field at Mile High",
    "location": "Denver, CO",
    "local_team": null,
@@ -2807,12 +2807,12 @@
    "tip_utc": "2026-12-26T01:15:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 43,
-    "wind": 12,
+    "temp": 45,
+    "wind": 11,
     "gust": 23,
-    "rain": 19
+    "rain": 14
    },
-   "weather_text": "43\u00b0F, wind 12 mph",
+   "weather_text": "45\u00b0F, wind 11 mph",
    "arena": "Lumen Field",
    "location": "Seattle, WA",
    "local_team": null,
@@ -3023,12 +3023,12 @@
    "tip_utc": "2026-12-25T21:30:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 47,
-    "wind": 0,
-    "gust": 2,
+    "temp": 56,
+    "wind": 3,
+    "gust": 11,
     "rain": 0
    },
-   "weather_text": "47\u00b0F, wind 0 mph",
+   "weather_text": "56\u00b0F, wind 3 mph",
    "arena": "Empower Field at Mile High",
    "location": "Denver, CO",
    "local_team": null,
@@ -3283,12 +3283,12 @@
    "tip_utc": "2026-12-25T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 32,
-    "wind": 14,
-    "gust": 33,
+    "temp": 25,
+    "wind": 16,
+    "gust": 31,
     "rain": 0
    },
-   "weather_text": "32\u00b0F, wind 14 mph",
+   "weather_text": "25\u00b0F, wind 16 mph",
    "arena": "Soldier Field",
    "location": "Chicago, IL",
    "local_team": null,
@@ -3484,20 +3484,20 @@
     "lines": [
      {
       "label": "Rec",
-      "proj": 2.7,
-      "lo": 1.1,
-      "hi": 4.4
+      "proj": 2.5,
+      "lo": 1.0,
+      "hi": 4.0
      },
      {
       "label": "Rec yds",
-      "proj": 28,
+      "proj": 25,
       "lo": 1,
-      "hi": 69
+      "hi": 63
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.92,
+    "weather_factor": 0.84,
     "opp_factor": 1.12,
     "locked": false
    },
@@ -3543,12 +3543,12 @@
    "tip_utc": "2026-12-26T01:15:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 43,
-    "wind": 12,
+    "temp": 45,
+    "wind": 11,
     "gust": 23,
-    "rain": 19
+    "rain": 14
    },
-   "weather_text": "43\u00b0F, wind 12 mph",
+   "weather_text": "45\u00b0F, wind 11 mph",
    "arena": "Lumen Field",
    "location": "Seattle, WA",
    "local_team": null,
@@ -3820,12 +3820,12 @@
    "tip_utc": "2026-12-25T21:30:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 47,
-    "wind": 0,
-    "gust": 2,
+    "temp": 56,
+    "wind": 3,
+    "gust": 11,
     "rain": 0
    },
-   "weather_text": "47\u00b0F, wind 0 mph",
+   "weather_text": "56\u00b0F, wind 3 mph",
    "arena": "Empower Field at Mile High",
    "location": "Denver, CO",
    "local_team": null,
@@ -4036,12 +4036,12 @@
    "tip_utc": "2026-12-25T21:30:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 47,
-    "wind": 0,
-    "gust": 2,
+    "temp": 56,
+    "wind": 3,
+    "gust": 11,
     "rain": 0
    },
-   "weather_text": "47\u00b0F, wind 0 mph",
+   "weather_text": "56\u00b0F, wind 3 mph",
    "arena": "Empower Field at Mile High",
    "location": "Denver, CO",
    "local_team": null,
@@ -4261,12 +4261,12 @@
    "tip_utc": "2026-12-26T01:15:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 43,
-    "wind": 12,
+    "temp": 45,
+    "wind": 11,
     "gust": 23,
-    "rain": 19
+    "rain": 14
    },
-   "weather_text": "43\u00b0F, wind 12 mph",
+   "weather_text": "45\u00b0F, wind 11 mph",
    "arena": "Lumen Field",
    "location": "Seattle, WA",
    "local_team": null,
@@ -4512,12 +4512,12 @@
    "tip_utc": "2026-12-25T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 32,
-    "wind": 14,
-    "gust": 33,
+    "temp": 25,
+    "wind": 16,
+    "gust": 31,
     "rain": 0
    },
-   "weather_text": "32\u00b0F, wind 14 mph",
+   "weather_text": "25\u00b0F, wind 16 mph",
    "arena": "Soldier Field",
    "location": "Chicago, IL",
    "local_team": null,
@@ -4678,20 +4678,20 @@
      },
      {
       "label": "Rec",
-      "proj": 0.6,
+      "proj": 0.5,
       "lo": 0.0,
-      "hi": 1.8
+      "hi": 1.7
      },
      {
       "label": "Rec yds",
       "proj": 4,
       "lo": 0,
-      "hi": 17
+      "hi": 16
      }
     ],
     "games_used": 5,
     "sims": 1000,
-    "weather_factor": 0.92,
+    "weather_factor": 0.84,
     "opp_factor": 1.13,
     "locked": false
    },
@@ -4740,12 +4740,12 @@
    "tip_utc": "2026-12-26T01:15:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 43,
-    "wind": 12,
+    "temp": 45,
+    "wind": 11,
     "gust": 23,
-    "rain": 19
+    "rain": 14
    },
-   "weather_text": "43\u00b0F, wind 12 mph",
+   "weather_text": "45\u00b0F, wind 11 mph",
    "arena": "Lumen Field",
    "location": "Seattle, WA",
    "local_team": null,
@@ -5017,12 +5017,12 @@
    "tip_utc": "2026-12-25T21:30:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 47,
-    "wind": 0,
-    "gust": 2,
+    "temp": 56,
+    "wind": 3,
+    "gust": 11,
     "rain": 0
    },
-   "weather_text": "47\u00b0F, wind 0 mph",
+   "weather_text": "56\u00b0F, wind 3 mph",
    "arena": "Empower Field at Mile High",
    "location": "Denver, CO",
    "local_team": null,
@@ -5241,12 +5241,12 @@
    "tip_utc": "2026-12-26T01:15:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 43,
-    "wind": 12,
+    "temp": 45,
+    "wind": 11,
     "gust": 23,
-    "rain": 19
+    "rain": 14
    },
-   "weather_text": "43\u00b0F, wind 12 mph",
+   "weather_text": "45\u00b0F, wind 11 mph",
    "arena": "Lumen Field",
    "location": "Seattle, WA",
    "local_team": null,
@@ -5501,12 +5501,12 @@
    "tip_utc": "2026-12-25T21:30:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 47,
-    "wind": 0,
-    "gust": 2,
+    "temp": 56,
+    "wind": 3,
+    "gust": 11,
     "rain": 0
    },
-   "weather_text": "47\u00b0F, wind 0 mph",
+   "weather_text": "56\u00b0F, wind 3 mph",
    "arena": "Empower Field at Mile High",
    "location": "Denver, CO",
    "local_team": null,
@@ -5713,12 +5713,12 @@
    "tip_utc": "2026-12-26T01:15:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 43,
-    "wind": 12,
+    "temp": 45,
+    "wind": 11,
     "gust": 23,
-    "rain": 19
+    "rain": 14
    },
-   "weather_text": "43\u00b0F, wind 12 mph",
+   "weather_text": "45\u00b0F, wind 11 mph",
    "arena": "Lumen Field",
    "location": "Seattle, WA",
    "local_team": null,
@@ -5973,12 +5973,12 @@
    "tip_utc": "2026-12-25T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 32,
-    "wind": 14,
-    "gust": 33,
+    "temp": 25,
+    "wind": 16,
+    "gust": 31,
     "rain": 0
    },
-   "weather_text": "32\u00b0F, wind 14 mph",
+   "weather_text": "25\u00b0F, wind 16 mph",
    "arena": "Soldier Field",
    "location": "Chicago, IL",
    "local_team": null,
@@ -6185,12 +6185,12 @@
    "tip_utc": "2026-12-25T21:30:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 47,
-    "wind": 0,
-    "gust": 2,
+    "temp": 56,
+    "wind": 3,
+    "gust": 11,
     "rain": 0
    },
-   "weather_text": "47\u00b0F, wind 0 mph",
+   "weather_text": "56\u00b0F, wind 3 mph",
    "arena": "Empower Field at Mile High",
    "location": "Denver, CO",
    "local_team": null,
@@ -6366,5 +6366,5 @@
   "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Dothan%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Some birthplaces could not be located (Wikidata unavailable (skipped after repeated failures))"
  ],
- "generated_at": "2026-12-23T19:37:30+00:00"
+ "generated_at": "2026-12-24T02:06:52+00:00"
 }
