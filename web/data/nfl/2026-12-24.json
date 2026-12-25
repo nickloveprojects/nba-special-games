@@ -23,12 +23,12 @@
    "tip_utc": "2026-12-25T01:15:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 61,
-    "wind": 9,
-    "gust": 16,
-    "rain": 76
+    "temp": 62,
+    "wind": 7,
+    "gust": 23,
+    "rain": 93
    },
-   "weather_text": "61\u00b0F, wind 9 mph, 76% rain",
+   "weather_text": "62\u00b0F, wind 7 mph, 93% rain",
    "arena": "Lincoln Financial Field",
    "location": "Philadelphia, PA",
    "local_team": null,
@@ -172,7 +172,7 @@
     "sims": 1000,
     "weather_factor": 0.97,
     "opp_factor": 1.07,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -211,5 +211,5 @@
   "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Dothan%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Some birthplaces could not be located (Wikidata unavailable (skipped after repeated failures))"
  ],
- "generated_at": "2026-12-24T19:32:52+00:00"
+ "generated_at": "2026-12-25T02:03:43+00:00"
 }

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "generated_at": "2026-12-24T19:29:56Z",
+ "generated_at": "2026-12-25T02:00:28Z",
  "season": "2026-27",
  "games": 5,
  "entries": [
@@ -241,8 +241,8 @@
    },
    "injury": {
     "status": "Day-To-Day",
-    "note": "James (back) won't play in Wednesday's game against the Rockets.",
-    "date": "2026-12-24T18:41Z"
+    "note": "James (back) is probable for Friday's game against the Lakers.",
+    "date": "2026-12-25T01:07Z"
    },
    "status_note": "Day-To-Day",
    "career": [],
@@ -372,11 +372,11 @@
     "kind": "high_school"
    },
    "stats": {
-    "gp": 26,
-    "min": 32.7,
-    "pts": 21.3,
-    "reb": 13.2,
-    "ast": 4.0
+    "gp": 28,
+    "min": 33.1,
+    "pts": 21.4,
+    "reb": 13.5,
+    "ast": 4.1
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/3136195",
    "recent": {
@@ -1227,36 +1227,14 @@
     "best": "pts",
     "note": "DEN gives up the 1st-most points to forwards (48.9 a game, 28 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Out",
+    "note": "Green (abdomen) is probable for Friday's game against the Nuggets.",
+    "date": "2026-12-25T00:48Z"
+   },
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 5,
-      "lo": 3,
-      "hi": 10
-     },
-     {
-      "label": "Reb",
-      "proj": 4.6,
-      "lo": 1,
-      "hi": 9
-     },
-     {
-      "label": "Ast",
-      "proj": 5.9,
-      "lo": 2,
-      "hi": 11
-     }
-    ],
-    "games_used": 20,
-    "minutes": 26,
-    "sims": 1000,
-    "opp_factor": 1.03,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 6578,
@@ -1332,9 +1310,9 @@
    "score": 40,
    "local_team": null,
    "stats": {
-    "gp": 26,
-    "min": 14.3,
-    "pts": 4.5,
+    "gp": 28,
+    "min": 13.5,
+    "pts": 4.2,
     "reb": 1.2,
     "ast": 0.8
    },
@@ -2798,11 +2776,11 @@
    "score": 40,
    "local_team": null,
    "stats": {
-    "gp": 27,
-    "min": 34.3,
-    "pts": 30.9,
-    "reb": 4.2,
-    "ast": 5.2
+    "gp": 29,
+    "min": 34.4,
+    "pts": 30.5,
+    "reb": 4.1,
+    "ast": 5.1
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4278073",
    "recent": {
@@ -3106,9 +3084,9 @@
    "score": 40,
    "local_team": null,
    "stats": {
-    "gp": 24,
-    "min": 21.5,
-    "pts": 10.2,
+    "gp": 26,
+    "min": 20.7,
+    "pts": 9.8,
     "reb": 2.3,
     "ast": 2.2
    },
@@ -3322,36 +3300,14 @@
     "best": "ast",
     "note": "GSW gives up the 11th-most assists to guards (15.5 a game, 30 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Out",
+    "note": "DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports.",
+    "date": "2026-12-24T23:30Z"
+   },
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 9,
-      "lo": 2,
-      "hi": 17
-     },
-     {
-      "label": "Reb",
-      "proj": 2.4,
-      "lo": 0,
-      "hi": 4
-     },
-     {
-      "label": "Ast",
-      "proj": 2.0,
-      "lo": 1,
-      "hi": 4
-     }
-    ],
-    "games_used": 20,
-    "minutes": 19,
-    "sims": 1000,
-    "opp_factor": 0.99,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 3907498,
@@ -4240,11 +4196,11 @@
    "score": 22.33,
    "local_team": null,
    "stats": {
-    "gp": 27,
-    "min": 14.7,
+    "gp": 29,
+    "min": 14.6,
     "pts": 3.6,
     "reb": 3.6,
-    "ast": 1.1
+    "ast": 1.2
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/3064560",
    "recent": {
@@ -4575,11 +4531,11 @@
    "score": 22,
    "local_team": null,
    "stats": {
-    "gp": 30,
-    "min": 28.4,
+    "gp": 32,
+    "min": 28.7,
     "pts": 10.7,
-    "reb": 4.8,
-    "ast": 1.6
+    "reb": 4.9,
+    "ast": 1.7
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4592479",
    "recent": {
@@ -4910,11 +4866,11 @@
    "score": 22,
    "local_team": null,
    "stats": {
-    "gp": 3,
-    "min": 20.0,
-    "pts": 9.0,
-    "reb": 7.3,
-    "ast": 1.3
+    "gp": 5,
+    "min": 22.0,
+    "pts": 9.6,
+    "reb": 6.6,
+    "ast": 2.0
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/6440",
    "recent": {
@@ -6351,8 +6307,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "Melton (left knee injury management) is out for Wednesday's game against the Clippers.",
-    "date": "2026-12-23T20:54Z"
+    "note": "Melton (knee) has been ruled out for Friday's game against Denver.",
+    "date": "2026-12-25T00:52Z"
    },
    "status_note": "Out",
    "career": [],
@@ -6408,11 +6364,11 @@
    "score": 12,
    "local_team": null,
    "stats": {
-    "gp": 29,
-    "min": 15.7,
-    "pts": 4.1,
-    "reb": 2.3,
-    "ast": 1.0
+    "gp": 31,
+    "min": 16.2,
+    "pts": 4.7,
+    "reb": 2.5,
+    "ast": 0.9
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/5061568",
    "recent": {
@@ -6987,10 +6943,10 @@
    "score": 12,
    "local_team": null,
    "stats": {
-    "gp": 28,
+    "gp": 29,
     "min": 31.4,
-    "pts": 12.3,
-    "reb": 3.8,
+    "pts": 12.0,
+    "reb": 3.7,
     "ast": 3.0
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4395630",
@@ -7284,10 +7240,10 @@
    "score": 12,
    "local_team": null,
    "stats": {
-    "gp": 23,
-    "min": 30.3,
-    "pts": 18.8,
-    "reb": 4.9,
+    "gp": 25,
+    "min": 30.6,
+    "pts": 19.4,
+    "reb": 5.0,
     "ast": 4.5
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/5037871",
@@ -7588,11 +7544,11 @@
    "score": 12,
    "local_team": null,
    "stats": {
-    "gp": 28,
+    "gp": 29,
     "min": 35.3,
-    "pts": 25.4,
-    "reb": 2.9,
-    "ast": 6.0
+    "pts": 25.5,
+    "reb": 2.8,
+    "ast": 6.1
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/3934672",
    "recent": {
@@ -7892,11 +7848,11 @@
    "score": 12,
    "local_team": null,
    "stats": {
-    "gp": 23,
-    "min": 31.3,
-    "pts": 8.0,
-    "reb": 6.4,
-    "ast": 4.7
+    "gp": 25,
+    "min": 31.9,
+    "pts": 8.2,
+    "reb": 6.5,
+    "ast": 4.8
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/3062679",
    "recent": {
@@ -8689,8 +8645,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "Shamet (calf) has been ruled out for Wednesday's game against the Jazz.",
-    "date": "2026-12-22T22:18Z"
+    "note": "Shamet (calf) won't play Friday against the Spurs.",
+    "date": "2026-12-24T21:50Z"
    },
    "status_note": "Out",
    "career": [],
@@ -8753,11 +8709,11 @@
    "score": 12,
    "local_team": null,
    "stats": {
-    "gp": 28,
-    "min": 29.6,
-    "pts": 11.1,
+    "gp": 30,
+    "min": 30.2,
+    "pts": 11.8,
     "reb": 3.7,
-    "ast": 2.8
+    "ast": 2.9
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/3147657",
    "recent": {
@@ -9275,8 +9231,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "McBride (groin) won't play in Wednesday's game against the Jazz.",
-    "date": "2026-12-22T22:23Z"
+    "note": "McBride (groin) won't play in Friday's game against the Spurs.",
+    "date": "2026-12-24T21:52Z"
    },
    "status_note": "Out",
    "career": [],
@@ -9339,11 +9295,11 @@
    "score": 12,
    "local_team": null,
    "stats": {
-    "gp": 22,
-    "min": 33.5,
-    "pts": 16.3,
-    "reb": 5.6,
-    "ast": 2.1
+    "gp": 24,
+    "min": 33.4,
+    "pts": 16.1,
+    "reb": 5.5,
+    "ast": 2.2
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/3934719",
    "recent": {
@@ -9643,10 +9599,10 @@
    "score": 12,
    "local_team": null,
    "stats": {
-    "gp": 29,
+    "gp": 31,
     "min": 31.5,
-    "pts": 17.7,
-    "reb": 5.3,
+    "pts": 17.8,
+    "reb": 5.1,
     "ast": 6.9
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4845367",
@@ -9940,11 +9896,11 @@
    "score": 12,
    "local_team": null,
    "stats": {
-    "gp": 23,
-    "min": 12.6,
-    "pts": 3.9,
+    "gp": 25,
+    "min": 12.8,
+    "pts": 4.1,
     "reb": 1.7,
-    "ast": 3.7
+    "ast": 3.5
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4433225",
    "recent": {
@@ -10229,11 +10185,11 @@
    "score": 12,
    "local_team": null,
    "stats": {
-    "gp": 28,
-    "min": 31.7,
-    "pts": 31.9,
-    "reb": 12.5,
-    "ast": 3.1
+    "gp": 29,
+    "min": 31.8,
+    "pts": 31.6,
+    "reb": 12.7,
+    "ast": 3.0
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/5104157",
    "recent": {
@@ -15081,39 +15037,13 @@
     "note": "PHI gives up the 1st-most rebounds to guards (17.5 a game, 30 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "Dave McMenamin of ESPN.com reports that no medical imaging is expected to be necessary for Doncic after he left Wednesday's game with a right quad contusion, per a source familiar with the injury.",
-    "date": "2026-12-24T05:47Z"
+    "status": "Out",
+    "note": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers.",
+    "date": "2026-12-25T01:17Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 34,
-      "lo": 23,
-      "hi": 43
-     },
-     {
-      "label": "Reb",
-      "proj": 6.5,
-      "lo": 2,
-      "hi": 11
-     },
-     {
-      "label": "Ast",
-      "proj": 7.9,
-      "lo": 5,
-      "hi": 11
-     }
-    ],
-    "games_used": 20,
-    "minutes": 35,
-    "sims": 1000,
-    "opp_factor": 0.99,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 4278580,
@@ -15952,14 +15882,36 @@
     "best": "reb",
     "note": "MIN gives up the 10th-most rebounds to guards (15.6 a game, 31 games)."
    },
-   "injury": {
-    "status": "Out",
-    "note": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today.",
-    "date": "2026-12-23T19:33Z"
-   },
-   "status_note": "Out",
+   "injury": null,
+   "status_note": null,
    "career": [],
-   "projection": null
+   "projection": {
+    "lines": [
+     {
+      "label": "Pts",
+      "proj": 9,
+      "lo": 4,
+      "hi": 16
+     },
+     {
+      "label": "Reb",
+      "proj": 3.5,
+      "lo": 2,
+      "hi": 7
+     },
+     {
+      "label": "Ast",
+      "proj": 2.6,
+      "lo": 1,
+      "hi": 5
+     }
+    ],
+    "games_used": 20,
+    "minutes": 22,
+    "sims": 1000,
+    "opp_factor": 0.99,
+    "locked": false
+   }
   },
   {
    "player_id": 4592492,
@@ -16011,11 +15963,11 @@
    "score": 12,
    "local_team": null,
    "stats": {
-    "gp": 28,
-    "min": 17.9,
-    "pts": 12.8,
+    "gp": 29,
+    "min": 17.7,
+    "pts": 12.6,
     "reb": 2.2,
-    "ast": 3.5
+    "ast": 3.4
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4592492",
    "recent": {
@@ -16227,36 +16179,14 @@
     "best": "ast",
     "note": "OKC gives up the 23rd-most assists to guards (14.4 a game, 30 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Out",
+    "note": "Hyland (right ankle sprain) is out for Friday's game against the Thunder.",
+    "date": "2026-12-24T23:09Z"
+   },
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 15,
-      "lo": 6,
-      "hi": 26
-     },
-     {
-      "label": "Reb",
-      "proj": 2.8,
-      "lo": 0,
-      "hi": 5
-     },
-     {
-      "label": "Ast",
-      "proj": 3.8,
-      "lo": 1,
-      "hi": 7
-     }
-    ],
-    "games_used": 20,
-    "minutes": 22,
-    "sims": 1000,
-    "opp_factor": 0.99,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 4683692,
@@ -16583,11 +16513,11 @@
    "score": 12,
    "local_team": null,
    "stats": {
-    "gp": 26,
-    "min": 26.8,
-    "pts": 8.0,
+    "gp": 28,
+    "min": 27.3,
+    "pts": 8.6,
     "reb": 11.1,
-    "ast": 3.5
+    "ast": 3.6
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4222252",
    "recent": {
@@ -16880,11 +16810,11 @@
    "score": 12,
    "local_team": null,
    "stats": {
-    "gp": 28,
-    "min": 34.3,
-    "pts": 17.5,
-    "reb": 6.6,
-    "ast": 4.0
+    "gp": 30,
+    "min": 34.4,
+    "pts": 17.0,
+    "reb": 6.5,
+    "ast": 3.8
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4431671",
    "recent": {
@@ -17452,9 +17382,9 @@
    "score": 12,
    "local_team": null,
    "stats": {
-    "gp": 14,
+    "gp": 16,
     "min": 13.6,
-    "pts": 4.6,
+    "pts": 4.3,
     "reb": 2.1,
     "ast": 0.9
    },
@@ -17749,10 +17679,10 @@
    "score": 12,
    "local_team": null,
    "stats": {
-    "gp": 28,
-    "min": 32.1,
+    "gp": 30,
+    "min": 32.3,
     "pts": 14.4,
-    "reb": 5.5,
+    "reb": 5.6,
     "ast": 2.6
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4433247",
@@ -17965,8 +17895,12 @@
     "best": "reb",
     "note": "OKC gives up the 4th-most rebounds to forwards (20.7 a game, 30 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Day-To-Day",
+    "note": "Kuminga (right foot / heel injury management) is questionable for Friday's game against the Thunder.",
+    "date": "2026-12-24T23:06Z"
+   },
+   "status_note": "Day-To-Day",
    "career": [],
    "projection": {
     "lines": [
@@ -18046,10 +17980,10 @@
    "score": 12,
    "local_team": null,
    "stats": {
-    "gp": 28,
-    "min": 22.8,
-    "pts": 8.7,
-    "reb": 4.0,
+    "gp": 30,
+    "min": 23.2,
+    "pts": 8.9,
+    "reb": 4.1,
     "ast": 1.6
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/3133626",
@@ -18343,11 +18277,11 @@
    "score": 12,
    "local_team": null,
    "stats": {
-    "gp": 27,
-    "min": 30.2,
-    "pts": 8.8,
-    "reb": 10.0,
-    "ast": 2.0
+    "gp": 29,
+    "min": 30.8,
+    "pts": 9.4,
+    "reb": 10.4,
+    "ast": 2.2
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/3032976",
    "recent": {
@@ -18640,9 +18574,9 @@
    "score": 12,
    "local_team": null,
    "stats": {
-    "gp": 22,
+    "gp": 23,
     "min": 24.8,
-    "pts": 13.6,
+    "pts": 13.7,
     "reb": 3.0,
     "ast": 3.0
    },
@@ -18857,39 +18791,13 @@
     "note": "OKC gives up the 23rd-most assists to guards (14.4 a game, 30 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report.",
-    "date": "2026-12-24T18:39Z"
+    "status": "Out",
+    "note": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City.",
+    "date": "2026-12-24T23:12Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 14,
-      "lo": 8,
-      "hi": 20
-     },
-     {
-      "label": "Reb",
-      "proj": 2.6,
-      "lo": 1,
-      "hi": 6
-     },
-     {
-      "label": "Ast",
-      "proj": 2.9,
-      "lo": 1,
-      "hi": 5
-     }
-    ],
-    "games_used": 20,
-    "minutes": 26,
-    "sims": 1000,
-    "opp_factor": 0.99,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 3213,
@@ -19549,11 +19457,11 @@
    "score": 12,
    "local_team": null,
    "stats": {
-    "gp": 23,
-    "min": 28.1,
+    "gp": 25,
+    "min": 27.4,
     "pts": 12.1,
     "reb": 3.4,
-    "ast": 2.3
+    "ast": 2.4
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/3138196",
    "recent": {
@@ -19853,10 +19761,10 @@
    "score": 12,
    "local_team": null,
    "stats": {
-    "gp": 25,
-    "min": 33.0,
-    "pts": 12.8,
-    "reb": 4.5,
+    "gp": 27,
+    "min": 32.0,
+    "pts": 12.3,
+    "reb": 4.4,
     "ast": 2.6
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4431767",
@@ -21033,11 +20941,11 @@
    "score": 12,
    "local_team": null,
    "stats": {
-    "gp": 25,
-    "min": 36.3,
-    "pts": 26.0,
+    "gp": 27,
+    "min": 35.7,
+    "pts": 26.1,
     "reb": 4.5,
-    "ast": 5.5
+    "ast": 5.6
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/3936299",
    "recent": {
@@ -21337,11 +21245,11 @@
    "score": 12,
    "local_team": null,
    "stats": {
-    "gp": 10,
-    "min": 17.5,
-    "pts": 9.8,
-    "reb": 2.9,
-    "ast": 2.1
+    "gp": 12,
+    "min": 17.8,
+    "pts": 10.5,
+    "reb": 3.2,
+    "ast": 2.0
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4432181",
    "recent": {
@@ -21938,11 +21846,11 @@
    "score": 12,
    "local_team": null,
    "stats": {
-    "gp": 26,
-    "min": 36.4,
-    "pts": 24.0,
-    "reb": 10.2,
-    "ast": 8.7
+    "gp": 28,
+    "min": 35.9,
+    "pts": 23.3,
+    "reb": 10.0,
+    "ast": 8.9
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/3112335",
    "recent": {
@@ -22490,284 +22398,6 @@
    }
   },
   {
-   "player_id": 4433629,
-   "name": "Ryan Nembhard",
-   "team": "DEN",
-   "team_name": "Nuggets",
-   "opponent": "GSW",
-   "opponent_name": "Warriors",
-   "position": "G",
-   "jersey": "9",
-   "home_away": "away",
-   "game_id": "401909101",
-   "game_kind": "Regular season",
-   "tip": "10:30 PM ET",
-   "tip_utc": "2026-12-26T03:30:00+00:00",
-   "arena": "Chase Center",
-   "location": "San Francisco, CA",
-   "categories": [
-    "Holiday"
-   ],
-   "summary": "Christmas game.",
-   "tags": [
-    {
-     "category": "Holiday",
-     "kind": "holiday",
-     "label": "Christmas",
-     "confidence": "high",
-     "headline": "Christmas game.",
-     "detail": "Has played on Christmas 1 time (avg 4.0 pts, 1.0 reb, 2.0 ast). Has faced the Warriors 5 times in his career (avg 3.4 pts, 1.2 reb, 2.6 ast). On Christmas against the Warriors: 1 time (avg 4.0 pts, 1.0 reb, 2.0 ast).",
-     "lines": [
-      {
-       "text": "Has played on Christmas 1 time (avg 4.0 pts, 1.0 reb, 2.0 ast).",
-       "n": 1,
-       "pts": 4.0,
-       "reb": 1.0,
-       "ast": 2.0
-      },
-      {
-       "text": "Has faced the Warriors 5 times in his career (avg 3.4 pts, 1.2 reb, 2.6 ast).",
-       "n": 5,
-       "pts": 3.4,
-       "reb": 1.2,
-       "ast": 2.6
-      },
-      {
-       "text": "On Christmas against the Warriors: 1 time (avg 4.0 pts, 1.0 reb, 2.0 ast).",
-       "n": 1,
-       "pts": 4.0,
-       "reb": 1.0,
-       "ast": 2.0
-      }
-     ],
-     "sources": []
-    }
-   ],
-   "score": 12,
-   "local_team": null,
-   "stats": {
-    "gp": 12,
-    "min": 12.4,
-    "pts": 3.9,
-    "reb": 1.1,
-    "ast": 2.5
-   },
-   "espn_url": "https://www.espn.com/nba/player/_/id/4433629",
-   "recent": {
-    "form": {
-     "games": [
-      {
-       "gid": "401910184",
-       "date": "2026-12-23",
-       "venue": "LAL",
-       "opp": "LAL",
-       "tm": "DEN",
-       "home": false,
-       "result": "W",
-       "score": "132-110",
-       "min": 5,
-       "pts": 1,
-       "reb": 1,
-       "ast": 0,
-       "playoff": false
-      },
-      {
-       "gid": "401910168",
-       "date": "2026-12-21",
-       "venue": "LAC",
-       "opp": "LAC",
-       "tm": "DEN",
-       "home": false,
-       "result": "W",
-       "score": "126-88",
-       "min": 9,
-       "pts": 2,
-       "reb": 0,
-       "ast": 4,
-       "playoff": false
-      },
-      {
-       "gid": "401910132",
-       "date": "2026-12-17",
-       "venue": "DEN",
-       "opp": "ATL",
-       "tm": "DEN",
-       "home": true,
-       "result": "L",
-       "score": "122-115",
-       "min": 9,
-       "pts": 0,
-       "reb": 2,
-       "ast": 2,
-       "playoff": false
-      },
-      {
-       "gid": "401910116",
-       "date": "2026-12-15",
-       "venue": "POR",
-       "opp": "POR",
-       "tm": "DEN",
-       "home": false,
-       "result": "W",
-       "score": "120-111",
-       "min": 15,
-       "pts": 5,
-       "reb": 2,
-       "ast": 3,
-       "playoff": false
-      },
-      {
-       "gid": "401910096",
-       "date": "2026-12-12",
-       "venue": "UTA",
-       "opp": "UTA",
-       "tm": "DEN",
-       "home": false,
-       "result": "W",
-       "score": "137-123",
-       "min": 16,
-       "pts": 5,
-       "reb": 0,
-       "ast": 3,
-       "playoff": false
-      }
-     ],
-     "n": 5,
-     "pts": 2.6,
-     "reb": 1.0,
-     "ast": 2.4,
-     "min": 10.8
-    },
-    "vs": {
-     "opp": "GSW",
-     "games": [
-      {
-       "gid": "401937114",
-       "date": "2026-12-10",
-       "venue": "GSW",
-       "opp": "GSW",
-       "tm": "DEN",
-       "home": false,
-       "result": "L",
-       "score": "142-117",
-       "min": 11,
-       "pts": 0,
-       "reb": 2,
-       "ast": 2,
-       "playoff": false
-      },
-      {
-       "gid": "401909876",
-       "date": "2026-10-26",
-       "venue": "DEN",
-       "opp": "GSW",
-       "tm": "DEN",
-       "home": true,
-       "result": "L",
-       "score": "134-114",
-       "min": 4,
-       "pts": 4,
-       "reb": 0,
-       "ast": 1,
-       "playoff": false
-      },
-      {
-       "gid": "401810899",
-       "date": "2026-03-23",
-       "venue": "DAL",
-       "opp": "GSW",
-       "tm": "DAL",
-       "home": true,
-       "result": "L",
-       "score": "137-131 OT",
-       "min": 17,
-       "pts": 4,
-       "reb": 1,
-       "ast": 5,
-       "playoff": false
-      },
-      {
-       "gid": "401810485",
-       "date": "2026-01-22",
-       "venue": "DAL",
-       "opp": "GSW",
-       "tm": "DAL",
-       "home": true,
-       "result": "W",
-       "score": "123-115",
-       "min": 12,
-       "pts": 5,
-       "reb": 2,
-       "ast": 3,
-       "playoff": false
-      },
-      {
-       "gid": "401809240",
-       "date": "2025-12-25",
-       "venue": "GSW",
-       "opp": "GSW",
-       "tm": "DAL",
-       "home": false,
-       "result": "L",
-       "score": "126-116",
-       "min": 17,
-       "pts": 4,
-       "reb": 1,
-       "ast": 2,
-       "playoff": false
-      }
-     ],
-     "n": 5,
-     "pts": 3.4,
-     "reb": 1.2,
-     "ast": 2.6,
-     "min": 12.2,
-     "note": "No games vs GSW in his NBA career so far."
-    }
-   },
-   "headshot": "img/players/4433629.png",
-   "team_logo": "img/teams/DEN.png",
-   "opponent_logo": "img/teams/GSW.png",
-   "matchup": {
-    "notes": {
-     "pts": "GSW gives up the 28th-most points to guards (51.5 a game, 30 games).",
-     "reb": "GSW gives up the 25th-most rebounds to guards (13.7 a game, 30 games).",
-     "ast": "GSW gives up the 11th-most assists to guards (15.5 a game, 30 games)."
-    },
-    "group": "G",
-    "games": 30,
-    "stats": {
-     "pts": {
-      "value": 51.5,
-      "rank": 28,
-      "of": 30,
-      "color": "red"
-     },
-     "reb": {
-      "value": 13.7,
-      "rank": 25,
-      "of": 30,
-      "color": "red"
-     },
-     "ast": {
-      "value": 15.5,
-      "rank": 11,
-      "of": 30,
-      "color": "yellow"
-     }
-    },
-    "score": 30,
-    "grade": "D",
-    "color": "red",
-    "best": "ast",
-    "note": "GSW gives up the 11th-most assists to guards (15.5 a game, 30 games)."
-   },
-   "injury": null,
-   "status_note": null,
-   "career": [],
-   "projection": null
-  },
-  {
    "player_id": 4592427,
    "name": "Spencer Jones",
    "team": "DEN",
@@ -22817,10 +22447,10 @@
    "score": 12,
    "local_team": null,
    "stats": {
-    "gp": 11,
-    "min": 17.7,
-    "pts": 3.5,
-    "reb": 2.3,
+    "gp": 13,
+    "min": 16.6,
+    "pts": 3.4,
+    "reb": 2.0,
     "ast": 0.6
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4592427",
@@ -23033,36 +22663,14 @@
     "best": "ast",
     "note": "GSW gives up the 1st-most assists to forwards (10.3 a game, 30 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Out",
+    "note": "Jones (thumb) has been ruled out for Friday's game against Golden State.",
+    "date": "2026-12-25T01:03Z"
+   },
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 4,
-      "lo": 0,
-      "hi": 8
-     },
-     {
-      "label": "Reb",
-      "proj": 2.1,
-      "lo": 0,
-      "hi": 4
-     },
-     {
-      "label": "Ast",
-      "proj": 0.6,
-      "lo": 0,
-      "hi": 1
-     }
-    ],
-    "games_used": 13,
-    "minutes": 16,
-    "sims": 1000,
-    "opp_factor": 1.03,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 3975,
@@ -23337,8 +22945,12 @@
     "best": "ast",
     "note": "DEN gives up the 7th-most assists to guards (16.0 a game, 28 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Day-To-Day",
+    "note": "Curry (elbow) is questionable for Friday's game against Denver.",
+    "date": "2026-12-25T00:43Z"
+   },
+   "status_note": "Day-To-Day",
    "career": [],
    "projection": {
     "lines": [
@@ -23705,11 +23317,11 @@
    "score": 10,
    "local_team": null,
    "stats": {
-    "gp": 21,
-    "min": 13.4,
-    "pts": 3.6,
-    "reb": 6.9,
-    "ast": 0.9
+    "gp": 22,
+    "min": 12.9,
+    "pts": 3.4,
+    "reb": 6.6,
+    "ast": 0.8
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/6585",
    "recent": {
@@ -24184,8 +23796,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",
-    "date": "2026-12-16T23:48Z"
+    "note": "Clarkson (right plantar fasciitis) is questionable for Friday's game against the Spurs.",
+    "date": "2026-12-24T21:48Z"
    },
    "status_note": "Out",
    "career": [
@@ -24250,10 +23862,10 @@
     "kind": "high_school"
    },
    "stats": {
-    "gp": 20,
-    "min": 11.3,
-    "pts": 4.2,
-    "reb": 1.0,
+    "gp": 22,
+    "min": 12.3,
+    "pts": 4.5,
+    "reb": 1.1,
     "ast": 1.7
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4277869",
@@ -25042,8 +24654,12 @@
     "best": "ast",
     "note": "LAL gives up the 24th-most assists to centers (2.5 a game, 30 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Day-To-Day",
+    "note": "Bona (hamstring) is probable for Friday's game against the Lakers.",
+    "date": "2026-12-25T01:23Z"
+   },
+   "status_note": "Day-To-Day",
    "career": [],
    "projection": {
     "lines": [
@@ -25936,9 +25552,9 @@
    "score": 10,
    "local_team": null,
    "stats": {
-    "gp": 26,
-    "min": 12.7,
-    "pts": 6.1,
+    "gp": 28,
+    "min": 12.9,
+    "pts": 6.2,
     "reb": 3.5,
     "ast": 0.5
    },
