@@ -71,4 +71,4 @@ Existing pairs were skipped. Facts below come from fetched articles, not search 
 - Draymond Green vs Nikola Jokic (Warriors at Nuggets, Dec 25, 10:30 PM ET): Bleacher Report (Dec 19, 2026) has Green saying on a podcast that Jokic is "essentially holding the Denver Nuggets hostage". That is commentary with no response from Jokic, so I did not list it. Older Green-Jokic incidents turned up in search results (ejection, 2022 playoff altercation) but I did not fetch them.
 - Puka Nacua vs Nick Emmanwori (Rams at Seahawks, Dec 25): the only article found (EssentiallySports) is undated, mixes up the teams, and has no quotes. Not verifiable.
 - LeBron James vs Luka Doncic (76ers at Lakers): only preview and "message" pieces in search, none fetched. No documented beef.
-- Heat-Celtics, Timberwolves-Thunder, Giants of Dec 26 NBA/NFL games: only search results, nothing fetched or confirmed as a two-player item. Coverage of Dec 26-27 games was shallow.
+- Heat-Celtics, Timberwolves-Thunder, and the Dec 26-27 NBA and NFL games: only search results, nothing fetched or confirmed as a two-player item. Coverage of Dec 26-27 games was shallow.
