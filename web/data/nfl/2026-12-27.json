@@ -23,12 +23,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 40,
+    "temp": 46,
     "wind": 4,
-    "gust": 7,
-    "rain": 24
+    "gust": 6,
+    "rain": 1
    },
-   "weather_text": "40\u00b0F, wind 4 mph",
+   "weather_text": "46\u00b0F, wind 4 mph",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "local_team": null,
@@ -200,12 +200,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 45,
-    "wind": 11,
-    "gust": 29,
-    "rain": 3
+    "temp": 44,
+    "wind": 7,
+    "gust": 18,
+    "rain": 4
    },
-   "weather_text": "45\u00b0F, wind 11 mph",
+   "weather_text": "44\u00b0F, wind 7 mph",
    "arena": "M&T Bank Stadium",
    "location": "Baltimore, MD",
    "local_team": null,
@@ -554,12 +554,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 78,
-    "wind": 8,
-    "gust": 7,
-    "rain": 20
+    "temp": 75,
+    "wind": 7,
+    "gust": 6,
+    "rain": 13
    },
-   "weather_text": "78\u00b0F, wind 8 mph",
+   "weather_text": "75\u00b0F, wind 7 mph",
    "arena": "Hard Rock Stadium",
    "location": "Miami Gardens, FL",
    "local_team": null,
@@ -750,12 +750,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 40,
+    "temp": 46,
     "wind": 4,
-    "gust": 7,
-    "rain": 24
+    "gust": 6,
+    "rain": 1
    },
-   "weather_text": "40\u00b0F, wind 4 mph",
+   "weather_text": "46\u00b0F, wind 4 mph",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "local_team": {
@@ -808,7 +808,7 @@
    "matchup": {
     "notes": {
      "rush_yds": "CAR gives up the 11th-most rushing yards to running backs (94.8 a game, 14 games).",
-     "rec_yds": "CAR gives up the 16th-most receiving yards to running backs (29.2 a game, 14 games)."
+     "rec_yds": "CAR gives up the 15th-most receiving yards to running backs (29.5 a game, 14 games)."
     },
     "group": "RB",
     "games": 14,
@@ -820,8 +820,8 @@
       "color": "green"
      },
      "rec_yds": {
-      "value": 29.2,
-      "rank": 16,
+      "value": 29.5,
+      "rank": 15,
       "of": 32,
       "color": "yellow"
      }
@@ -830,7 +830,7 @@
      "rush_yds": "RUSH YDS",
      "rec_yds": "REC YDS"
     },
-    "score": 60,
+    "score": 61,
     "grade": "B",
     "color": "yellow",
     "best": "rush_yds",
@@ -876,12 +876,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 78,
-    "wind": 8,
-    "gust": 7,
-    "rain": 20
+    "temp": 75,
+    "wind": 7,
+    "gust": 6,
+    "rain": 13
    },
-   "weather_text": "78\u00b0F, wind 8 mph",
+   "weather_text": "75\u00b0F, wind 7 mph",
    "arena": "Hard Rock Stadium",
    "location": "Miami Gardens, FL",
    "local_team": null,
@@ -1031,18 +1031,18 @@
       "label": "Rec",
       "proj": 1.2,
       "lo": 0.0,
-      "hi": 2.9
+      "hi": 3.0
      },
      {
       "label": "Rec yds",
       "proj": 11,
       "lo": 0,
-      "hi": 27
+      "hi": 28
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.97,
+    "weather_factor": 1.0,
     "opp_factor": 0.9,
     "locked": false
    },
@@ -1086,8 +1086,8 @@
     "indoor": false,
     "temp": 46,
     "wind": 4,
-    "gust": 8,
-    "rain": 1
+    "gust": 7,
+    "rain": 0
    },
    "weather_text": "46\u00b0F, wind 4 mph",
    "arena": "MetLife Stadium",
@@ -1305,12 +1305,12 @@
    "tip_utc": "2026-12-27T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 48,
+    "temp": 46,
     "wind": 5,
-    "gust": 8,
+    "gust": 7,
     "rain": 0
    },
-   "weather_text": "48\u00b0F, wind 5 mph",
+   "weather_text": "46\u00b0F, wind 5 mph",
    "arena": "Arrowhead Stadium",
    "location": "Kansas City, MO",
    "local_team": null,
@@ -1471,12 +1471,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 45,
-    "wind": 11,
-    "gust": 29,
-    "rain": 3
+    "temp": 44,
+    "wind": 7,
+    "gust": 18,
+    "rain": 4
    },
-   "weather_text": "45\u00b0F, wind 11 mph",
+   "weather_text": "44\u00b0F, wind 7 mph",
    "arena": "M&T Bank Stadium",
    "location": "Baltimore, MD",
    "local_team": null,
@@ -1611,15 +1611,15 @@
     "lines": [
      {
       "label": "Pass yds",
-      "proj": 237,
-      "lo": 144,
-      "hi": 323
+      "proj": 245,
+      "lo": 149,
+      "hi": 334
      },
      {
       "label": "Pass TD",
-      "proj": 0.9,
+      "proj": 1.0,
       "lo": 0.0,
-      "hi": 2.8
+      "hi": 2.9
      },
      {
       "label": "Rush yds",
@@ -1630,7 +1630,7 @@
     ],
     "games_used": 5,
     "sims": 1000,
-    "weather_factor": 0.97,
+    "weather_factor": 1.0,
     "opp_factor": 0.93,
     "locked": false
    },
@@ -1669,12 +1669,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 40,
+    "temp": 46,
     "wind": 4,
-    "gust": 7,
-    "rain": 24
+    "gust": 6,
+    "rain": 1
    },
-   "weather_text": "40\u00b0F, wind 4 mph",
+   "weather_text": "46\u00b0F, wind 4 mph",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "local_team": null,
@@ -1803,7 +1803,7 @@
    "matchup": {
     "notes": {
      "rush_yds": "CAR gives up the 11th-most rushing yards to running backs (94.8 a game, 14 games).",
-     "rec_yds": "CAR gives up the 16th-most receiving yards to running backs (29.2 a game, 14 games)."
+     "rec_yds": "CAR gives up the 15th-most receiving yards to running backs (29.5 a game, 14 games)."
     },
     "group": "RB",
     "games": 14,
@@ -1815,8 +1815,8 @@
       "color": "green"
      },
      "rec_yds": {
-      "value": 29.2,
-      "rank": 16,
+      "value": 29.5,
+      "rank": 15,
       "of": 32,
       "color": "yellow"
      }
@@ -1825,7 +1825,7 @@
      "rush_yds": "RUSH YDS",
      "rec_yds": "REC YDS"
     },
-    "score": 60,
+    "score": 61,
     "grade": "B",
     "color": "yellow",
     "best": "rush_yds",
@@ -1894,12 +1894,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 45,
-    "wind": 11,
-    "gust": 29,
-    "rain": 3
+    "temp": 44,
+    "wind": 7,
+    "gust": 18,
+    "rain": 4
    },
-   "weather_text": "45\u00b0F, wind 11 mph",
+   "weather_text": "44\u00b0F, wind 7 mph",
    "arena": "M&T Bank Stadium",
    "location": "Baltimore, MD",
    "local_team": null,
@@ -2435,12 +2435,12 @@
    "tip_utc": "2026-12-27T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 48,
+    "temp": 46,
     "wind": 5,
-    "gust": 8,
+    "gust": 7,
     "rain": 0
    },
-   "weather_text": "48\u00b0F, wind 5 mph",
+   "weather_text": "46\u00b0F, wind 5 mph",
    "arena": "Arrowhead Stadium",
    "location": "Kansas City, MO",
    "local_team": null,
@@ -4010,12 +4010,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 40,
+    "temp": 46,
     "wind": 4,
-    "gust": 7,
-    "rain": 24
+    "gust": 6,
+    "rain": 1
    },
-   "weather_text": "40\u00b0F, wind 4 mph",
+   "weather_text": "46\u00b0F, wind 4 mph",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "local_team": null,
@@ -5339,12 +5339,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 40,
+    "temp": 46,
     "wind": 4,
-    "gust": 7,
-    "rain": 24
+    "gust": 6,
+    "rain": 1
    },
-   "weather_text": "40\u00b0F, wind 4 mph",
+   "weather_text": "46\u00b0F, wind 4 mph",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "local_team": null,
@@ -5498,5 +5498,5 @@
   "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Dothan%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Some birthplaces could not be located (Wikidata unavailable (skipped after repeated failures))"
  ],
- "generated_at": "2026-12-25T02:45:24+00:00"
+ "generated_at": "2026-12-25T19:20:56+00:00"
 }

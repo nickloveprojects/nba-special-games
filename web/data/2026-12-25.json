@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "generated_at": "2026-12-25T02:41:32Z",
+ "generated_at": "2026-12-25T19:16:59Z",
  "season": "2026-27",
  "games": 5,
  "entries": [
@@ -627,7 +627,7 @@
     "minutes": 34,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -1554,7 +1554,7 @@
     "minutes": 13,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -2410,8 +2410,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports.",
-    "date": "2026-12-20T22:08Z"
+    "note": "Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report.",
+    "date": "2026-12-25T16:11Z"
    },
    "status_note": "Out",
    "career": [],
@@ -4451,7 +4451,7 @@
     "minutes": 14,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -4786,7 +4786,7 @@
     "minutes": 31,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -5110,7 +5110,7 @@
     "minutes": 22,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -6608,7 +6608,7 @@
     "minutes": 21,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -7187,7 +7187,7 @@
     "minutes": 33,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -7484,7 +7484,7 @@
     "minutes": 30,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -7788,7 +7788,7 @@
     "minutes": 36,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -8092,7 +8092,7 @@
     "minutes": 33,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -8953,7 +8953,7 @@
     "minutes": 34,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -9539,7 +9539,7 @@
     "minutes": 33,
     "sims": 1000,
     "opp_factor": 0.97,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -9843,7 +9843,7 @@
     "minutes": 33,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -10125,7 +10125,7 @@
     "minutes": 13,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -10429,7 +10429,7 @@
     "minutes": 33,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -23531,7 +23531,7 @@
     "minutes": 12,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -23794,12 +23794,8 @@
     "best": "reb",
     "note": "SAS gives up the 4th-most rebounds to guards (16.3 a game, 33 games)."
    },
-   "injury": {
-    "status": "Out",
-    "note": "Clarkson (right plantar fasciitis) is questionable for Friday's game against the Spurs.",
-    "date": "2026-12-24T21:48Z"
-   },
-   "status_note": "Out",
+   "injury": null,
+   "status_note": null,
    "career": [
     {
      "kind": "hometown",
@@ -24117,7 +24113,7 @@
     "minutes": 13,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -25787,8 +25783,7 @@
  ],
  "warnings": [
   "Coordinates unavailable for Madrid, Spain (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Madrid%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP17+%3Fr+.+%3Fr+rdfs%3Alabel+%22Spain%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
-  "Coordinates unavailable for S\u00e9lestat, France (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22S%C3%A9lestat%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP17+%3Fr+.+%3Fr+rdfs%3Alabel+%22France%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
-  "No games on 2026-12-24; showing next game day 2026-12-25"
+  "Coordinates unavailable for S\u00e9lestat, France (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22S%C3%A9lestat%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP17+%3Fr+.+%3Fr+rdfs%3Alabel+%22France%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)"
  ],
  "matchups": [
   {
