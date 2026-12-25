@@ -1,6 +1,6 @@
 {
  "week": 16,
- "generated_at": "2026-12-25T02:06:45+00:00",
+ "generated_at": "2026-12-25T02:45:55+00:00",
  "games": [
   {
    "id": "401873140",
@@ -21,67 +21,67 @@
       "utc": "2026-12-25T01:00Z",
       "temp": 62,
       "feels": 62,
-      "humidity": 91,
+      "humidity": 90,
       "rain": 93,
       "precip_in": 0.0,
       "wind": 7,
       "gust": 23,
-      "dir": 199,
+      "dir": 211,
       "dir_txt": "SSW",
       "cloud": 100,
       "cond": "Overcast"
      },
      {
       "utc": "2026-12-25T02:00Z",
-      "temp": 60,
-      "feels": 56,
-      "humidity": 93,
+      "temp": 62,
+      "feels": 60,
+      "humidity": 95,
       "rain": 100,
-      "precip_in": 0.03,
-      "wind": 15,
-      "gust": 26,
-      "dir": 271,
-      "dir_txt": "W",
+      "precip_in": 0.04,
+      "wind": 11,
+      "gust": 30,
+      "dir": 223,
+      "dir_txt": "SW",
       "cloud": 100,
-      "cond": "Drizzle"
+      "cond": "Heavy drizzle"
      },
      {
       "utc": "2026-12-25T03:00Z",
-      "temp": 58,
-      "feels": 56,
+      "temp": 56,
+      "feels": 51,
       "humidity": 92,
       "rain": 100,
-      "precip_in": 0.0,
-      "wind": 7,
-      "gust": 11,
-      "dir": 270,
+      "precip_in": 0.02,
+      "wind": 13,
+      "gust": 25,
+      "dir": 280,
       "dir_txt": "W",
       "cloud": 100,
-      "cond": "Overcast"
+      "cond": "Light drizzle"
      },
      {
       "utc": "2026-12-25T04:00Z",
-      "temp": 55,
-      "feels": 52,
-      "humidity": 93,
+      "temp": 53,
+      "feels": 49,
+      "humidity": 92,
       "rain": 96,
-      "precip_in": 0.04,
-      "wind": 10,
-      "gust": 18,
-      "dir": 300,
-      "dir_txt": "WNW",
+      "precip_in": 0.07,
+      "wind": 11,
+      "gust": 21,
+      "dir": 309,
+      "dir_txt": "NW",
       "cloud": 100,
-      "cond": "Heavy drizzle"
+      "cond": "Light rain"
      }
     ],
     "effects": [
      "Wet conditions likely. This is not factored into projections: we found no reliable effect to measure."
     ],
     "impact": {
-     "pct": 4,
+     "pct": 2,
      "level": "minor",
      "drivers": [
-      "wind up to 15 mph",
+      "wind up to 13 mph",
       "100% chance of precipitation (not scored)"
      ]
     }
@@ -105,29 +105,29 @@
      {
       "utc": "2026-12-25T18:00Z",
       "temp": 28,
-      "feels": 16,
+      "feels": 15,
       "humidity": 49,
       "rain": 0,
       "precip_in": 0.0,
       "wind": 15,
-      "gust": 29,
-      "dir": 256,
+      "gust": 30,
+      "dir": 257,
       "dir_txt": "WSW",
-      "cloud": 61,
-      "cond": "Partly cloudy"
+      "cloud": 21,
+      "cond": "Mostly clear"
      },
      {
       "utc": "2026-12-25T19:00Z",
       "temp": 30,
       "feels": 18,
-      "humidity": 49,
+      "humidity": 50,
       "rain": 0,
       "precip_in": 0.0,
       "wind": 14,
       "gust": 30,
-      "dir": 257,
+      "dir": 258,
       "dir_txt": "WSW",
-      "cloud": 100,
+      "cloud": 95,
       "cond": "Overcast"
      },
      {
