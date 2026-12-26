@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-25T19:18:57Z",
+ "generated_at": "2026-12-26T01:59:45Z",
  "season": "2026-27",
  "games": 8,
  "entries": [
@@ -220,7 +220,7 @@
    "matchup": {
     "notes": {
      "pts": "MEM gives up the 22nd-most points to forwards (40.0 a game, 32 games).",
-     "reb": "MEM gives up the 11th-most rebounds to forwards (18.3 a game, 32 games).",
+     "reb": "MEM gives up the 12th-most rebounds to forwards (18.3 a game, 32 games).",
      "ast": "MEM gives up the 18th-most assists to forwards (7.7 a game, 32 games)."
     },
     "group": "F",
@@ -234,7 +234,7 @@
      },
      "reb": {
       "value": 18.3,
-      "rank": 11,
+      "rank": 12,
       "of": 30,
       "color": "yellow"
      },
@@ -245,11 +245,11 @@
       "color": "yellow"
      }
     },
-    "score": 45,
+    "score": 44,
     "grade": "C",
     "color": "yellow",
     "best": "reb",
-    "note": "MEM gives up the 11th-most rebounds to forwards (18.3 a game, 32 games)."
+    "note": "MEM gives up the 12th-most rebounds to forwards (18.3 a game, 32 games)."
    },
    "injury": null,
    "status_note": null,
@@ -1467,7 +1467,7 @@
    "matchup": {
     "notes": {
      "pts": "CHI gives up the 7th-most points to forwards (44.7 a game, 30 games).",
-     "reb": "CHI gives up the 14th-most rebounds to forwards (18.1 a game, 30 games).",
+     "reb": "CHI gives up the 15th-most rebounds to forwards (18.1 a game, 30 games).",
      "ast": "CHI gives up the 5th-most assists to forwards (8.8 a game, 30 games)."
     },
     "group": "F",
@@ -1481,7 +1481,7 @@
      },
      "reb": {
       "value": 18.1,
-      "rank": 14,
+      "rank": 15,
       "of": 30,
       "color": "yellow"
      },
@@ -1492,7 +1492,7 @@
       "color": "green"
      }
     },
-    "score": 74,
+    "score": 72,
     "grade": "B",
     "color": "green",
     "best": "ast",
@@ -1740,7 +1740,7 @@
    "opponent_logo": "img/teams/BKN.png",
    "matchup": {
     "notes": {
-     "pts": "BKN gives up the 20th-most points to guards (54.8 a game, 30 games).",
+     "pts": "BKN gives up the 21st-most points to guards (54.8 a game, 30 games).",
      "reb": "BKN gives up the 17th-most rebounds to guards (14.6 a game, 30 games).",
      "ast": "BKN gives up the 9th-most assists to guards (15.8 a game, 30 games)."
     },
@@ -1749,9 +1749,9 @@
     "stats": {
      "pts": {
       "value": 54.8,
-      "rank": 20,
+      "rank": 21,
       "of": 30,
-      "color": "yellow"
+      "color": "red"
      },
      "reb": {
       "value": 14.6,
@@ -1766,7 +1766,7 @@
       "color": "green"
      }
     },
-    "score": 51,
+    "score": 49,
     "grade": "C",
     "color": "yellow",
     "best": "ast",
@@ -2404,7 +2404,7 @@
     "notes": {
      "pts": "BKN gives up the 8th-most points to forwards (44.5 a game, 30 games).",
      "reb": "BKN gives up the 20th-most rebounds to forwards (16.9 a game, 30 games).",
-     "ast": "BKN gives up the 11th-most assists to forwards (8.4 a game, 30 games)."
+     "ast": "BKN gives up the 10th-most assists to forwards (8.4 a game, 30 games)."
     },
     "group": "F",
     "games": 30,
@@ -2423,13 +2423,13 @@
      },
      "ast": {
       "value": 8.4,
-      "rank": 11,
+      "rank": 10,
       "of": 30,
-      "color": "yellow"
+      "color": "green"
      }
     },
-    "score": 59,
-    "grade": "C",
+    "score": 60,
+    "grade": "B",
     "color": "yellow",
     "best": "pts",
     "note": "BKN gives up the 8th-most points to forwards (44.5 a game, 30 games)."
@@ -3131,7 +3131,7 @@
    "opponent_logo": "img/teams/WAS.png",
    "matchup": {
     "notes": {
-     "pts": "WAS gives up the 18th-most points to forwards (40.9 a game, 31 games).",
+     "pts": "WAS gives up the 17th-most points to forwards (40.9 a game, 31 games).",
      "reb": "WAS gives up the 26th-most rebounds to forwards (16.5 a game, 31 games).",
      "ast": "WAS gives up the 24th-most assists to forwards (7.4 a game, 31 games)."
     },
@@ -3140,7 +3140,7 @@
     "stats": {
      "pts": {
       "value": 40.9,
-      "rank": 18,
+      "rank": 17,
       "of": 30,
       "color": "yellow"
      },
@@ -3157,11 +3157,11 @@
       "color": "red"
      }
     },
-    "score": 25,
+    "score": 26,
     "grade": "D",
     "color": "red",
     "best": "pts",
-    "note": "WAS gives up the 18th-most points to forwards (40.9 a game, 31 games)."
+    "note": "WAS gives up the 17th-most points to forwards (40.9 a game, 31 games)."
    },
    "injury": null,
    "status_note": null,
@@ -3500,11 +3500,11 @@
    "score": 14.13,
    "local_team": null,
    "stats": {
-    "gp": 17,
-    "min": 17.4,
-    "pts": 5.9,
-    "reb": 3.5,
-    "ast": 1.1
+    "gp": 18,
+    "min": 17.6,
+    "pts": 5.8,
+    "reb": 3.6,
+    "ast": 1.2
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4431675",
    "recent": {
@@ -3656,7 +3656,7 @@
     "notes": {
      "pts": "BKN gives up the 8th-most points to forwards (44.5 a game, 30 games).",
      "reb": "BKN gives up the 20th-most rebounds to forwards (16.9 a game, 30 games).",
-     "ast": "BKN gives up the 11th-most assists to forwards (8.4 a game, 30 games)."
+     "ast": "BKN gives up the 10th-most assists to forwards (8.4 a game, 30 games)."
     },
     "group": "F",
     "games": 30,
@@ -3675,13 +3675,13 @@
      },
      "ast": {
       "value": 8.4,
-      "rank": 11,
+      "rank": 10,
       "of": 30,
-      "color": "yellow"
+      "color": "green"
      }
     },
-    "score": 59,
-    "grade": "C",
+    "score": 60,
+    "grade": "B",
     "color": "yellow",
     "best": "pts",
     "note": "BKN gives up the 8th-most points to forwards (44.5 a game, 30 games)."
@@ -3769,9 +3769,9 @@
    "score": 14.0,
    "local_team": null,
    "stats": {
-    "gp": 17,
-    "min": 24.1,
-    "pts": 7.9,
+    "gp": 18,
+    "min": 24.2,
+    "pts": 8.5,
     "reb": 2.7,
     "ast": 4.0
    },
@@ -4367,11 +4367,11 @@
    "score": 13.56,
    "local_team": null,
    "stats": {
-    "gp": 8,
-    "min": 13.0,
-    "pts": 3.8,
-    "reb": 4.8,
-    "ast": 0.8
+    "gp": 9,
+    "min": 11.7,
+    "pts": 3.3,
+    "reb": 4.2,
+    "ast": 0.7
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/3442",
    "recent": {
@@ -4508,7 +4508,7 @@
     "notes": {
      "pts": "BKN gives up the 12th-most points to centers (14.9 a game, 30 games).",
      "reb": "BKN gives up the 25th-most rebounds to centers (9.3 a game, 30 games).",
-     "ast": "BKN gives up the 29th-most assists to centers (2.3 a game, 30 games)."
+     "ast": "BKN gives up the 28th-most assists to centers (2.3 a game, 30 games)."
     },
     "group": "C",
     "games": 30,
@@ -4527,12 +4527,12 @@
      },
      "ast": {
       "value": 2.3,
-      "rank": 29,
+      "rank": 28,
       "of": 30,
       "color": "red"
      }
     },
-    "score": 28,
+    "score": 29,
     "grade": "D",
     "color": "red",
     "best": "pts",
@@ -4621,10 +4621,10 @@
    "score": 12.37,
    "local_team": null,
    "stats": {
-    "gp": 29,
-    "min": 33.8,
-    "pts": 22.2,
-    "reb": 6.3,
+    "gp": 30,
+    "min": 34.0,
+    "pts": 22.1,
+    "reb": 6.6,
     "ast": 4.3
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/3064514",
@@ -4919,11 +4919,11 @@
    "score": 10,
    "local_team": null,
    "stats": {
-    "gp": 27,
-    "min": 16.2,
-    "pts": 7.2,
+    "gp": 28,
+    "min": 16.5,
+    "pts": 7.0,
     "reb": 2.0,
-    "ast": 2.3
+    "ast": 2.4
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/5060701",
    "recent": {
@@ -5176,11 +5176,11 @@
    "score": 10,
    "local_team": null,
    "stats": {
-    "gp": 27,
-    "min": 21.2,
+    "gp": 28,
+    "min": 20.8,
     "pts": 4.3,
-    "reb": 3.2,
-    "ast": 2.1
+    "reb": 3.1,
+    "ast": 2.2
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4602025",
    "recent": {
@@ -5456,10 +5456,10 @@
    "score": 10,
    "local_team": null,
    "stats": {
-    "gp": 26,
-    "min": 13.2,
-    "pts": 5.1,
-    "reb": 2.1,
+    "gp": 28,
+    "min": 13.7,
+    "pts": 5.2,
+    "reb": 2.2,
     "ast": 0.8
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4702656",
@@ -5882,7 +5882,7 @@
     "notes": {
      "pts": "TOR gives up the 20th-most points to forwards (40.6 a game, 30 games).",
      "reb": "TOR gives up the 22nd-most rebounds to forwards (16.7 a game, 30 games).",
-     "ast": "TOR gives up the 26th-most assists to forwards (7.0 a game, 30 games)."
+     "ast": "TOR gives up the 27th-most assists to forwards (7.0 a game, 30 games)."
     },
     "group": "F",
     "games": 30,
@@ -5901,12 +5901,12 @@
      },
      "ast": {
       "value": 7.0,
-      "rank": 26,
+      "rank": 27,
       "of": 30,
       "color": "red"
      }
     },
-    "score": 25,
+    "score": 24,
     "grade": "D",
     "color": "red",
     "best": "pts",
@@ -5965,11 +5965,11 @@
    "score": 10,
    "local_team": null,
    "stats": {
-    "gp": 19,
-    "min": 33.5,
-    "pts": 19.8,
-    "reb": 6.1,
-    "ast": 4.2
+    "gp": 21,
+    "min": 33.2,
+    "pts": 19.3,
+    "reb": 5.9,
+    "ast": 4.1
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4395625",
    "recent": {
@@ -6682,16 +6682,16 @@
    "opponent_logo": "img/teams/DET.png",
    "matchup": {
     "notes": {
-     "pts": "DET gives up the 18th-most points to forwards (40.9 a game, 30 games).",
+     "pts": "DET gives up the 17th-most points to forwards (40.9 a game, 30 games).",
      "reb": "DET gives up the 7th-most rebounds to forwards (18.8 a game, 30 games).",
-     "ast": "DET gives up the 26th-most assists to forwards (7.0 a game, 30 games)."
+     "ast": "DET gives up the 27th-most assists to forwards (7.0 a game, 30 games)."
     },
     "group": "F",
     "games": 30,
     "stats": {
      "pts": {
       "value": 40.9,
-      "rank": 18,
+      "rank": 17,
       "of": 30,
       "color": "yellow"
      },
@@ -6703,7 +6703,7 @@
      },
      "ast": {
       "value": 7.0,
-      "rank": 26,
+      "rank": 27,
       "of": 30,
       "color": "red"
      }
@@ -6919,7 +6919,7 @@
     "notes": {
      "pts": "DAL gives up the 16th-most points to forwards (41.0 a game, 29 games).",
      "reb": "DAL gives up the 22nd-most rebounds to forwards (16.7 a game, 29 games).",
-     "ast": "DAL gives up the 13th-most assists to forwards (8.0 a game, 29 games)."
+     "ast": "DAL gives up the 14th-most assists to forwards (8.0 a game, 29 games)."
     },
     "group": "F",
     "games": 29,
@@ -6938,16 +6938,16 @@
      },
      "ast": {
       "value": 8.0,
-      "rank": 13,
+      "rank": 14,
       "of": 30,
       "color": "yellow"
      }
     },
-    "score": 45,
+    "score": 44,
     "grade": "C",
     "color": "yellow",
     "best": "ast",
-    "note": "DAL gives up the 13th-most assists to forwards (8.0 a game, 29 games)."
+    "note": "DAL gives up the 14th-most assists to forwards (8.0 a game, 29 games)."
    },
    "injury": null,
    "status_note": null,
@@ -7013,11 +7013,11 @@
     "kind": "high_school"
    },
    "stats": {
-    "gp": 16,
-    "min": 12.0,
-    "pts": 3.8,
-    "reb": 0.9,
-    "ast": 1.3
+    "gp": 17,
+    "min": 11.4,
+    "pts": 3.6,
+    "reb": 0.8,
+    "ast": 1.2
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4432107",
    "recent": {
@@ -7399,7 +7399,7 @@
    "matchup": {
     "notes": {
      "pts": "MEM gives up the 22nd-most points to centers (13.2 a game, 32 games).",
-     "reb": "MEM gives up the 27th-most rebounds to centers (8.9 a game, 32 games).",
+     "reb": "MEM gives up the 26th-most rebounds to centers (8.9 a game, 32 games).",
      "ast": "MEM gives up the 14th-most assists to centers (3.0 a game, 32 games)."
     },
     "group": "C",
@@ -7413,7 +7413,7 @@
      },
      "reb": {
       "value": 8.9,
-      "rank": 27,
+      "rank": 26,
       "of": 30,
       "color": "red"
      },
@@ -7424,7 +7424,7 @@
       "color": "yellow"
      }
     },
-    "score": 31,
+    "score": 32,
     "grade": "D",
     "color": "red",
     "best": "ast",
@@ -8281,7 +8281,7 @@
      {
       "label": "Pts",
       "proj": 9,
-      "lo": 5,
+      "lo": 6,
       "hi": 15
      },
      {
