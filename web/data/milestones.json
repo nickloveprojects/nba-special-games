@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "events": [
+  {
+   "key": "3157465|tpm|round|1500",
+   "id": 3157465,
+   "name": "Duncan Robinson",
+   "stat": "tpm",
+   "kind": "round",
+   "headline": "Reached 1,500 career 3-pointers made.",
+   "detail": "Duncan Robinson now has 1,502 career regular-season 3-pointers made, through the last finished game.",
+   "sources": [
+    {
+     "label": "ESPN career totals",
+     "url": "https://www.espn.com/nba/"
+    }
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "key": "4277847|reb|round|4000",
+   "id": 4277847,
+   "name": "Wendell Carter Jr.",
+   "stat": "reb",
+   "kind": "round",
+   "headline": "Reached 4,000 career rebounds.",
+   "detail": "Wendell Carter Jr. now has 4,001 career regular-season rebounds, through the last finished game.",
+   "sources": [
+    {
+     "label": "ESPN career totals",
+     "url": "https://www.espn.com/nba/"
+    }
+   ],
+   "date": "2026-12-27"
+  },
   {
    "key": "4278073|fgm|round|5000",
    "id": 4278073,
@@ -148,26 +180,6 @@
     }
    ],
    "date": "2026-12-21"
-  },
-  {
-   "key": "3975|pts|rank|15",
-   "id": 3975,
-   "name": "Stephen Curry",
-   "stat": "pts",
-   "kind": "rank",
-   "headline": "Passed DeMar DeRozan and Hakeem Olajuwon for 15th on the all-time points list.",
-   "detail": "Stephen Curry now has 26,959 career regular-season points, through the last finished game.",
-   "sources": [
-    {
-     "label": "Land of Basketball, all-time points leaders",
-     "url": "https://landofbasketball.com/all_time_leaders/points_total_career_season.htm"
-    },
-    {
-     "label": "ESPN career totals",
-     "url": "https://www.espn.com/nba/"
-    }
-   ],
-   "date": "2026-12-19"
   }
  ]
 }

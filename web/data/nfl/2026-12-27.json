@@ -21,14 +21,8 @@
    "game_kind": "Regular season",
    "tip": "1:00 PM ET",
    "tip_utc": "2026-12-27T18:00:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 48,
-    "wind": 8,
-    "gust": 15,
-    "rain": 9
-   },
-   "weather_text": "48\u00b0F, wind 8 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "local_team": null,
@@ -129,21 +123,21 @@
    },
    "matchup": {
     "notes": {
-     "pass_yds": "PIT gives up the 32nd-most passing yards to quarterbacks (150.4 a game, 14 games).",
-     "pass_td": "PIT gives up the 30th-most passing touchdowns to quarterbacks (0.8 a game, 14 games)."
+     "pass_yds": "PIT gives up the 26th-most passing yards to quarterbacks (179.7 a game, 14 games).",
+     "pass_td": "PIT gives up the 27th-most passing touchdowns to quarterbacks (0.9 a game, 14 games)."
     },
     "group": "QB",
     "games": 14,
     "stats": {
      "pass_yds": {
-      "value": 150.4,
-      "rank": 32,
+      "value": 179.7,
+      "rank": 26,
       "of": 32,
       "color": "red"
      },
      "pass_td": {
-      "value": 0.8,
-      "rank": 30,
+      "value": 0.9,
+      "rank": 27,
       "of": 32,
       "color": "red"
      }
@@ -152,11 +146,11 @@
      "pass_yds": "PASS YDS",
      "pass_td": "PASS TD"
     },
-    "score": 3,
+    "score": 18,
     "grade": "F",
     "color": "red",
-    "best": "pass_td",
-    "note": "PIT gives up the 30th-most passing touchdowns to quarterbacks (0.8 a game, 14 games)."
+    "best": "pass_yds",
+    "note": "PIT gives up the 26th-most passing yards to quarterbacks (179.7 a game, 14 games)."
    },
    "career": [],
    "projection": null,
@@ -198,14 +192,8 @@
    "game_kind": "Regular season",
    "tip": "1:00 PM ET",
    "tip_utc": "2026-12-27T18:00:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 46,
-    "wind": 4,
-    "gust": 8,
-    "rain": 4
-   },
-   "weather_text": "46\u00b0F, wind 4 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "M&T Bank Stadium",
    "location": "Baltimore, MD",
    "local_team": null,
@@ -392,7 +380,7 @@
    "summary": "Faces the Saints, who released him.",
    "score": 4.0,
    "stats": {},
-   "status_note": "",
+   "status_note": "Out",
    "espn_url": "https://www.espn.com/nfl/player/_/id/4569609",
    "recent": {
     "cols": [
@@ -536,6 +524,171 @@
    "opponent_logo": "img/nfl/teams/NO.png"
   },
   {
+   "player_id": 4877203,
+   "name": "Gage Larvadain",
+   "team": "BAL",
+   "team_name": "Ravens",
+   "team_color": "#29126f",
+   "team_alt": "#000000",
+   "opponent": "CLE",
+   "opponent_name": "Browns",
+   "opponent_color": "#472a08",
+   "position": "WR",
+   "jersey": "82",
+   "home_away": "home",
+   "game_id": "401873149",
+   "game_kind": "Regular season",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2026-12-27T18:00:00+00:00",
+   "weather": null,
+   "weather_text": "",
+   "arena": "M&T Bank Stadium",
+   "location": "Baltimore, MD",
+   "local_team": null,
+   "categories": [
+    "Revenge"
+   ],
+   "summary": "Faces the Browns, who released him.",
+   "score": 4.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4877203",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 0 rec, 0 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-12-13",
+       "home": true,
+       "opp": "TB",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-29",
+       "home": false,
+       "opp": "HOU",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-01-04",
+       "home": false,
+       "opp": "CIN",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2025-12-28",
+       "home": true,
+       "opp": "PIT",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2025-12-21",
+       "home": true,
+       "opp": "BUF",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "CLE",
+     "n": 0,
+     "text": "",
+     "games": [],
+     "note": "No games vs CLE in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "CLE gives up the 13th-most receiving yards to receivers (141.8 a game, 14 games).",
+     "rec": "CLE gives up the 13th-most catches to receivers (10.4 a game, 14 games)."
+    },
+    "group": "WR",
+    "games": 14,
+    "stats": {
+     "rec_yds": {
+      "value": 141.8,
+      "rank": 13,
+      "of": 32,
+      "color": "yellow"
+     },
+     "rec": {
+      "value": 10.4,
+      "rank": 13,
+      "of": 32,
+      "color": "yellow"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 61,
+    "grade": "B",
+    "color": "yellow",
+    "best": "rec_yds",
+    "note": "CLE gives up the 13th-most receiving yards to receivers (141.8 a game, 14 games)."
+   },
+   "career": [],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "waived",
+     "confidence": "high",
+     "headline": "Released by the Browns.",
+     "detail": "Played for the Browns in 2025 (13 games).",
+     "how_left": "Waived RBs Davon Booth and Ahmani Marshall, G Kinsley Eguakun, DEs Logan Fano and Khordae Sydnor, WRs Luke Floriea, Gage Larvadain and Kole Wilson, T KT Leveston, P Wes Pahl, DT Tyreak Sapp, S Zion Washington and LB Nathaniel Watson. (Aug 30, 2026)",
+     "sources": [
+      {
+       "label": "ESPN transactions",
+       "url": "https://www.espn.com/nfl/transactions"
+      }
+     ],
+     "when": "2026-08-30"
+    }
+   ],
+   "headshot": "img/nfl/players/4877203.png",
+   "team_logo": "img/nfl/teams/BAL.png",
+   "opponent_logo": "img/nfl/teams/CLE.png"
+  },
+  {
    "player_id": 4241802,
    "name": "Jalen Reagor",
    "team": "MIA",
@@ -552,14 +705,8 @@
    "game_kind": "Regular season",
    "tip": "1:00 PM ET",
    "tip_utc": "2026-12-27T18:00:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 80,
-    "wind": 6,
-    "gust": 8,
-    "rain": 13
-   },
-   "weather_text": "80\u00b0F, wind 6 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "Hard Rock Stadium",
    "location": "Miami Gardens, FL",
    "local_team": null,
@@ -748,14 +895,8 @@
    "game_kind": "Regular season",
    "tip": "1:00 PM ET",
    "tip_utc": "2026-12-27T18:00:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 48,
-    "wind": 8,
-    "gust": 15,
-    "rain": 9
-   },
-   "weather_text": "48\u00b0F, wind 8 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "local_team": {
@@ -768,7 +909,7 @@
    "summary": "Plays for his hometown team.",
    "score": 3.0,
    "stats": {},
-   "status_note": "",
+   "status_note": "Out",
    "espn_url": "https://www.espn.com/nfl/player/_/id/5081508",
    "recent": {
     "cols": [
@@ -807,7 +948,7 @@
    },
    "matchup": {
     "notes": {
-     "rush_yds": "CAR gives up the 11th-most rushing yards to running backs (94.8 a game, 14 games).",
+     "rush_yds": "CAR gives up the 12th-most rushing yards to running backs (94.8 a game, 14 games).",
      "rec_yds": "CAR gives up the 15th-most receiving yards to running backs (29.5 a game, 14 games)."
     },
     "group": "RB",
@@ -815,9 +956,9 @@
     "stats": {
      "rush_yds": {
       "value": 94.8,
-      "rank": 11,
+      "rank": 12,
       "of": 32,
-      "color": "green"
+      "color": "yellow"
      },
      "rec_yds": {
       "value": 29.5,
@@ -830,11 +971,11 @@
      "rush_yds": "RUSH YDS",
      "rec_yds": "REC YDS"
     },
-    "score": 61,
+    "score": 60,
     "grade": "B",
     "color": "yellow",
     "best": "rush_yds",
-    "note": "CAR gives up the 11th-most rushing yards to running backs (94.8 a game, 14 games)."
+    "note": "CAR gives up the 12th-most rushing yards to running backs (94.8 a game, 14 games)."
    },
    "career": [],
    "projection": null,
@@ -874,14 +1015,8 @@
    "game_kind": "Regular season",
    "tip": "1:00 PM ET",
    "tip_utc": "2026-12-27T18:00:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 80,
-    "wind": 6,
-    "gust": 8,
-    "rain": 13
-   },
-   "weather_text": "80\u00b0F, wind 6 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "Hard Rock Stadium",
    "location": "Miami Gardens, FL",
    "local_team": null,
@@ -1044,7 +1179,7 @@
     "sims": 1000,
     "weather_factor": 1.0,
     "opp_factor": 0.9,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -1082,14 +1217,8 @@
    "game_kind": "Regular season",
    "tip": "1:00 PM ET",
    "tip_utc": "2026-12-27T18:00:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 47,
-    "wind": 5,
-    "gust": 11,
-    "rain": 2
-   },
-   "weather_text": "47\u00b0F, wind 5 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "MetLife Stadium",
    "location": "East Rutherford, NJ",
    "local_team": null,
@@ -1099,7 +1228,7 @@
    "summary": "Hometown game.",
    "score": 3.0,
    "stats": {},
-   "status_note": "Questionable",
+   "status_note": "",
    "espn_url": "https://www.espn.com/nfl/player/_/id/4240391",
    "recent": {
     "cols": [
@@ -1204,21 +1333,21 @@
    },
    "matchup": {
     "notes": {
-     "pass_yds": "NYJ gives up the 13th-most passing yards to quarterbacks (205.8 a game, 14 games).",
-     "pass_td": "NYJ gives up the 6th-most passing touchdowns to quarterbacks (1.6 a game, 14 games)."
+     "pass_yds": "NYJ gives up the 17th-most passing yards to quarterbacks (205.8 a game, 14 games).",
+     "pass_td": "NYJ gives up the 7th-most passing touchdowns to quarterbacks (1.6 a game, 14 games)."
     },
     "group": "QB",
     "games": 14,
     "stats": {
      "pass_yds": {
       "value": 205.8,
-      "rank": 13,
+      "rank": 17,
       "of": 32,
       "color": "yellow"
      },
      "pass_td": {
       "value": 1.6,
-      "rank": 6,
+      "rank": 7,
       "of": 32,
       "color": "green"
      }
@@ -1227,11 +1356,11 @@
      "pass_yds": "PASS YDS",
      "pass_td": "PASS TD"
     },
-    "score": 73,
+    "score": 65,
     "grade": "B",
-    "color": "green",
+    "color": "yellow",
     "best": "pass_td",
-    "note": "NYJ gives up the 6th-most passing touchdowns to quarterbacks (1.6 a game, 14 games)."
+    "note": "NYJ gives up the 7th-most passing touchdowns to quarterbacks (1.6 a game, 14 games)."
    },
    "career": [
     {
@@ -1265,7 +1394,7 @@
     "sims": 1000,
     "weather_factor": 1.0,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -1303,14 +1432,8 @@
    "game_kind": "Regular season",
    "tip": "4:25 PM ET",
    "tip_utc": "2026-12-27T21:25:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 47,
-    "wind": 3,
-    "gust": 5,
-    "rain": 0
-   },
-   "weather_text": "47\u00b0F, wind 3 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "Arrowhead Stadium",
    "location": "Kansas City, MO",
    "local_team": null,
@@ -1469,14 +1592,8 @@
    "game_kind": "Regular season",
    "tip": "1:00 PM ET",
    "tip_utc": "2026-12-27T18:00:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 46,
-    "wind": 4,
-    "gust": 8,
-    "rain": 4
-   },
-   "weather_text": "46\u00b0F, wind 4 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "M&T Bank Stadium",
    "location": "Baltimore, MD",
    "local_team": null,
@@ -1577,7 +1694,7 @@
    },
    "matchup": {
     "notes": {
-     "pass_yds": "CLE gives up the 27th-most passing yards to quarterbacks (174.5 a game, 14 games).",
+     "pass_yds": "CLE gives up the 30th-most passing yards to quarterbacks (174.5 a game, 14 games).",
      "pass_td": "CLE gives up the 21st-most passing touchdowns to quarterbacks (1.1 a game, 14 games)."
     },
     "group": "QB",
@@ -1585,7 +1702,7 @@
     "stats": {
      "pass_yds": {
       "value": 174.5,
-      "rank": 27,
+      "rank": 30,
       "of": 32,
       "color": "red"
      },
@@ -1600,7 +1717,7 @@
      "pass_yds": "PASS YDS",
      "pass_td": "PASS TD"
     },
-    "score": 26,
+    "score": 21,
     "grade": "D",
     "color": "red",
     "best": "pass_td",
@@ -1632,7 +1749,7 @@
     "sims": 1000,
     "weather_factor": 1.0,
     "opp_factor": 0.93,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -1667,14 +1784,8 @@
    "game_kind": "Regular season",
    "tip": "1:00 PM ET",
    "tip_utc": "2026-12-27T18:00:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 48,
-    "wind": 8,
-    "gust": 15,
-    "rain": 9
-   },
-   "weather_text": "48\u00b0F, wind 8 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "local_team": null,
@@ -1802,7 +1913,7 @@
    },
    "matchup": {
     "notes": {
-     "rush_yds": "CAR gives up the 11th-most rushing yards to running backs (94.8 a game, 14 games).",
+     "rush_yds": "CAR gives up the 12th-most rushing yards to running backs (94.8 a game, 14 games).",
      "rec_yds": "CAR gives up the 15th-most receiving yards to running backs (29.5 a game, 14 games)."
     },
     "group": "RB",
@@ -1810,9 +1921,9 @@
     "stats": {
      "rush_yds": {
       "value": 94.8,
-      "rank": 11,
+      "rank": 12,
       "of": 32,
-      "color": "green"
+      "color": "yellow"
      },
      "rec_yds": {
       "value": 29.5,
@@ -1825,11 +1936,11 @@
      "rush_yds": "RUSH YDS",
      "rec_yds": "REC YDS"
     },
-    "score": 61,
+    "score": 60,
     "grade": "B",
     "color": "yellow",
     "best": "rush_yds",
-    "note": "CAR gives up the 11th-most rushing yards to running backs (94.8 a game, 14 games)."
+    "note": "CAR gives up the 12th-most rushing yards to running backs (94.8 a game, 14 games)."
    },
    "career": [],
    "projection": {
@@ -1857,7 +1968,7 @@
     "sims": 1000,
     "weather_factor": 0.97,
     "opp_factor": 1.05,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -1892,14 +2003,8 @@
    "game_kind": "Regular season",
    "tip": "1:00 PM ET",
    "tip_utc": "2026-12-27T18:00:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 46,
-    "wind": 4,
-    "gust": 8,
-    "rain": 4
-   },
-   "weather_text": "46\u00b0F, wind 4 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "M&T Bank Stadium",
    "location": "Baltimore, MD",
    "local_team": null,
@@ -2433,14 +2538,8 @@
    "game_kind": "Regular season",
    "tip": "4:25 PM ET",
    "tip_utc": "2026-12-27T21:25:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 47,
-    "wind": 3,
-    "gust": 5,
-    "rain": 0
-   },
-   "weather_text": "47\u00b0F, wind 3 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "Arrowhead Stadium",
    "location": "Kansas City, MO",
    "local_team": null,
@@ -2581,21 +2680,21 @@
    },
    "matchup": {
     "notes": {
-     "pass_yds": "KC gives up the 30th-most passing yards to quarterbacks (155.6 a game, 14 games).",
-     "pass_td": "KC gives up the 32nd-most passing touchdowns to quarterbacks (0.7 a game, 14 games)."
+     "pass_yds": "KC gives up the 31st-most passing yards to quarterbacks (170.6 a game, 14 games).",
+     "pass_td": "KC gives up the 31st-most passing touchdowns to quarterbacks (0.8 a game, 14 games)."
     },
     "group": "QB",
     "games": 14,
     "stats": {
      "pass_yds": {
-      "value": 155.6,
-      "rank": 30,
+      "value": 170.6,
+      "rank": 31,
       "of": 32,
       "color": "red"
      },
      "pass_td": {
-      "value": 0.7,
-      "rank": 32,
+      "value": 0.8,
+      "rank": 31,
       "of": 32,
       "color": "red"
      }
@@ -2608,16 +2707,16 @@
     "grade": "F",
     "color": "red",
     "best": "pass_yds",
-    "note": "KC gives up the 30th-most passing yards to quarterbacks (155.6 a game, 14 games)."
+    "note": "KC gives up the 31st-most passing yards to quarterbacks (170.6 a game, 14 games)."
    },
    "career": [],
    "projection": {
     "lines": [
      {
       "label": "Pass yds",
-      "proj": 243,
-      "lo": 176,
-      "hi": 363
+      "proj": 250,
+      "lo": 181,
+      "hi": 374
      },
      {
       "label": "Pass TD",
@@ -2635,7 +2734,7 @@
     "games_used": 10,
     "sims": 1000,
     "weather_factor": 1.0,
-    "opp_factor": 0.89,
+    "opp_factor": 0.91,
     "locked": false
    },
    "tags": [
@@ -3680,7 +3779,7 @@
    "summary": "Birthday game.",
    "score": 1.0,
    "stats": {},
-   "status_note": "Questionable",
+   "status_note": "",
    "espn_url": "https://www.espn.com/nfl/player/_/id/4570738",
    "recent": {
     "cols": [
@@ -4008,14 +4107,8 @@
    "game_kind": "Regular season",
    "tip": "1:00 PM ET",
    "tip_utc": "2026-12-27T18:00:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 48,
-    "wind": 8,
-    "gust": 15,
-    "rain": 9
-   },
-   "weather_text": "48\u00b0F, wind 8 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "local_team": null,
@@ -4159,7 +4252,7 @@
     "sims": 1000,
     "weather_factor": 0.97,
     "opp_factor": 1.15,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -4700,34 +4793,34 @@
    },
    "matchup": {
     "notes": {
-     "pass_yds": "DAL gives up the 29th-most passing yards to quarterbacks (164.5 a game, 14 games).",
-     "pass_td": "DAL gives up the 24th-most passing touchdowns to quarterbacks (1 a game, 14 games)."
+     "pass_yds": "DAL gives up the 28th-most passing yards to quarterbacks (177.4 a game, 14 games).",
+     "pass_td": "DAL gives up the 21st-most passing touchdowns to quarterbacks (1.1 a game, 14 games)."
     },
     "group": "QB",
     "games": 14,
     "stats": {
      "pass_yds": {
-      "value": 164.5,
-      "rank": 29,
+      "value": 177.4,
+      "rank": 28,
       "of": 32,
       "color": "red"
      },
      "pass_td": {
-      "value": 1.0,
-      "rank": 24,
+      "value": 1.1,
+      "rank": 21,
       "of": 32,
-      "color": "red"
+      "color": "yellow"
      }
     },
     "labels": {
      "pass_yds": "PASS YDS",
      "pass_td": "PASS TD"
     },
-    "score": 18,
-    "grade": "F",
+    "score": 24,
+    "grade": "D",
     "color": "red",
     "best": "pass_td",
-    "note": "DAL gives up the 24th-most passing touchdowns to quarterbacks (1 a game, 14 games)."
+    "note": "DAL gives up the 21st-most passing touchdowns to quarterbacks (1.1 a game, 14 games)."
    },
    "career": [],
    "projection": null,
@@ -5097,7 +5190,7 @@
     "sims": 1000,
     "weather_factor": 1.0,
     "opp_factor": 1.08,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -5249,21 +5342,21 @@
    },
    "matchup": {
     "notes": {
-     "rush_yds": "ARI gives up the 15th-most rushing yards to running backs (92.8 a game, 14 games).",
-     "rec_yds": "ARI gives up the 27th-most receiving yards to running backs (24.1 a game, 14 games)."
+     "rush_yds": "ARI gives up the 14th-most rushing yards to running backs (93.8 a game, 14 games).",
+     "rec_yds": "ARI gives up the 26th-most receiving yards to running backs (25.4 a game, 14 games)."
     },
     "group": "RB",
     "games": 14,
     "stats": {
      "rush_yds": {
-      "value": 92.8,
-      "rank": 15,
+      "value": 93.8,
+      "rank": 14,
       "of": 32,
       "color": "yellow"
      },
      "rec_yds": {
-      "value": 24.1,
-      "rank": 27,
+      "value": 25.4,
+      "rank": 26,
       "of": 32,
       "color": "red"
      }
@@ -5272,11 +5365,11 @@
      "rush_yds": "RUSH YDS",
      "rec_yds": "REC YDS"
     },
-    "score": 35,
+    "score": 39,
     "grade": "D",
     "color": "yellow",
     "best": "rush_yds",
-    "note": "ARI gives up the 15th-most rushing yards to running backs (92.8 a game, 14 games)."
+    "note": "ARI gives up the 14th-most rushing yards to running backs (93.8 a game, 14 games)."
    },
    "career": [],
    "projection": {
@@ -5304,7 +5397,7 @@
     "sims": 1000,
     "weather_factor": 1.0,
     "opp_factor": 1.04,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -5337,14 +5430,8 @@
    "game_kind": "Regular season",
    "tip": "1:00 PM ET",
    "tip_utc": "2026-12-27T18:00:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 48,
-    "wind": 8,
-    "gust": 15,
-    "rain": 9
-   },
-   "weather_text": "48\u00b0F, wind 8 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "local_team": null,
@@ -5379,15 +5466,15 @@
    },
    "matchup": {
     "notes": {
-     "pass_yds": "CAR gives up the 4th-most passing yards to quarterbacks (236.3 a game, 14 games).",
+     "pass_yds": "CAR gives up the 5th-most passing yards to quarterbacks (242.4 a game, 14 games).",
      "pass_td": "CAR gives up the 14th-most passing touchdowns to quarterbacks (1.4 a game, 14 games)."
     },
     "group": "QB",
     "games": 14,
     "stats": {
      "pass_yds": {
-      "value": 236.3,
-      "rank": 4,
+      "value": 242.4,
+      "rank": 5,
       "of": 32,
       "color": "green"
      },
@@ -5402,11 +5489,11 @@
      "pass_yds": "PASS YDS",
      "pass_td": "PASS TD"
     },
-    "score": 74,
+    "score": 73,
     "grade": "B",
     "color": "green",
     "best": "pass_yds",
-    "note": "CAR gives up the 4th-most passing yards to quarterbacks (236.3 a game, 14 games)."
+    "note": "CAR gives up the 5th-most passing yards to quarterbacks (242.4 a game, 14 games)."
    },
    "career": [],
    "projection": null,
@@ -5491,12 +5578,12 @@
   }
  ],
  "warnings": [
-  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Waterloo%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Iowa%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Tuscaloosa%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Pinson%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Dothan%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Scottsdale%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Arizona%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Wyomissing%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Pennsylvania%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Some birthplaces could not be located (Wikidata unavailable (skipped after repeated failures))"
  ],
- "generated_at": "2026-12-27T01:10:13+00:00"
+ "generated_at": "2026-12-27T18:31:16+00:00"
 }
