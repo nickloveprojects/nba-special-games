@@ -23,12 +23,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 46,
-    "wind": 5,
-    "gust": 14,
-    "rain": 6
+    "temp": 48,
+    "wind": 8,
+    "gust": 15,
+    "rain": 9
    },
-   "weather_text": "46\u00b0F, wind 5 mph",
+   "weather_text": "48\u00b0F, wind 8 mph",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "local_team": null,
@@ -200,12 +200,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 44,
+    "temp": 46,
     "wind": 4,
     "gust": 8,
-    "rain": 6
+    "rain": 4
    },
-   "weather_text": "44\u00b0F, wind 4 mph",
+   "weather_text": "46\u00b0F, wind 4 mph",
    "arena": "M&T Bank Stadium",
    "location": "Baltimore, MD",
    "local_team": null,
@@ -554,12 +554,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 77,
-    "wind": 5,
-    "gust": 6,
+    "temp": 80,
+    "wind": 6,
+    "gust": 8,
     "rain": 13
    },
-   "weather_text": "77\u00b0F, wind 5 mph",
+   "weather_text": "80\u00b0F, wind 6 mph",
    "arena": "Hard Rock Stadium",
    "location": "Miami Gardens, FL",
    "local_team": null,
@@ -750,12 +750,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 46,
-    "wind": 5,
-    "gust": 14,
-    "rain": 6
+    "temp": 48,
+    "wind": 8,
+    "gust": 15,
+    "rain": 9
    },
-   "weather_text": "46\u00b0F, wind 5 mph",
+   "weather_text": "48\u00b0F, wind 8 mph",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "local_team": {
@@ -876,12 +876,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 77,
-    "wind": 5,
-    "gust": 6,
+    "temp": 80,
+    "wind": 6,
+    "gust": 8,
     "rain": 13
    },
-   "weather_text": "77\u00b0F, wind 5 mph",
+   "weather_text": "80\u00b0F, wind 6 mph",
    "arena": "Hard Rock Stadium",
    "location": "Miami Gardens, FL",
    "local_team": null,
@@ -1084,12 +1084,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 46,
+    "temp": 47,
     "wind": 5,
-    "gust": 10,
-    "rain": 3
+    "gust": 11,
+    "rain": 2
    },
-   "weather_text": "46\u00b0F, wind 5 mph",
+   "weather_text": "47\u00b0F, wind 5 mph",
    "arena": "MetLife Stadium",
    "location": "East Rutherford, NJ",
    "local_team": null,
@@ -1305,12 +1305,12 @@
    "tip_utc": "2026-12-27T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 46,
+    "temp": 47,
     "wind": 3,
-    "gust": 4,
+    "gust": 5,
     "rain": 0
    },
-   "weather_text": "46\u00b0F, wind 3 mph",
+   "weather_text": "47\u00b0F, wind 3 mph",
    "arena": "Arrowhead Stadium",
    "location": "Kansas City, MO",
    "local_team": null,
@@ -1471,12 +1471,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 44,
+    "temp": 46,
     "wind": 4,
     "gust": 8,
-    "rain": 6
+    "rain": 4
    },
-   "weather_text": "44\u00b0F, wind 4 mph",
+   "weather_text": "46\u00b0F, wind 4 mph",
    "arena": "M&T Bank Stadium",
    "location": "Baltimore, MD",
    "local_team": null,
@@ -1669,12 +1669,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 46,
-    "wind": 5,
-    "gust": 14,
-    "rain": 6
+    "temp": 48,
+    "wind": 8,
+    "gust": 15,
+    "rain": 9
    },
-   "weather_text": "46\u00b0F, wind 5 mph",
+   "weather_text": "48\u00b0F, wind 8 mph",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "local_team": null,
@@ -1844,18 +1844,18 @@
       "label": "Rec",
       "proj": 2.2,
       "lo": 0.9,
-      "hi": 3.8
+      "hi": 3.7
      },
      {
       "label": "Rec yds",
-      "proj": 13,
+      "proj": 12,
       "lo": 0,
-      "hi": 30
+      "hi": 29
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 1.0,
+    "weather_factor": 0.97,
     "opp_factor": 1.05,
     "locked": false
    },
@@ -1894,12 +1894,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 44,
+    "temp": 46,
     "wind": 4,
     "gust": 8,
-    "rain": 6
+    "rain": 4
    },
-   "weather_text": "44\u00b0F, wind 4 mph",
+   "weather_text": "46\u00b0F, wind 4 mph",
    "arena": "M&T Bank Stadium",
    "location": "Baltimore, MD",
    "local_team": null,
@@ -2435,12 +2435,12 @@
    "tip_utc": "2026-12-27T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 46,
+    "temp": 47,
     "wind": 3,
-    "gust": 4,
+    "gust": 5,
     "rain": 0
    },
-   "weather_text": "46\u00b0F, wind 3 mph",
+   "weather_text": "47\u00b0F, wind 3 mph",
    "arena": "Arrowhead Stadium",
    "location": "Kansas City, MO",
    "local_team": null,
@@ -4010,12 +4010,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 46,
-    "wind": 5,
-    "gust": 14,
-    "rain": 6
+    "temp": 48,
+    "wind": 8,
+    "gust": 15,
+    "rain": 9
    },
-   "weather_text": "46\u00b0F, wind 5 mph",
+   "weather_text": "48\u00b0F, wind 8 mph",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "local_team": null,
@@ -4144,20 +4144,20 @@
     "lines": [
      {
       "label": "Rec",
-      "proj": 1.7,
+      "proj": 1.6,
       "lo": 0.0,
-      "hi": 6.3
+      "hi": 6.1
      },
      {
       "label": "Rec yds",
-      "proj": 22,
+      "proj": 21,
       "lo": 0,
-      "hi": 65
+      "hi": 63
      }
     ],
     "games_used": 5,
     "sims": 1000,
-    "weather_factor": 1.0,
+    "weather_factor": 0.97,
     "opp_factor": 1.15,
     "locked": false
    },
@@ -5339,12 +5339,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 46,
-    "wind": 5,
-    "gust": 14,
-    "rain": 6
+    "temp": 48,
+    "wind": 8,
+    "gust": 15,
+    "rain": 9
    },
-   "weather_text": "46\u00b0F, wind 5 mph",
+   "weather_text": "48\u00b0F, wind 8 mph",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "local_team": null,
@@ -5495,8 +5495,8 @@
   "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Tuscaloosa%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Pinson%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Dothan%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
-  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Wyomissing%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Pennsylvania%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Scottsdale%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Arizona%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Some birthplaces could not be located (Wikidata unavailable (skipped after repeated failures))"
  ],
- "generated_at": "2026-12-26T18:04:13+00:00"
+ "generated_at": "2026-12-27T01:10:13+00:00"
 }
