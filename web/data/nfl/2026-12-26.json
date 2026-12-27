@@ -197,7 +197,7 @@
     "sims": 1000,
     "weather_factor": 1.0,
     "opp_factor": 0.93,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -437,7 +437,7 @@
     "sims": 1000,
     "weather_factor": 1.0,
     "opp_factor": 1.09,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -498,8 +498,21 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 7 pass yds, 0 TD, 0 INT",
+     "text": "avg 8.4 pass yds, 0 TD, 0 INT",
      "games": [
+      {
+       "date": "2026-12-26",
+       "home": false,
+       "opp": "IND",
+       "result": "W",
+       "cells": [
+        "1/1",
+        "7",
+        "0",
+        "0",
+        "4"
+       ]
+      },
       {
        "date": "2026-12-20",
        "home": false,
@@ -551,27 +564,27 @@
         "0",
         "0"
        ]
-      },
-      {
-       "date": "2026-10-04",
-       "home": true,
-       "opp": "JAX",
-       "result": "L",
-       "cells": [
-        "0/0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "IND",
-     "n": 1,
-     "text": "avg 174 pass yds, 0 TD, 0 INT",
+     "n": 2,
+     "text": "avg 90.5 pass yds, 0 TD, 0 INT",
      "games": [
+      {
+       "date": "2026-12-26",
+       "home": false,
+       "opp": "IND",
+       "result": "W",
+       "cells": [
+        "1/1",
+        "7",
+        "0",
+        "0",
+        "4"
+       ]
+      },
       {
        "date": "2019-10-27",
        "home": false,
@@ -660,8 +673,8 @@
   "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Tuscaloosa%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Pinson%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Dothan%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
-  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Wyomissing%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Pennsylvania%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Scottsdale%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Arizona%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Some birthplaces could not be located (Wikidata unavailable (skipped after repeated failures))"
  ],
- "generated_at": "2026-12-26T18:03:32+00:00"
+ "generated_at": "2026-12-27T01:09:31+00:00"
 }
