@@ -1,17 +1,37 @@
-# Beef candidates (run of 2026-12-26)
+# Beef candidates, run of 2026-12-27
 
-Games checked: NBA 2026-12-26 and 2026-12-27 (all 20 games); NFL 2026-12-26 through 2026-12-28 (12 games).
-Pairs already in config/rivalries.yaml and config/rivalries_nfl.yaml were skipped.
+Games covered: NBA and NFL games from 2026-12-27 through 2026-12-28 (web/data). Pairs already in config/rivalries.yaml and config/rivalries_nfl.yaml are excluded. Nothing here has been added to the config files; each item needs your yes or no.
 
-## No new candidates
+## 1. Josh Minott (Nets) and Karl-Anthony Towns (Knicks)
 
-No item met the bar of two named players, a named outlet with a date, and an article fetched and confirmed.
+- **Game:** Knicks vs Nets, 2026-12-27 (6:00 PM ET tip)
+- **Kind:** Feud
+- **Reason (per the articles):** After the Knicks' 93-92 win on March 20, 2026, Minott, who played with Towns for about 2.5 years in Minnesota, said Towns "don't like physicality" and "I hope this angers him." The articles include no response from Towns.
+- **Sources:**
+  - [Brooklyn Nets On SI, Mar. 23, 2026](https://www.si.com/nba/nets/onsi/news/nets-josh-minott-hopes-to-anger-knicks-all-star-karl-anthony-towns), fetched and confirmed. Quotes above are from this article.
+  - [Heavy.com, Mar. 21, 2026](https://heavy.com/sports/nba/new-york-knicks/karl-anthony-towns-direct-shot-teammate/), fetched and confirmed. Same quotes.
+  - [CBS Sports recap, Mar. 20, 2026](https://www.cbssports.com/nba/gametracker/recap/NBA_20260320_NY@BKN), fetched. Confirms the 93-92 score, Towns 26 pts and 15 reb, Minott 22 pts.
 
-## Claims not verified or not included
+```yaml
+  - players: ["Josh Minott", "Karl-Anthony Towns"]
+    kind: Feud
+    date: "2026-03"
+    reason: "After the Knicks' 93-92 win over the Nets on March 20, 2026, Minott, a former Timberwolves teammate, said Towns \"don't like physicality\" and \"I hope this angers him.\""
+    sources:
+      - {label: "Brooklyn Nets On SI", url: "https://www.si.com/nba/nets/onsi/news/nets-josh-minott-hopes-to-anger-knicks-all-star-karl-anthony-towns"}
+      - {label: "Heavy.com", url: "https://heavy.com/sports/nba/new-york-knicks/karl-anthony-towns-direct-shot-teammate/"}
+```
 
-- Grant Delpit (Browns) and Derrick Henry (Ravens), Browns at Ravens on 2026-12-27. The Banner (Giana Han, 2025-09-11) and Baltimore Ravens On SI (Jon Alfano, 2025-09-12) both report Delpit saying tackling Henry is "not hard" before their September 2025 game, and Henry replying "we're going to see on Sunday". Left out because it is about 15 months old, it was a mild quote exchange and not a fight, and I did not confirm that both players are still on those rosters.
-- Roquan Smith trash talk toward Browns players: the Heavy article could not be fetched, so nothing was confirmed.
-- 49ers at Chiefs (Fred Warner on Travis Kelce): Heavy, 2026-12-22, has Warner calling Kelce "unorthodox", which is a compliment and not beef.
-- Nuggets/Trail Blazers Jokic-Morant scuffle (December 2026): neither team plays the other in this window, so it does not apply.
-- No beef found in the searches for OKC at HOU, PHX at DAL, MIN at GSW, BKN at NYK, MEM at LAL, IND at DEN, TB at ATL, NE at NYJ, or the other NFL games. The Pistons-Hornets and Pistons-Timberwolves fights are already in rivalries.yaml.
-- Searches were standard-mode only, and some games (for example CIN-IND, MIN-WSH, ARI-NO, CAR-PIT, TEN-LV, POR-WAS, TOR-ORL) got only broad searches.
+## Looked at and left out
+
+- **Christian Barmore (Patriots) and Armand Membou (Jets), Patriots-Jets 2026-12-27.** CBS Sports (Dec. 29, 2025) confirms Barmore called Membou "dirty" after their Dec. 28, 2025 game. Search results show the Patriots released Barmore on Dec. 14, 2026 (Boston.com and Fox Sports headlines; I did not fetch those pages). Because he does not appear to be on the roster, the pair will not meet, so it is not a candidate.
+- **James Harden (Clippers) and Tyrese Maxey (76ers), 2026-12-27.** A Sportskeeda page describes Harden putting Maxey in a headlock. The page has no date or named outlet byline and no quotes, so it fails the dated-article rule.
+- **Mitchell Robinson and Noah Clowney.** ClutchPoints (Oct. 27, 2026) describes a verbal exchange while Robinson was with the Celtics. Not a Knicks-Nets matchup unless Robinson is back on the Knicks, which I could not confirm.
+- **Draymond Green and Rudy Gobert / Jaden McDaniels (Warriors-Timberwolves, 2023 fight).** ESPN confirms the Nov. 14, 2023 fight. I could not confirm that Gobert or McDaniels is on the Timberwolves in the games here, so the pair is not listed.
+
+## Claims not verified
+
+- Barmore's release (see above): taken from search-result headlines only.
+- Minott's and Towns's availability on 2026-12-27 (injuries or rest); ESPN lists Minott as Active on the Nets.
+- The Harden-Maxey headlock date and game.
+- Searches for Rockets-Thunder, Heat-Hornets, Magic-Bucks, Hawks-Spurs, Lakers-Grizzlies, Nuggets-Pacers, Blazers-Pistons, Cavaliers-Wizards, Kings-Jazz and the remaining NFL games turned up no dated, two-player item I could confirm. NFL searches were broad and may have missed items.
