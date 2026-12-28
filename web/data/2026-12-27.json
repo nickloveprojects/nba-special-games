@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generated_at": "2026-12-27T19:58:12Z",
+ "generated_at": "2026-12-28T01:49:47Z",
  "season": "2026-27",
  "games": 12,
  "entries": [
@@ -265,36 +265,14 @@
     "best": "ast",
     "note": "LAC gives up the 2nd-most assists to forwards (9.2 a game, 30 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Out",
+    "note": "James (back) has been ruled out for Sunday's game against the Clippers.",
+    "date": "2026-12-27T21:05Z"
+   },
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 19,
-      "lo": 12,
-      "hi": 24
-     },
-     {
-      "label": "Reb",
-      "proj": 6.9,
-      "lo": 3,
-      "hi": 11
-     },
-     {
-      "label": "Ast",
-      "proj": 6.6,
-      "lo": 4,
-      "hi": 9
-     }
-    ],
-    "games_used": 20,
-    "minutes": 33,
-    "sims": 1000,
-    "opp_factor": 1.02,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 2528210,
@@ -620,7 +598,7 @@
     "minutes": 13,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -936,7 +914,7 @@
     "minutes": 14,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -1259,7 +1237,7 @@
     "minutes": 34,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -1844,7 +1822,7 @@
     "minutes": 31,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -2406,7 +2384,7 @@
     "minutes": 26,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -2694,7 +2672,7 @@
     "minutes": 32,
     "sims": 1000,
     "opp_factor": 0.96,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -2982,7 +2960,7 @@
     "minutes": 17,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -3461,7 +3439,7 @@
     "minutes": 13,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -4193,14 +4171,36 @@
     "best": "ast",
     "note": "LAC gives up the 12th-most assists to centers (3.1 a game, 30 games)."
    },
-   "injury": {
-    "status": "Out",
-    "note": "Embiid (ankle) is listed as questionable for Sunday's game versus the Clippers.",
-    "date": "2026-12-27T01:16Z"
-   },
-   "status_note": "Out",
+   "injury": null,
+   "status_note": null,
    "career": [],
-   "projection": null
+   "projection": {
+    "lines": [
+     {
+      "label": "Pts",
+      "proj": 21,
+      "lo": 14,
+      "hi": 30
+     },
+     {
+      "label": "Reb",
+      "proj": 8.4,
+      "lo": 4,
+      "hi": 11
+     },
+     {
+      "label": "Ast",
+      "proj": 4.3,
+      "lo": 1,
+      "hi": 9
+     }
+    ],
+    "games_used": 20,
+    "minutes": 32,
+    "sims": 1000,
+    "opp_factor": 0.99,
+    "locked": false
+   }
   },
   {
    "player_id": 4433137,
@@ -5124,7 +5124,7 @@
     "minutes": 12,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -5339,12 +5339,8 @@
     "best": "ast",
     "note": "GSW gives up the 1st-most assists to forwards (10.0 a game, 31 games)."
    },
-   "injury": {
-    "status": "Day-To-Day",
-    "note": "Kuminga (foot) is questionable for Sunday's game against Golden State.",
-    "date": "2026-12-27T01:23Z"
-   },
-   "status_note": "Day-To-Day",
+   "injury": null,
+   "status_note": null,
    "career": [
     {
      "kind": "revenge",
@@ -5382,7 +5378,7 @@
     "minutes": 33,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -5795,12 +5791,8 @@
     "best": "ast",
     "note": "MIL gives up the 5th-most assists to guards (16.6 a game, 32 games)."
    },
-   "injury": {
-    "status": "Day-To-Day",
-    "note": "Porter (hip) is listed as questionable for Sunday's game against the Bucks.",
-    "date": "2026-12-27T16:53Z"
-   },
-   "status_note": "Day-To-Day",
+   "injury": null,
+   "status_note": null,
    "career": [],
    "projection": {
     "lines": [
@@ -5827,7 +5819,7 @@
     "minutes": 17,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -6126,7 +6118,7 @@
     "minutes": 35,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -6724,7 +6716,7 @@
     "minutes": 35,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -7023,7 +7015,7 @@
     "minutes": 16,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -7554,12 +7546,8 @@
     "best": "ast",
     "note": "BKN gives up the 10th-most assists to guards (15.5 a game, 31 games)."
    },
-   "injury": {
-    "status": "Out",
-    "note": "Shamet (calf) is listed as questionable for Sunday's game against the Nets.",
-    "date": "2026-12-26T21:36Z"
-   },
-   "status_note": "Out",
+   "injury": null,
+   "status_note": null,
    "career": [
     {
      "kind": "revenge",
@@ -7870,7 +7858,7 @@
     "minutes": 13,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -8131,11 +8119,11 @@
     "note": "HOU gives up the 26th-most assists to centers (2.4 a game, 30 games)."
    },
    "injury": {
-    "status": "Out",
+    "status": "Day-To-Day",
     "note": "Hartenstein (back) has been ruled out for Sunday's game against the Rockets.",
-    "date": "2026-12-26T23:31Z"
+    "date": "2026-12-27T23:21Z"
    },
-   "status_note": "Out",
+   "status_note": "Day-To-Day",
    "career": [
     {
      "kind": "revenge",
@@ -8446,7 +8434,7 @@
     "minutes": 15,
     "sims": 1000,
     "opp_factor": 1.06,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -9001,7 +8989,7 @@
     "minutes": 33,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -9527,11 +9515,11 @@
     "note": "HOU gives up the 10th-most points to guards (57.2 a game, 30 games)."
    },
    "injury": {
-    "status": "Out",
+    "status": "Day-To-Day",
     "note": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness.",
-    "date": "2026-12-26T23:27Z"
+    "date": "2026-12-27T23:21Z"
    },
-   "status_note": "Out",
+   "status_note": "Day-To-Day",
    "career": [],
    "projection": null
   },
@@ -10312,7 +10300,7 @@
     "minutes": 27,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -10603,7 +10591,7 @@
     "minutes": 23,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -10864,7 +10852,7 @@
     "minutes": 15,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -11375,7 +11363,7 @@
     "minutes": 13,
     "sims": 1000,
     "opp_factor": 1.03,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -11662,7 +11650,7 @@
     "minutes": 29,
     "sims": 1000,
     "opp_factor": 1.05,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -12216,7 +12204,7 @@
     "minutes": 14,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -13124,7 +13112,7 @@
     "minutes": 30,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -13415,7 +13403,7 @@
     "minutes": 14,
     "sims": 1000,
     "opp_factor": 1.05,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -13630,7 +13618,7 @@
     "minutes": 18,
     "sims": 1000,
     "opp_factor": 0.97,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -13921,7 +13909,7 @@
     "minutes": 16,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -14716,7 +14704,7 @@
     "minutes": 31,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -14931,7 +14919,7 @@
     "minutes": 13,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -17149,9 +17137,9 @@
   }
  ],
  "warnings": [
-  "...and 2 more 'geocode' problems (same cause is likely)",
-  "Coordinates unavailable for Mbour, Senegal (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Mbour%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP17+%3Fr+.+%3Fr+rdfs%3Alabel+%22Senegal%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
-  "Coordinates unavailable for Saint-Cloud, France (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Saint-Cloud%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP17+%3Fr+.+%3Fr+rdfs%3Alabel+%22France%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)"
+  "...and 45 more 'geocode' problems (same cause is likely)",
+  "Coordinates unavailable for Giresun, T\u00fcrkiye (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Giresun%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP17+%3Fr+.+%3Fr+rdfs%3Alabel+%22T%C3%BCrkiye%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Coordinates unavailable for Lubumbashi, Congo (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Lubumbashi%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP17+%3Fr+.+%3Fr+rdfs%3Alabel+%22Congo%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)"
  ],
  "matchups": [
   {

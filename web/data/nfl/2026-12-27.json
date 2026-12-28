@@ -23,12 +23,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 46,
+    "temp": 40,
     "wind": 5,
-    "gust": 6,
-    "rain": 3
+    "gust": 10,
+    "rain": 8
    },
-   "weather_text": "46\u00b0F, wind 5 mph",
+   "weather_text": "40\u00b0F, wind 5 mph",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "local_team": null,
@@ -200,12 +200,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 43,
-    "wind": 2,
-    "gust": 3,
-    "rain": 13
+    "temp": 40,
+    "wind": 3,
+    "gust": 10,
+    "rain": 6
    },
-   "weather_text": "43\u00b0F, wind 2 mph",
+   "weather_text": "40\u00b0F, wind 3 mph",
    "arena": "M&T Bank Stadium",
    "location": "Baltimore, MD",
    "local_team": null,
@@ -229,6 +229,18 @@
      "n": 5,
      "text": "avg 0 rec, 0 yds, 0 TD",
      "games": [
+      {
+       "date": "2026-12-27",
+       "home": false,
+       "opp": "BAL",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
       {
        "date": "2026-12-20",
        "home": false,
@@ -276,12 +288,19 @@
         "0",
         "0"
        ]
-      },
+      }
+     ]
+    },
+    "vs": {
+     "opp": "BAL",
+     "n": 1,
+     "text": "avg 0 rec, 0 yds, 0 TD",
+     "games": [
       {
-       "date": "2026-11-15",
-       "home": true,
-       "opp": "HOU",
-       "result": "W",
+       "date": "2026-12-27",
+       "home": false,
+       "opp": "BAL",
+       "result": "L",
        "cells": [
         "0",
         "0",
@@ -289,13 +308,7 @@
         "0"
        ]
       }
-     ]
-    },
-    "vs": {
-     "opp": "BAL",
-     "n": 0,
-     "text": "",
-     "games": [],
+     ],
      "note": "No games vs BAL in his NFL career so far."
     }
    },
@@ -554,12 +567,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 43,
-    "wind": 2,
-    "gust": 3,
-    "rain": 13
+    "temp": 40,
+    "wind": 3,
+    "gust": 10,
+    "rain": 6
    },
-   "weather_text": "43\u00b0F, wind 2 mph",
+   "weather_text": "40\u00b0F, wind 3 mph",
    "arena": "M&T Bank Stadium",
    "location": "Baltimore, MD",
    "local_team": null,
@@ -580,8 +593,20 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 0 rec, 0 yds, 0 TD",
+     "text": "avg 0.2 rec, 1.2 yds, 0 TD",
      "games": [
+      {
+       "date": "2026-12-27",
+       "home": true,
+       "opp": "CLE",
+       "result": "W",
+       "cells": [
+        "1",
+        "1",
+        "6",
+        "0"
+       ]
+      },
       {
        "date": "2026-12-13",
        "home": true,
@@ -629,26 +654,27 @@
         "0",
         "0"
        ]
-      },
-      {
-       "date": "2025-12-21",
-       "home": true,
-       "opp": "BUF",
-       "result": "L",
-       "cells": [
-        "0",
-        "0",
-        "0",
-        "0"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "CLE",
-     "n": 0,
-     "text": "",
-     "games": [],
+     "n": 1,
+     "text": "avg 1 rec, 6 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-12-27",
+       "home": true,
+       "opp": "CLE",
+       "result": "W",
+       "cells": [
+        "1",
+        "1",
+        "6",
+        "0"
+       ]
+      }
+     ],
      "note": "No games vs CLE in his NFL career so far."
     }
    },
@@ -725,12 +751,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 79,
+    "temp": 69,
     "wind": 6,
-    "gust": 7,
-    "rain": 10
+    "gust": 15,
+    "rain": 28
    },
-   "weather_text": "79\u00b0F, wind 6 mph",
+   "weather_text": "69\u00b0F, wind 6 mph",
    "arena": "Hard Rock Stadium",
    "location": "Miami Gardens, FL",
    "local_team": null,
@@ -921,12 +947,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 46,
+    "temp": 40,
     "wind": 5,
-    "gust": 6,
-    "rain": 3
+    "gust": 10,
+    "rain": 8
    },
-   "weather_text": "46\u00b0F, wind 5 mph",
+   "weather_text": "40\u00b0F, wind 5 mph",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "local_team": {
@@ -1047,12 +1073,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 79,
+    "temp": 69,
     "wind": 6,
-    "gust": 7,
-    "rain": 10
+    "gust": 15,
+    "rain": 28
    },
-   "weather_text": "79\u00b0F, wind 6 mph",
+   "weather_text": "69\u00b0F, wind 6 mph",
    "arena": "Hard Rock Stadium",
    "location": "Miami Gardens, FL",
    "local_team": null,
@@ -1073,8 +1099,20 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 0.6 rec, 6 yds, 0.2 TD",
+     "text": "avg 0.8 rec, 13.6 yds, 0.2 TD",
      "games": [
+      {
+       "date": "2026-12-27",
+       "home": false,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "1",
+        "1",
+        "38",
+        "0"
+       ]
+      },
       {
        "date": "2026-12-17",
        "home": true,
@@ -1122,26 +1160,26 @@
         "0",
         "0"
        ]
-      },
-      {
-       "date": "2026-11-22",
-       "home": true,
-       "opp": "NYJ",
-       "result": "L",
-       "cells": [
-        "0",
-        "0",
-        "0",
-        "0"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "MIA",
-     "n": 1,
-     "text": "avg 7 rec, 68 yds, 0 TD",
+     "n": 2,
+     "text": "avg 4 rec, 53 yds, 0 TD",
      "games": [
+      {
+       "date": "2026-12-27",
+       "home": false,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "1",
+        "1",
+        "38",
+        "0"
+       ]
+      },
       {
        "date": "2025-10-12",
        "home": false,
@@ -1255,12 +1293,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 47,
-    "wind": 2,
+    "temp": 41,
+    "wind": 5,
     "gust": 7,
-    "rain": 1
+    "rain": 5
    },
-   "weather_text": "47\u00b0F, wind 2 mph",
+   "weather_text": "41\u00b0F, wind 5 mph",
    "arena": "MetLife Stadium",
    "location": "East Rutherford, NJ",
    "local_team": null,
@@ -1282,8 +1320,21 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 190.4 pass yds, 1.4 TD, 0.8 INT",
+     "text": "avg 184 pass yds, 1.2 TD, 0.6 INT",
      "games": [
+      {
+       "date": "2026-12-27",
+       "home": false,
+       "opp": "NYJ",
+       "result": "L",
+       "cells": [
+        "9/13",
+        "49",
+        "0",
+        "0",
+        "0"
+       ]
+      },
       {
        "date": "2026-12-21",
        "home": false,
@@ -1335,27 +1386,27 @@
         "1",
         "12"
        ]
-      },
-      {
-       "date": "2026-11-15",
-       "home": true,
-       "opp": "DET",
-       "result": "L",
-       "cells": [
-        "12/24",
-        "81",
-        "1",
-        "1",
-        "19"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "NYJ",
-     "n": 1,
-     "text": "avg -1 pass yds, 0 TD, 0 INT",
+     "n": 2,
+     "text": "avg 24 pass yds, 0 TD, 0 INT",
      "games": [
+      {
+       "date": "2026-12-27",
+       "home": false,
+       "opp": "NYJ",
+       "result": "L",
+       "cells": [
+        "9/13",
+        "49",
+        "0",
+        "0",
+        "0"
+       ]
+      },
       {
        "date": "2023-10-29",
        "home": true,
@@ -1476,12 +1527,12 @@
    "tip_utc": "2026-12-27T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 47,
-    "wind": 1,
-    "gust": 1,
+    "temp": 42,
+    "wind": 6,
+    "gust": 6,
     "rain": 0
    },
-   "weather_text": "47\u00b0F, wind 1 mph",
+   "weather_text": "42\u00b0F, wind 6 mph",
    "arena": "Arrowhead Stadium",
    "location": "Kansas City, MO",
    "local_team": null,
@@ -1502,8 +1553,20 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 0.2 rec, 3.2 yds, 0 TD",
+     "text": "avg 1.2 rec, 18 yds, 0 TD",
      "games": [
+      {
+       "date": "2026-12-27",
+       "home": false,
+       "opp": "KC",
+       "result": "L",
+       "cells": [
+        "5",
+        "9",
+        "74",
+        "0"
+       ]
+      },
       {
        "date": "2026-12-17",
        "home": false,
@@ -1551,26 +1614,27 @@
         "0",
         "0"
        ]
-      },
-      {
-       "date": "2026-11-15",
-       "home": false,
-       "opp": "DAL",
-       "result": "W",
-       "cells": [
-        "0",
-        "0",
-        "0",
-        "0"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "KC",
-     "n": 0,
-     "text": "",
-     "games": [],
+     "n": 1,
+     "text": "avg 5 rec, 74 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-12-27",
+       "home": false,
+       "opp": "KC",
+       "result": "L",
+       "cells": [
+        "5",
+        "9",
+        "74",
+        "0"
+       ]
+      }
+     ],
      "note": "No games vs KC in the last 8 seasons."
     }
    },
@@ -1642,12 +1706,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 43,
-    "wind": 2,
-    "gust": 3,
-    "rain": 13
+    "temp": 40,
+    "wind": 3,
+    "gust": 10,
+    "rain": 6
    },
-   "weather_text": "43\u00b0F, wind 2 mph",
+   "weather_text": "40\u00b0F, wind 3 mph",
    "arena": "M&T Bank Stadium",
    "location": "Baltimore, MD",
    "local_team": null,
@@ -1669,8 +1733,21 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 270.2 pass yds, 1 TD, 0.8 INT",
+     "text": "avg 245.6 pass yds, 1.2 TD, 0.8 INT",
      "games": [
+      {
+       "date": "2026-12-27",
+       "home": true,
+       "opp": "CLE",
+       "result": "W",
+       "cells": [
+        "22/33",
+        "217",
+        "1",
+        "1",
+        "13"
+       ]
+      },
       {
        "date": "2026-12-20",
        "home": false,
@@ -1722,27 +1799,28 @@
         "1",
         "7"
        ]
-      },
-      {
-       "date": "2026-11-16",
-       "home": true,
-       "opp": "LAC",
-       "result": "L",
-       "cells": [
-        "33/49",
-        "340",
-        "0",
-        "1",
-        "2"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "CLE",
-     "n": 0,
-     "text": "",
-     "games": [],
+     "n": 1,
+     "text": "avg 217 pass yds, 1 TD, 1 INT",
+     "games": [
+      {
+       "date": "2026-12-27",
+       "home": true,
+       "opp": "CLE",
+       "result": "W",
+       "cells": [
+        "22/33",
+        "217",
+        "1",
+        "1",
+        "13"
+       ]
+      }
+     ],
      "note": "No games vs CLE in the last 8 seasons."
     }
    },
@@ -1840,12 +1918,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 46,
+    "temp": 40,
     "wind": 5,
-    "gust": 6,
-    "rain": 3
+    "gust": 10,
+    "rain": 8
    },
-   "weather_text": "46\u00b0F, wind 5 mph",
+   "weather_text": "40\u00b0F, wind 5 mph",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "local_team": null,
@@ -1867,8 +1945,21 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 26.4 rush yds, 0 TD, 2.4 rec",
+     "text": "avg 27.4 rush yds, 0 TD, 1.8 rec",
      "games": [
+      {
+       "date": "2026-12-27",
+       "home": true,
+       "opp": "CAR",
+       "result": "L",
+       "cells": [
+        "7",
+        "20",
+        "0",
+        "1",
+        "11"
+       ]
+      },
       {
        "date": "2026-12-20",
        "home": true,
@@ -1920,27 +2011,27 @@
         "1",
         "3"
        ]
-      },
-      {
-       "date": "2026-11-22",
-       "home": false,
-       "opp": "PHI",
-       "result": "L",
-       "cells": [
-        "5",
-        "15",
-        "0",
-        "4",
-        "19"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "CAR",
-     "n": 2,
-     "text": "avg 86 rush yds, 0 TD, 1 rec",
+     "n": 3,
+     "text": "avg 64 rush yds, 0 TD, 1 rec",
      "games": [
+      {
+       "date": "2026-12-27",
+       "home": true,
+       "opp": "CAR",
+       "result": "L",
+       "cells": [
+        "7",
+        "20",
+        "0",
+        "1",
+        "11"
+       ]
+      },
       {
        "date": "2024-12-15",
        "home": false,
@@ -2065,12 +2156,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 43,
-    "wind": 2,
-    "gust": 3,
-    "rain": 13
+    "temp": 40,
+    "wind": 3,
+    "gust": 10,
+    "rain": 6
    },
-   "weather_text": "43\u00b0F, wind 2 mph",
+   "weather_text": "40\u00b0F, wind 3 mph",
    "arena": "M&T Bank Stadium",
    "location": "Baltimore, MD",
    "local_team": null,
@@ -2091,8 +2182,20 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 1.2 rec, 11.2 yds, 0 TD",
+     "text": "avg 0.8 rec, 9.4 yds, 0 TD",
      "games": [
+      {
+       "date": "2026-12-27",
+       "home": false,
+       "opp": "BAL",
+       "result": "L",
+       "cells": [
+        "0",
+        "2",
+        "0",
+        "0"
+       ]
+      },
       {
        "date": "2026-12-20",
        "home": false,
@@ -2140,26 +2243,26 @@
         "42",
         "0"
        ]
-      },
-      {
-       "date": "2026-11-15",
-       "home": true,
-       "opp": "HOU",
-       "result": "W",
-       "cells": [
-        "2",
-        "2",
-        "9",
-        "0"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "BAL",
-     "n": 1,
-     "text": "avg 1 rec, 12 yds, 0 TD",
+     "n": 2,
+     "text": "avg 0.5 rec, 6 yds, 0 TD",
      "games": [
+      {
+       "date": "2026-12-27",
+       "home": false,
+       "opp": "BAL",
+       "result": "L",
+       "cells": [
+        "0",
+        "2",
+        "0",
+        "0"
+       ]
+      },
       {
        "date": "2026-10-18",
        "home": true,
@@ -2390,7 +2493,7 @@
     "sims": 1000,
     "weather_factor": 1.0,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -2571,7 +2674,7 @@
     "sims": 1000,
     "weather_factor": 1.0,
     "opp_factor": 0.9,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -2606,12 +2709,12 @@
    "tip_utc": "2026-12-27T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 47,
-    "wind": 1,
-    "gust": 1,
+    "temp": 42,
+    "wind": 6,
+    "gust": 6,
     "rain": 0
    },
-   "weather_text": "47\u00b0F, wind 1 mph",
+   "weather_text": "42\u00b0F, wind 6 mph",
    "arena": "Arrowhead Stadium",
    "location": "Kansas City, MO",
    "local_team": null,
@@ -2633,8 +2736,21 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 299.2 pass yds, 3 TD, 0.2 INT",
+     "text": "avg 262.6 pass yds, 2.4 TD, 0.6 INT",
      "games": [
+      {
+       "date": "2026-12-27",
+       "home": false,
+       "opp": "KC",
+       "result": "L",
+       "cells": [
+        "20/33",
+        "206",
+        "0",
+        "2",
+        "4"
+       ]
+      },
       {
        "date": "2026-12-17",
        "home": false,
@@ -2686,27 +2802,27 @@
         "0",
         "0"
        ]
-      },
-      {
-       "date": "2026-11-15",
-       "home": false,
-       "opp": "DAL",
-       "result": "W",
-       "cells": [
-        "22/28",
-        "389",
-        "3",
-        "0",
-        "21"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "KC",
-     "n": 3,
-     "text": "avg 177.7 pass yds, 0.3 TD, 1.3 INT",
+     "n": 4,
+     "text": "avg 184.8 pass yds, 0.2 TD, 1.5 INT",
      "games": [
+      {
+       "date": "2026-12-27",
+       "home": false,
+       "opp": "KC",
+       "result": "L",
+       "cells": [
+        "20/33",
+        "206",
+        "0",
+        "2",
+        "4"
+       ]
+      },
       {
        "date": "2024-10-20",
        "home": true,
@@ -2807,7 +2923,7 @@
     "sims": 1000,
     "weather_factor": 1.0,
     "opp_factor": 0.91,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -3001,7 +3117,7 @@
     "sims": 1000,
     "weather_factor": 1.0,
     "opp_factor": 1.07,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -3062,6 +3178,18 @@
      "text": "avg 0.8 rec, 6.2 yds, 0 TD",
      "games": [
       {
+       "date": "2026-12-27",
+       "home": true,
+       "opp": "TB",
+       "result": "L",
+       "cells": [
+        "0",
+        "1",
+        "0",
+        "0"
+       ]
+      },
+      {
        "date": "2026-12-20",
        "home": false,
        "opp": "WSH",
@@ -3108,18 +3236,6 @@
         "10",
         "0"
        ]
-      },
-      {
-       "date": "2026-11-15",
-       "home": true,
-       "opp": "KC",
-       "result": "L",
-       "cells": [
-        "0",
-        "0",
-        "0",
-        "0"
-       ]
       }
      ]
     },
@@ -3128,6 +3244,18 @@
      "n": 5,
      "text": "avg 0.6 rec, 5 yds, 0 TD",
      "games": [
+      {
+       "date": "2026-12-27",
+       "home": true,
+       "opp": "TB",
+       "result": "L",
+       "cells": [
+        "0",
+        "1",
+        "0",
+        "0"
+       ]
+      },
       {
        "date": "2026-11-01",
        "home": false,
@@ -3173,18 +3301,6 @@
         "1",
         "1",
         "13",
-        "0"
-       ]
-      },
-      {
-       "date": "2024-10-03",
-       "home": true,
-       "opp": "TB",
-       "result": "W",
-       "cells": [
-        "0",
-        "0",
-        "0",
         "0"
        ]
       }
@@ -3281,8 +3397,20 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 1.4 rec, 7.8 yds, 0 TD",
+     "text": "avg 1.4 rec, 7 yds, 0 TD",
      "games": [
+      {
+       "date": "2026-12-27",
+       "home": false,
+       "opp": "LV",
+       "result": "L",
+       "cells": [
+        "1",
+        "1",
+        "1",
+        "0"
+       ]
+      },
       {
        "date": "2026-12-20",
        "home": true,
@@ -3330,26 +3458,26 @@
         "-1",
         "0"
        ]
-      },
-      {
-       "date": "2026-11-22",
-       "home": false,
-       "opp": "DAL",
-       "result": "L",
-       "cells": [
-        "1",
-        "1",
-        "5",
-        "0"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "LV",
-     "n": 2,
-     "text": "avg 2.5 rec, 27 yds, 0 TD",
+     "n": 3,
+     "text": "avg 2 rec, 18.3 yds, 0 TD",
      "games": [
+      {
+       "date": "2026-12-27",
+       "home": false,
+       "opp": "LV",
+       "result": "L",
+       "cells": [
+        "1",
+        "1",
+        "1",
+        "0"
+       ]
+      },
       {
        "date": "2025-12-28",
        "home": false,
@@ -3429,7 +3557,7 @@
     "sims": 1000,
     "weather_factor": 1.0,
     "opp_factor": 1.11,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -3804,7 +3932,7 @@
     "sims": 1000,
     "weather_factor": 1.0,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -4181,12 +4309,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 46,
+    "temp": 40,
     "wind": 5,
-    "gust": 6,
-    "rain": 3
+    "gust": 10,
+    "rain": 8
    },
-   "weather_text": "46\u00b0F, wind 5 mph",
+   "weather_text": "40\u00b0F, wind 5 mph",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "local_team": null,
@@ -4207,8 +4335,20 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 1.8 rec, 25.6 yds, 0.2 TD",
+     "text": "avg 0.8 rec, 15 yds, 0 TD",
      "games": [
+      {
+       "date": "2026-12-27",
+       "home": true,
+       "opp": "CAR",
+       "result": "L",
+       "cells": [
+        "1",
+        "2",
+        "8",
+        "0"
+       ]
+      },
       {
        "date": "2026-12-20",
        "home": true,
@@ -4256,26 +4396,27 @@
         "0",
         "0"
        ]
-      },
-      {
-       "date": "2026-11-22",
-       "home": false,
-       "opp": "PHI",
-       "result": "L",
-       "cells": [
-        "6",
-        "7",
-        "61",
-        "1"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "CAR",
-     "n": 0,
-     "text": "",
-     "games": [],
+     "n": 1,
+     "text": "avg 1 rec, 8 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-12-27",
+       "home": true,
+       "opp": "CAR",
+       "result": "L",
+       "cells": [
+        "1",
+        "2",
+        "8",
+        "0"
+       ]
+      }
+     ],
      "note": "No games vs CAR in his NFL career so far."
     }
    },
@@ -4511,7 +4652,7 @@
     "sims": 1000,
     "weather_factor": 1.0,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    },
    "tags": [
     {
@@ -4572,6 +4713,18 @@
      "text": "avg 0.4 rec, 2.2 yds, 0 TD",
      "games": [
       {
+       "date": "2026-12-27",
+       "home": false,
+       "opp": "ATL",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
        "date": "2026-12-20",
        "home": true,
        "opp": "NO",
@@ -4618,18 +4771,6 @@
         "0",
         "0"
        ]
-      },
-      {
-       "date": "2026-11-22",
-       "home": false,
-       "opp": "DET",
-       "result": "L",
-       "cells": [
-        "0",
-        "0",
-        "0",
-        "0"
-       ]
       }
      ]
     },
@@ -4638,6 +4779,18 @@
      "n": 5,
      "text": "avg 0 rec, 0 yds, 0 TD",
      "games": [
+      {
+       "date": "2026-12-27",
+       "home": false,
+       "opp": "ATL",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
       {
        "date": "2026-11-01",
        "home": true,
@@ -4677,18 +4830,6 @@
       {
        "date": "2024-10-27",
        "home": true,
-       "opp": "ATL",
-       "result": "L",
-       "cells": [
-        "0",
-        "0",
-        "0",
-        "0"
-       ]
-      },
-      {
-       "date": "2024-10-03",
-       "home": false,
        "opp": "ATL",
        "result": "L",
        "cells": [
@@ -5132,8 +5273,20 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 3.8 rec, 48.6 yds, 0.8 TD",
+     "text": "avg 3.8 rec, 47.6 yds, 0.4 TD",
      "games": [
+      {
+       "date": "2026-12-27",
+       "home": false,
+       "opp": "ATL",
+       "result": "W",
+       "cells": [
+        "5",
+        "8",
+        "51",
+        "0"
+       ]
+      },
       {
        "date": "2026-12-20",
        "home": true,
@@ -5181,26 +5334,26 @@
         "46",
         "0"
        ]
-      },
-      {
-       "date": "2026-11-22",
-       "home": false,
-       "opp": "DET",
-       "result": "L",
-       "cells": [
-        "5",
-        "7",
-        "56",
-        "2"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "ATL",
-     "n": 1,
-     "text": "avg 0 rec, 0 yds, 0 TD",
+     "n": 2,
+     "text": "avg 2.5 rec, 25.5 yds, 0 TD",
      "games": [
+      {
+       "date": "2026-12-27",
+       "home": false,
+       "opp": "ATL",
+       "result": "W",
+       "cells": [
+        "5",
+        "8",
+        "51",
+        "0"
+       ]
+      },
       {
        "date": "2026-11-01",
        "home": true,
@@ -5327,8 +5480,21 @@
     ],
     "form": {
      "n": 5,
-     "text": "avg 61.8 rush yds, 0.4 TD, 2.4 rec",
+     "text": "avg 57.6 rush yds, 0.4 TD, 2.6 rec",
      "games": [
+      {
+       "date": "2026-12-27",
+       "home": true,
+       "opp": "ARI",
+       "result": "W",
+       "cells": [
+        "14",
+        "55",
+        "0",
+        "1",
+        "2"
+       ]
+      },
       {
        "date": "2026-12-20",
        "home": false,
@@ -5380,27 +5546,27 @@
         "5",
         "22"
        ]
-      },
-      {
-       "date": "2026-11-22",
-       "home": false,
-       "opp": "CHI",
-       "result": "L",
-       "cells": [
-        "14",
-        "76",
-        "0",
-        "0",
-        "0"
-       ]
       }
      ]
     },
     "vs": {
      "opp": "ARI",
-     "n": 1,
-     "text": "avg 86 rush yds, 1 TD, 3 rec",
+     "n": 2,
+     "text": "avg 70.5 rush yds, 0.5 TD, 2 rec",
      "games": [
+      {
+       "date": "2026-12-27",
+       "home": true,
+       "opp": "ARI",
+       "result": "W",
+       "cells": [
+        "14",
+        "55",
+        "0",
+        "1",
+        "2"
+       ]
+      },
       {
        "date": "2025-11-23",
        "home": false,
@@ -5510,12 +5676,12 @@
    "tip_utc": "2026-12-27T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 46,
+    "temp": 40,
     "wind": 5,
-    "gust": 6,
-    "rain": 3
+    "gust": 10,
+    "rain": 8
    },
-   "weather_text": "46\u00b0F, wind 5 mph",
+   "weather_text": "40\u00b0F, wind 5 mph",
    "arena": "Acrisure Stadium",
    "location": "Pittsburgh, PA",
    "local_team": null,
@@ -5536,15 +5702,43 @@
      "RUSH"
     ],
     "form": {
-     "n": 0,
-     "text": "",
-     "games": []
+     "n": 1,
+     "text": "avg 116 pass yds, 0 TD, 4 INT",
+     "games": [
+      {
+       "date": "2026-12-27",
+       "home": true,
+       "opp": "CAR",
+       "result": "L",
+       "cells": [
+        "10/26",
+        "116",
+        "0",
+        "4",
+        "0"
+       ]
+      }
+     ]
     },
     "vs": {
      "opp": "CAR",
-     "n": 0,
-     "text": "",
-     "games": [],
+     "n": 1,
+     "text": "avg 116 pass yds, 0 TD, 4 INT",
+     "games": [
+      {
+       "date": "2026-12-27",
+       "home": true,
+       "opp": "CAR",
+       "result": "L",
+       "cells": [
+        "10/26",
+        "116",
+        "0",
+        "4",
+        "0"
+       ]
+      }
+     ],
      "note": "No games vs CAR in his NFL career so far."
     }
    },
@@ -5597,6 +5791,13 @@
   }
  ],
  "matchups": [
+  {
+   "away": "JAX",
+   "home": "DAL",
+   "tip": "8:20 PM ET",
+   "away_logo": "img/nfl/teams/JAX.png",
+   "home_logo": "img/nfl/teams/DAL.png"
+  },
   {
    "away": "TB",
    "home": "ATL",
@@ -5652,22 +5853,15 @@
    "tip": "4:25 PM ET",
    "away_logo": "img/nfl/teams/SF.png",
    "home_logo": "img/nfl/teams/KC.png"
-  },
-  {
-   "away": "JAX",
-   "home": "DAL",
-   "tip": "8:20 PM ET",
-   "away_logo": "img/nfl/teams/JAX.png",
-   "home_logo": "img/nfl/teams/DAL.png"
   }
  ],
  "warnings": [
-  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Tuscaloosa%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
-  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Pinson%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
-  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Dothan%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
-  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Scottsdale%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Arizona%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
-  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Wyomissing%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Pennsylvania%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Mount+Enterprise%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Texas%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Cedar+Park%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Texas%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22La+Grange%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Texas%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Southlake%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Texas%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Walker%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Louisiana%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Some birthplaces could not be located (Wikidata unavailable (skipped after repeated failures))"
  ],
- "generated_at": "2026-12-27T20:00:20+00:00"
+ "generated_at": "2026-12-28T01:52:10+00:00"
 }
