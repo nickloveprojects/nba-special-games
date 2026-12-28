@@ -1,0 +1,22 @@
+# Streak records, each with a source. Only add a record here after reading it in the cited article.
+# stat "dd" = consecutive games played with a double-double (a game missed does not break a streak,
+#   which is how the NBA and the Elias Sports Bureau count it; ESPN Insights counted Towns's streak the same way).
+# scope: opening = from the first game of a season; any = any stretch; post_merger = since 1976-77.
+# team: set for a franchise record, left out for a league record.
+checked: "2026-12-27"
+streaks:
+  - {id: dd-opening-nba, stat: dd, scope: opening, holder: Bill Walton, n: 34, years: "1976-77",
+     label: "NBA record for a streak to open a season",
+     source: {label: "NBA.com", url: "https://www.nba.com/news/karl-anthony-towns-21-straight-double-doubles"}}
+  - {id: dd-any-nba, stat: dd, scope: any, holder: Wilt Chamberlain, n: 227, years: "1964-67",
+     label: "NBA record for consecutive double-doubles",
+     source: {label: "NBA.com / AP", url: "https://www.nba.com/news/domantas-sabonis-double-double-streak-ends"}}
+  - {id: dd-merger-nba, stat: dd, scope: post_merger, holder: Domantas Sabonis, n: 61, years: "2023-24",
+     label: "longest streak since the 1976 NBA-ABA merger",
+     source: {label: "NBA.com / AP", url: "https://www.nba.com/news/domantas-sabonis-double-double-streak-ends"}}
+  - {id: dd-opening-nyk, stat: dd, scope: opening, team: NYK, holder: Walt Bellamy, n: 13, years: "",
+     label: "old Knicks record for a streak to open a season",
+     source: {label: "Revista Mercado", url: "https://revistamercado.do/empresas/sport-business/karl-anthony-towns-14-dobles-dobles-seguidos-record-knicks/"}}
+  - {id: dd-any-nyk, stat: dd, scope: any, team: NYK, holder: Walt Bellamy, n: 44, years: "1965-66",
+     label: "Knicks record for consecutive double-doubles",
+     source: {label: "Sports Illustrated", url: "https://www.si.com/nba/knicks/news/karl-anthony-towns-joins-elite-new-york-knicks-company"}}

@@ -6,7 +6,7 @@ from datetime import date, datetime, timezone
 
 import yaml
 
-from . import career, config, db, matchups, milestones, nba_projection, output, projection, rules
+from . import career, config, db, matchups, milestones, nba_projection, output, projection, rules, streaks
 from .net import SourceError
 from .sources import bbref, espn, geocode, media, transactions
 from .teams_geo import NICK, TEAMS, abbr, nick, team_id
@@ -361,6 +361,9 @@ def run(target: date | None = None, include_preseason=False, notify=False) -> di
 
     rivalries = load_rivalries()
     alltime = milestones.load_lists()
+    franchise = milestones.load_franchise()
+    srecords = streaks.load_records()
+    streak_events = []
     entries, meta = [], {}
     for g in games:
         conn.execute("INSERT OR REPLACE INTO games VALUES(?,?,?,?,?,?)",
@@ -386,7 +389,15 @@ def run(target: date | None = None, include_preseason=False, notify=False) -> di
                 tags, avg, local = player_tags(conn, pl, tid, opp, is_home, g, slate_date, season, ov, warn)
                 tags += hist.get(pl["player_id"], [])
                 if alltime and avg and (avg.get("min") or 0) >= 10:
-                    tags += milestones.tags_for(pl["name"], milestones.totals(pl["player_id"]), alltime)
+                    mt = milestones.tags_for(pl["name"], milestones.totals(pl["player_id"]), alltime)
+                    tags += mt
+                    if franchise:
+                        tags += milestones.franchise_tags(pl["name"], abbr(tid), nick(tid), franchise,
+                                                          skip={t["stat"] for t in mt}, player_id=pl["player_id"], alltime=alltime)
+                if srecords and avg and (avg.get("min") or 0) >= 10 and sum(1 for k in ("pts", "reb", "ast") if (avg.get(k) or 0) >= 7) >= 2:
+                    info = streaks.analyze(ensure_games(conn, pl["player_id"], config.current_end_year(), warn))
+                    tags += streaks.tags_for(pl["name"], info, srecords, abbr(tid), nick(tid))
+                    streak_events += streaks.events_for(pl["player_id"], pl["name"], info, srecords, abbr(tid), season)
                 if career.holiday_name(slate_date) and avg and (avg.get("min") or 0) >= 12:
                     ht = career.holiday_tag(player_logs(conn, pl["player_id"], slate_date, warn), slate_date, abbr(opp), nick(opp))
                     if ht:
@@ -415,6 +426,8 @@ def run(target: date | None = None, include_preseason=False, notify=False) -> di
                     "stats": avg, "espn_url": f"https://www.espn.com/nba/player/_/id/{pl['player_id']}",
                     "recent": None, "headshot": None, "team_logo": None, "opponent_logo": None})
     conn.commit()
+    if streak_events:
+        milestones.add_events(streak_events, slate_date.isoformat())
 
     # how soft or tough each opponent's defense is for the player's position (from this season's box scores)
     try:

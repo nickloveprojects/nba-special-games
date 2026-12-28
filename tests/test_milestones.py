@@ -82,3 +82,39 @@ def test_just_hit_ignores_unchanged_new_players_and_dedupes():
     old = {"key": "1|pts|round|6000", "date": "2026-12-03"}
     ancient = {"key": "2|pts|round|7000", "date": "2026-11-01"}
     assert m.merge_recent([old, ancient], [e], "2026-12-04") == [e]
+
+
+# ---------------------------------------------------------------------------- franchise records
+FR = {"_source": {"label": "Basketball-Reference franchise career leaders", "checked": "2026-12-27"},
+      "labels": {"pts": "points", "ast": "assists"},
+      "teams": {"NYK": {"pts": [{"name": "Patrick Ewing", "total": 23665}, {"name": "Walt Frazier", "total": 14617},
+                                {"name": "Willis Reed", "total": 12183}, {"name": "Allan Houston", "total": 11165}]}}}
+
+
+def test_franchise_tag_for_passing_a_franchise_leader():
+    mine = lambda pid, team: {"pts": 11130}  # noqa: E731
+    t = m.franchise_tags("Some Guy", "NYK", "Knicks", FR, player_id=1, fetch=mine)[0]
+    assert t["kind"] == "franchise" and t["needed"] == 36
+    assert t["headline"] == "Needs 36 points to pass Allan Houston for 4th on the Knicks all-time points list."
+
+
+def test_franchise_tag_for_the_franchise_record():
+    mine = lambda pid, team: {"pts": 23630}  # noqa: E731
+    t = m.franchise_tags("Some Guy", "NYK", "Knicks", FR, player_id=1, fetch=mine)[0]
+    assert t["headline"] == "Needs 36 points to pass Patrick Ewing and become the Knicks all-time leader in points."
+
+
+def test_franchise_tag_quiet_when_far_or_already_leader():
+    far = lambda pid, team: {"pts": 5000}  # noqa: E731
+    assert m.franchise_tags("Some Guy", "NYK", "Knicks", FR, player_id=1, fetch=far) == []
+    leader = lambda pid, team: {"pts": 30000}  # noqa: E731
+    assert m.franchise_tags("Some Guy", "NYK", "Knicks", FR, player_id=1, fetch=leader) == []
+
+
+def test_parse_team_totals_sums_seasons_by_team():
+    data = {"teams": {"a": {"id": "18", "abbreviation": "NY"}},
+            "categories": [{"name": "totals", "labels": ["FG", "PTS", "AST"],
+                            "statistics": [{"teamId": "18", "stats": ["100-200", "250", "40"]},
+                                           {"teamId": "18", "stats": ["50-90", "120", "10"]}]}]}
+    out = m.parse_team_totals(data)
+    assert out["NYK"] == {"pts": 370, "fgm": 150, "ast": 50}
