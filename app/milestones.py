@@ -119,7 +119,7 @@ def team_totals(player_id: int, team: str):
 
 
 FRANCHISE_PATH = config.ROOT / "config" / "franchise.yaml"
-FRANCHISE_MIN_RANK = 10
+FRANCHISE_MIN_RANK = 5
 FRANCHISE_MIN_LIST = {"td3": 10}   # a 'top 10' of players with 2 or 3 triple-doubles is not worth a flag
 
 
