@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated_at": "2026-12-28T02:25:36Z",
+ "generated_at": "2026-12-28T23:18:42Z",
  "season": "2026-27",
  "games": 4,
  "entries": [
@@ -233,7 +233,7 @@
    "opponent_logo": "img/teams/CLE.png",
    "matchup": {
     "notes": {
-     "pts": "CLE gives up the 7th-most points to guards (58.6 a game, 32 games).",
+     "pts": "CLE gives up the 8th-most points to guards (58.6 a game, 32 games).",
      "reb": "CLE gives up the 6th-most rebounds to guards (16.1 a game, 32 games).",
      "ast": "CLE gives up the 4th-most assists to guards (17.5 a game, 32 games)."
     },
@@ -242,7 +242,7 @@
     "stats": {
      "pts": {
       "value": 58.6,
-      "rank": 7,
+      "rank": 8,
       "of": 30,
       "color": "green"
      },
@@ -259,7 +259,7 @@
       "color": "green"
      }
     },
-    "score": 84,
+    "score": 83,
     "grade": "A",
     "color": "green",
     "best": "ast",
@@ -352,6 +352,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910204",
+       "date": "2026-12-27",
+       "venue": "GSW",
+       "opp": "MIN",
+       "tm": "GSW",
+       "home": true,
+       "result": "W",
+       "score": "105-104",
+       "min": 32,
+       "pts": 23,
+       "reb": 8,
+       "ast": 4,
+       "playoff": false
+      },
+      {
        "gid": "401909101",
        "date": "2026-12-25",
        "venue": "GSW",
@@ -410,28 +425,13 @@
        "reb": 7,
        "ast": 7,
        "playoff": false
-      },
-      {
-       "gid": "401910110",
-       "date": "2026-12-14",
-       "venue": "MEM",
-       "opp": "MEM",
-       "tm": "GSW",
-       "home": false,
-       "result": "L",
-       "score": "135-129",
-       "min": 33,
-       "pts": 40,
-       "reb": 4,
-       "ast": 3,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 29.0,
-     "reb": 5.2,
-     "ast": 4.2,
-     "min": 31.8
+     "pts": 25.6,
+     "reb": 6.0,
+     "ast": 4.4,
+     "min": 31.6
     },
     "vs": {
      "opp": "PHX",
@@ -525,7 +525,7 @@
    "opponent_logo": "img/teams/PHX.png",
    "matchup": {
     "notes": {
-     "pts": "PHX gives up the 13th-most points to guards (56.6 a game, 31 games).",
+     "pts": "PHX gives up the 14th-most points to guards (56.6 a game, 31 games).",
      "reb": "PHX gives up the 10th-most rebounds to guards (15.7 a game, 31 games).",
      "ast": "PHX gives up the 26th-most assists to guards (14.1 a game, 31 games)."
     },
@@ -534,7 +534,7 @@
     "stats": {
      "pts": {
       "value": 56.6,
-      "rank": 13,
+      "rank": 14,
       "of": 30,
       "color": "yellow"
      },
@@ -551,42 +551,20 @@
       "color": "red"
      }
     },
-    "score": 47,
+    "score": 46,
     "grade": "C",
     "color": "yellow",
     "best": "reb",
     "note": "PHX gives up the 10th-most rebounds to guards (15.7 a game, 31 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Out",
+    "note": "Curry hyperextended his right knee during Sunday's game against the Timberwolves and is out for Monday's game against the Suns, Anthony Slater of ESPN.com reports.",
+    "date": "2026-12-28T04:31Z"
+   },
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 27,
-      "lo": 18,
-      "hi": 42
-     },
-     {
-      "label": "Reb",
-      "proj": 4.0,
-      "lo": 1,
-      "hi": 8
-     },
-     {
-      "label": "Ast",
-      "proj": 3.9,
-      "lo": 2,
-      "hi": 7
-     }
-    ],
-    "games_used": 18,
-    "minutes": 29,
-    "sims": 1000,
-    "opp_factor": 1.0,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 6589,
@@ -643,6 +621,21 @@
    "recent": {
     "form": {
      "games": [
+      {
+       "gid": "401910204",
+       "date": "2026-12-27",
+       "venue": "GSW",
+       "opp": "MIN",
+       "tm": "GSW",
+       "home": true,
+       "result": "W",
+       "score": "105-104",
+       "min": 25,
+       "pts": 8,
+       "reb": 3,
+       "ast": 2,
+       "playoff": false
+      },
       {
        "gid": "401909101",
        "date": "2026-12-25",
@@ -702,28 +695,13 @@
        "reb": 4,
        "ast": 7,
        "playoff": false
-      },
-      {
-       "gid": "401937106",
-       "date": "2026-12-07",
-       "venue": "NOP",
-       "opp": "NOP",
-       "tm": "GSW",
-       "home": false,
-       "result": "W",
-       "score": "120-119",
-       "min": 26,
-       "pts": 5,
-       "reb": 10,
-       "ast": 9,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 4.4,
-     "reb": 4.6,
-     "ast": 6.2,
-     "min": 26.8
+     "pts": 5.0,
+     "reb": 3.2,
+     "ast": 4.8,
+     "min": 26.6
     },
     "vs": {
      "opp": "PHX",
@@ -817,7 +795,7 @@
    "opponent_logo": "img/teams/PHX.png",
    "matchup": {
     "notes": {
-     "pts": "PHX gives up the 19th-most points to forwards (40.5 a game, 31 games).",
+     "pts": "PHX gives up the 18th-most points to forwards (40.5 a game, 31 games).",
      "reb": "PHX gives up the 20th-most rebounds to forwards (17.0 a game, 31 games).",
      "ast": "PHX gives up the 10th-most assists to forwards (8.3 a game, 31 games)."
     },
@@ -826,7 +804,7 @@
     "stats": {
      "pts": {
       "value": 40.5,
-      "rank": 19,
+      "rank": 18,
       "of": 30,
       "color": "yellow"
      },
@@ -843,42 +821,20 @@
       "color": "green"
      }
     },
-    "score": 47,
+    "score": 48,
     "grade": "C",
     "color": "yellow",
     "best": "ast",
     "note": "PHX gives up the 10th-most assists to forwards (8.3 a game, 31 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Out",
+    "note": "Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports.",
+    "date": "2026-12-28T04:58Z"
+   },
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 5,
-      "lo": 3,
-      "hi": 10
-     },
-     {
-      "label": "Reb",
-      "proj": 4.3,
-      "lo": 1,
-      "hi": 9
-     },
-     {
-      "label": "Ast",
-      "proj": 5.4,
-      "lo": 2,
-      "hi": 11
-     }
-    ],
-    "games_used": 20,
-    "minutes": 26,
-    "sims": 1000,
-    "opp_factor": 1.0,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 6450,
@@ -1356,7 +1312,7 @@
    "opponent_logo": "img/teams/CLE.png",
    "matchup": {
     "notes": {
-     "pts": "CLE gives up the 15th-most points to forwards (41.1 a game, 32 games).",
+     "pts": "CLE gives up the 14th-most points to forwards (41.1 a game, 32 games).",
      "reb": "CLE gives up the 30th-most rebounds to forwards (15.1 a game, 32 games).",
      "ast": "CLE gives up the 22nd-most assists to forwards (7.5 a game, 32 games)."
     },
@@ -1365,7 +1321,7 @@
     "stats": {
      "pts": {
       "value": 41.1,
-      "rank": 15,
+      "rank": 14,
       "of": 30,
       "color": "yellow"
      },
@@ -1382,11 +1338,11 @@
       "color": "red"
      }
     },
-    "score": 26,
+    "score": 28,
     "grade": "D",
     "color": "red",
     "best": "pts",
-    "note": "CLE gives up the 15th-most points to forwards (41.1 a game, 32 games)."
+    "note": "CLE gives up the 14th-most points to forwards (41.1 a game, 32 games)."
    },
    "injury": null,
    "status_note": null,
@@ -1644,16 +1600,16 @@
    "opponent_logo": "img/teams/DEN.png",
    "matchup": {
     "notes": {
-     "pts": "DEN gives up the 23rd-most points to guards (52.8 a game, 29 games).",
-     "reb": "DEN gives up the 12th-most rebounds to guards (15.4 a game, 29 games).",
-     "ast": "DEN gives up the 8th-most assists to guards (15.8 a game, 29 games)."
+     "pts": "DEN gives up the 24th-most points to guards (52.0 a game, 30 games).",
+     "reb": "DEN gives up the 12th-most rebounds to guards (15.4 a game, 30 games).",
+     "ast": "DEN gives up the 8th-most assists to guards (15.8 a game, 30 games)."
     },
     "group": "G",
-    "games": 29,
+    "games": 30,
     "stats": {
      "pts": {
-      "value": 52.8,
-      "rank": 23,
+      "value": 52.0,
+      "rank": 24,
       "of": 30,
       "color": "red"
      },
@@ -1670,282 +1626,16 @@
       "color": "green"
      }
     },
-    "score": 54,
+    "score": 53,
     "grade": "C",
     "color": "yellow",
     "best": "ast",
-    "note": "DEN gives up the 8th-most assists to guards (15.8 a game, 29 games)."
+    "note": "DEN gives up the 8th-most assists to guards (15.8 a game, 30 games)."
    },
    "injury": {
     "status": "Out",
     "note": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",
     "date": "2026-12-24T19:06Z"
-   },
-   "status_note": "Out",
-   "career": [],
-   "projection": null
-  },
-  {
-   "player_id": 3978,
-   "name": "DeMar DeRozan",
-   "team": "DEN",
-   "team_name": "Nuggets",
-   "opponent": "MIN",
-   "opponent_name": "Timberwolves",
-   "position": "G",
-   "jersey": "10",
-   "home_away": "home",
-   "game_id": "401910210",
-   "game_kind": "Regular season",
-   "tip": "10:30 PM ET",
-   "tip_utc": "2026-12-29T03:30:00+00:00",
-   "arena": "Ball Arena",
-   "location": "Denver, CO",
-   "categories": [
-    "Milestone"
-   ],
-   "summary": "Needs 35 PTS to reach 27,000 career points.",
-   "tags": [
-    {
-     "category": "Milestone",
-     "kind": "round",
-     "stat": "pts",
-     "confidence": "high",
-     "headline": "Needs 35 PTS to reach 27,000 career points.",
-     "needed": 35,
-     "current": 26965,
-     "detail": "DeMar DeRozan has 26,965 career regular-season points. Totals are through the last finished game.",
-     "sources": [
-      {
-       "label": "ESPN career totals",
-       "url": "https://www.espn.com/nba/"
-      }
-     ]
-    }
-   ],
-   "score": 30,
-   "local_team": null,
-   "stats": {
-    "gp": 26,
-    "min": 20.7,
-    "pts": 9.8,
-    "reb": 2.3,
-    "ast": 2.2
-   },
-   "espn_url": "https://www.espn.com/nba/player/_/id/3978",
-   "recent": {
-    "form": {
-     "games": [
-      {
-       "gid": "401910184",
-       "date": "2026-12-23",
-       "venue": "LAL",
-       "opp": "LAL",
-       "tm": "DEN",
-       "home": false,
-       "result": "W",
-       "score": "132-110",
-       "min": 6,
-       "pts": 0,
-       "reb": 1,
-       "ast": 1,
-       "playoff": false
-      },
-      {
-       "gid": "401910168",
-       "date": "2026-12-21",
-       "venue": "LAC",
-       "opp": "LAC",
-       "tm": "DEN",
-       "home": false,
-       "result": "W",
-       "score": "126-88",
-       "min": 17,
-       "pts": 9,
-       "reb": 4,
-       "ast": 2,
-       "playoff": false
-      },
-      {
-       "gid": "401910148",
-       "date": "2026-12-19",
-       "venue": "DEN",
-       "opp": "LAL",
-       "tm": "DEN",
-       "home": true,
-       "result": "L",
-       "score": "114-106",
-       "min": 13,
-       "pts": 4,
-       "reb": 4,
-       "ast": 1,
-       "playoff": false
-      },
-      {
-       "gid": "401910132",
-       "date": "2026-12-17",
-       "venue": "DEN",
-       "opp": "ATL",
-       "tm": "DEN",
-       "home": true,
-       "result": "L",
-       "score": "122-115",
-       "min": 21,
-       "pts": 12,
-       "reb": 4,
-       "ast": 4,
-       "playoff": false
-      },
-      {
-       "gid": "401910116",
-       "date": "2026-12-15",
-       "venue": "POR",
-       "opp": "POR",
-       "tm": "DEN",
-       "home": false,
-       "result": "W",
-       "score": "120-111",
-       "min": 22,
-       "pts": 17,
-       "reb": 4,
-       "ast": 1,
-       "playoff": false
-      }
-     ],
-     "n": 5,
-     "pts": 8.4,
-     "reb": 3.4,
-     "ast": 1.8,
-     "min": 15.8
-    },
-    "vs": {
-     "opp": "MIN",
-     "games": [
-      {
-       "gid": "401836801",
-       "date": "2025-12-14",
-       "venue": "MIN",
-       "opp": "MIN",
-       "tm": "SAC",
-       "home": false,
-       "result": "L",
-       "score": "117-103",
-       "min": 39,
-       "pts": 17,
-       "reb": 4,
-       "ast": 3,
-       "playoff": false
-      },
-      {
-       "gid": "401810147",
-       "date": "2025-11-24",
-       "venue": "SAC",
-       "opp": "MIN",
-       "tm": "SAC",
-       "home": true,
-       "result": "W",
-       "score": "117-112 OT",
-       "min": 32,
-       "pts": 33,
-       "reb": 0,
-       "ast": 4,
-       "playoff": false
-      },
-      {
-       "gid": "401809786",
-       "date": "2025-11-14",
-       "venue": "MIN",
-       "opp": "MIN",
-       "tm": "SAC",
-       "home": false,
-       "result": "L",
-       "score": "124-110",
-       "min": 34,
-       "pts": 6,
-       "reb": 3,
-       "ast": 5,
-       "playoff": false
-      },
-      {
-       "gid": "401810052",
-       "date": "2025-11-09",
-       "venue": "SAC",
-       "opp": "MIN",
-       "tm": "SAC",
-       "home": true,
-       "result": "L",
-       "score": "144-117",
-       "min": 29,
-       "pts": 22,
-       "reb": 3,
-       "ast": 2,
-       "playoff": false
-      },
-      {
-       "gid": "401705270",
-       "date": "2025-02-03",
-       "venue": "MIN",
-       "opp": "MIN",
-       "tm": "SAC",
-       "home": false,
-       "result": "W",
-       "score": "116-114",
-       "min": 38,
-       "pts": 33,
-       "reb": 5,
-       "ast": 7,
-       "playoff": false
-      }
-     ],
-     "n": 5,
-     "pts": 22.2,
-     "reb": 3.0,
-     "ast": 4.2,
-     "min": 34.4,
-     "note": "No games vs MIN in the last 3 seasons."
-    }
-   },
-   "headshot": "img/players/3978.png",
-   "team_logo": "img/teams/DEN.png",
-   "opponent_logo": "img/teams/MIN.png",
-   "matchup": {
-    "notes": {
-     "pts": "MIN gives up the 11th-most points to guards (57.2 a game, 32 games).",
-     "reb": "MIN gives up the 7th-most rebounds to guards (15.8 a game, 32 games).",
-     "ast": "MIN gives up the 21st-most assists to guards (14.6 a game, 32 games)."
-    },
-    "group": "G",
-    "games": 32,
-    "stats": {
-     "pts": {
-      "value": 57.2,
-      "rank": 11,
-      "of": 30,
-      "color": "yellow"
-     },
-     "reb": {
-      "value": 15.8,
-      "rank": 7,
-      "of": 30,
-      "color": "green"
-     },
-     "ast": {
-      "value": 14.6,
-      "rank": 21,
-      "of": 30,
-      "color": "red"
-     }
-    },
-    "score": 59,
-    "grade": "C",
-    "color": "yellow",
-    "best": "reb",
-    "note": "MIN gives up the 7th-most rebounds to guards (15.8 a game, 32 games)."
-   },
-   "injury": {
-    "status": "Out",
-    "note": "DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports.",
-    "date": "2026-12-24T23:30Z"
    },
    "status_note": "Out",
    "career": [],
@@ -2023,6 +1713,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910203",
+       "date": "2026-12-27",
+       "venue": "DEN",
+       "opp": "IND",
+       "tm": "DEN",
+       "home": true,
+       "result": "W",
+       "score": "125-102",
+       "min": 3,
+       "pts": 0,
+       "reb": 0,
+       "ast": 0,
+       "playoff": false
+      },
+      {
        "gid": "401910184",
        "date": "2026-12-23",
        "venue": "LAL",
@@ -2081,28 +1786,13 @@
        "reb": 0,
        "ast": 0,
        "playoff": false
-      },
-      {
-       "gid": "401910062",
-       "date": "2026-11-30",
-       "venue": "DET",
-       "opp": "DET",
-       "tm": "DEN",
-       "home": false,
-       "result": "L",
-       "score": "112-99",
-       "min": 11,
-       "pts": 2,
-       "reb": 0,
-       "ast": 3,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 0.6,
+     "pts": 0.2,
      "reb": 0.4,
-     "ast": 0.8,
-     "min": 5.2
+     "ast": 0.2,
+     "min": 3.6
     },
     "vs": {
      "opp": "MIN",
@@ -2196,37 +1886,37 @@
    "opponent_logo": "img/teams/MIN.png",
    "matchup": {
     "notes": {
-     "pts": "MIN gives up the 11th-most points to guards (57.2 a game, 32 games).",
-     "reb": "MIN gives up the 7th-most rebounds to guards (15.8 a game, 32 games).",
-     "ast": "MIN gives up the 21st-most assists to guards (14.6 a game, 32 games)."
+     "pts": "MIN gives up the 12th-most points to guards (56.9 a game, 33 games).",
+     "reb": "MIN gives up the 7th-most rebounds to guards (16.0 a game, 33 games).",
+     "ast": "MIN gives up the 20th-most assists to guards (14.7 a game, 33 games)."
     },
     "group": "G",
-    "games": 32,
+    "games": 33,
     "stats": {
      "pts": {
-      "value": 57.2,
-      "rank": 11,
+      "value": 56.9,
+      "rank": 12,
       "of": 30,
       "color": "yellow"
      },
      "reb": {
-      "value": 15.8,
+      "value": 16.0,
       "rank": 7,
       "of": 30,
       "color": "green"
      },
      "ast": {
-      "value": 14.6,
-      "rank": 21,
+      "value": 14.7,
+      "rank": 20,
       "of": 30,
-      "color": "red"
+      "color": "yellow"
      }
     },
     "score": 59,
     "grade": "C",
     "color": "yellow",
     "best": "reb",
-    "note": "MIN gives up the 7th-most rebounds to guards (15.8 a game, 32 games)."
+    "note": "MIN gives up the 7th-most rebounds to guards (16.0 a game, 33 games)."
    },
    "injury": null,
    "status_note": null,
@@ -2364,6 +2054,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910204",
+       "date": "2026-12-27",
+       "venue": "GSW",
+       "opp": "GSW",
+       "tm": "MIN",
+       "home": false,
+       "result": "L",
+       "score": "105-104",
+       "min": 33,
+       "pts": 22,
+       "reb": 5,
+       "ast": 4,
+       "playoff": false
+      },
+      {
        "gid": "401909100",
        "date": "2026-12-25",
        "venue": "MIN",
@@ -2422,28 +2127,13 @@
        "reb": 8,
        "ast": 4,
        "playoff": false
-      },
-      {
-       "gid": "401910129",
-       "date": "2026-12-16",
-       "venue": "MIN",
-       "opp": "LAL",
-       "tm": "MIN",
-       "home": true,
-       "result": "L",
-       "score": "121-118",
-       "min": 39,
-       "pts": 15,
-       "reb": 5,
-       "ast": 4,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 16.6,
+     "pts": 18.0,
      "reb": 5.6,
      "ast": 2.6,
-     "min": 36.4
+     "min": 35.2
     },
     "vs": {
      "opp": "DEN",
@@ -2537,37 +2227,37 @@
    "opponent_logo": "img/teams/DEN.png",
    "matchup": {
     "notes": {
-     "pts": "DEN gives up the 1st-most points to forwards (48.7 a game, 29 games).",
-     "reb": "DEN gives up the 13th-most rebounds to forwards (18.2 a game, 29 games).",
-     "ast": "DEN gives up the 3rd-most assists to forwards (9.1 a game, 29 games)."
+     "pts": "DEN gives up the 1st-most points to forwards (48.4 a game, 30 games).",
+     "reb": "DEN gives up the 15th-most rebounds to forwards (18.1 a game, 30 games).",
+     "ast": "DEN gives up the 2nd-most assists to forwards (9.1 a game, 30 games)."
     },
     "group": "F",
-    "games": 29,
+    "games": 30,
     "stats": {
      "pts": {
-      "value": 48.7,
+      "value": 48.4,
       "rank": 1,
       "of": 30,
       "color": "green"
      },
      "reb": {
-      "value": 18.2,
-      "rank": 13,
+      "value": 18.1,
+      "rank": 15,
       "of": 30,
       "color": "yellow"
      },
      "ast": {
       "value": 9.1,
-      "rank": 3,
+      "rank": 2,
       "of": 30,
       "color": "green"
      }
     },
-    "score": 84,
+    "score": 83,
     "grade": "A",
     "color": "green",
     "best": "pts",
-    "note": "DEN gives up the 1st-most points to forwards (48.7 a game, 29 games)."
+    "note": "DEN gives up the 1st-most points to forwards (48.4 a game, 30 games)."
    },
    "injury": null,
    "status_note": null,
@@ -2588,12 +2278,12 @@
      {
       "label": "Pts",
       "proj": 17,
-      "lo": 9,
-      "hi": 26
+      "lo": 7,
+      "hi": 25
      },
      {
       "label": "Reb",
-      "proj": 6.5,
+      "proj": 6.3,
       "lo": 4,
       "hi": 12
      },
@@ -2721,6 +2411,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910203",
+       "date": "2026-12-27",
+       "venue": "DEN",
+       "opp": "IND",
+       "tm": "DEN",
+       "home": true,
+       "result": "W",
+       "score": "125-102",
+       "min": 30,
+       "pts": 24,
+       "reb": 7,
+       "ast": 12,
+       "playoff": false
+      },
+      {
        "gid": "401909101",
        "date": "2026-12-25",
        "venue": "GSW",
@@ -2779,28 +2484,13 @@
        "reb": 4,
        "ast": 7,
        "playoff": false
-      },
-      {
-       "gid": "401910132",
-       "date": "2026-12-17",
-       "venue": "DEN",
-       "opp": "ATL",
-       "tm": "DEN",
-       "home": true,
-       "result": "L",
-       "score": "122-115",
-       "min": 39,
-       "pts": 29,
-       "reb": 11,
-       "ast": 9,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 19.2,
-     "reb": 8.6,
-     "ast": 10.4,
-     "min": 34.2
+     "pts": 18.2,
+     "reb": 7.8,
+     "ast": 11.0,
+     "min": 32.4
     },
     "vs": {
      "opp": "MIN",
@@ -2894,37 +2584,37 @@
    "opponent_logo": "img/teams/MIN.png",
    "matchup": {
     "notes": {
-     "pts": "MIN gives up the 23rd-most points to centers (13.2 a game, 32 games).",
-     "reb": "MIN gives up the 13th-most rebounds to centers (10.4 a game, 32 games).",
-     "ast": "MIN gives up the 12th-most assists to centers (3.1 a game, 32 games)."
+     "pts": "MIN gives up the 24th-most points to centers (13.0 a game, 33 games).",
+     "reb": "MIN gives up the 15th-most rebounds to centers (10.2 a game, 33 games).",
+     "ast": "MIN gives up the 16th-most assists to centers (3.0 a game, 33 games)."
     },
     "group": "C",
-    "games": 32,
+    "games": 33,
     "stats": {
      "pts": {
-      "value": 13.2,
-      "rank": 23,
+      "value": 13.0,
+      "rank": 24,
       "of": 30,
       "color": "red"
      },
      "reb": {
-      "value": 10.4,
-      "rank": 13,
+      "value": 10.2,
+      "rank": 15,
       "of": 30,
       "color": "yellow"
      },
      "ast": {
-      "value": 3.1,
-      "rank": 12,
+      "value": 3.0,
+      "rank": 16,
       "of": 30,
       "color": "yellow"
      }
     },
-    "score": 48,
+    "score": 40,
     "grade": "C",
     "color": "yellow",
-    "best": "ast",
-    "note": "MIN gives up the 12th-most assists to centers (3.1 a game, 32 games)."
+    "best": "reb",
+    "note": "MIN gives up the 15th-most rebounds to centers (10.2 a game, 33 games)."
    },
    "injury": null,
    "status_note": null,
@@ -2950,13 +2640,13 @@
      },
      {
       "label": "Reb",
-      "proj": 9.7,
+      "proj": 9.5,
       "lo": 4,
       "hi": 16
      },
      {
       "label": "Ast",
-      "proj": 9.3,
+      "proj": 9.4,
       "lo": 5,
       "hi": 14
      }
@@ -2964,7 +2654,7 @@
     "games_used": 20,
     "minutes": 35,
     "sims": 1000,
-    "opp_factor": 0.98,
+    "opp_factor": 0.97,
     "locked": false
    }
   },
@@ -3117,22 +2807,22 @@
    "opponent_logo": "img/teams/GSW.png",
    "matchup": {
     "notes": {
-     "pts": "GSW gives up the 26th-most points to guards (51.8 a game, 31 games).",
-     "reb": "GSW gives up the 27th-most rebounds to guards (13.5 a game, 31 games).",
-     "ast": "GSW gives up the 11th-most assists to guards (15.4 a game, 31 games)."
+     "pts": "GSW gives up the 27th-most points to guards (51.0 a game, 32 games).",
+     "reb": "GSW gives up the 30th-most rebounds to guards (13.4 a game, 32 games).",
+     "ast": "GSW gives up the 11th-most assists to guards (15.4 a game, 32 games)."
     },
     "group": "G",
-    "games": 31,
+    "games": 32,
     "stats": {
      "pts": {
-      "value": 51.8,
-      "rank": 26,
+      "value": 51.0,
+      "rank": 27,
       "of": 30,
       "color": "red"
      },
      "reb": {
-      "value": 13.5,
-      "rank": 27,
+      "value": 13.4,
+      "rank": 30,
       "of": 30,
       "color": "red"
      },
@@ -3143,11 +2833,11 @@
       "color": "yellow"
      }
     },
-    "score": 30,
+    "score": 25,
     "grade": "D",
     "color": "red",
     "best": "ast",
-    "note": "GSW gives up the 11th-most assists to guards (15.4 a game, 31 games)."
+    "note": "GSW gives up the 11th-most assists to guards (15.4 a game, 32 games)."
    },
    "injury": null,
    "status_note": null,
@@ -3379,16 +3069,16 @@
    "opponent_logo": "img/teams/DEN.png",
    "matchup": {
     "notes": {
-     "pts": "DEN gives up the 23rd-most points to guards (52.8 a game, 29 games).",
-     "reb": "DEN gives up the 12th-most rebounds to guards (15.4 a game, 29 games).",
-     "ast": "DEN gives up the 8th-most assists to guards (15.8 a game, 29 games)."
+     "pts": "DEN gives up the 24th-most points to guards (52.0 a game, 30 games).",
+     "reb": "DEN gives up the 12th-most rebounds to guards (15.4 a game, 30 games).",
+     "ast": "DEN gives up the 8th-most assists to guards (15.8 a game, 30 games)."
     },
     "group": "G",
-    "games": 29,
+    "games": 30,
     "stats": {
      "pts": {
-      "value": 52.8,
-      "rank": 23,
+      "value": 52.0,
+      "rank": 24,
       "of": 30,
       "color": "red"
      },
@@ -3405,16 +3095,16 @@
       "color": "green"
      }
     },
-    "score": 54,
+    "score": 53,
     "grade": "C",
     "color": "yellow",
     "best": "ast",
-    "note": "DEN gives up the 8th-most assists to guards (15.8 a game, 29 games)."
+    "note": "DEN gives up the 8th-most assists to guards (15.8 a game, 30 games)."
    },
    "injury": {
     "status": "Out",
-    "note": "Hyland (ankle) is listed as out for Sunday's game versus Golden State.",
-    "date": "2026-12-27T01:44Z"
+    "note": "Hyland (right ankle sprain) is out for Monday's game against the Nuggets.",
+    "date": "2026-12-28T20:04Z"
    },
    "status_note": "Out",
    "career": [
@@ -3483,6 +3173,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910203",
+       "date": "2026-12-27",
+       "venue": "DEN",
+       "opp": "IND",
+       "tm": "DEN",
+       "home": true,
+       "result": "W",
+       "score": "125-102",
+       "min": 26,
+       "pts": 4,
+       "reb": 8,
+       "ast": 4,
+       "playoff": false
+      },
+      {
        "gid": "401909101",
        "date": "2026-12-25",
        "venue": "GSW",
@@ -3541,28 +3246,13 @@
        "reb": 1,
        "ast": 2,
        "playoff": false
-      },
-      {
-       "gid": "401910118",
-       "date": "2026-12-16",
-       "venue": "CHA",
-       "opp": "CHA",
-       "tm": "LAC",
-       "home": false,
-       "result": "L",
-       "score": "109-86",
-       "min": 16,
-       "pts": 0,
-       "reb": 2,
-       "ast": 3,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 4.0,
-     "reb": 1.8,
-     "ast": 4.0,
-     "min": 19.6
+     "pts": 4.8,
+     "reb": 3.0,
+     "ast": 4.2,
+     "min": 21.6
     },
     "vs": {
      "opp": "MIN",
@@ -3656,37 +3346,37 @@
    "opponent_logo": "img/teams/MIN.png",
    "matchup": {
     "notes": {
-     "pts": "MIN gives up the 11th-most points to guards (57.2 a game, 32 games).",
-     "reb": "MIN gives up the 7th-most rebounds to guards (15.8 a game, 32 games).",
-     "ast": "MIN gives up the 21st-most assists to guards (14.6 a game, 32 games)."
+     "pts": "MIN gives up the 12th-most points to guards (56.9 a game, 33 games).",
+     "reb": "MIN gives up the 7th-most rebounds to guards (16.0 a game, 33 games).",
+     "ast": "MIN gives up the 20th-most assists to guards (14.7 a game, 33 games)."
     },
     "group": "G",
-    "games": 32,
+    "games": 33,
     "stats": {
      "pts": {
-      "value": 57.2,
-      "rank": 11,
+      "value": 56.9,
+      "rank": 12,
       "of": 30,
       "color": "yellow"
      },
      "reb": {
-      "value": 15.8,
+      "value": 16.0,
       "rank": 7,
       "of": 30,
       "color": "green"
      },
      "ast": {
-      "value": 14.6,
-      "rank": 21,
+      "value": 14.7,
+      "rank": 20,
       "of": 30,
-      "color": "red"
+      "color": "yellow"
      }
     },
     "score": 59,
     "grade": "C",
     "color": "yellow",
     "best": "reb",
-    "note": "MIN gives up the 7th-most rebounds to guards (15.8 a game, 32 games)."
+    "note": "MIN gives up the 7th-most rebounds to guards (16.0 a game, 33 games)."
    },
    "injury": null,
    "status_note": null,
@@ -3712,19 +3402,19 @@
      },
      {
       "label": "Reb",
-      "proj": 1.8,
+      "proj": 3.1,
       "lo": 1,
-      "hi": 3
+      "hi": 8
      },
      {
       "label": "Ast",
-      "proj": 4.2,
+      "proj": 4.1,
       "lo": 2,
       "hi": 7
      }
     ],
-    "games_used": 4,
-    "minutes": 21,
+    "games_used": 5,
+    "minutes": 22,
     "sims": 1000,
     "opp_factor": 1.0,
     "locked": false
@@ -3955,7 +3645,7 @@
    "opponent_logo": "img/teams/PHX.png",
    "matchup": {
     "notes": {
-     "pts": "PHX gives up the 13th-most points to guards (56.6 a game, 31 games).",
+     "pts": "PHX gives up the 14th-most points to guards (56.6 a game, 31 games).",
      "reb": "PHX gives up the 10th-most rebounds to guards (15.7 a game, 31 games).",
      "ast": "PHX gives up the 26th-most assists to guards (14.1 a game, 31 games)."
     },
@@ -3964,7 +3654,7 @@
     "stats": {
      "pts": {
       "value": 56.6,
-      "rank": 13,
+      "rank": 14,
       "of": 30,
       "color": "yellow"
      },
@@ -3981,7 +3671,7 @@
       "color": "red"
      }
     },
-    "score": 47,
+    "score": 46,
     "grade": "C",
     "color": "yellow",
     "best": "reb",
@@ -3989,8 +3679,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "Melton (knee) has been ruled out for Sunday's game against the Timberwolves.",
-    "date": "2026-12-27T00:58Z"
+    "note": "Head coach Steve Kerr stated postgame Sunday that Melton (knee) is out for Monday's game against the Suns, Nick Friedell of The Athletic reports.",
+    "date": "2026-12-28T04:40Z"
    },
    "status_note": "Out",
    "career": [
@@ -4059,6 +3749,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910204",
+       "date": "2026-12-27",
+       "venue": "GSW",
+       "opp": "GSW",
+       "tm": "MIN",
+       "home": false,
+       "result": "L",
+       "score": "105-104",
+       "min": 23,
+       "pts": 5,
+       "reb": 11,
+       "ast": 2,
+       "playoff": false
+      },
+      {
        "gid": "401909100",
        "date": "2026-12-25",
        "venue": "MIN",
@@ -4117,28 +3822,13 @@
        "reb": 4,
        "ast": 4,
        "playoff": false
-      },
-      {
-       "gid": "401910129",
-       "date": "2026-12-16",
-       "venue": "MIN",
-       "opp": "LAL",
-       "tm": "MIN",
-       "home": true,
-       "result": "L",
-       "score": "121-118",
-       "min": 26,
-       "pts": 21,
-       "reb": 7,
-       "ast": 2,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 9.4,
-     "reb": 5.0,
+     "pts": 6.2,
+     "reb": 5.8,
      "ast": 2.0,
-     "min": 22.4
+     "min": 21.8
     },
     "vs": {
      "opp": "DEN",
@@ -4202,37 +3892,37 @@
    "opponent_logo": "img/teams/DEN.png",
    "matchup": {
     "notes": {
-     "pts": "DEN gives up the 1st-most points to forwards (48.7 a game, 29 games).",
-     "reb": "DEN gives up the 13th-most rebounds to forwards (18.2 a game, 29 games).",
-     "ast": "DEN gives up the 3rd-most assists to forwards (9.1 a game, 29 games)."
+     "pts": "DEN gives up the 1st-most points to forwards (48.4 a game, 30 games).",
+     "reb": "DEN gives up the 15th-most rebounds to forwards (18.1 a game, 30 games).",
+     "ast": "DEN gives up the 2nd-most assists to forwards (9.1 a game, 30 games)."
     },
     "group": "F",
-    "games": 29,
+    "games": 30,
     "stats": {
      "pts": {
-      "value": 48.7,
+      "value": 48.4,
       "rank": 1,
       "of": 30,
       "color": "green"
      },
      "reb": {
-      "value": 18.2,
-      "rank": 13,
+      "value": 18.1,
+      "rank": 15,
       "of": 30,
       "color": "yellow"
      },
      "ast": {
       "value": 9.1,
-      "rank": 3,
+      "rank": 2,
       "of": 30,
       "color": "green"
      }
     },
-    "score": 84,
+    "score": 83,
     "grade": "A",
     "color": "green",
     "best": "pts",
-    "note": "DEN gives up the 1st-most points to forwards (48.7 a game, 29 games)."
+    "note": "DEN gives up the 1st-most points to forwards (48.4 a game, 30 games)."
    },
    "injury": null,
    "status_note": null,
@@ -4254,19 +3944,19 @@
       "label": "Pts",
       "proj": 9,
       "lo": 2,
-      "hi": 17
+      "hi": 18
      },
      {
       "label": "Reb",
-      "proj": 5.3,
+      "proj": 5.8,
       "lo": 3,
-      "hi": 9
+      "hi": 11
      },
      {
       "label": "Ast",
       "proj": 1.5,
       "lo": 0,
-      "hi": 4
+      "hi": 3
      }
     ],
     "games_used": 20,
@@ -4331,6 +4021,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910204",
+       "date": "2026-12-27",
+       "venue": "GSW",
+       "opp": "MIN",
+       "tm": "GSW",
+       "home": true,
+       "result": "W",
+       "score": "105-104",
+       "min": 21,
+       "pts": 4,
+       "reb": 5,
+       "ast": 4,
+       "playoff": false
+      },
+      {
        "gid": "401909101",
        "date": "2026-12-25",
        "venue": "GSW",
@@ -4389,28 +4094,13 @@
        "reb": 7,
        "ast": 5,
        "playoff": false
-      },
-      {
-       "gid": "401910139",
-       "date": "2026-12-18",
-       "venue": "TOR",
-       "opp": "TOR",
-       "tm": "GSW",
-       "home": false,
-       "result": "L",
-       "score": "115-112",
-       "min": 24,
-       "pts": 18,
-       "reb": 3,
-       "ast": 3,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 8.2,
-     "reb": 4.6,
-     "ast": 2.2,
-     "min": 16.6
+     "pts": 5.4,
+     "reb": 5.0,
+     "ast": 2.4,
+     "min": 16.0
     },
     "vs": {
      "opp": "PHX",
@@ -4504,7 +4194,7 @@
    "opponent_logo": "img/teams/PHX.png",
    "matchup": {
     "notes": {
-     "pts": "PHX gives up the 13th-most points to guards (56.6 a game, 31 games).",
+     "pts": "PHX gives up the 14th-most points to guards (56.6 a game, 31 games).",
      "reb": "PHX gives up the 10th-most rebounds to guards (15.7 a game, 31 games).",
      "ast": "PHX gives up the 26th-most assists to guards (14.1 a game, 31 games)."
     },
@@ -4513,7 +4203,7 @@
     "stats": {
      "pts": {
       "value": 56.6,
-      "rank": 13,
+      "rank": 14,
       "of": 30,
       "color": "yellow"
      },
@@ -4530,7 +4220,7 @@
       "color": "red"
      }
     },
-    "score": 47,
+    "score": 46,
     "grade": "C",
     "color": "yellow",
     "best": "reb",
@@ -4556,23 +4246,23 @@
       "label": "Pts",
       "proj": 6,
       "lo": 0,
-      "hi": 12
+      "hi": 13
      },
      {
       "label": "Reb",
-      "proj": 3.2,
+      "proj": 3.4,
       "lo": 1,
-      "hi": 7
+      "hi": 5
      },
      {
       "label": "Ast",
-      "proj": 1.4,
+      "proj": 1.6,
       "lo": 0,
-      "hi": 3
+      "hi": 4
      }
     ],
     "games_used": 20,
-    "minutes": 15,
+    "minutes": 16,
     "sims": 1000,
     "opp_factor": 1.0,
     "locked": false
@@ -4734,37 +4424,37 @@
    "opponent_logo": "img/teams/GSW.png",
    "matchup": {
     "notes": {
-     "pts": "GSW gives up the 3rd-most points to forwards (47.2 a game, 31 games).",
-     "reb": "GSW gives up the 5th-most rebounds to forwards (18.9 a game, 31 games).",
-     "ast": "GSW gives up the 1st-most assists to forwards (10.0 a game, 31 games)."
+     "pts": "GSW gives up the 2nd-most points to forwards (47.6 a game, 32 games).",
+     "reb": "GSW gives up the 5th-most rebounds to forwards (19.2 a game, 32 games).",
+     "ast": "GSW gives up the 1st-most assists to forwards (10.1 a game, 32 games)."
     },
     "group": "F",
-    "games": 31,
+    "games": 32,
     "stats": {
      "pts": {
-      "value": 47.2,
-      "rank": 3,
+      "value": 47.6,
+      "rank": 2,
       "of": 30,
       "color": "green"
      },
      "reb": {
-      "value": 18.9,
+      "value": 19.2,
       "rank": 5,
       "of": 30,
       "color": "green"
      },
      "ast": {
-      "value": 10.0,
+      "value": 10.1,
       "rank": 1,
       "of": 30,
       "color": "green"
      }
     },
-    "score": 93,
+    "score": 94,
     "grade": "A",
     "color": "green",
     "best": "ast",
-    "note": "GSW gives up the 1st-most assists to forwards (10.0 a game, 31 games)."
+    "note": "GSW gives up the 1st-most assists to forwards (10.1 a game, 32 games)."
    },
    "injury": {
     "status": "Out",
@@ -5018,37 +4708,37 @@
    "opponent_logo": "img/teams/GSW.png",
    "matchup": {
     "notes": {
-     "pts": "GSW gives up the 3rd-most points to forwards (47.2 a game, 31 games).",
-     "reb": "GSW gives up the 5th-most rebounds to forwards (18.9 a game, 31 games).",
-     "ast": "GSW gives up the 1st-most assists to forwards (10.0 a game, 31 games)."
+     "pts": "GSW gives up the 2nd-most points to forwards (47.6 a game, 32 games).",
+     "reb": "GSW gives up the 5th-most rebounds to forwards (19.2 a game, 32 games).",
+     "ast": "GSW gives up the 1st-most assists to forwards (10.1 a game, 32 games)."
     },
     "group": "F",
-    "games": 31,
+    "games": 32,
     "stats": {
      "pts": {
-      "value": 47.2,
-      "rank": 3,
+      "value": 47.6,
+      "rank": 2,
       "of": 30,
       "color": "green"
      },
      "reb": {
-      "value": 18.9,
+      "value": 19.2,
       "rank": 5,
       "of": 30,
       "color": "green"
      },
      "ast": {
-      "value": 10.0,
+      "value": 10.1,
       "rank": 1,
       "of": 30,
       "color": "green"
      }
     },
-    "score": 93,
+    "score": 94,
     "grade": "A",
     "color": "green",
     "best": "ast",
-    "note": "GSW gives up the 1st-most assists to forwards (10.0 a game, 31 games)."
+    "note": "GSW gives up the 1st-most assists to forwards (10.1 a game, 32 games)."
    },
    "injury": null,
    "status_note": null,
@@ -5094,7 +4784,7 @@
   }
  ],
  "warnings": [
-  "...and 15 more 'geocode' problems (same cause is likely)",
+  "...and 21 more 'geocode' problems (same cause is likely)",
   "Coordinates unavailable for Celina, TN (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Celina%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Tennessee%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Coordinates unavailable for Havre De Grace, MD (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Havre+De+Grace%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Maryland%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)"
  ],
