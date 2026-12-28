@@ -69,15 +69,111 @@ def load_lists() -> dict:
 
 
 @lru_cache(maxsize=None)
-def _fetch(player_id: int):
+def _raw(player_id: int):
     from .sources import espn
     try:
-        return parse_totals(espn._get(f"{espn.WEB}/athletes/{player_id}/stats"))
+        return espn._get(f"{espn.WEB}/athletes/{player_id}/stats")
     except NotFound:
         return None
     except Exception as exc:  # a failed lookup must never break the build; the flag just doesn't show
         log.warning("career totals failed for %s: %s", player_id, exc)
         return None
+
+
+def _fetch(player_id: int):
+    data = _raw(player_id)
+    return parse_totals(data) if data else None
+
+
+def parse_team_totals(data: dict) -> dict:
+    """ESPN athlete stats JSON -> {team abbreviation: {stat: regular-season total with that team}}, from the season rows."""
+    from .sources import espn
+    out: dict = {}
+    teams = {t["id"]: t for t in data.get("teams", {}).values()}
+    for cat in data.get("categories", []):
+        name = cat.get("name")
+        cols = {"totals": (("pts", "PTS"), ("fgm", "FG"), ("ast", "AST"), ("reb", "REB"), ("stl", "STL"), ("blk", "BLK"),
+                           ("tpm", "3PT"), ("ftm", "FT")),
+                "averages": (("gp", "GP"),), "miscellaneous": (("td3", "TD3"),)}.get(name)
+        if not cols:
+            continue
+        labels = cat.get("labels", [])
+        for row in cat.get("statistics", []):
+            t = teams.get(str(row.get("teamId")))
+            tid = espn.team_id(t["abbreviation"]) if t else None
+            if not tid:
+                continue
+            vals = dict(zip(labels, row.get("stats", [])))
+            acc = out.setdefault(espn.abbr(tid), {})
+            for key, col in cols:
+                try:
+                    acc[key] = acc.get(key, 0) + _num(vals[col])
+                except (KeyError, ValueError):
+                    pass
+    return out
+
+
+def team_totals(player_id: int, team: str):
+    data = _raw(int(player_id))
+    return parse_team_totals(data).get(team) if data else None
+
+
+FRANCHISE_PATH = config.ROOT / "config" / "franchise.yaml"
+FRANCHISE_MIN_RANK = 10
+FRANCHISE_MIN_LIST = {"td3": 10}   # a 'top 10' of players with 2 or 3 triple-doubles is not worth a flag
+
+
+def load_franchise() -> dict:
+    try:
+        return yaml.safe_load(FRANCHISE_PATH.read_text()) or {}
+    except (OSError, yaml.YAMLError):
+        return {}
+
+
+def franchise_tags(name: str, team: str, team_nick: str, franchise: dict, skip: set | None = None, fetch=team_totals,
+                   player_id: int | None = None, alltime: dict | None = None) -> list[dict]:
+    """Closing in on a franchise career record or a spot on a franchise top-10 list (max 1 tag)."""
+    lists = (franchise.get("teams") or {}).get(team)
+    if not lists or player_id is None:
+        return []
+    labels, src0, me, out = franchise.get("labels", {}), franchise["_source"], norm_name(name), []
+    mine = fetch(player_id, team)
+    if not mine:
+        return []
+    for stat, rows0 in lists.items():
+        if stat in (skip or ()) or stat not in mine or not rows0:
+            continue
+        label = labels.get(stat, stat)
+        have, need_cap = mine[stat], REACH.get(stat, 0)
+        rows = sorted(({"name": r["name"], "key": norm_name(r["name"]),
+                        "total": (fetch(r["espn_id"], team) or {}).get(stat, r["total"]) if r.get("espn_id") else r["total"]}
+                       for r in rows0), key=lambda r: -r["total"])
+        others = [r for r in rows if r["key"] != me]
+        ahead = [r for r in others if r["total"] >= have]
+        spec = {"label": label, "short": ((alltime or {}).get(stat) or {}).get("short", label)}
+        if not ahead:
+            continue                       # already the franchise leader
+        nxt = ahead[-1]
+        rank_if = len([r for r in others if r["total"] > nxt["total"]]) + 1
+        needed = nxt["total"] - have + 1
+        if needed > need_cap or rank_if > min(len(rows), FRANCHISE_MIN_RANK) or nxt["total"] < FRANCHISE_MIN_LIST.get(stat, 0):
+            continue
+        if rank_if == 1:
+            head = (f"Needs {amount(stat, needed, spec)} to pass {nxt['name']} and become the {team_nick} all-time "
+                    f"leader in {label}.")
+            score = 55
+        else:
+            head = f"Needs {amount(stat, needed, spec)} to pass {nxt['name']} for {ordinal(rank_if)} on the {team_nick} all-time {label} list."
+            score = 40 - 2 * rank_if
+        out.append({"category": "Milestone", "kind": "franchise", "stat": stat, "confidence": "high", "headline": head,
+                    "needed": needed, "current": have,
+                    "detail": f"{name} has {have:,} regular-season {label} with the {team_nick}; {nxt['name']} has "
+                              f"{nxt['total']:,}. His total is through the last finished game; the list is Basketball-Reference's "
+                              f"franchise leaders (checked {src0['checked']}).",
+                    "sources": [{"label": src0["label"], "url": f"https://www.basketball-reference.com/teams/"},
+                                {"label": "ESPN career totals", "url": "https://www.espn.com/nba/"}],
+                    "_score": score})
+    return sorted(out, key=lambda t: -t["_score"])[:1]
 
 
 def totals(player_id: int):
@@ -264,3 +360,14 @@ def recap(today: str | None = None) -> int:
     except Exception as exc:
         log.warning("milestone recap failed: %s", exc)
         return 0
+
+
+def add_events(new: list[dict], today: str) -> None:
+    """Add events found during the build (streaks) to the 'just hit' list. Never raises."""
+    import json
+    try:
+        old = json.loads(RECENT.read_text()).get("events", []) if RECENT.exists() else []
+        config.OUT.mkdir(parents=True, exist_ok=True)
+        RECENT.write_text(json.dumps({"updated": today, "events": merge_recent(old, new, today)}, indent=1))
+    except Exception as exc:
+        log.warning("could not save streak events: %s", exc)

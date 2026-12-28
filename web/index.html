@@ -694,7 +694,10 @@ function holidayFlag(g){
 }
 function milestoneFlag(g){
   const src=(g.sources||[]).length?`<div class="src">Source: ${g.sources.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>`).join(", ")}</div>`:"";
-  return `<div class="flag Milestone"><div class="top"><span class="kind">${icon("Milestone")}Milestone \u00b7 ${g.kind==="rank"?"All-time list":"Round number"}</span></div><div class="togo"><div class="big"><b>${g.needed}</b><span>to go</span></div><div class="meter" role="img" aria-label="${g.needed} to go">${Array.from({length:Math.min(g.needed,16)},()=>"<i></i>").join("")}${g.needed>16?"<em>\u2026</em>":""}<span class="ends">${g.current.toLocaleString()} now</span></div></div><p><b>${esc(g.headline)}</b></p><p class="sub">${esc(g.detail)}</p>${src}</div>`;
+  const ML={rank:"All-time list",franchise:"Franchise record",streak:"Streak"}[g.kind]||"Round number";
+  const big=g.kind==="streak"?`<div class="togo"><div class="big"><b>${g.current}</b><span>in a row</span></div>${g.needed!=null?`<div class="meter" role="img" aria-label="${g.needed} to tie the record">${Array.from({length:Math.min(g.needed,16)},()=>"<i></i>").join("")}<span class="ends">${g.needed} to tie</span></div>`:""}</div>`
+    :`<div class="togo"><div class="big"><b>${g.needed}</b><span>to go</span></div><div class="meter" role="img" aria-label="${g.needed} to go">${Array.from({length:Math.min(g.needed,16)},()=>"<i></i>").join("")}${g.needed>16?"<em>\u2026</em>":""}<span class="ends">${g.current.toLocaleString()} now</span></div></div>`;
+  return `<div class="flag Milestone"><div class="top"><span class="kind">${icon("Milestone")}Milestone \u00b7 ${ML}</span></div>${big}<p><b>${esc(g.headline)}</b></p><p class="sub">${esc(g.detail)}</p>${src}</div>`;
 }
 function flag(g,e){
   if(g.category==="Milestone") return milestoneFlag(g);
@@ -1022,7 +1025,7 @@ async function homeInfo(){
   try{drawHome(S)}catch(e){}
   try{await drawHits()}catch(e){}
 }
-const STATN={pts:"points",fgm:"field goals",ast:"assists",reb:"rebounds",stl:"steals",blk:"blocks",tpm:"threes",ftm:"free throws",td3:"triple-doubles",gp:"games"};
+const STATN={pts:"points",fgm:"field goals",ast:"assists",reb:"rebounds",stl:"steals",blk:"blocks",tpm:"threes",ftm:"free throws",td3:"triple-doubles",gp:"games",dd:"double-double streak"};
 async function drawHits(){
   const d=await (await fetch("data/milestones.json")).json();
   const cut=new Date(Date.now()-3*864e5).toLocaleDateString("en-CA",{timeZone:"America/New_York"});
