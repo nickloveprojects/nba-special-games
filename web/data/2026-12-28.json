@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated_at": "2026-12-27T19:59:07Z",
+ "generated_at": "2026-12-28T01:50:52Z",
  "season": "2026-27",
  "games": 4,
  "entries": [
@@ -235,7 +235,7 @@
     "notes": {
      "pts": "PHX gives up the 19th-most points to forwards (40.5 a game, 31 games).",
      "reb": "PHX gives up the 20th-most rebounds to forwards (17.0 a game, 31 games).",
-     "ast": "PHX gives up the 12th-most assists to forwards (8.3 a game, 31 games)."
+     "ast": "PHX gives up the 10th-most assists to forwards (8.3 a game, 31 games)."
     },
     "group": "F",
     "games": 31,
@@ -254,16 +254,16 @@
      },
      "ast": {
       "value": 8.3,
-      "rank": 12,
+      "rank": 10,
       "of": 30,
-      "color": "yellow"
+      "color": "green"
      }
     },
-    "score": 45,
+    "score": 47,
     "grade": "C",
     "color": "yellow",
     "best": "ast",
-    "note": "PHX gives up the 12th-most assists to forwards (8.3 a game, 31 games)."
+    "note": "PHX gives up the 10th-most assists to forwards (8.3 a game, 31 games)."
    },
    "injury": null,
    "status_note": null,
@@ -292,7 +292,7 @@
     "games_used": 20,
     "minutes": 26,
     "sims": 1000,
-    "opp_factor": 0.99,
+    "opp_factor": 1.0,
     "locked": false
    }
   },
@@ -521,16 +521,16 @@
    "opponent_logo": "img/teams/NOP.png",
    "matchup": {
     "notes": {
-     "pts": "NOP gives up the 9th-most points to forwards (44.6 a game, 33 games).",
+     "pts": "NOP gives up the 7th-most points to forwards (44.6 a game, 33 games).",
      "reb": "NOP gives up the 1st-most rebounds to forwards (23.0 a game, 33 games).",
-     "ast": "NOP gives up the 9th-most assists to forwards (8.6 a game, 33 games)."
+     "ast": "NOP gives up the 7th-most assists to forwards (8.6 a game, 33 games)."
     },
     "group": "F",
     "games": 33,
     "stats": {
      "pts": {
       "value": 44.6,
-      "rank": 9,
+      "rank": 7,
       "of": 30,
       "color": "green"
      },
@@ -542,12 +542,12 @@
      },
      "ast": {
       "value": 8.6,
-      "rank": 9,
+      "rank": 7,
       "of": 30,
       "color": "green"
      }
     },
-    "score": 82,
+    "score": 86,
     "grade": "A",
     "color": "green",
     "best": "reb",
@@ -772,12 +772,12 @@
    "opponent_logo": "img/teams/CLE.png",
    "matchup": {
     "notes": {
-     "pts": "CLE gives up the 15th-most points to forwards (41.1 a game, 31 games).",
-     "reb": "CLE gives up the 30th-most rebounds to forwards (14.9 a game, 31 games).",
-     "ast": "CLE gives up the 20th-most assists to forwards (7.6 a game, 31 games)."
+     "pts": "CLE gives up the 15th-most points to forwards (41.1 a game, 32 games).",
+     "reb": "CLE gives up the 30th-most rebounds to forwards (15.1 a game, 32 games).",
+     "ast": "CLE gives up the 22nd-most assists to forwards (7.5 a game, 32 games)."
     },
     "group": "F",
-    "games": 31,
+    "games": 32,
     "stats": {
      "pts": {
       "value": 41.1,
@@ -786,23 +786,23 @@
       "color": "yellow"
      },
      "reb": {
-      "value": 14.9,
+      "value": 15.1,
       "rank": 30,
       "of": 30,
       "color": "red"
      },
      "ast": {
-      "value": 7.6,
-      "rank": 20,
+      "value": 7.5,
+      "rank": 22,
       "of": 30,
-      "color": "yellow"
+      "color": "red"
      }
     },
-    "score": 29,
+    "score": 26,
     "grade": "D",
     "color": "red",
     "best": "pts",
-    "note": "CLE gives up the 15th-most points to forwards (41.1 a game, 31 games)."
+    "note": "CLE gives up the 15th-most points to forwards (41.1 a game, 32 games)."
    },
    "injury": null,
    "status_note": null,
@@ -1060,8 +1060,8 @@
    "opponent_logo": "img/teams/DEN.png",
    "matchup": {
     "notes": {
-     "pts": "DEN gives up the 25th-most points to guards (52.8 a game, 29 games).",
-     "reb": "DEN gives up the 13th-most rebounds to guards (15.4 a game, 29 games).",
+     "pts": "DEN gives up the 24th-most points to guards (52.8 a game, 29 games).",
+     "reb": "DEN gives up the 12th-most rebounds to guards (15.4 a game, 29 games).",
      "ast": "DEN gives up the 8th-most assists to guards (15.8 a game, 29 games)."
     },
     "group": "G",
@@ -1069,13 +1069,13 @@
     "stats": {
      "pts": {
       "value": 52.8,
-      "rank": 25,
+      "rank": 24,
       "of": 30,
       "color": "red"
      },
      "reb": {
       "value": 15.4,
-      "rank": 13,
+      "rank": 12,
       "of": 30,
       "color": "yellow"
      },
@@ -1086,7 +1086,7 @@
       "color": "green"
      }
     },
-    "score": 51,
+    "score": 53,
     "grade": "C",
     "color": "yellow",
     "best": "ast",
@@ -1326,7 +1326,7 @@
    "opponent_logo": "img/teams/MIN.png",
    "matchup": {
     "notes": {
-     "pts": "MIN gives up the 10th-most points to guards (57.2 a game, 32 games).",
+     "pts": "MIN gives up the 11th-most points to guards (57.2 a game, 32 games).",
      "reb": "MIN gives up the 7th-most rebounds to guards (15.8 a game, 32 games).",
      "ast": "MIN gives up the 21st-most assists to guards (14.6 a game, 32 games)."
     },
@@ -1335,9 +1335,9 @@
     "stats": {
      "pts": {
       "value": 57.2,
-      "rank": 10,
+      "rank": 11,
       "of": 30,
-      "color": "green"
+      "color": "yellow"
      },
      "reb": {
       "value": 15.8,
@@ -1352,8 +1352,8 @@
       "color": "red"
      }
     },
-    "score": 60,
-    "grade": "B",
+    "score": 59,
+    "grade": "C",
     "color": "yellow",
     "best": "reb",
     "note": "MIN gives up the 7th-most rebounds to guards (15.8 a game, 32 games)."
@@ -1612,7 +1612,7 @@
    "opponent_logo": "img/teams/MIN.png",
    "matchup": {
     "notes": {
-     "pts": "MIN gives up the 10th-most points to guards (57.2 a game, 32 games).",
+     "pts": "MIN gives up the 11th-most points to guards (57.2 a game, 32 games).",
      "reb": "MIN gives up the 7th-most rebounds to guards (15.8 a game, 32 games).",
      "ast": "MIN gives up the 21st-most assists to guards (14.6 a game, 32 games)."
     },
@@ -1621,9 +1621,9 @@
     "stats": {
      "pts": {
       "value": 57.2,
-      "rank": 10,
+      "rank": 11,
       "of": 30,
-      "color": "green"
+      "color": "yellow"
      },
      "reb": {
       "value": 15.8,
@@ -1638,8 +1638,8 @@
       "color": "red"
      }
     },
-    "score": 60,
-    "grade": "B",
+    "score": 59,
+    "grade": "C",
     "color": "yellow",
     "best": "reb",
     "note": "MIN gives up the 7th-most rebounds to guards (15.8 a game, 32 games)."
@@ -2311,7 +2311,7 @@
    "matchup": {
     "notes": {
      "pts": "MIN gives up the 23rd-most points to centers (13.2 a game, 32 games).",
-     "reb": "MIN gives up the 14th-most rebounds to centers (10.4 a game, 32 games).",
+     "reb": "MIN gives up the 13th-most rebounds to centers (10.4 a game, 32 games).",
      "ast": "MIN gives up the 12th-most assists to centers (3.1 a game, 32 games)."
     },
     "group": "C",
@@ -2325,7 +2325,7 @@
      },
      "reb": {
       "value": 10.4,
-      "rank": 14,
+      "rank": 13,
       "of": 30,
       "color": "yellow"
      },
@@ -2336,7 +2336,7 @@
       "color": "yellow"
      }
     },
-    "score": 47,
+    "score": 48,
     "grade": "C",
     "color": "yellow",
     "best": "ast",
@@ -2795,8 +2795,8 @@
    "opponent_logo": "img/teams/DEN.png",
    "matchup": {
     "notes": {
-     "pts": "DEN gives up the 25th-most points to guards (52.8 a game, 29 games).",
-     "reb": "DEN gives up the 13th-most rebounds to guards (15.4 a game, 29 games).",
+     "pts": "DEN gives up the 24th-most points to guards (52.8 a game, 29 games).",
+     "reb": "DEN gives up the 12th-most rebounds to guards (15.4 a game, 29 games).",
      "ast": "DEN gives up the 8th-most assists to guards (15.8 a game, 29 games)."
     },
     "group": "G",
@@ -2804,13 +2804,13 @@
     "stats": {
      "pts": {
       "value": 52.8,
-      "rank": 25,
+      "rank": 24,
       "of": 30,
       "color": "red"
      },
      "reb": {
       "value": 15.4,
-      "rank": 13,
+      "rank": 12,
       "of": 30,
       "color": "yellow"
      },
@@ -2821,7 +2821,7 @@
       "color": "green"
      }
     },
-    "score": 51,
+    "score": 53,
     "grade": "C",
     "color": "yellow",
     "best": "ast",
@@ -3072,7 +3072,7 @@
    "opponent_logo": "img/teams/MIN.png",
    "matchup": {
     "notes": {
-     "pts": "MIN gives up the 10th-most points to guards (57.2 a game, 32 games).",
+     "pts": "MIN gives up the 11th-most points to guards (57.2 a game, 32 games).",
      "reb": "MIN gives up the 7th-most rebounds to guards (15.8 a game, 32 games).",
      "ast": "MIN gives up the 21st-most assists to guards (14.6 a game, 32 games)."
     },
@@ -3081,9 +3081,9 @@
     "stats": {
      "pts": {
       "value": 57.2,
-      "rank": 10,
+      "rank": 11,
       "of": 30,
-      "color": "green"
+      "color": "yellow"
      },
      "reb": {
       "value": 15.8,
@@ -3098,8 +3098,8 @@
       "color": "red"
      }
     },
-    "score": 60,
-    "grade": "B",
+    "score": 59,
+    "grade": "C",
     "color": "yellow",
     "best": "reb",
     "note": "MIN gives up the 7th-most rebounds to guards (15.8 a game, 32 games)."
@@ -3371,7 +3371,7 @@
    "opponent_logo": "img/teams/PHX.png",
    "matchup": {
     "notes": {
-     "pts": "PHX gives up the 12th-most points to guards (56.6 a game, 31 games).",
+     "pts": "PHX gives up the 13th-most points to guards (56.6 a game, 31 games).",
      "reb": "PHX gives up the 10th-most rebounds to guards (15.7 a game, 31 games).",
      "ast": "PHX gives up the 27th-most assists to guards (14.1 a game, 31 games)."
     },
@@ -3380,7 +3380,7 @@
     "stats": {
      "pts": {
       "value": 56.6,
-      "rank": 12,
+      "rank": 13,
       "of": 30,
       "color": "yellow"
      },
@@ -3397,7 +3397,7 @@
       "color": "red"
      }
     },
-    "score": 47,
+    "score": 46,
     "grade": "C",
     "color": "yellow",
     "best": "reb",
@@ -3920,7 +3920,7 @@
    "opponent_logo": "img/teams/PHX.png",
    "matchup": {
     "notes": {
-     "pts": "PHX gives up the 12th-most points to guards (56.6 a game, 31 games).",
+     "pts": "PHX gives up the 13th-most points to guards (56.6 a game, 31 games).",
      "reb": "PHX gives up the 10th-most rebounds to guards (15.7 a game, 31 games).",
      "ast": "PHX gives up the 27th-most assists to guards (14.1 a game, 31 games)."
     },
@@ -3929,7 +3929,7 @@
     "stats": {
      "pts": {
       "value": 56.6,
-      "rank": 12,
+      "rank": 13,
       "of": 30,
       "color": "yellow"
      },
@@ -3946,7 +3946,7 @@
       "color": "red"
      }
     },
-    "score": 47,
+    "score": 46,
     "grade": "C",
     "color": "yellow",
     "best": "reb",
@@ -4504,15 +4504,15 @@
     "games_used": 20,
     "minutes": 23,
     "sims": 1000,
-    "opp_factor": 1.02,
+    "opp_factor": 1.03,
     "locked": false
    }
   }
  ],
  "warnings": [
-  "...and 2 more 'geocode' problems (same cause is likely)",
+  "...and 15 more 'geocode' problems (same cause is likely)",
   "Coordinates unavailable for Celina, TN (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Celina%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Tennessee%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
-  "Coordinates unavailable for Madrid, Spain (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Madrid%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP17+%3Fr+.+%3Fr+rdfs%3Alabel+%22Spain%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)"
+  "Coordinates unavailable for Havre De Grace, MD (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Havre+De+Grace%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Maryland%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)"
  ],
  "matchups": [
   {
