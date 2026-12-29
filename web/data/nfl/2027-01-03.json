@@ -1,0 +1,7591 @@
+{
+ "date": "2027-01-03",
+ "sport": "nfl",
+ "week": 17,
+ "games": 12,
+ "entries": [
+  {
+   "player_id": 4259545,
+   "name": "D'Andre Swift",
+   "team": "CHI",
+   "team_name": "Bears",
+   "team_color": "#0b1c3a",
+   "team_alt": "#e64100",
+   "opponent": "DET",
+   "opponent_name": "Lions",
+   "opponent_color": "#0076b6",
+   "position": "RB",
+   "jersey": "4",
+   "home_away": "home",
+   "game_id": "401873169",
+   "game_kind": "Regular season",
+   "tip": "4:25 PM ET",
+   "tip_utc": "2027-01-03T21:25:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 44,
+    "wind": 11,
+    "gust": 26,
+    "rain": 10
+   },
+   "weather_text": "44\u00b0F, wind 11 mph",
+   "arena": "Soldier Field",
+   "location": "Chicago, IL",
+   "local_team": null,
+   "categories": [
+    "Revenge"
+   ],
+   "summary": "Faces the Lions, who traded him.",
+   "score": 5.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4259545",
+   "recent": {
+    "cols": [
+     "ATT",
+     "YDS",
+     "TD",
+     "REC",
+     "REC YDS"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 47.8 rush yds, 1 TD, 3 rec",
+     "games": [
+      {
+       "date": "2026-12-25",
+       "home": true,
+       "opp": "GB",
+       "result": "W",
+       "cells": [
+        "19",
+        "63",
+        "2",
+        "2",
+        "17"
+       ]
+      },
+      {
+       "date": "2026-12-19",
+       "home": false,
+       "opp": "BUF",
+       "result": "L",
+       "cells": [
+        "9",
+        "25",
+        "1",
+        "4",
+        "40"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": true,
+       "opp": "JAX",
+       "result": "W",
+       "cells": [
+        "12",
+        "35",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-26",
+       "home": false,
+       "opp": "DET",
+       "result": "W",
+       "cells": [
+        "9",
+        "65",
+        "1",
+        "7",
+        "97"
+       ]
+      },
+      {
+       "date": "2026-11-22",
+       "home": true,
+       "opp": "NO",
+       "result": "W",
+       "cells": [
+        "13",
+        "51",
+        "1",
+        "2",
+        "8"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "DET",
+     "n": 5,
+     "text": "avg 45.4 rush yds, 0.4 TD, 3.2 rec",
+     "games": [
+      {
+       "date": "2026-11-26",
+       "home": false,
+       "opp": "DET",
+       "result": "W",
+       "cells": [
+        "9",
+        "65",
+        "1",
+        "7",
+        "97"
+       ]
+      },
+      {
+       "date": "2026-01-04",
+       "home": true,
+       "opp": "DET",
+       "result": "L",
+       "cells": [
+        "10",
+        "40",
+        "0",
+        "1",
+        "8"
+       ]
+      },
+      {
+       "date": "2025-09-14",
+       "home": false,
+       "opp": "DET",
+       "result": "L",
+       "cells": [
+        "12",
+        "63",
+        "1",
+        "3",
+        "6"
+       ]
+      },
+      {
+       "date": "2024-12-22",
+       "home": true,
+       "opp": "DET",
+       "result": "L",
+       "cells": [
+        "9",
+        "20",
+        "0",
+        "3",
+        "33"
+       ]
+      },
+      {
+       "date": "2024-11-28",
+       "home": false,
+       "opp": "DET",
+       "result": "L",
+       "cells": [
+        "11",
+        "39",
+        "0",
+        "2",
+        "35"
+       ]
+      }
+     ],
+     "note": "No games vs DET in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rush_yds": "DET gives up the 28th-most rushing yards to running backs (65.3 a game, 15 games).",
+     "rec_yds": "DET gives up the 5th-most receiving yards to running backs (36.6 a game, 15 games)."
+    },
+    "group": "RB",
+    "games": 15,
+    "stats": {
+     "rush_yds": {
+      "value": 65.3,
+      "rank": 28,
+      "of": 32,
+      "color": "red"
+     },
+     "rec_yds": {
+      "value": 36.6,
+      "rank": 5,
+      "of": 32,
+      "color": "green"
+     }
+    },
+    "labels": {
+     "rush_yds": "RUSH YDS",
+     "rec_yds": "REC YDS"
+    },
+    "score": 50,
+    "grade": "C",
+    "color": "yellow",
+    "best": "rec_yds",
+    "note": "DET gives up the 5th-most receiving yards to running backs (36.6 a game, 15 games)."
+   },
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rush yds",
+      "proj": 46,
+      "lo": 17,
+      "hi": 67
+     },
+     {
+      "label": "Rec",
+      "proj": 2.7,
+      "lo": 0.0,
+      "hi": 6.6
+     },
+     {
+      "label": "Rec yds",
+      "proj": 25,
+      "lo": 0,
+      "hi": 111
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 0.97,
+    "opp_factor": 0.87,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "trade",
+     "confidence": "high",
+     "headline": "Traded by the Lions.",
+     "detail": "Played for the Lions from 2020 to 2022 (40 games).",
+     "how_left": "Traded RB D'Andre Swift and a seventh-round number 249th draft pick to Philadelphia in exchange for a 2025 fourth-round pick and a seventh-round number 219th pick in this year's draft. (Apr 29, 2023)",
+     "sources": [
+      {
+       "label": "ESPN transactions",
+       "url": "https://www.espn.com/nfl/transactions"
+      }
+     ],
+     "when": "2023-04-29"
+    }
+   ],
+   "headshot": "img/nfl/players/4259545.png",
+   "team_logo": "img/nfl/teams/CHI.png",
+   "opponent_logo": "img/nfl/teams/DET.png"
+  },
+  {
+   "player_id": 2971281,
+   "name": "Pharaoh Brown",
+   "team": "IND",
+   "team_name": "Colts",
+   "team_color": "#003b75",
+   "team_alt": "#ffffff",
+   "opponent": "CLE",
+   "opponent_name": "Browns",
+   "opponent_color": "#472a08",
+   "position": "TE",
+   "jersey": "49",
+   "home_away": "away",
+   "game_id": "401873162",
+   "game_kind": "Regular season",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2027-01-03T18:00:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 40,
+    "wind": 5,
+    "gust": 8,
+    "rain": 1
+   },
+   "weather_text": "40\u00b0F, wind 5 mph",
+   "arena": "Huntington Bank Field",
+   "location": "Cleveland, OH",
+   "local_team": null,
+   "categories": [
+    "Revenge",
+    "Hometown"
+   ],
+   "summary": "Hometown game.",
+   "score": 5.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/2971281",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 0 rec, 0 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-12-26",
+       "home": true,
+       "opp": "CIN",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-20",
+       "home": false,
+       "opp": "TEN",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "PHI",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-29",
+       "home": true,
+       "opp": "NYG",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-19",
+       "home": false,
+       "opp": "HOU",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "CLE",
+     "n": 2,
+     "text": "avg 1 rec, 10.5 yds, 0.5 TD",
+     "games": [
+      {
+       "date": "2021-09-19",
+       "home": false,
+       "opp": "CLE",
+       "result": "L",
+       "cells": [
+        "0",
+        "1",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2020-11-15",
+       "home": false,
+       "opp": "CLE",
+       "result": "L",
+       "cells": [
+        "2",
+        "2",
+        "21",
+        "1"
+       ]
+      }
+     ],
+     "note": "No games vs CLE in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "CLE gives up the 16th-most receiving yards to tight ends (50.8 a game, 15 games).",
+     "rec": "CLE gives up the 13th-most catches to tight ends (4.9 a game, 15 games)."
+    },
+    "group": "TE",
+    "games": 15,
+    "stats": {
+     "rec_yds": {
+      "value": 50.8,
+      "rank": 16,
+      "of": 32,
+      "color": "yellow"
+     },
+     "rec": {
+      "value": 4.9,
+      "rank": 13,
+      "of": 32,
+      "color": "yellow"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 56,
+    "grade": "C",
+    "color": "yellow",
+    "best": "rec",
+    "note": "CLE gives up the 13th-most catches to tight ends (4.9 a game, 15 games)."
+   },
+   "career": [
+    {
+     "label": "Hometown games",
+     "text": " In his hometown area: 13 times (avg 0.4 rec, 3.9 yds, 0.1 TD).",
+     "scope": "since 2019"
+    }
+   ],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "birthplace",
+     "confidence": "high",
+     "headline": "Hometown game.",
+     "detail": "Born in Lyndhurst, OH, about 11 miles from the stadium.",
+     "sources": [
+      {
+       "label": "Wikidata",
+       "url": "https://www.wikidata.org/wiki/Q2372606"
+      }
+     ]
+    },
+    {
+     "category": "Revenge",
+     "kind": "unknown",
+     "confidence": "low",
+     "headline": "Former Browns player.",
+     "detail": "Played for the Browns from 2019 to 2022 (21 games).",
+     "how_left": "Played for the Browns from 2019 to 2022 (21 games). No trade or release is in ESPN's log, so how he left is not confirmed.",
+     "sources": [],
+     "when": "2022"
+    }
+   ],
+   "headshot": "img/nfl/players/2971281.png",
+   "team_logo": "img/nfl/teams/IND.png",
+   "opponent_logo": "img/nfl/teams/CLE.png"
+  },
+  {
+   "player_id": 4035537,
+   "name": "Kene Nwangwu",
+   "team": "NYJ",
+   "team_name": "Jets",
+   "team_color": "#115740",
+   "team_alt": "#ffffff",
+   "opponent": "MIN",
+   "opponent_name": "Vikings",
+   "opponent_color": "#4f2683",
+   "position": "RB",
+   "jersey": "3",
+   "home_away": "home",
+   "game_id": "401873163",
+   "game_kind": "Regular season",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2027-01-03T18:00:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 40,
+    "wind": 14,
+    "gust": 22,
+    "rain": 3
+   },
+   "weather_text": "40\u00b0F, wind 14 mph",
+   "arena": "MetLife Stadium",
+   "location": "East Rutherford, NJ",
+   "local_team": null,
+   "categories": [
+    "Revenge"
+   ],
+   "summary": "Faces the Vikings, who released him.",
+   "score": 4.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4035537",
+   "recent": {
+    "cols": [
+     "ATT",
+     "YDS",
+     "TD",
+     "REC",
+     "REC YDS"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 0 rush yds, 0 TD, 0 rec",
+     "games": [
+      {
+       "date": "2026-12-27",
+       "home": true,
+       "opp": "NE",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-20",
+       "home": false,
+       "opp": "ARI",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": true,
+       "opp": "DEN",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-29",
+       "home": false,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-22",
+       "home": false,
+       "opp": "LAC",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "MIN",
+     "n": 0,
+     "text": "",
+     "games": [],
+     "note": "No games vs MIN in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rush_yds": "MIN gives up the 12th-most rushing yards to running backs (96.5 a game, 15 games).",
+     "rec_yds": "MIN gives up the 28th-most receiving yards to running backs (24 a game, 15 games)."
+    },
+    "group": "RB",
+    "games": 15,
+    "stats": {
+     "rush_yds": {
+      "value": 96.5,
+      "rank": 12,
+      "of": 32,
+      "color": "yellow"
+     },
+     "rec_yds": {
+      "value": 24.0,
+      "rank": 28,
+      "of": 32,
+      "color": "red"
+     }
+    },
+    "labels": {
+     "rush_yds": "RUSH YDS",
+     "rec_yds": "REC YDS"
+    },
+    "score": 39,
+    "grade": "D",
+    "color": "yellow",
+    "best": "rush_yds",
+    "note": "MIN gives up the 12th-most rushing yards to running backs (96.5 a game, 15 games)."
+   },
+   "career": [],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "waived",
+     "confidence": "high",
+     "headline": "Released by the Vikings.",
+     "detail": "Played for the Vikings from 2021 to 2023 (34 games).",
+     "how_left": "Waived RB Kene Nwangwu. (Aug 27, 2024)",
+     "sources": [
+      {
+       "label": "ESPN transactions",
+       "url": "https://www.espn.com/nfl/transactions"
+      }
+     ],
+     "when": "2024-08-27"
+    }
+   ],
+   "headshot": "img/nfl/players/4035537.png",
+   "team_logo": "img/nfl/teams/NYJ.png",
+   "opponent_logo": "img/nfl/teams/MIN.png"
+  },
+  {
+   "player_id": 3039707,
+   "name": "Mitchell Trubisky",
+   "team": "TEN",
+   "team_name": "Titans",
+   "team_color": "#4495d2",
+   "team_alt": "#001532",
+   "opponent": "PIT",
+   "opponent_name": "Steelers",
+   "opponent_color": "#000000",
+   "position": "QB",
+   "jersey": "10",
+   "home_away": "home",
+   "game_id": "401873166",
+   "game_kind": "Regular season",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2027-01-03T18:00:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 56,
+    "wind": 4,
+    "gust": 13,
+    "rain": 2
+   },
+   "weather_text": "56\u00b0F, wind 4 mph",
+   "arena": "Nissan Stadium",
+   "location": "Nashville, TN",
+   "local_team": null,
+   "categories": [
+    "Revenge"
+   ],
+   "summary": "Faces the Steelers, who released him.",
+   "score": 4.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/3039707",
+   "recent": {
+    "cols": [
+     "C/ATT",
+     "YDS",
+     "TD",
+     "INT",
+     "RUSH"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 62.6 pass yds, 0.8 TD, 0 INT",
+     "games": [
+      {
+       "date": "2026-01-04",
+       "home": true,
+       "opp": "NYJ",
+       "result": "W",
+       "cells": [
+        "22/29",
+        "259",
+        "4",
+        "0",
+        "5"
+       ]
+      },
+      {
+       "date": "2025-11-09",
+       "home": false,
+       "opp": "MIA",
+       "result": "L",
+       "cells": [
+        "0/0",
+        "0",
+        "0",
+        "0",
+        "4"
+       ]
+      },
+      {
+       "date": "2025-10-26",
+       "home": false,
+       "opp": "CAR",
+       "result": "W",
+       "cells": [
+        "2/4",
+        "22",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2025-09-14",
+       "home": false,
+       "opp": "NYJ",
+       "result": "W",
+       "cells": [
+        "1/2",
+        "32",
+        "0",
+        "0",
+        "-3"
+       ]
+      },
+      {
+       "date": "2025-01-12",
+       "home": true,
+       "opp": "DEN",
+       "result": "W",
+       "cells": [
+        "0/0",
+        "0",
+        "0",
+        "0",
+        "-3"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "PIT",
+     "n": 0,
+     "text": "",
+     "games": [],
+     "note": "No games vs PIT in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "pass_yds": "PIT gives up the 30th-most passing yards to quarterbacks (161.4 a game, 15 games).",
+     "pass_td": "PIT gives up the 26th-most passing touchdowns to quarterbacks (0.9 a game, 15 games)."
+    },
+    "group": "QB",
+    "games": 15,
+    "stats": {
+     "pass_yds": {
+      "value": 161.4,
+      "rank": 30,
+      "of": 32,
+      "color": "red"
+     },
+     "pass_td": {
+      "value": 0.9,
+      "rank": 26,
+      "of": 32,
+      "color": "red"
+     }
+    },
+    "labels": {
+     "pass_yds": "PASS YDS",
+     "pass_td": "PASS TD"
+    },
+    "score": 13,
+    "grade": "F",
+    "color": "red",
+    "best": "pass_td",
+    "note": "PIT gives up the 26th-most passing touchdowns to quarterbacks (0.9 a game, 15 games)."
+   },
+   "career": [],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "waived",
+     "confidence": "high",
+     "headline": "Released by the Steelers.",
+     "detail": "Played for the Steelers from 2022 to 2023 (12 games).",
+     "how_left": "Released QB Mitchell Trubisky. (Feb 13, 2024)",
+     "sources": [
+      {
+       "label": "ESPN transactions",
+       "url": "https://www.espn.com/nfl/transactions"
+      }
+     ],
+     "when": "2024-02-13"
+    }
+   ],
+   "headshot": "img/nfl/players/3039707.png",
+   "team_logo": "img/nfl/teams/TEN.png",
+   "opponent_logo": "img/nfl/teams/PIT.png"
+  },
+  {
+   "player_id": 3054850,
+   "name": "Alvin Kamara",
+   "team": "NO",
+   "team_name": "Saints",
+   "team_color": "#d3bc8d",
+   "team_alt": "#000000",
+   "opponent": "ATL",
+   "opponent_name": "Falcons",
+   "opponent_color": "#a71930",
+   "position": "RB",
+   "jersey": "41",
+   "home_away": "away",
+   "game_id": "401873164",
+   "game_kind": "Regular season",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2027-01-03T18:00:00+00:00",
+   "weather": {
+    "indoor": true,
+    "roof": "retractable"
+   },
+   "weather_text": "Retractable roof, open or closed unknown: not adjusted",
+   "arena": "Mercedes-Benz Stadium",
+   "location": "Atlanta, GA",
+   "local_team": null,
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Hometown game.",
+   "score": 3.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/3054850",
+   "recent": {
+    "cols": [
+     "ATT",
+     "YDS",
+     "TD",
+     "REC",
+     "REC YDS"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 2.4 rush yds, 0.2 TD, 1 rec",
+     "games": [
+      {
+       "date": "2026-12-27",
+       "home": true,
+       "opp": "ARI",
+       "result": "W",
+       "cells": [
+        "2",
+        "9",
+        "1",
+        "1",
+        "24"
+       ]
+      },
+      {
+       "date": "2026-12-20",
+       "home": false,
+       "opp": "TB",
+       "result": "W",
+       "cells": [
+        "4",
+        "6",
+        "0",
+        "1",
+        "3"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "CAR",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "1",
+        "5"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": true,
+       "opp": "GB",
+       "result": "L",
+       "cells": [
+        "1",
+        "-3",
+        "0",
+        "1",
+        "8"
+       ]
+      },
+      {
+       "date": "2026-11-29",
+       "home": false,
+       "opp": "CIN",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "1",
+        "13"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "ATL",
+     "n": 5,
+     "text": "avg 47 rush yds, 0.6 TD, 4.6 rec",
+     "games": [
+      {
+       "date": "2026-10-05",
+       "home": true,
+       "opp": "ATL",
+       "result": "L",
+       "cells": [
+        "7",
+        "23",
+        "2",
+        "5",
+        "35"
+       ]
+      },
+      {
+       "date": "2025-11-23",
+       "home": true,
+       "opp": "ATL",
+       "result": "L",
+       "cells": [
+        "3",
+        "11",
+        "0",
+        "2",
+        "4"
+       ]
+      },
+      {
+       "date": "2024-11-10",
+       "home": true,
+       "opp": "ATL",
+       "result": "W",
+       "cells": [
+        "17",
+        "55",
+        "0",
+        "5",
+        "54"
+       ]
+      },
+      {
+       "date": "2024-09-29",
+       "home": false,
+       "opp": "ATL",
+       "result": "L",
+       "cells": [
+        "19",
+        "77",
+        "1",
+        "7",
+        "42"
+       ]
+      },
+      {
+       "date": "2023-11-26",
+       "home": false,
+       "opp": "ATL",
+       "result": "L",
+       "cells": [
+        "15",
+        "69",
+        "0",
+        "4",
+        "50"
+       ]
+      }
+     ],
+     "note": "No games vs ATL in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rush_yds": "ATL gives up the 12th-most rushing yards to running backs (96.5 a game, 15 games).",
+     "rec_yds": "ATL gives up the 3rd-most receiving yards to running backs (37.4 a game, 15 games)."
+    },
+    "group": "RB",
+    "games": 15,
+    "stats": {
+     "rush_yds": {
+      "value": 96.5,
+      "rank": 12,
+      "of": 32,
+      "color": "yellow"
+     },
+     "rec_yds": {
+      "value": 37.4,
+      "rank": 3,
+      "of": 32,
+      "color": "green"
+     }
+    },
+    "labels": {
+     "rush_yds": "RUSH YDS",
+     "rec_yds": "REC YDS"
+    },
+    "score": 79,
+    "grade": "B",
+    "color": "green",
+    "best": "rec_yds",
+    "note": "ATL gives up the 3rd-most receiving yards to running backs (37.4 a game, 15 games)."
+   },
+   "career": [
+    {
+     "label": "Hometown games",
+     "text": " In his hometown area: 6 times (avg 80 rush yds, 0.3 TD, 3.7 rec).",
+     "scope": "since 2019"
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rush yds",
+      "proj": 9,
+      "lo": 0,
+      "hi": 52
+     },
+     {
+      "label": "Rec",
+      "proj": 1.8,
+      "lo": 1.0,
+      "hi": 3.1
+     },
+     {
+      "label": "Rec yds",
+      "proj": 16,
+      "lo": 0,
+      "hi": 43
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 1.05,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "birthplace",
+     "confidence": "high",
+     "headline": "Hometown game.",
+     "detail": "Born in Norcross, GA, about 17 miles from the stadium.",
+     "sources": [
+      {
+       "label": "Wikidata",
+       "url": "https://www.wikidata.org/wiki/Q2581974"
+      }
+     ]
+    }
+   ],
+   "headshot": "img/nfl/players/3054850.png",
+   "team_logo": "img/nfl/teams/NO.png",
+   "opponent_logo": "img/nfl/teams/ATL.png"
+  },
+  {
+   "player_id": 4887558,
+   "name": "Emanuel Wilson",
+   "team": "SEA",
+   "team_name": "Seahawks",
+   "team_color": "#002a5c",
+   "team_alt": "#69be28",
+   "opponent": "CAR",
+   "opponent_name": "Panthers",
+   "opponent_color": "#0085ca",
+   "position": "RB",
+   "jersey": "23",
+   "home_away": "away",
+   "game_id": "401873167",
+   "game_kind": "Regular season",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2027-01-03T18:00:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 50,
+    "wind": 4,
+    "gust": 4,
+    "rain": 0
+   },
+   "weather_text": "50\u00b0F, wind 4 mph",
+   "arena": "Bank of America Stadium",
+   "location": "Charlotte, NC",
+   "local_team": null,
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Hometown game.",
+   "score": 3.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4887558",
+   "recent": {
+    "cols": [
+     "ATT",
+     "YDS",
+     "TD",
+     "REC",
+     "REC YDS"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 64.2 rush yds, 0 TD, 1.2 rec",
+     "games": [
+      {
+       "date": "2026-12-25",
+       "home": true,
+       "opp": "LAR",
+       "result": "W",
+       "cells": [
+        "24",
+        "113",
+        "0",
+        "2",
+        "6"
+       ]
+      },
+      {
+       "date": "2026-12-19",
+       "home": false,
+       "opp": "PHI",
+       "result": "W",
+       "cells": [
+        "9",
+        "49",
+        "0",
+        "3",
+        "37"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": true,
+       "opp": "NYG",
+       "result": "W",
+       "cells": [
+        "10",
+        "72",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-07",
+       "home": true,
+       "opp": "DAL",
+       "result": "W",
+       "cells": [
+        "14",
+        "87",
+        "0",
+        "1",
+        "15"
+       ]
+      },
+      {
+       "date": "2026-11-02",
+       "home": true,
+       "opp": "CHI",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "CAR",
+     "n": 1,
+     "text": "avg 16 rush yds, 0 TD, 1 rec",
+     "games": [
+      {
+       "date": "2025-11-02",
+       "home": true,
+       "opp": "CAR",
+       "result": "L",
+       "cells": [
+        "6",
+        "16",
+        "0",
+        "1",
+        "1"
+       ]
+      }
+     ],
+     "note": "No games vs CAR in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rush_yds": "CAR gives up the 17th-most rushing yards to running backs (91.6 a game, 15 games).",
+     "rec_yds": "CAR gives up the 15th-most receiving yards to running backs (28.8 a game, 15 games)."
+    },
+    "group": "RB",
+    "games": 15,
+    "stats": {
+     "rush_yds": {
+      "value": 91.6,
+      "rank": 17,
+      "of": 32,
+      "color": "yellow"
+     },
+     "rec_yds": {
+      "value": 28.8,
+      "rank": 15,
+      "of": 32,
+      "color": "yellow"
+     }
+    },
+    "labels": {
+     "rush_yds": "RUSH YDS",
+     "rec_yds": "REC YDS"
+    },
+    "score": 52,
+    "grade": "C",
+    "color": "yellow",
+    "best": "rec_yds",
+    "note": "CAR gives up the 15th-most receiving yards to running backs (28.8 a game, 15 games)."
+   },
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rush yds",
+      "proj": 68,
+      "lo": 0,
+      "hi": 126
+     },
+     {
+      "label": "Rec",
+      "proj": 1.2,
+      "lo": 0.0,
+      "hi": 3.1
+     },
+     {
+      "label": "Rec yds",
+      "proj": 10,
+      "lo": 0,
+      "hi": 38
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 1.03,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "birthplace",
+     "confidence": "high",
+     "headline": "Hometown game.",
+     "detail": "Born in Charlotte, NC, about 1 mile from the stadium.",
+     "sources": [
+      {
+       "label": "Wikidata",
+       "url": "https://www.wikidata.org/wiki/Q16565"
+      }
+     ]
+    }
+   ],
+   "headshot": "img/nfl/players/4887558.png",
+   "team_logo": "img/nfl/teams/SEA.png",
+   "opponent_logo": "img/nfl/teams/CAR.png"
+  },
+  {
+   "player_id": 4379399,
+   "name": "James Cook III",
+   "team": "BUF",
+   "team_name": "Bills",
+   "team_color": "#00338d",
+   "team_alt": "#d50a0a",
+   "opponent": "MIA",
+   "opponent_name": "Dolphins",
+   "opponent_color": "#008e97",
+   "position": "RB",
+   "jersey": "4",
+   "home_away": "away",
+   "game_id": "401873161",
+   "game_kind": "Regular season",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2027-01-03T18:00:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 74,
+    "wind": 10,
+    "gust": 8,
+    "rain": 2
+   },
+   "weather_text": "74\u00b0F, wind 10 mph",
+   "arena": "Hard Rock Stadium",
+   "location": "Miami Gardens, FL",
+   "local_team": null,
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Hometown game.",
+   "score": 3.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4379399",
+   "recent": {
+    "cols": [
+     "ATT",
+     "YDS",
+     "TD",
+     "REC",
+     "REC YDS"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 87.4 rush yds, 0.8 TD, 2 rec",
+     "games": [
+      {
+       "date": "2026-12-25",
+       "home": false,
+       "opp": "DEN",
+       "result": "W",
+       "cells": [
+        "16",
+        "56",
+        "0",
+        "4",
+        "40"
+       ]
+      },
+      {
+       "date": "2026-12-19",
+       "home": true,
+       "opp": "CHI",
+       "result": "W",
+       "cells": [
+        "20",
+        "115",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "GB",
+       "result": "W",
+       "cells": [
+        "14",
+        "96",
+        "2",
+        "3",
+        "21"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": false,
+       "opp": "NE",
+       "result": "L",
+       "cells": [
+        "15",
+        "53",
+        "1",
+        "2",
+        "10"
+       ]
+      },
+      {
+       "date": "2026-11-26",
+       "home": true,
+       "opp": "KC",
+       "result": "W",
+       "cells": [
+        "32",
+        "117",
+        "1",
+        "1",
+        "8"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "MIA",
+     "n": 5,
+     "text": "avg 74.4 rush yds, 1 TD, 3.2 rec",
+     "games": [
+      {
+       "date": "2026-11-22",
+       "home": true,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "22",
+        "89",
+        "1",
+        "2",
+        "3"
+       ]
+      },
+      {
+       "date": "2025-11-09",
+       "home": false,
+       "opp": "MIA",
+       "result": "L",
+       "cells": [
+        "13",
+        "53",
+        "0",
+        "5",
+        "24"
+       ]
+      },
+      {
+       "date": "2025-09-18",
+       "home": true,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "19",
+        "108",
+        "1",
+        "3",
+        "10"
+       ]
+      },
+      {
+       "date": "2024-11-03",
+       "home": true,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "10",
+        "44",
+        "0",
+        "5",
+        "25"
+       ]
+      },
+      {
+       "date": "2024-09-12",
+       "home": false,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "11",
+        "78",
+        "3",
+        "1",
+        "17"
+       ]
+      }
+     ],
+     "note": "No games vs MIA in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rush_yds": "MIA gives up the 9th-most rushing yards to running backs (99 a game, 15 games).",
+     "rec_yds": "MIA gives up the 7th-most receiving yards to running backs (35.1 a game, 15 games)."
+    },
+    "group": "RB",
+    "games": 15,
+    "stats": {
+     "rush_yds": {
+      "value": 99.0,
+      "rank": 9,
+      "of": 32,
+      "color": "green"
+     },
+     "rec_yds": {
+      "value": 35.1,
+      "rank": 7,
+      "of": 32,
+      "color": "green"
+     }
+    },
+    "labels": {
+     "rush_yds": "RUSH YDS",
+     "rec_yds": "REC YDS"
+    },
+    "score": 77,
+    "grade": "B",
+    "color": "green",
+    "best": "rec_yds",
+    "note": "MIA gives up the 7th-most receiving yards to running backs (35.1 a game, 15 games)."
+   },
+   "career": [
+    {
+     "label": "Hometown games",
+     "text": " In his hometown area: 4 times (avg 42.5 rush yds, 0.7 TD, 3.2 rec).",
+     "scope": "since 2022"
+    }
+   ],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rush yds",
+      "proj": 99,
+      "lo": 45,
+      "hi": 130
+     },
+     {
+      "label": "Rec",
+      "proj": 1.6,
+      "lo": 0.0,
+      "hi": 3.6
+     },
+     {
+      "label": "Rec yds",
+      "proj": 14,
+      "lo": 0,
+      "hi": 42
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 0.97,
+    "opp_factor": 1.07,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "birthplace",
+     "confidence": "high",
+     "headline": "Hometown game.",
+     "detail": "Born in Miami, FL, about 13 miles from the stadium.",
+     "sources": [
+      {
+       "label": "Wikidata",
+       "url": "https://www.wikidata.org/wiki/Q8652"
+      }
+     ]
+    }
+   ],
+   "headshot": "img/nfl/players/4379399.png",
+   "team_logo": "img/nfl/teams/BUF.png",
+   "opponent_logo": "img/nfl/teams/MIA.png"
+  },
+  {
+   "player_id": 14012,
+   "name": "Andy Dalton",
+   "team": "ATL",
+   "team_name": "Falcons",
+   "team_color": "#a71930",
+   "team_alt": "#000000",
+   "opponent": "NO",
+   "opponent_name": "Saints",
+   "opponent_color": "#d3bc8d",
+   "position": "QB",
+   "jersey": "13",
+   "home_away": "home",
+   "game_id": "401873164",
+   "game_kind": "Regular season",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2027-01-03T18:00:00+00:00",
+   "weather": {
+    "indoor": true,
+    "roof": "retractable"
+   },
+   "weather_text": "Retractable roof, open or closed unknown: not adjusted",
+   "arena": "Mercedes-Benz Stadium",
+   "location": "Atlanta, GA",
+   "local_team": null,
+   "categories": [
+    "Revenge"
+   ],
+   "summary": "Faces the Saints, his former team.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/14012",
+   "recent": {
+    "cols": [
+     "C/ATT",
+     "YDS",
+     "TD",
+     "INT",
+     "RUSH"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 162.4 pass yds, 1.2 TD, 0.8 INT",
+     "games": [
+      {
+       "date": "2026-12-20",
+       "home": false,
+       "opp": "WSH",
+       "result": "W",
+       "cells": [
+        "24/37",
+        "309",
+        "3",
+        "1",
+        "-1"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "CLE",
+       "result": "L",
+       "cells": [
+        "23/41",
+        "250",
+        "2",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": true,
+       "opp": "DET",
+       "result": "L",
+       "cells": [
+        "23/40",
+        "253",
+        "1",
+        "2",
+        "3"
+       ]
+      },
+      {
+       "date": "2026-10-04",
+       "home": true,
+       "opp": "LAR",
+       "result": "L",
+       "cells": [
+        "0/0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-09-28",
+       "home": false,
+       "opp": "CHI",
+       "result": "L",
+       "cells": [
+        "0/1",
+        "0",
+        "0",
+        "1",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "NO",
+     "n": 2,
+     "text": "avg 0 pass yds, 0 TD, 0 INT",
+     "games": [
+      {
+       "date": "2024-09-08",
+       "home": false,
+       "opp": "NO",
+       "result": "L",
+       "cells": [
+        "0/1",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2023-09-18",
+       "home": true,
+       "opp": "NO",
+       "result": "L",
+       "cells": [
+        "0/0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs NO in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "pass_yds": "NO gives up the 26th-most passing yards to quarterbacks (175.8 a game, 15 games).",
+     "pass_td": "NO gives up the 14th-most passing touchdowns to quarterbacks (1.3 a game, 15 games)."
+    },
+    "group": "QB",
+    "games": 15,
+    "stats": {
+     "pass_yds": {
+      "value": 175.8,
+      "rank": 26,
+      "of": 32,
+      "color": "red"
+     },
+     "pass_td": {
+      "value": 1.3,
+      "rank": 14,
+      "of": 32,
+      "color": "yellow"
+     }
+    },
+    "labels": {
+     "pass_yds": "PASS YDS",
+     "pass_td": "PASS TD"
+    },
+    "score": 39,
+    "grade": "D",
+    "color": "yellow",
+    "best": "pass_td",
+    "note": "NO gives up the 14th-most passing touchdowns to quarterbacks (1.3 a game, 15 games)."
+   },
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Pass yds",
+      "proj": 257,
+      "lo": 231,
+      "hi": 301
+     },
+     {
+      "label": "Pass TD",
+      "proj": 2.0,
+      "lo": 1.0,
+      "hi": 2.9
+     },
+     {
+      "label": "Rush yds",
+      "proj": 1,
+      "lo": 0,
+      "hi": 5
+     }
+    ],
+    "games_used": 3,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 0.94,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "unknown",
+     "confidence": "low",
+     "headline": "Former Saints player.",
+     "detail": "Played for the Saints in 2022 (14 games).",
+     "how_left": "Played for the Saints in 2022 (14 games). No trade or release is in ESPN's log, so how he left is not confirmed.",
+     "sources": [],
+     "when": "2022"
+    }
+   ],
+   "headshot": "img/nfl/players/14012.png",
+   "team_logo": "img/nfl/teams/ATL.png",
+   "opponent_logo": "img/nfl/teams/NO.png"
+  },
+  {
+   "player_id": 4040774,
+   "name": "Harrison Bryant",
+   "team": "IND",
+   "team_name": "Colts",
+   "team_color": "#003b75",
+   "team_alt": "#ffffff",
+   "opponent": "CLE",
+   "opponent_name": "Browns",
+   "opponent_color": "#472a08",
+   "position": "TE",
+   "jersey": "83",
+   "home_away": "away",
+   "game_id": "401873162",
+   "game_kind": "Regular season",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2027-01-03T18:00:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 40,
+    "wind": 5,
+    "gust": 8,
+    "rain": 1
+   },
+   "weather_text": "40\u00b0F, wind 5 mph",
+   "arena": "Huntington Bank Field",
+   "location": "Cleveland, OH",
+   "local_team": null,
+   "categories": [
+    "Revenge"
+   ],
+   "summary": "Faces the Browns, his former team.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4040774",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 0.6 rec, 4.2 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-12-26",
+       "home": true,
+       "opp": "CIN",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-20",
+       "home": false,
+       "opp": "TEN",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "PHI",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-01-18",
+       "home": false,
+       "opp": "NE",
+       "result": "L",
+       "cells": [
+        "3",
+        "6",
+        "21",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-01-12",
+       "home": false,
+       "opp": "PIT",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "CLE",
+     "n": 1,
+     "text": "avg 2 rec, 21 yds, 0 TD",
+     "games": [
+      {
+       "date": "2024-09-29",
+       "home": true,
+       "opp": "CLE",
+       "result": "W",
+       "cells": [
+        "2",
+        "2",
+        "21",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs CLE in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "CLE gives up the 16th-most receiving yards to tight ends (50.8 a game, 15 games).",
+     "rec": "CLE gives up the 13th-most catches to tight ends (4.9 a game, 15 games)."
+    },
+    "group": "TE",
+    "games": 15,
+    "stats": {
+     "rec_yds": {
+      "value": 50.8,
+      "rank": 16,
+      "of": 32,
+      "color": "yellow"
+     },
+     "rec": {
+      "value": 4.9,
+      "rank": 13,
+      "of": 32,
+      "color": "yellow"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 56,
+    "grade": "C",
+    "color": "yellow",
+    "best": "rec",
+    "note": "CLE gives up the 13th-most catches to tight ends (4.9 a game, 15 games)."
+   },
+   "career": [],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "unknown",
+     "confidence": "low",
+     "headline": "Former Browns player.",
+     "detail": "Played for the Browns from 2020 to 2023 (63 games).",
+     "how_left": "Played for the Browns from 2020 to 2023 (63 games). No trade or release is in ESPN's log, so how he left is not confirmed. His next signing was with the Raiders (Mar 15, 2024).",
+     "sources": [],
+     "when": "2023"
+    }
+   ],
+   "headshot": "img/nfl/players/4040774.png",
+   "team_logo": "img/nfl/teams/IND.png",
+   "opponent_logo": "img/nfl/teams/CLE.png"
+  },
+  {
+   "player_id": 3892775,
+   "name": "Jarrett Stidham",
+   "team": "DEN",
+   "team_name": "Broncos",
+   "team_color": "#0a2343",
+   "team_alt": "#fc4c02",
+   "opponent": "NE",
+   "opponent_name": "Patriots",
+   "opponent_color": "#002a5c",
+   "position": "QB",
+   "jersey": "8",
+   "home_away": "away",
+   "game_id": "401873157",
+   "game_kind": "Regular season",
+   "tip": "8:20 PM ET",
+   "tip_utc": "2027-01-04T01:20:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 29,
+    "wind": 11,
+    "gust": 31,
+    "rain": 2
+   },
+   "weather_text": "29\u00b0F, wind 11 mph",
+   "arena": "Gillette Stadium",
+   "location": "Foxborough, MA",
+   "local_team": null,
+   "categories": [
+    "Revenge"
+   ],
+   "summary": "Faces the Patriots, his former team.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/3892775",
+   "recent": {
+    "cols": [
+     "C/ATT",
+     "YDS",
+     "TD",
+     "INT",
+     "RUSH"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 29.4 pass yds, 0.2 TD, 0.2 INT",
+     "games": [
+      {
+       "date": "2026-12-06",
+       "home": true,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "1/2",
+        "14",
+        "0",
+        "0",
+        "-2"
+       ]
+      },
+      {
+       "date": "2026-01-25",
+       "home": true,
+       "opp": "NE",
+       "result": "L",
+       "cells": [
+        "17/31",
+        "133",
+        "1",
+        "1",
+        "23"
+       ]
+      },
+      {
+       "date": "2025-10-26",
+       "home": true,
+       "opp": "DAL",
+       "result": "W",
+       "cells": [
+        "0/0",
+        "0",
+        "0",
+        "0",
+        "-1"
+       ]
+      },
+      {
+       "date": "2025-01-05",
+       "home": true,
+       "opp": "KC",
+       "result": "W",
+       "cells": [
+        "0/0",
+        "0",
+        "0",
+        "0",
+        "7"
+       ]
+      },
+      {
+       "date": "2024-11-17",
+       "home": true,
+       "opp": "ATL",
+       "result": "W",
+       "cells": [
+        "0/0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "NE",
+     "n": 1,
+     "text": "avg 133 pass yds, 1 TD, 1 INT",
+     "games": [
+      {
+       "date": "2026-01-25",
+       "home": true,
+       "opp": "NE",
+       "result": "L",
+       "cells": [
+        "17/31",
+        "133",
+        "1",
+        "1",
+        "23"
+       ]
+      }
+     ],
+     "note": "No games vs NE in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "pass_yds": "NE gives up the 14th-most passing yards to quarterbacks (203.2 a game, 15 games).",
+     "pass_td": "NE gives up the 14th-most passing touchdowns to quarterbacks (1.3 a game, 15 games)."
+    },
+    "group": "QB",
+    "games": 15,
+    "stats": {
+     "pass_yds": {
+      "value": 203.2,
+      "rank": 14,
+      "of": 32,
+      "color": "yellow"
+     },
+     "pass_td": {
+      "value": 1.3,
+      "rank": 14,
+      "of": 32,
+      "color": "yellow"
+     }
+    },
+    "labels": {
+     "pass_yds": "PASS YDS",
+     "pass_td": "PASS TD"
+    },
+    "score": 58,
+    "grade": "C",
+    "color": "yellow",
+    "best": "pass_yds",
+    "note": "NE gives up the 14th-most passing yards to quarterbacks (203.2 a game, 15 games)."
+   },
+   "career": [],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "unknown",
+     "confidence": "low",
+     "headline": "Former Patriots player.",
+     "detail": "Played for the Patriots from 2019 to 2020 (9 games).",
+     "how_left": "Played for the Patriots from 2019 to 2020 (9 games). No trade or release is in ESPN's log, so how he left is not confirmed.",
+     "sources": [],
+     "when": "2020"
+    }
+   ],
+   "headshot": "img/nfl/players/3892775.png",
+   "team_logo": "img/nfl/teams/DEN.png",
+   "opponent_logo": "img/nfl/teams/NE.png"
+  },
+  {
+   "player_id": 2973405,
+   "name": "Kalif Raymond",
+   "team": "CHI",
+   "team_name": "Bears",
+   "team_color": "#0b1c3a",
+   "team_alt": "#e64100",
+   "opponent": "DET",
+   "opponent_name": "Lions",
+   "opponent_color": "#0076b6",
+   "position": "WR",
+   "jersey": "14",
+   "home_away": "home",
+   "game_id": "401873169",
+   "game_kind": "Regular season",
+   "tip": "4:25 PM ET",
+   "tip_utc": "2027-01-03T21:25:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 44,
+    "wind": 11,
+    "gust": 26,
+    "rain": 10
+   },
+   "weather_text": "44\u00b0F, wind 11 mph",
+   "arena": "Soldier Field",
+   "location": "Chicago, IL",
+   "local_team": null,
+   "categories": [
+    "Revenge"
+   ],
+   "summary": "Faces the Lions, his former team.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/2973405",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 2.8 rec, 27.2 yds, 0.2 TD",
+     "games": [
+      {
+       "date": "2026-12-25",
+       "home": true,
+       "opp": "GB",
+       "result": "W",
+       "cells": [
+        "2",
+        "3",
+        "7",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-19",
+       "home": false,
+       "opp": "BUF",
+       "result": "L",
+       "cells": [
+        "3",
+        "6",
+        "46",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "4",
+        "7",
+        "55",
+        "1"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": true,
+       "opp": "JAX",
+       "result": "W",
+       "cells": [
+        "2",
+        "4",
+        "8",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-26",
+       "home": false,
+       "opp": "DET",
+       "result": "W",
+       "cells": [
+        "3",
+        "5",
+        "20",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "DET",
+     "n": 1,
+     "text": "avg 3 rec, 20 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-11-26",
+       "home": false,
+       "opp": "DET",
+       "result": "W",
+       "cells": [
+        "3",
+        "5",
+        "20",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs DET in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "DET gives up the 18th-most receiving yards to receivers (133.7 a game, 15 games).",
+     "rec": "DET gives up the 6th-most catches to receivers (11.8 a game, 15 games)."
+    },
+    "group": "WR",
+    "games": 15,
+    "stats": {
+     "rec_yds": {
+      "value": 133.7,
+      "rank": 18,
+      "of": 32,
+      "color": "yellow"
+     },
+     "rec": {
+      "value": 11.8,
+      "rank": 6,
+      "of": 32,
+      "color": "green"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 65,
+    "grade": "B",
+    "color": "yellow",
+    "best": "rec",
+    "note": "DET gives up the 6th-most catches to receivers (11.8 a game, 15 games)."
+   },
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 2.8,
+      "lo": 1.1,
+      "hi": 4.5
+     },
+     {
+      "label": "Rec yds",
+      "proj": 27,
+      "lo": 3,
+      "hi": 73
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 0.97,
+    "opp_factor": 1.08,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "unknown",
+     "confidence": "low",
+     "headline": "Former Lions player.",
+     "detail": "Played for the Lions from 2021 to 2025 (78 games).",
+     "how_left": "Played for the Lions from 2021 to 2025 (78 games). No trade or release is in ESPN's log, so how he left is not confirmed. His next signing was with the Bears (Mar 12, 2026).",
+     "sources": [],
+     "when": "2025"
+    }
+   ],
+   "headshot": "img/nfl/players/2973405.png",
+   "team_logo": "img/nfl/teams/CHI.png",
+   "opponent_logo": "img/nfl/teams/DET.png"
+  },
+  {
+   "player_id": 3116407,
+   "name": "Mason Rudolph",
+   "team": "PIT",
+   "team_name": "Steelers",
+   "team_color": "#000000",
+   "team_alt": "#ffb612",
+   "opponent": "TEN",
+   "opponent_name": "Titans",
+   "opponent_color": "#4495d2",
+   "position": "QB",
+   "jersey": "2",
+   "home_away": "away",
+   "game_id": "401873166",
+   "game_kind": "Regular season",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2027-01-03T18:00:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 56,
+    "wind": 4,
+    "gust": 13,
+    "rain": 2
+   },
+   "weather_text": "56\u00b0F, wind 4 mph",
+   "arena": "Nissan Stadium",
+   "location": "Nashville, TN",
+   "local_team": null,
+   "categories": [
+    "Revenge"
+   ],
+   "summary": "Faces the Titans, his former team.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "Out",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/3116407",
+   "recent": {
+    "cols": [
+     "C/ATT",
+     "YDS",
+     "TD",
+     "INT",
+     "RUSH"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 174 pass yds, 0.4 TD, 0.4 INT",
+     "games": [
+      {
+       "date": "2026-12-20",
+       "home": true,
+       "opp": "BAL",
+       "result": "T",
+       "cells": [
+        "26/43",
+        "209",
+        "0",
+        "0",
+        "19"
+       ]
+      },
+      {
+       "date": "2026-12-14",
+       "home": false,
+       "opp": "JAX",
+       "result": "L",
+       "cells": [
+        "19/30",
+        "231",
+        "0",
+        "1",
+        "6"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": true,
+       "opp": "HOU",
+       "result": "W",
+       "cells": [
+        "20/29",
+        "286",
+        "1",
+        "1",
+        "2"
+       ]
+      },
+      {
+       "date": "2026-11-27",
+       "home": true,
+       "opp": "DEN",
+       "result": "W",
+       "cells": [
+        "9/15",
+        "142",
+        "1",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-15",
+       "home": false,
+       "opp": "CIN",
+       "result": "L",
+       "cells": [
+        "1/3",
+        "2",
+        "0",
+        "0",
+        "9"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "TEN",
+     "n": 0,
+     "text": "",
+     "games": [],
+     "note": "No games vs TEN in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "pass_yds": "TEN gives up the 19th-most passing yards to quarterbacks (193.5 a game, 15 games).",
+     "pass_td": "TEN gives up the 25th-most passing touchdowns to quarterbacks (1 a game, 15 games)."
+    },
+    "group": "QB",
+    "games": 15,
+    "stats": {
+     "pass_yds": {
+      "value": 193.5,
+      "rank": 19,
+      "of": 32,
+      "color": "yellow"
+     },
+     "pass_td": {
+      "value": 1.0,
+      "rank": 25,
+      "of": 32,
+      "color": "red"
+     }
+    },
+    "labels": {
+     "pass_yds": "PASS YDS",
+     "pass_td": "PASS TD"
+    },
+    "score": 32,
+    "grade": "D",
+    "color": "red",
+    "best": "pass_yds",
+    "note": "TEN gives up the 19th-most passing yards to quarterbacks (193.5 a game, 15 games)."
+   },
+   "career": [],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "unknown",
+     "confidence": "low",
+     "headline": "Former Titans player.",
+     "detail": "Played for the Titans in 2024 (8 games).",
+     "how_left": "Played for the Titans in 2024 (8 games). No trade or release is in ESPN's log, so how he left is not confirmed. His next signing was with the Steelers (Mar 13, 2025).",
+     "sources": [],
+     "when": "2024"
+    }
+   ],
+   "headshot": "img/nfl/players/3116407.png",
+   "team_logo": "img/nfl/teams/PIT.png",
+   "opponent_logo": "img/nfl/teams/TEN.png"
+  },
+  {
+   "player_id": 3912547,
+   "name": "Sam Darnold",
+   "team": "SEA",
+   "team_name": "Seahawks",
+   "team_color": "#002a5c",
+   "team_alt": "#69be28",
+   "opponent": "CAR",
+   "opponent_name": "Panthers",
+   "opponent_color": "#0085ca",
+   "position": "QB",
+   "jersey": "14",
+   "home_away": "away",
+   "game_id": "401873167",
+   "game_kind": "Regular season",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2027-01-03T18:00:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 50,
+    "wind": 4,
+    "gust": 4,
+    "rain": 0
+   },
+   "weather_text": "50\u00b0F, wind 4 mph",
+   "arena": "Bank of America Stadium",
+   "location": "Charlotte, NC",
+   "local_team": null,
+   "categories": [
+    "Revenge"
+   ],
+   "summary": "Faces the Panthers, his former team.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/3912547",
+   "recent": {
+    "cols": [
+     "C/ATT",
+     "YDS",
+     "TD",
+     "INT",
+     "RUSH"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 195.2 pass yds, 2 TD, 0.4 INT",
+     "games": [
+      {
+       "date": "2026-12-25",
+       "home": true,
+       "opp": "LAR",
+       "result": "W",
+       "cells": [
+        "19/23",
+        "173",
+        "1",
+        "0",
+        "3"
+       ]
+      },
+      {
+       "date": "2026-12-19",
+       "home": false,
+       "opp": "PHI",
+       "result": "W",
+       "cells": [
+        "21/28",
+        "221",
+        "2",
+        "0",
+        "-1"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": true,
+       "opp": "NYG",
+       "result": "W",
+       "cells": [
+        "14/18",
+        "234",
+        "5",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-07",
+       "home": true,
+       "opp": "DAL",
+       "result": "W",
+       "cells": [
+        "10/14",
+        "137",
+        "0",
+        "0",
+        "8"
+       ]
+      },
+      {
+       "date": "2026-11-29",
+       "home": false,
+       "opp": "SF",
+       "result": "L",
+       "cells": [
+        "19/27",
+        "211",
+        "2",
+        "2",
+        "26"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "CAR",
+     "n": 1,
+     "text": "avg 147 pass yds, 1 TD, 1 INT",
+     "games": [
+      {
+       "date": "2025-12-28",
+       "home": false,
+       "opp": "CAR",
+       "result": "W",
+       "cells": [
+        "18/27",
+        "147",
+        "1",
+        "1",
+        "2"
+       ]
+      }
+     ],
+     "note": "No games vs CAR in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "pass_yds": "CAR gives up the 3rd-most passing yards to quarterbacks (238.1 a game, 15 games).",
+     "pass_td": "CAR gives up the 14th-most passing touchdowns to quarterbacks (1.3 a game, 15 games)."
+    },
+    "group": "QB",
+    "games": 15,
+    "stats": {
+     "pass_yds": {
+      "value": 238.1,
+      "rank": 3,
+      "of": 32,
+      "color": "green"
+     },
+     "pass_td": {
+      "value": 1.3,
+      "rank": 14,
+      "of": 32,
+      "color": "yellow"
+     }
+    },
+    "labels": {
+     "pass_yds": "PASS YDS",
+     "pass_td": "PASS TD"
+    },
+    "score": 76,
+    "grade": "B",
+    "color": "green",
+    "best": "pass_yds",
+    "note": "CAR gives up the 3rd-most passing yards to quarterbacks (238.1 a game, 15 games)."
+   },
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Pass yds",
+      "proj": 221,
+      "lo": 131,
+      "hi": 295
+     },
+     {
+      "label": "Pass TD",
+      "proj": 1.7,
+      "lo": 0.0,
+      "hi": 4.8
+     },
+     {
+      "label": "Rush yds",
+      "proj": 7,
+      "lo": 0,
+      "hi": 19
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 1.1,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "unknown",
+     "confidence": "low",
+     "headline": "Former Panthers player.",
+     "detail": "Played for the Panthers from 2021 to 2022 (18 games).",
+     "how_left": "Played for the Panthers from 2021 to 2022 (18 games). No trade or release is in ESPN's log, so how he left is not confirmed.",
+     "sources": [],
+     "when": "2022"
+    }
+   ],
+   "headshot": "img/nfl/players/3912547.png",
+   "team_logo": "img/nfl/teams/SEA.png",
+   "opponent_logo": "img/nfl/teams/CAR.png"
+  },
+  {
+   "player_id": 4061956,
+   "name": "Ashton Dulin",
+   "team": "IND",
+   "team_name": "Colts",
+   "team_color": "#003b75",
+   "team_alt": "#ffffff",
+   "opponent": "CLE",
+   "opponent_name": "Browns",
+   "opponent_color": "#472a08",
+   "position": "WR",
+   "jersey": "16",
+   "home_away": "away",
+   "game_id": "401873162",
+   "game_kind": "Regular season",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2027-01-03T18:00:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 40,
+    "wind": 5,
+    "gust": 8,
+    "rain": 1
+   },
+   "weather_text": "40\u00b0F, wind 5 mph",
+   "arena": "Huntington Bank Field",
+   "location": "Cleveland, OH",
+   "local_team": null,
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays in Ohio, where he was born.",
+   "score": 1.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4061956",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 1.2 rec, 13.8 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-12-26",
+       "home": true,
+       "opp": "CIN",
+       "result": "L",
+       "cells": [
+        "2",
+        "5",
+        "23",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-20",
+       "home": false,
+       "opp": "TEN",
+       "result": "L",
+       "cells": [
+        "1",
+        "3",
+        "7",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "PHI",
+       "result": "W",
+       "cells": [
+        "1",
+        "2",
+        "9",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-29",
+       "home": true,
+       "opp": "NYG",
+       "result": "L",
+       "cells": [
+        "0",
+        "1",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-19",
+       "home": false,
+       "opp": "HOU",
+       "result": "L",
+       "cells": [
+        "2",
+        "4",
+        "30",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "CLE",
+     "n": 1,
+     "text": "avg 1 rec, 34 yds, 0 TD",
+     "games": [
+      {
+       "date": "2020-10-11",
+       "home": false,
+       "opp": "CLE",
+       "result": "L",
+       "cells": [
+        "1",
+        "1",
+        "34",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs CLE in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "CLE gives up the 12th-most receiving yards to receivers (142.5 a game, 15 games).",
+     "rec": "CLE gives up the 14th-most catches to receivers (10.5 a game, 15 games)."
+    },
+    "group": "WR",
+    "games": 15,
+    "stats": {
+     "rec_yds": {
+      "value": 142.5,
+      "rank": 12,
+      "of": 32,
+      "color": "yellow"
+     },
+     "rec": {
+      "value": 10.5,
+      "rank": 14,
+      "of": 32,
+      "color": "yellow"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 61,
+    "grade": "B",
+    "color": "yellow",
+    "best": "rec_yds",
+    "note": "CLE gives up the 12th-most receiving yards to receivers (142.5 a game, 15 games)."
+   },
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 1.5,
+      "lo": 0.0,
+      "hi": 2.5
+     },
+     {
+      "label": "Rec yds",
+      "proj": 20,
+      "lo": 0,
+      "hi": 38
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 1.02,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "medium",
+     "headline": "Plays in Ohio, where he was born.",
+     "detail": "Born in Reynoldsburg, OH. Whether he grew up there is not confirmed.",
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/4061956.png",
+   "team_logo": "img/nfl/teams/IND.png",
+   "opponent_logo": "img/nfl/teams/CLE.png"
+  },
+  {
+   "player_id": 16731,
+   "name": "Brandin Cooks",
+   "team": "SF",
+   "team_name": "49ers",
+   "team_color": "#aa0000",
+   "team_alt": "#b3995d",
+   "opponent": "PHI",
+   "opponent_name": "Eagles",
+   "opponent_color": "#06424d",
+   "position": "WR",
+   "jersey": "84",
+   "home_away": "home",
+   "game_id": "401873170",
+   "game_kind": "Regular season",
+   "tip": "4:25 PM ET",
+   "tip_utc": "2027-01-03T21:25:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 48,
+    "wind": 12,
+    "gust": 33,
+    "rain": 86
+   },
+   "weather_text": "48\u00b0F, wind 12 mph, 86% rain",
+   "arena": "Levi's Stadium",
+   "location": "Santa Clara, CA",
+   "local_team": null,
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays in California, where he was born.",
+   "score": 1.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/16731",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 1 rec, 11.6 yds, 0.2 TD",
+     "games": [
+      {
+       "date": "2026-12-27",
+       "home": false,
+       "opp": "KC",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-08",
+       "home": true,
+       "opp": "LV",
+       "result": "W",
+       "cells": [
+        "2",
+        "2",
+        "25",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-10-25",
+       "home": false,
+       "opp": "ATL",
+       "result": "L",
+       "cells": [
+        "1",
+        "3",
+        "13",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-10-19",
+       "home": true,
+       "opp": "WSH",
+       "result": "W",
+       "cells": [
+        "1",
+        "2",
+        "13",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-10-11",
+       "home": false,
+       "opp": "SEA",
+       "result": "W",
+       "cells": [
+        "1",
+        "2",
+        "7",
+        "1"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "PHI",
+     "n": 4,
+     "text": "avg 2.8 rec, 49.2 yds, 0 TD",
+     "games": [
+      {
+       "date": "2025-12-28",
+       "home": true,
+       "opp": "PHI",
+       "result": "L",
+       "cells": [
+        "4",
+        "6",
+        "101",
+        "0"
+       ]
+      },
+      {
+       "date": "2024-12-29",
+       "home": false,
+       "opp": "PHI",
+       "result": "L",
+       "cells": [
+        "4",
+        "8",
+        "52",
+        "0"
+       ]
+      },
+      {
+       "date": "2023-12-10",
+       "home": true,
+       "opp": "PHI",
+       "result": "W",
+       "cells": [
+        "2",
+        "5",
+        "37",
+        "0"
+       ]
+      },
+      {
+       "date": "2023-11-05",
+       "home": false,
+       "opp": "PHI",
+       "result": "L",
+       "cells": [
+        "1",
+        "2",
+        "7",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs PHI in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "PHI gives up the 5th-most receiving yards to receivers (156.4 a game, 15 games).",
+     "rec": "PHI gives up the 10th-most catches to receivers (11.5 a game, 15 games)."
+    },
+    "group": "WR",
+    "games": 15,
+    "stats": {
+     "rec_yds": {
+      "value": 156.4,
+      "rank": 5,
+      "of": 32,
+      "color": "green"
+     },
+     "rec": {
+      "value": 11.5,
+      "rank": 10,
+      "of": 32,
+      "color": "green"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 79,
+    "grade": "B",
+    "color": "green",
+    "best": "rec_yds",
+    "note": "PHI gives up the 5th-most receiving yards to receivers (156.4 a game, 15 games)."
+   },
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 1.0,
+      "lo": 0.0,
+      "hi": 2.3
+     },
+     {
+      "label": "Rec yds",
+      "proj": 13,
+      "lo": 0,
+      "hi": 35
+     }
+    ],
+    "games_used": 6,
+    "sims": 1000,
+    "weather_factor": 0.97,
+    "opp_factor": 1.07,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "medium",
+     "headline": "Plays in California, where he was born.",
+     "detail": "Born in Stockton, CA. Whether he grew up there is not confirmed.",
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/16731.png",
+   "team_logo": "img/nfl/teams/SF.png",
+   "opponent_logo": "img/nfl/teams/PHI.png"
+  },
+  {
+   "player_id": 4241389,
+   "name": "CeeDee Lamb",
+   "team": "DAL",
+   "team_name": "Cowboys",
+   "team_color": "#002a5c",
+   "team_alt": "#b0b7bc",
+   "opponent": "NYG",
+   "opponent_name": "Giants",
+   "opponent_color": "#003c7f",
+   "position": "WR",
+   "jersey": "88",
+   "home_away": "home",
+   "game_id": "401873165",
+   "game_kind": "Regular season",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2027-01-03T18:00:00+00:00",
+   "weather": {
+    "indoor": true,
+    "roof": "retractable"
+   },
+   "weather_text": "Retractable roof, open or closed unknown: not adjusted",
+   "arena": "AT&T Stadium",
+   "location": "Arlington, TX",
+   "local_team": null,
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays in Texas, where he was born.",
+   "score": 1.0,
+   "stats": {},
+   "status_note": "Questionable",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4241389",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 5.8 rec, 91.6 yds, 0.4 TD",
+     "games": [
+      {
+       "date": "2026-12-27",
+       "home": true,
+       "opp": "JAX",
+       "result": "L",
+       "cells": [
+        "4",
+        "8",
+        "72",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-20",
+       "home": false,
+       "opp": "LAR",
+       "result": "L",
+       "cells": [
+        "2",
+        "4",
+        "21",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-07",
+       "home": false,
+       "opp": "SEA",
+       "result": "L",
+       "cells": [
+        "5",
+        "9",
+        "99",
+        "1"
+       ]
+      },
+      {
+       "date": "2026-11-26",
+       "home": true,
+       "opp": "PHI",
+       "result": "L",
+       "cells": [
+        "7",
+        "10",
+        "134",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-22",
+       "home": true,
+       "opp": "TEN",
+       "result": "W",
+       "cells": [
+        "11",
+        "12",
+        "132",
+        "1"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "NYG",
+     "n": 5,
+     "text": "avg 4.8 rec, 59.4 yds, 0.4 TD",
+     "games": [
+      {
+       "date": "2026-09-13",
+       "home": false,
+       "opp": "NYG",
+       "result": "L",
+       "cells": [
+        "5",
+        "8",
+        "44",
+        "1"
+       ]
+      },
+      {
+       "date": "2026-01-04",
+       "home": false,
+       "opp": "NYG",
+       "result": "L",
+       "cells": [
+        "1",
+        "1",
+        "4",
+        "0"
+       ]
+      },
+      {
+       "date": "2025-09-14",
+       "home": true,
+       "opp": "NYG",
+       "result": "W",
+       "cells": [
+        "9",
+        "11",
+        "112",
+        "0"
+       ]
+      },
+      {
+       "date": "2024-11-28",
+       "home": true,
+       "opp": "NYG",
+       "result": "W",
+       "cells": [
+        "2",
+        "6",
+        "39",
+        "0"
+       ]
+      },
+      {
+       "date": "2024-09-26",
+       "home": false,
+       "opp": "NYG",
+       "result": "W",
+       "cells": [
+        "7",
+        "8",
+        "98",
+        "1"
+       ]
+      }
+     ],
+     "note": "No games vs NYG in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "NYG gives up the 27th-most receiving yards to receivers (114.3 a game, 15 games).",
+     "rec": "NYG gives up the 27th-most catches to receivers (8.3 a game, 15 games)."
+    },
+    "group": "WR",
+    "games": 15,
+    "stats": {
+     "rec_yds": {
+      "value": 114.3,
+      "rank": 27,
+      "of": 32,
+      "color": "red"
+     },
+     "rec": {
+      "value": 8.3,
+      "rank": 27,
+      "of": 32,
+      "color": "red"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 16,
+    "grade": "F",
+    "color": "red",
+    "best": "rec_yds",
+    "note": "NYG gives up the 27th-most receiving yards to receivers (114.3 a game, 15 games)."
+   },
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 5.6,
+      "lo": 1.8,
+      "hi": 9.2
+     },
+     {
+      "label": "Rec yds",
+      "proj": 81,
+      "lo": 4,
+      "hi": 132
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 0.91,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "medium",
+     "headline": "Plays in Texas, where he was born.",
+     "detail": "Born in Richmond, TX. Whether he grew up there is not confirmed.",
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/4241389.png",
+   "team_logo": "img/nfl/teams/DAL.png",
+   "opponent_logo": "img/nfl/teams/NYG.png"
+  },
+  {
+   "player_id": 4035020,
+   "name": "Charlie Woerner",
+   "team": "ATL",
+   "team_name": "Falcons",
+   "team_color": "#a71930",
+   "team_alt": "#000000",
+   "opponent": "NO",
+   "opponent_name": "Saints",
+   "opponent_color": "#d3bc8d",
+   "position": "TE",
+   "jersey": "89",
+   "home_away": "home",
+   "game_id": "401873164",
+   "game_kind": "Regular season",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2027-01-03T18:00:00+00:00",
+   "weather": {
+    "indoor": true,
+    "roof": "retractable"
+   },
+   "weather_text": "Retractable roof, open or closed unknown: not adjusted",
+   "arena": "Mercedes-Benz Stadium",
+   "location": "Atlanta, GA",
+   "local_team": null,
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays in Georgia, where he was born.",
+   "score": 1.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4035020",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 0.8 rec, 6.2 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-12-27",
+       "home": true,
+       "opp": "TB",
+       "result": "L",
+       "cells": [
+        "0",
+        "1",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-20",
+       "home": false,
+       "opp": "WSH",
+       "result": "W",
+       "cells": [
+        "1",
+        "2",
+        "6",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "CLE",
+       "result": "L",
+       "cells": [
+        "1",
+        "1",
+        "15",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": true,
+       "opp": "DET",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-29",
+       "home": false,
+       "opp": "MIN",
+       "result": "L",
+       "cells": [
+        "2",
+        "2",
+        "10",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "NO",
+     "n": 5,
+     "text": "avg 0.6 rec, 4.8 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-10-05",
+       "home": false,
+       "opp": "NO",
+       "result": "W",
+       "cells": [
+        "0",
+        "1",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-01-04",
+       "home": true,
+       "opp": "NO",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2025-11-23",
+       "home": false,
+       "opp": "NO",
+       "result": "W",
+       "cells": [
+        "3",
+        "3",
+        "24",
+        "0"
+       ]
+      },
+      {
+       "date": "2024-11-10",
+       "home": false,
+       "opp": "NO",
+       "result": "L",
+       "cells": [
+        "0",
+        "1",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2024-09-29",
+       "home": true,
+       "opp": "NO",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs NO in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "NO gives up the 12th-most receiving yards to tight ends (53.9 a game, 15 games).",
+     "rec": "NO gives up the 20th-most catches to tight ends (4.5 a game, 15 games)."
+    },
+    "group": "TE",
+    "games": 15,
+    "stats": {
+     "rec_yds": {
+      "value": 53.9,
+      "rank": 12,
+      "of": 32,
+      "color": "yellow"
+     },
+     "rec": {
+      "value": 4.5,
+      "rank": 20,
+      "of": 32,
+      "color": "yellow"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 52,
+    "grade": "C",
+    "color": "yellow",
+    "best": "rec_yds",
+    "note": "NO gives up the 12th-most receiving yards to tight ends (53.9 a game, 15 games)."
+   },
+   "career": [],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "medium",
+     "headline": "Plays in Georgia, where he was born.",
+     "detail": "Born in Tiger, GA. Whether he grew up there is not confirmed.",
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/4035020.png",
+   "team_logo": "img/nfl/teams/ATL.png",
+   "opponent_logo": "img/nfl/teams/NO.png"
+  },
+  {
+   "player_id": 3121023,
+   "name": "Dallas Goedert",
+   "team": "PHI",
+   "team_name": "Eagles",
+   "team_color": "#06424d",
+   "team_alt": "#000000",
+   "opponent": "SF",
+   "opponent_name": "49ers",
+   "opponent_color": "#aa0000",
+   "position": "TE",
+   "jersey": "88",
+   "home_away": "away",
+   "game_id": "401873170",
+   "game_kind": "Regular season",
+   "tip": "4:25 PM ET",
+   "tip_utc": "2027-01-03T21:25:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 48,
+    "wind": 12,
+    "gust": 33,
+    "rain": 86
+   },
+   "weather_text": "48\u00b0F, wind 12 mph, 86% rain",
+   "arena": "Levi's Stadium",
+   "location": "Santa Clara, CA",
+   "local_team": null,
+   "categories": [
+    "Birthday"
+   ],
+   "summary": "Birthday game.",
+   "score": 1.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/3121023",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 2.8 rec, 33.2 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-12-24",
+       "home": true,
+       "opp": "HOU",
+       "result": "L",
+       "cells": [
+        "3",
+        "3",
+        "39",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-26",
+       "home": false,
+       "opp": "DAL",
+       "result": "W",
+       "cells": [
+        "1",
+        "2",
+        "9",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-22",
+       "home": true,
+       "opp": "PIT",
+       "result": "W",
+       "cells": [
+        "1",
+        "1",
+        "38",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-08",
+       "home": true,
+       "opp": "NYG",
+       "result": "L",
+       "cells": [
+        "5",
+        "6",
+        "50",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-01",
+       "home": false,
+       "opp": "WSH",
+       "result": "L",
+       "cells": [
+        "4",
+        "4",
+        "30",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "SF",
+     "n": 3,
+     "text": "avg 3.7 rec, 26.7 yds, 0.3 TD",
+     "games": [
+      {
+       "date": "2026-01-11",
+       "home": true,
+       "opp": "SF",
+       "result": "L",
+       "cells": [
+        "4",
+        "7",
+        "33",
+        "1"
+       ]
+      },
+      {
+       "date": "2023-01-29",
+       "home": true,
+       "opp": "SF",
+       "result": "W",
+       "cells": [
+        "5",
+        "6",
+        "23",
+        "0"
+       ]
+      },
+      {
+       "date": "2021-09-19",
+       "home": true,
+       "opp": "SF",
+       "result": "L",
+       "cells": [
+        "2",
+        "2",
+        "24",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs SF in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "SF gives up the 7th-most receiving yards to tight ends (58 a game, 15 games).",
+     "rec": "SF gives up the 1st-most catches to tight ends (6.3 a game, 15 games)."
+    },
+    "group": "TE",
+    "games": 15,
+    "stats": {
+     "rec_yds": {
+      "value": 58.0,
+      "rank": 7,
+      "of": 32,
+      "color": "green"
+     },
+     "rec": {
+      "value": 6.3,
+      "rank": 1,
+      "of": 32,
+      "color": "green"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 90,
+    "grade": "A",
+    "color": "green",
+    "best": "rec",
+    "note": "SF gives up the 1st-most catches to tight ends (6.3 a game, 15 games)."
+   },
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 3.7,
+      "lo": 1.1,
+      "hi": 6.5
+     },
+     {
+      "label": "Rec yds",
+      "proj": 37,
+      "lo": 2,
+      "hi": 66
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 0.97,
+    "opp_factor": 1.15,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Birthday",
+     "kind": "birthday",
+     "confidence": "high",
+     "headline": "Birthday game.",
+     "detail": "Turns 32 today.",
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/3121023.png",
+   "team_logo": "img/nfl/teams/PHI.png",
+   "opponent_logo": "img/nfl/teams/SF.png"
+  },
+  {
+   "player_id": 4722908,
+   "name": "Drew Ogletree",
+   "team": "IND",
+   "team_name": "Colts",
+   "team_color": "#003b75",
+   "team_alt": "#ffffff",
+   "opponent": "CLE",
+   "opponent_name": "Browns",
+   "opponent_color": "#472a08",
+   "position": "TE",
+   "jersey": "85",
+   "home_away": "away",
+   "game_id": "401873162",
+   "game_kind": "Regular season",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2027-01-03T18:00:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 40,
+    "wind": 5,
+    "gust": 8,
+    "rain": 1
+   },
+   "weather_text": "40\u00b0F, wind 5 mph",
+   "arena": "Huntington Bank Field",
+   "location": "Cleveland, OH",
+   "local_team": null,
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays in Ohio, where he was born.",
+   "score": 1.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4722908",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 0.2 rec, 1 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-12-26",
+       "home": true,
+       "opp": "CIN",
+       "result": "L",
+       "cells": [
+        "0",
+        "1",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "PHI",
+       "result": "W",
+       "cells": [
+        "0",
+        "1",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-29",
+       "home": true,
+       "opp": "NYG",
+       "result": "L",
+       "cells": [
+        "0",
+        "1",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-19",
+       "home": false,
+       "opp": "HOU",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-15",
+       "home": true,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "1",
+        "2",
+        "5",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "CLE",
+     "n": 1,
+     "text": "avg 0 rec, 0 yds, 0 TD",
+     "games": [
+      {
+       "date": "2023-10-22",
+       "home": true,
+       "opp": "CLE",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs CLE in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "CLE gives up the 16th-most receiving yards to tight ends (50.8 a game, 15 games).",
+     "rec": "CLE gives up the 13th-most catches to tight ends (4.9 a game, 15 games)."
+    },
+    "group": "TE",
+    "games": 15,
+    "stats": {
+     "rec_yds": {
+      "value": 50.8,
+      "rank": 16,
+      "of": 32,
+      "color": "yellow"
+     },
+     "rec": {
+      "value": 4.9,
+      "rank": 13,
+      "of": 32,
+      "color": "yellow"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 56,
+    "grade": "C",
+    "color": "yellow",
+    "best": "rec",
+    "note": "CLE gives up the 13th-most catches to tight ends (4.9 a game, 15 games)."
+   },
+   "career": [],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "medium",
+     "headline": "Plays in Ohio, where he was born.",
+     "detail": "Born in Dayton, OH. Whether he grew up there is not confirmed.",
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/4722908.png",
+   "team_logo": "img/nfl/teams/IND.png",
+   "opponent_logo": "img/nfl/teams/CLE.png"
+  },
+  {
+   "player_id": 4241374,
+   "name": "Grant Calcaterra",
+   "team": "PHI",
+   "team_name": "Eagles",
+   "team_color": "#06424d",
+   "team_alt": "#000000",
+   "opponent": "SF",
+   "opponent_name": "49ers",
+   "opponent_color": "#aa0000",
+   "position": "TE",
+   "jersey": "81",
+   "home_away": "away",
+   "game_id": "401873170",
+   "game_kind": "Regular season",
+   "tip": "4:25 PM ET",
+   "tip_utc": "2027-01-03T21:25:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 48,
+    "wind": 12,
+    "gust": 33,
+    "rain": 86
+   },
+   "weather_text": "48\u00b0F, wind 12 mph, 86% rain",
+   "arena": "Levi's Stadium",
+   "location": "Santa Clara, CA",
+   "local_team": null,
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays in California, where he was born.",
+   "score": 1.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4241374",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 0.2 rec, 1.2 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-12-19",
+       "home": true,
+       "opp": "SEA",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": true,
+       "opp": "IND",
+       "result": "L",
+       "cells": [
+        "1",
+        "1",
+        "6",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": false,
+       "opp": "ARI",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-22",
+       "home": true,
+       "opp": "PIT",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-08",
+       "home": true,
+       "opp": "NYG",
+       "result": "L",
+       "cells": [
+        "0",
+        "1",
+        "0",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "SF",
+     "n": 3,
+     "text": "avg 0 rec, 0 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-01-11",
+       "home": true,
+       "opp": "SF",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2023-12-03",
+       "home": true,
+       "opp": "SF",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2023-01-29",
+       "home": true,
+       "opp": "SF",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs SF in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "SF gives up the 7th-most receiving yards to tight ends (58 a game, 15 games).",
+     "rec": "SF gives up the 1st-most catches to tight ends (6.3 a game, 15 games)."
+    },
+    "group": "TE",
+    "games": 15,
+    "stats": {
+     "rec_yds": {
+      "value": 58.0,
+      "rank": 7,
+      "of": 32,
+      "color": "green"
+     },
+     "rec": {
+      "value": 6.3,
+      "rank": 1,
+      "of": 32,
+      "color": "green"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 90,
+    "grade": "A",
+    "color": "green",
+    "best": "rec",
+    "note": "SF gives up the 1st-most catches to tight ends (6.3 a game, 15 games)."
+   },
+   "career": [],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "medium",
+     "headline": "Plays in California, where he was born.",
+     "detail": "Born in Rancho Santa Margarita, CA. Whether he grew up there is not confirmed.",
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/4241374.png",
+   "team_logo": "img/nfl/teams/PHI.png",
+   "opponent_logo": "img/nfl/teams/SF.png"
+  },
+  {
+   "player_id": 5083076,
+   "name": "Harold Fannin Jr.",
+   "team": "CLE",
+   "team_name": "Browns",
+   "team_color": "#472a08",
+   "team_alt": "#ff3c00",
+   "opponent": "IND",
+   "opponent_name": "Colts",
+   "opponent_color": "#003b75",
+   "position": "TE",
+   "jersey": "44",
+   "home_away": "home",
+   "game_id": "401873162",
+   "game_kind": "Regular season",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2027-01-03T18:00:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 40,
+    "wind": 5,
+    "gust": 8,
+    "rain": 1
+   },
+   "weather_text": "40\u00b0F, wind 5 mph",
+   "arena": "Huntington Bank Field",
+   "location": "Cleveland, OH",
+   "local_team": null,
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays in Ohio, where he was born.",
+   "score": 1.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/5083076",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 5.8 rec, 66.2 yds, 0.2 TD",
+     "games": [
+      {
+       "date": "2026-12-27",
+       "home": false,
+       "opp": "BAL",
+       "result": "L",
+       "cells": [
+        "5",
+        "8",
+        "59",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-20",
+       "home": false,
+       "opp": "NYG",
+       "result": "L",
+       "cells": [
+        "7",
+        "7",
+        "114",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": true,
+       "opp": "ATL",
+       "result": "W",
+       "cells": [
+        "6",
+        "7",
+        "45",
+        "1"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": true,
+       "opp": "CIN",
+       "result": "W",
+       "cells": [
+        "5",
+        "9",
+        "61",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-29",
+       "home": true,
+       "opp": "LV",
+       "result": "L",
+       "cells": [
+        "6",
+        "7",
+        "52",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "IND",
+     "n": 0,
+     "text": "",
+     "games": [],
+     "note": "No games vs IND in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "IND gives up the 23rd-most receiving yards to tight ends (43.4 a game, 15 games).",
+     "rec": "IND gives up the 22nd-most catches to tight ends (4.3 a game, 15 games)."
+    },
+    "group": "TE",
+    "games": 15,
+    "stats": {
+     "rec_yds": {
+      "value": 43.4,
+      "rank": 23,
+      "of": 32,
+      "color": "red"
+     },
+     "rec": {
+      "value": 4.3,
+      "rank": 22,
+      "of": 32,
+      "color": "red"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 31,
+    "grade": "D",
+    "color": "red",
+    "best": "rec",
+    "note": "IND gives up the 22nd-most catches to tight ends (4.3 a game, 15 games)."
+   },
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 5.3,
+      "lo": 1.9,
+      "hi": 6.5
+     },
+     {
+      "label": "Rec yds",
+      "proj": 63,
+      "lo": 30,
+      "hi": 109
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 0.94,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "medium",
+     "headline": "Plays in Ohio, where he was born.",
+     "detail": "Born in Canton, OH. Whether he grew up there is not confirmed.",
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/5083076.png",
+   "team_logo": "img/nfl/teams/CLE.png",
+   "opponent_logo": "img/nfl/teams/IND.png"
+  },
+  {
+   "player_id": 3052096,
+   "name": "Johnny Mundt",
+   "team": "PHI",
+   "team_name": "Eagles",
+   "team_color": "#06424d",
+   "team_alt": "#000000",
+   "opponent": "SF",
+   "opponent_name": "49ers",
+   "opponent_color": "#aa0000",
+   "position": "TE",
+   "jersey": "83",
+   "home_away": "away",
+   "game_id": "401873170",
+   "game_kind": "Regular season",
+   "tip": "4:25 PM ET",
+   "tip_utc": "2027-01-03T21:25:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 48,
+    "wind": 12,
+    "gust": 33,
+    "rain": 86
+   },
+   "weather_text": "48\u00b0F, wind 12 mph, 86% rain",
+   "arena": "Levi's Stadium",
+   "location": "Santa Clara, CA",
+   "local_team": null,
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays in California, where he was born.",
+   "score": 1.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/3052096",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 0.4 rec, 2.2 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-12-24",
+       "home": true,
+       "opp": "HOU",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-19",
+       "home": true,
+       "opp": "SEA",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": true,
+       "opp": "IND",
+       "result": "L",
+       "cells": [
+        "2",
+        "2",
+        "11",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": false,
+       "opp": "ARI",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-26",
+       "home": false,
+       "opp": "DAL",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "SF",
+     "n": 5,
+     "text": "avg 0.4 rec, 2.4 yds, 0 TD",
+     "games": [
+      {
+       "date": "2025-09-28",
+       "home": false,
+       "opp": "SF",
+       "result": "W",
+       "cells": [
+        "0",
+        "1",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2024-09-15",
+       "home": true,
+       "opp": "SF",
+       "result": "W",
+       "cells": [
+        "2",
+        "3",
+        "12",
+        "0"
+       ]
+      },
+      {
+       "date": "2023-10-23",
+       "home": true,
+       "opp": "SF",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2020-11-29",
+       "home": true,
+       "opp": "SF",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2020-10-18",
+       "home": false,
+       "opp": "SF",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs SF in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "SF gives up the 7th-most receiving yards to tight ends (58 a game, 15 games).",
+     "rec": "SF gives up the 1st-most catches to tight ends (6.3 a game, 15 games)."
+    },
+    "group": "TE",
+    "games": 15,
+    "stats": {
+     "rec_yds": {
+      "value": 58.0,
+      "rank": 7,
+      "of": 32,
+      "color": "green"
+     },
+     "rec": {
+      "value": 6.3,
+      "rank": 1,
+      "of": 32,
+      "color": "green"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 90,
+    "grade": "A",
+    "color": "green",
+    "best": "rec",
+    "note": "SF gives up the 1st-most catches to tight ends (6.3 a game, 15 games)."
+   },
+   "career": [],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "medium",
+     "headline": "Plays in California, where he was born.",
+     "detail": "Born in Modesto, CA. Whether he grew up there is not confirmed.",
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/3052096.png",
+   "team_logo": "img/nfl/teams/PHI.png",
+   "opponent_logo": "img/nfl/teams/SF.png"
+  },
+  {
+   "player_id": 3116136,
+   "name": "Justin Jackson",
+   "team": "DET",
+   "team_name": "Lions",
+   "team_color": "#0076b6",
+   "team_alt": "#bbbbbb",
+   "opponent": "CHI",
+   "opponent_name": "Bears",
+   "opponent_color": "#0b1c3a",
+   "position": "RB",
+   "jersey": "38",
+   "home_away": "away",
+   "game_id": "401873169",
+   "game_kind": "Regular season",
+   "tip": "4:25 PM ET",
+   "tip_utc": "2027-01-03T21:25:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 44,
+    "wind": 11,
+    "gust": 26,
+    "rain": 10
+   },
+   "weather_text": "44\u00b0F, wind 11 mph",
+   "arena": "Soldier Field",
+   "location": "Chicago, IL",
+   "local_team": null,
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays in Illinois, where he was born.",
+   "score": 1.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/3116136",
+   "recent": {
+    "cols": [
+     "ATT",
+     "YDS",
+     "TD",
+     "REC",
+     "REC YDS"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 8 rush yds, 0.2 TD, 1.2 rec",
+     "games": [
+      {
+       "date": "2023-01-08",
+       "home": false,
+       "opp": "GB",
+       "result": "W",
+       "cells": [
+        "1",
+        "2",
+        "0",
+        "1",
+        "11"
+       ]
+      },
+      {
+       "date": "2022-12-24",
+       "home": false,
+       "opp": "CAR",
+       "result": "L",
+       "cells": [
+        "1",
+        "-1",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2022-12-18",
+       "home": false,
+       "opp": "NYJ",
+       "result": "W",
+       "cells": [
+        "6",
+        "16",
+        "0",
+        "1",
+        "15"
+       ]
+      },
+      {
+       "date": "2022-12-11",
+       "home": true,
+       "opp": "MIN",
+       "result": "W",
+       "cells": [
+        "4",
+        "19",
+        "1",
+        "1",
+        "12"
+       ]
+      },
+      {
+       "date": "2022-12-04",
+       "home": true,
+       "opp": "JAX",
+       "result": "W",
+       "cells": [
+        "1",
+        "4",
+        "0",
+        "3",
+        "19"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "CHI",
+     "n": 1,
+     "text": "avg 14 rush yds, 0 TD, 2 rec",
+     "games": [
+      {
+       "date": "2022-11-13",
+       "home": false,
+       "opp": "CHI",
+       "result": "W",
+       "cells": [
+        "4",
+        "14",
+        "0",
+        "2",
+        "14"
+       ]
+      }
+     ],
+     "note": "No games vs CHI in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rush_yds": "CHI gives up the 23rd-most rushing yards to running backs (74.9 a game, 15 games).",
+     "rec_yds": "CHI gives up the 22nd-most receiving yards to running backs (26.7 a game, 15 games)."
+    },
+    "group": "RB",
+    "games": 15,
+    "stats": {
+     "rush_yds": {
+      "value": 74.9,
+      "rank": 23,
+      "of": 32,
+      "color": "red"
+     },
+     "rec_yds": {
+      "value": 26.7,
+      "rank": 22,
+      "of": 32,
+      "color": "red"
+     }
+    },
+    "labels": {
+     "rush_yds": "RUSH YDS",
+     "rec_yds": "REC YDS"
+    },
+    "score": 31,
+    "grade": "D",
+    "color": "red",
+    "best": "rec_yds",
+    "note": "CHI gives up the 22nd-most receiving yards to running backs (26.7 a game, 15 games)."
+   },
+   "career": [],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "medium",
+     "headline": "Plays in Illinois, where he was born.",
+     "detail": "Born in Carol Stream, IL. Whether he grew up there is not confirmed.",
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/3116136.png",
+   "team_logo": "img/nfl/teams/DET.png",
+   "opponent_logo": "img/nfl/teams/CHI.png"
+  },
+  {
+   "player_id": 4428512,
+   "name": "Kedon Slovis",
+   "team": "ARI",
+   "team_name": "Cardinals",
+   "team_color": "#a40227",
+   "team_alt": "#ffffff",
+   "opponent": "LV",
+   "opponent_name": "Raiders",
+   "opponent_color": "#000000",
+   "position": "QB",
+   "jersey": "15",
+   "home_away": "home",
+   "game_id": "401873168",
+   "game_kind": "Regular season",
+   "tip": "4:05 PM ET",
+   "tip_utc": "2027-01-03T21:05:00+00:00",
+   "weather": {
+    "indoor": true,
+    "roof": "retractable"
+   },
+   "weather_text": "Retractable roof, open or closed unknown: not adjusted",
+   "arena": "State Farm Stadium",
+   "location": "Glendale, AZ",
+   "local_team": null,
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays in Arizona, where he was born.",
+   "score": 1.0,
+   "stats": {},
+   "status_note": "Questionable",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4428512",
+   "recent": {
+    "cols": [
+     "C/ATT",
+     "YDS",
+     "TD",
+     "INT",
+     "RUSH"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 104.4 pass yds, 0.8 TD, 0.6 INT",
+     "games": [
+      {
+       "date": "2026-12-20",
+       "home": true,
+       "opp": "NYJ",
+       "result": "L",
+       "cells": [
+        "7/17",
+        "117",
+        "0",
+        "1",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": true,
+       "opp": "PHI",
+       "result": "W",
+       "cells": [
+        "17/23",
+        "309",
+        "3",
+        "1",
+        "10"
+       ]
+      },
+      {
+       "date": "2026-11-29",
+       "home": true,
+       "opp": "WSH",
+       "result": "L",
+       "cells": [
+        "8/11",
+        "98",
+        "1",
+        "1",
+        "9"
+       ]
+      },
+      {
+       "date": "2025-11-23",
+       "home": true,
+       "opp": "JAX",
+       "result": "L",
+       "cells": [
+        "1/1",
+        "-2",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2025-11-09",
+       "home": false,
+       "opp": "SEA",
+       "result": "L",
+       "cells": [
+        "0/1",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "LV",
+     "n": 0,
+     "text": "",
+     "games": [],
+     "note": "No games vs LV in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "pass_yds": "LV gives up the 12th-most passing yards to quarterbacks (204.4 a game, 15 games).",
+     "pass_td": "LV gives up the 3rd-most passing touchdowns to quarterbacks (1.8 a game, 15 games)."
+    },
+    "group": "QB",
+    "games": 15,
+    "stats": {
+     "pass_yds": {
+      "value": 204.4,
+      "rank": 12,
+      "of": 32,
+      "color": "yellow"
+     },
+     "pass_td": {
+      "value": 1.8,
+      "rank": 3,
+      "of": 32,
+      "color": "green"
+     }
+    },
+    "labels": {
+     "pass_yds": "PASS YDS",
+     "pass_td": "PASS TD"
+    },
+    "score": 79,
+    "grade": "B",
+    "color": "green",
+    "best": "pass_td",
+    "note": "LV gives up the 3rd-most passing touchdowns to quarterbacks (1.8 a game, 15 games)."
+   },
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Pass yds",
+      "proj": 115,
+      "lo": 0,
+      "hi": 337
+     },
+     {
+      "label": "Pass TD",
+      "proj": 0.9,
+      "lo": 0.0,
+      "hi": 3.1
+     },
+     {
+      "label": "Rush yds",
+      "proj": 5,
+      "lo": 0,
+      "hi": 15
+     }
+    ],
+    "games_used": 5,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 1.02,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "medium",
+     "headline": "Plays in Arizona, where he was born.",
+     "detail": "Born in Scottsdale, AZ. Whether he grew up there is not confirmed.",
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/4428512.png",
+   "team_logo": "img/nfl/teams/ARI.png",
+   "opponent_logo": "img/nfl/teams/LV.png"
+  },
+  {
+   "player_id": 4599739,
+   "name": "Kendre Miller",
+   "team": "DAL",
+   "team_name": "Cowboys",
+   "team_color": "#002a5c",
+   "team_alt": "#b0b7bc",
+   "opponent": "NYG",
+   "opponent_name": "Giants",
+   "opponent_color": "#003c7f",
+   "position": "RB",
+   "jersey": "31",
+   "home_away": "home",
+   "game_id": "401873165",
+   "game_kind": "Regular season",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2027-01-03T18:00:00+00:00",
+   "weather": {
+    "indoor": true,
+    "roof": "retractable"
+   },
+   "weather_text": "Retractable roof, open or closed unknown: not adjusted",
+   "arena": "AT&T Stadium",
+   "location": "Arlington, TX",
+   "local_team": null,
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays in Texas, where he was born.",
+   "score": 1.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4599739",
+   "recent": {
+    "cols": [
+     "ATT",
+     "YDS",
+     "TD",
+     "REC",
+     "REC YDS"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 26.6 rush yds, 0.2 TD, 1.4 rec",
+     "games": [
+      {
+       "date": "2026-12-07",
+       "home": false,
+       "opp": "SEA",
+       "result": "L",
+       "cells": [
+        "7",
+        "18",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-10-25",
+       "home": true,
+       "opp": "PIT",
+       "result": "L",
+       "cells": [
+        "8",
+        "6",
+        "0",
+        "3",
+        "22"
+       ]
+      },
+      {
+       "date": "2026-10-18",
+       "home": false,
+       "opp": "NYG",
+       "result": "W",
+       "cells": [
+        "20",
+        "70",
+        "0",
+        "2",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-10-11",
+       "home": true,
+       "opp": "MIN",
+       "result": "L",
+       "cells": [
+        "10",
+        "30",
+        "1",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-10-05",
+       "home": true,
+       "opp": "ATL",
+       "result": "L",
+       "cells": [
+        "6",
+        "9",
+        "0",
+        "2",
+        "10"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "NYG",
+     "n": 3,
+     "text": "avg 47.7 rush yds, 0.3 TD, 1 rec",
+     "games": [
+      {
+       "date": "2026-10-18",
+       "home": false,
+       "opp": "NYG",
+       "result": "W",
+       "cells": [
+        "20",
+        "70",
+        "0",
+        "2",
+        "0"
+       ]
+      },
+      {
+       "date": "2025-10-05",
+       "home": true,
+       "opp": "NYG",
+       "result": "W",
+       "cells": [
+        "10",
+        "41",
+        "0",
+        "1",
+        "8"
+       ]
+      },
+      {
+       "date": "2024-12-08",
+       "home": false,
+       "opp": "NYG",
+       "result": "W",
+       "cells": [
+        "10",
+        "32",
+        "1",
+        "0",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs NYG in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rush_yds": "NYG gives up the 18th-most rushing yards to running backs (87.7 a game, 15 games).",
+     "rec_yds": "NYG gives up the 25th-most receiving yards to running backs (25.9 a game, 15 games)."
+    },
+    "group": "RB",
+    "games": 15,
+    "stats": {
+     "rush_yds": {
+      "value": 87.7,
+      "rank": 18,
+      "of": 32,
+      "color": "yellow"
+     },
+     "rec_yds": {
+      "value": 25.9,
+      "rank": 25,
+      "of": 32,
+      "color": "red"
+     }
+    },
+    "labels": {
+     "rush_yds": "RUSH YDS",
+     "rec_yds": "REC YDS"
+    },
+    "score": 34,
+    "grade": "D",
+    "color": "yellow",
+    "best": "rush_yds",
+    "note": "NYG gives up the 18th-most rushing yards to running backs (87.7 a game, 15 games)."
+   },
+   "career": [],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "medium",
+     "headline": "Plays in Texas, where he was born.",
+     "detail": "Born in Mount Enterprise, TX. Whether he grew up there is not confirmed.",
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/4599739.png",
+   "team_logo": "img/nfl/teams/DAL.png",
+   "opponent_logo": "img/nfl/teams/NYG.png"
+  },
+  {
+   "player_id": 3047876,
+   "name": "KhaDarel Hodge",
+   "team": "SF",
+   "team_name": "49ers",
+   "team_color": "#aa0000",
+   "team_alt": "#b3995d",
+   "opponent": "PHI",
+   "opponent_name": "Eagles",
+   "opponent_color": "#06424d",
+   "position": "WR",
+   "jersey": "86",
+   "home_away": "home",
+   "game_id": "401873170",
+   "game_kind": "Regular season",
+   "tip": "4:25 PM ET",
+   "tip_utc": "2027-01-03T21:25:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 48,
+    "wind": 12,
+    "gust": 33,
+    "rain": 86
+   },
+   "weather_text": "48\u00b0F, wind 12 mph, 86% rain",
+   "arena": "Levi's Stadium",
+   "location": "Santa Clara, CA",
+   "local_team": null,
+   "categories": [
+    "Birthday"
+   ],
+   "summary": "Birthday game.",
+   "score": 1.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/3047876",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 0.4 rec, 7 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-11-08",
+       "home": true,
+       "opp": "LV",
+       "result": "W",
+       "cells": [
+        "1",
+        "1",
+        "17",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-09-27",
+       "home": true,
+       "opp": "ARI",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-09-20",
+       "home": true,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "1",
+        "1",
+        "18",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-09-10",
+       "home": true,
+       "opp": "LAR",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2025-12-11",
+       "home": false,
+       "opp": "TB",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "PHI",
+     "n": 3,
+     "text": "avg 1 rec, 24.3 yds, 0 TD",
+     "games": [
+      {
+       "date": "2024-09-16",
+       "home": false,
+       "opp": "PHI",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2021-10-31",
+       "home": true,
+       "opp": "PHI",
+       "result": "L",
+       "cells": [
+        "0",
+        "2",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2020-11-22",
+       "home": true,
+       "opp": "PHI",
+       "result": "W",
+       "cells": [
+        "3",
+        "5",
+        "73",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs PHI in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "PHI gives up the 5th-most receiving yards to receivers (156.4 a game, 15 games).",
+     "rec": "PHI gives up the 10th-most catches to receivers (11.5 a game, 15 games)."
+    },
+    "group": "WR",
+    "games": 15,
+    "stats": {
+     "rec_yds": {
+      "value": 156.4,
+      "rank": 5,
+      "of": 32,
+      "color": "green"
+     },
+     "rec": {
+      "value": 11.5,
+      "rank": 10,
+      "of": 32,
+      "color": "green"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 79,
+    "grade": "B",
+    "color": "green",
+    "best": "rec_yds",
+    "note": "PHI gives up the 5th-most receiving yards to receivers (156.4 a game, 15 games)."
+   },
+   "career": [
+    {
+     "label": "Birthday games",
+     "text": " On his birthday: 1 time (avg 2 rec, 25 yds, 0 TD).",
+     "scope": "since 2019"
+    }
+   ],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Birthday",
+     "kind": "birthday",
+     "confidence": "high",
+     "headline": "Birthday game.",
+     "detail": "Turns 32 today.",
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/3047876.png",
+   "team_logo": "img/nfl/teams/SF.png",
+   "opponent_logo": "img/nfl/teams/PHI.png"
+  },
+  {
+   "player_id": 4870795,
+   "name": "Makai Lemon",
+   "team": "PHI",
+   "team_name": "Eagles",
+   "team_color": "#06424d",
+   "team_alt": "#000000",
+   "opponent": "SF",
+   "opponent_name": "49ers",
+   "opponent_color": "#aa0000",
+   "position": "WR",
+   "jersey": "9",
+   "home_away": "away",
+   "game_id": "401873170",
+   "game_kind": "Regular season",
+   "tip": "4:25 PM ET",
+   "tip_utc": "2027-01-03T21:25:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 48,
+    "wind": 12,
+    "gust": 33,
+    "rain": 86
+   },
+   "weather_text": "48\u00b0F, wind 12 mph, 86% rain",
+   "arena": "Levi's Stadium",
+   "location": "Santa Clara, CA",
+   "local_team": null,
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays in California, where he was born.",
+   "score": 1.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4870795",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 4 rec, 43.4 yds, 0.2 TD",
+     "games": [
+      {
+       "date": "2026-12-24",
+       "home": true,
+       "opp": "HOU",
+       "result": "L",
+       "cells": [
+        "4",
+        "7",
+        "34",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-19",
+       "home": true,
+       "opp": "SEA",
+       "result": "L",
+       "cells": [
+        "4",
+        "5",
+        "64",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": true,
+       "opp": "IND",
+       "result": "L",
+       "cells": [
+        "4",
+        "5",
+        "47",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": false,
+       "opp": "ARI",
+       "result": "L",
+       "cells": [
+        "3",
+        "4",
+        "21",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-26",
+       "home": false,
+       "opp": "DAL",
+       "result": "W",
+       "cells": [
+        "5",
+        "6",
+        "51",
+        "1"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "SF",
+     "n": 0,
+     "text": "",
+     "games": [],
+     "note": "No games vs SF in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "SF gives up the 23rd-most receiving yards to receivers (119.9 a game, 15 games).",
+     "rec": "SF gives up the 15th-most catches to receivers (9.9 a game, 15 games)."
+    },
+    "group": "WR",
+    "games": 15,
+    "stats": {
+     "rec_yds": {
+      "value": 119.9,
+      "rank": 23,
+      "of": 32,
+      "color": "red"
+     },
+     "rec": {
+      "value": 9.9,
+      "rank": 15,
+      "of": 32,
+      "color": "yellow"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 42,
+    "grade": "C",
+    "color": "yellow",
+    "best": "rec",
+    "note": "SF gives up the 15th-most catches to receivers (9.9 a game, 15 games)."
+   },
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 3.9,
+      "lo": 2.8,
+      "hi": 5.6
+     },
+     {
+      "label": "Rec yds",
+      "proj": 41,
+      "lo": 12,
+      "hi": 66
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 0.97,
+    "opp_factor": 0.99,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "medium",
+     "headline": "Plays in California, where he was born.",
+     "detail": "Born in Los Alamitos, CA. Whether he grew up there is not confirmed.",
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/4870795.png",
+   "team_logo": "img/nfl/teams/PHI.png",
+   "opponent_logo": "img/nfl/teams/SF.png"
+  },
+  {
+   "player_id": 4702559,
+   "name": "Oscar Delp",
+   "team": "NO",
+   "team_name": "Saints",
+   "team_color": "#d3bc8d",
+   "team_alt": "#000000",
+   "opponent": "ATL",
+   "opponent_name": "Falcons",
+   "opponent_color": "#a71930",
+   "position": "TE",
+   "jersey": "4",
+   "home_away": "away",
+   "game_id": "401873164",
+   "game_kind": "Regular season",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2027-01-03T18:00:00+00:00",
+   "weather": {
+    "indoor": true,
+    "roof": "retractable"
+   },
+   "weather_text": "Retractable roof, open or closed unknown: not adjusted",
+   "arena": "Mercedes-Benz Stadium",
+   "location": "Atlanta, GA",
+   "local_team": null,
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays in Georgia, where he was born.",
+   "score": 1.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4702559",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 0.4 rec, 4.4 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-12-27",
+       "home": true,
+       "opp": "ARI",
+       "result": "W",
+       "cells": [
+        "0",
+        "1",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-20",
+       "home": false,
+       "opp": "TB",
+       "result": "W",
+       "cells": [
+        "1",
+        "1",
+        "10",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "CAR",
+       "result": "L",
+       "cells": [
+        "1",
+        "1",
+        "12",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": true,
+       "opp": "GB",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-29",
+       "home": false,
+       "opp": "CIN",
+       "result": "L",
+       "cells": [
+        "0",
+        "1",
+        "0",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "ATL",
+     "n": 1,
+     "text": "avg 0 rec, 0 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-10-05",
+       "home": true,
+       "opp": "ATL",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs ATL in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "ATL gives up the 18th-most receiving yards to tight ends (46.7 a game, 15 games).",
+     "rec": "ATL gives up the 17th-most catches to tight ends (4.7 a game, 15 games)."
+    },
+    "group": "TE",
+    "games": 15,
+    "stats": {
+     "rec_yds": {
+      "value": 46.7,
+      "rank": 18,
+      "of": 32,
+      "color": "yellow"
+     },
+     "rec": {
+      "value": 4.7,
+      "rank": 17,
+      "of": 32,
+      "color": "yellow"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 47,
+    "grade": "C",
+    "color": "yellow",
+    "best": "rec",
+    "note": "ATL gives up the 17th-most catches to tight ends (4.7 a game, 15 games)."
+   },
+   "career": [],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "medium",
+     "headline": "Plays in Georgia, where he was born.",
+     "detail": "Born in Cumming, GA. Whether he grew up there is not confirmed.",
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/4702559.png",
+   "team_logo": "img/nfl/teams/NO.png",
+   "opponent_logo": "img/nfl/teams/ATL.png"
+  },
+  {
+   "player_id": 4430027,
+   "name": "Sam LaPorta",
+   "team": "DET",
+   "team_name": "Lions",
+   "team_color": "#0076b6",
+   "team_alt": "#bbbbbb",
+   "opponent": "CHI",
+   "opponent_name": "Bears",
+   "opponent_color": "#0b1c3a",
+   "position": "TE",
+   "jersey": "87",
+   "home_away": "away",
+   "game_id": "401873169",
+   "game_kind": "Regular season",
+   "tip": "4:25 PM ET",
+   "tip_utc": "2027-01-03T21:25:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 44,
+    "wind": 11,
+    "gust": 26,
+    "rain": 10
+   },
+   "weather_text": "44\u00b0F, wind 11 mph",
+   "arena": "Soldier Field",
+   "location": "Chicago, IL",
+   "local_team": null,
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays in Illinois, where he was born.",
+   "score": 1.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4430027",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 3.6 rec, 26.6 yds, 0.2 TD",
+     "games": [
+      {
+       "date": "2026-12-28",
+       "home": true,
+       "opp": "NYG",
+       "result": "W",
+       "cells": [
+        "3",
+        "4",
+        "25",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-20",
+       "home": false,
+       "opp": "MIN",
+       "result": "W",
+       "cells": [
+        "5",
+        "8",
+        "13",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": true,
+       "opp": "TEN",
+       "result": "W",
+       "cells": [
+        "3",
+        "4",
+        "28",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": false,
+       "opp": "ATL",
+       "result": "W",
+       "cells": [
+        "3",
+        "7",
+        "23",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-26",
+       "home": true,
+       "opp": "CHI",
+       "result": "L",
+       "cells": [
+        "4",
+        "5",
+        "44",
+        "1"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "CHI",
+     "n": 5,
+     "text": "avg 3.2 rec, 28.4 yds, 0.8 TD",
+     "games": [
+      {
+       "date": "2026-11-26",
+       "home": true,
+       "opp": "CHI",
+       "result": "L",
+       "cells": [
+        "4",
+        "5",
+        "44",
+        "1"
+       ]
+      },
+      {
+       "date": "2025-09-14",
+       "home": true,
+       "opp": "CHI",
+       "result": "W",
+       "cells": [
+        "3",
+        "4",
+        "26",
+        "0"
+       ]
+      },
+      {
+       "date": "2024-12-22",
+       "home": false,
+       "opp": "CHI",
+       "result": "W",
+       "cells": [
+        "4",
+        "7",
+        "43",
+        "1"
+       ]
+      },
+      {
+       "date": "2024-11-28",
+       "home": true,
+       "opp": "CHI",
+       "result": "W",
+       "cells": [
+        "3",
+        "6",
+        "6",
+        "2"
+       ]
+      },
+      {
+       "date": "2023-12-10",
+       "home": false,
+       "opp": "CHI",
+       "result": "L",
+       "cells": [
+        "2",
+        "6",
+        "23",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs CHI in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "CHI gives up the 31st-most receiving yards to tight ends (36.9 a game, 15 games).",
+     "rec": "CHI gives up the 28th-most catches to tight ends (3.9 a game, 15 games)."
+    },
+    "group": "TE",
+    "games": 15,
+    "stats": {
+     "rec_yds": {
+      "value": 36.9,
+      "rank": 31,
+      "of": 32,
+      "color": "red"
+     },
+     "rec": {
+      "value": 3.9,
+      "rank": 28,
+      "of": 32,
+      "color": "red"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 8,
+    "grade": "F",
+    "color": "red",
+    "best": "rec",
+    "note": "CHI gives up the 28th-most catches to tight ends (3.9 a game, 15 games)."
+   },
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 3.0,
+      "lo": 0.9,
+      "hi": 4.6
+     },
+     {
+      "label": "Rec yds",
+      "proj": 27,
+      "lo": 8,
+      "hi": 45
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 0.97,
+    "opp_factor": 0.9,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "medium",
+     "headline": "Plays in Illinois, where he was born.",
+     "detail": "Born in Highland, IL. Whether he grew up there is not confirmed.",
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/4430027.png",
+   "team_logo": "img/nfl/teams/DET.png",
+   "opponent_logo": "img/nfl/teams/CHI.png"
+  },
+  {
+   "player_id": 4685201,
+   "name": "Tanner McKee",
+   "team": "PHI",
+   "team_name": "Eagles",
+   "team_color": "#06424d",
+   "team_alt": "#000000",
+   "opponent": "SF",
+   "opponent_name": "49ers",
+   "opponent_color": "#aa0000",
+   "position": "QB",
+   "jersey": "16",
+   "home_away": "away",
+   "game_id": "401873170",
+   "game_kind": "Regular season",
+   "tip": "4:25 PM ET",
+   "tip_utc": "2027-01-03T21:25:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 48,
+    "wind": 12,
+    "gust": 33,
+    "rain": 86
+   },
+   "weather_text": "48\u00b0F, wind 12 mph, 86% rain",
+   "arena": "Levi's Stadium",
+   "location": "Santa Clara, CA",
+   "local_team": null,
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays in California, where he was born.",
+   "score": 1.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4685201",
+   "recent": {
+    "cols": [
+     "C/ATT",
+     "YDS",
+     "TD",
+     "INT",
+     "RUSH"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 121.6 pass yds, 0.2 TD, 0.6 INT",
+     "games": [
+      {
+       "date": "2026-12-24",
+       "home": true,
+       "opp": "HOU",
+       "result": "L",
+       "cells": [
+        "14/26",
+        "119",
+        "0",
+        "0",
+        "5"
+       ]
+      },
+      {
+       "date": "2026-12-19",
+       "home": true,
+       "opp": "SEA",
+       "result": "L",
+       "cells": [
+        "2/6",
+        "19",
+        "0",
+        "1",
+        "20"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": true,
+       "opp": "IND",
+       "result": "L",
+       "cells": [
+        "7/8",
+        "47",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-01",
+       "home": false,
+       "opp": "WSH",
+       "result": "L",
+       "cells": [
+        "23/34",
+        "212",
+        "0",
+        "1",
+        "25"
+       ]
+      },
+      {
+       "date": "2026-10-26",
+       "home": true,
+       "opp": "DAL",
+       "result": "L",
+       "cells": [
+        "23/35",
+        "211",
+        "1",
+        "1",
+        "1"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "SF",
+     "n": 0,
+     "text": "",
+     "games": [],
+     "note": "No games vs SF in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "pass_yds": "SF gives up the 10th-most passing yards to quarterbacks (210.1 a game, 15 games).",
+     "pass_td": "SF gives up the 14th-most passing touchdowns to quarterbacks (1.3 a game, 15 games)."
+    },
+    "group": "QB",
+    "games": 15,
+    "stats": {
+     "pass_yds": {
+      "value": 210.1,
+      "rank": 10,
+      "of": 32,
+      "color": "green"
+     },
+     "pass_td": {
+      "value": 1.3,
+      "rank": 14,
+      "of": 32,
+      "color": "yellow"
+     }
+    },
+    "labels": {
+     "pass_yds": "PASS YDS",
+     "pass_td": "PASS TD"
+    },
+    "score": 65,
+    "grade": "B",
+    "color": "yellow",
+    "best": "pass_yds",
+    "note": "SF gives up the 10th-most passing yards to quarterbacks (210.1 a game, 15 games)."
+   },
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Pass yds",
+      "proj": 123,
+      "lo": 0,
+      "hi": 247
+     },
+     {
+      "label": "Pass TD",
+      "proj": 0.4,
+      "lo": 0.0,
+      "hi": 1.3
+     },
+     {
+      "label": "Rush yds",
+      "proj": 7,
+      "lo": 0,
+      "hi": 27
+     }
+    ],
+    "games_used": 9,
+    "sims": 1000,
+    "weather_factor": 0.97,
+    "opp_factor": 1.03,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "medium",
+     "headline": "Plays in California, where he was born.",
+     "detail": "Born in Corona, CA. Whether he grew up there is not confirmed.",
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/4685201.png",
+   "team_logo": "img/nfl/teams/PHI.png",
+   "opponent_logo": "img/nfl/teams/SF.png"
+  },
+  {
+   "player_id": 3916148,
+   "name": "Tony Pollard",
+   "team": "TEN",
+   "team_name": "Titans",
+   "team_color": "#4495d2",
+   "team_alt": "#001532",
+   "opponent": "PIT",
+   "opponent_name": "Steelers",
+   "opponent_color": "#000000",
+   "position": "RB",
+   "jersey": "20",
+   "home_away": "home",
+   "game_id": "401873166",
+   "game_kind": "Regular season",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2027-01-03T18:00:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 56,
+    "wind": 4,
+    "gust": 13,
+    "rain": 2
+   },
+   "weather_text": "56\u00b0F, wind 4 mph",
+   "arena": "Nissan Stadium",
+   "location": "Nashville, TN",
+   "local_team": null,
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays in Tennessee, where he was born.",
+   "score": 1.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/3916148",
+   "recent": {
+    "cols": [
+     "ATT",
+     "YDS",
+     "TD",
+     "REC",
+     "REC YDS"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 87.2 rush yds, 0.6 TD, 3.6 rec",
+     "games": [
+      {
+       "date": "2026-12-27",
+       "home": false,
+       "opp": "LV",
+       "result": "L",
+       "cells": [
+        "19",
+        "51",
+        "1",
+        "5",
+        "44"
+       ]
+      },
+      {
+       "date": "2026-12-20",
+       "home": true,
+       "opp": "IND",
+       "result": "W",
+       "cells": [
+        "25",
+        "143",
+        "0",
+        "2",
+        "15"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "DET",
+       "result": "L",
+       "cells": [
+        "18",
+        "62",
+        "2",
+        "5",
+        "16"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": true,
+       "opp": "WSH",
+       "result": "W",
+       "cells": [
+        "37",
+        "105",
+        "0",
+        "1",
+        "2"
+       ]
+      },
+      {
+       "date": "2026-11-29",
+       "home": false,
+       "opp": "JAX",
+       "result": "L",
+       "cells": [
+        "20",
+        "75",
+        "0",
+        "5",
+        "17"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "PIT",
+     "n": 1,
+     "text": "avg 57 rush yds, 0 TD, 1 rec",
+     "games": [
+      {
+       "date": "2020-11-08",
+       "home": true,
+       "opp": "PIT",
+       "result": "L",
+       "cells": [
+        "9",
+        "57",
+        "0",
+        "1",
+        "1"
+       ]
+      }
+     ],
+     "note": "No games vs PIT in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rush_yds": "PIT gives up the 29th-most rushing yards to running backs (65.2 a game, 15 games).",
+     "rec_yds": "PIT gives up the 4th-most receiving yards to running backs (37 a game, 15 games)."
+    },
+    "group": "RB",
+    "games": 15,
+    "stats": {
+     "rush_yds": {
+      "value": 65.2,
+      "rank": 29,
+      "of": 32,
+      "color": "red"
+     },
+     "rec_yds": {
+      "value": 37.0,
+      "rank": 4,
+      "of": 32,
+      "color": "green"
+     }
+    },
+    "labels": {
+     "rush_yds": "RUSH YDS",
+     "rec_yds": "REC YDS"
+    },
+    "score": 50,
+    "grade": "C",
+    "color": "yellow",
+    "best": "rec_yds",
+    "note": "PIT gives up the 4th-most receiving yards to running backs (37 a game, 15 games)."
+   },
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rush yds",
+      "proj": 77,
+      "lo": 37,
+      "hi": 138
+     },
+     {
+      "label": "Rec",
+      "proj": 3.4,
+      "lo": 0.0,
+      "hi": 4.9
+     },
+     {
+      "label": "Rec yds",
+      "proj": 26,
+      "lo": 0,
+      "hi": 58
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 0.87,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "medium",
+     "headline": "Plays in Tennessee, where he was born.",
+     "detail": "Born in Memphis, TN. Whether he grew up there is not confirmed.",
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/3916148.png",
+   "team_logo": "img/nfl/teams/TEN.png",
+   "opponent_logo": "img/nfl/teams/PIT.png"
+  },
+  {
+   "player_id": 4360797,
+   "name": "Tutu Atwell",
+   "team": "LAR",
+   "team_name": "Rams",
+   "team_color": "#003594",
+   "team_alt": "#ffd100",
+   "opponent": "TB",
+   "opponent_name": "Buccaneers",
+   "opponent_color": "#bd1c36",
+   "position": "WR",
+   "jersey": "8",
+   "home_away": "away",
+   "game_id": "401873159",
+   "game_kind": "Regular season",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2027-01-03T18:00:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 69,
+    "wind": 7,
+    "gust": 8,
+    "rain": 0
+   },
+   "weather_text": "69\u00b0F, wind 7 mph",
+   "arena": "Raymond James Stadium",
+   "location": "Tampa, FL",
+   "local_team": null,
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays in Florida, where he was born.",
+   "score": 1.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4360797",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 1 rec, 14.8 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-12-25",
+       "home": false,
+       "opp": "SEA",
+       "result": "L",
+       "cells": [
+        "1",
+        "1",
+        "15",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-20",
+       "home": true,
+       "opp": "DAL",
+       "result": "W",
+       "cells": [
+        "0",
+        "1",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "SF",
+       "result": "L",
+       "cells": [
+        "3",
+        "5",
+        "48",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-03",
+       "home": true,
+       "opp": "KC",
+       "result": "L",
+       "cells": [
+        "1",
+        "1",
+        "11",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-25",
+       "home": true,
+       "opp": "GB",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "TB",
+     "n": 0,
+     "text": "",
+     "games": [],
+     "note": "No games vs TB in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "TB gives up the 8th-most receiving yards to receivers (149.2 a game, 15 games).",
+     "rec": "TB gives up the 12th-most catches to receivers (10.7 a game, 15 games)."
+    },
+    "group": "WR",
+    "games": 15,
+    "stats": {
+     "rec_yds": {
+      "value": 149.2,
+      "rank": 8,
+      "of": 32,
+      "color": "green"
+     },
+     "rec": {
+      "value": 10.7,
+      "rank": 12,
+      "of": 32,
+      "color": "yellow"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 71,
+    "grade": "B",
+    "color": "green",
+    "best": "rec_yds",
+    "note": "TB gives up the 8th-most receiving yards to receivers (149.2 a game, 15 games)."
+   },
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 1.2,
+      "lo": 0.0,
+      "hi": 3.3
+     },
+     {
+      "label": "Rec yds",
+      "proj": 18,
+      "lo": 0,
+      "hi": 55
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 1.03,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "medium",
+     "headline": "Plays in Florida, where he was born.",
+     "detail": "Born in Miami, FL. Whether he grew up there is not confirmed.",
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/4360797.png",
+   "team_logo": "img/nfl/teams/LAR.png",
+   "opponent_logo": "img/nfl/teams/TB.png"
+  },
+  {
+   "player_id": 2573401,
+   "name": "Tyler Higbee",
+   "team": "LAR",
+   "team_name": "Rams",
+   "team_color": "#003594",
+   "team_alt": "#ffd100",
+   "opponent": "TB",
+   "opponent_name": "Buccaneers",
+   "opponent_color": "#bd1c36",
+   "position": "TE",
+   "jersey": "89",
+   "home_away": "away",
+   "game_id": "401873159",
+   "game_kind": "Regular season",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2027-01-03T18:00:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 69,
+    "wind": 7,
+    "gust": 8,
+    "rain": 0
+   },
+   "weather_text": "69\u00b0F, wind 7 mph",
+   "arena": "Raymond James Stadium",
+   "location": "Tampa, FL",
+   "local_team": null,
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays in Florida, where he was born.",
+   "score": 1.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/2573401",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 1.8 rec, 22.4 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-12-25",
+       "home": false,
+       "opp": "SEA",
+       "result": "L",
+       "cells": [
+        "2",
+        "4",
+        "24",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-20",
+       "home": true,
+       "opp": "DAL",
+       "result": "W",
+       "cells": [
+        "1",
+        "1",
+        "4",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "SF",
+       "result": "L",
+       "cells": [
+        "3",
+        "9",
+        "37",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-03",
+       "home": true,
+       "opp": "KC",
+       "result": "L",
+       "cells": [
+        "2",
+        "3",
+        "33",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-25",
+       "home": true,
+       "opp": "GB",
+       "result": "W",
+       "cells": [
+        "1",
+        "3",
+        "14",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "TB",
+     "n": 5,
+     "text": "avg 3.4 rec, 30.2 yds, 0.2 TD",
+     "games": [
+      {
+       "date": "2022-11-06",
+       "home": false,
+       "opp": "TB",
+       "result": "L",
+       "cells": [
+        "0",
+        "1",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2022-01-23",
+       "home": false,
+       "opp": "TB",
+       "result": "W",
+       "cells": [
+        "4",
+        "7",
+        "51",
+        "0"
+       ]
+      },
+      {
+       "date": "2021-09-26",
+       "home": true,
+       "opp": "TB",
+       "result": "W",
+       "cells": [
+        "5",
+        "5",
+        "40",
+        "1"
+       ]
+      },
+      {
+       "date": "2020-11-23",
+       "home": false,
+       "opp": "TB",
+       "result": "W",
+       "cells": [
+        "4",
+        "4",
+        "19",
+        "0"
+       ]
+      },
+      {
+       "date": "2019-09-29",
+       "home": true,
+       "opp": "TB",
+       "result": "L",
+       "cells": [
+        "4",
+        "7",
+        "41",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs TB in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "TB gives up the 8th-most receiving yards to tight ends (57.6 a game, 15 games).",
+     "rec": "TB gives up the 10th-most catches to tight ends (5.1 a game, 15 games)."
+    },
+    "group": "TE",
+    "games": 15,
+    "stats": {
+     "rec_yds": {
+      "value": 57.6,
+      "rank": 8,
+      "of": 32,
+      "color": "green"
+     },
+     "rec": {
+      "value": 5.1,
+      "rank": 10,
+      "of": 32,
+      "color": "green"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 74,
+    "grade": "B",
+    "color": "green",
+    "best": "rec_yds",
+    "note": "TB gives up the 8th-most receiving yards to tight ends (57.6 a game, 15 games)."
+   },
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 2.3,
+      "lo": 1.2,
+      "hi": 3.6
+     },
+     {
+      "label": "Rec yds",
+      "proj": 25,
+      "lo": 0,
+      "hi": 52
+     }
+    ],
+    "games_used": 10,
+    "sims": 1000,
+    "weather_factor": 1.0,
+    "opp_factor": 1.03,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "medium",
+     "headline": "Plays in Florida, where he was born.",
+     "detail": "Born in Clearwater, FL. Whether he grew up there is not confirmed.",
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/2573401.png",
+   "team_logo": "img/nfl/teams/LAR.png",
+   "opponent_logo": "img/nfl/teams/TB.png"
+  },
+  {
+   "player_id": 4427278,
+   "name": "Xavier Gipson",
+   "team": "NYG",
+   "team_name": "Giants",
+   "team_color": "#003c7f",
+   "team_alt": "#c9243f",
+   "opponent": "DAL",
+   "opponent_name": "Cowboys",
+   "opponent_color": "#002a5c",
+   "position": "WR",
+   "jersey": "80",
+   "home_away": "away",
+   "game_id": "401873165",
+   "game_kind": "Regular season",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2027-01-03T18:00:00+00:00",
+   "weather": {
+    "indoor": true,
+    "roof": "retractable"
+   },
+   "weather_text": "Retractable roof, open or closed unknown: not adjusted",
+   "arena": "AT&T Stadium",
+   "location": "Arlington, TX",
+   "local_team": null,
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays in Texas, where he was born.",
+   "score": 1.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4427278",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 0.6 rec, 5.6 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-12-28",
+       "home": false,
+       "opp": "DET",
+       "result": "L",
+       "cells": [
+        "1",
+        "1",
+        "3",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-20",
+       "home": true,
+       "opp": "CLE",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "SEA",
+       "result": "L",
+       "cells": [
+        "1",
+        "1",
+        "20",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": true,
+       "opp": "SF",
+       "result": "L",
+       "cells": [
+        "1",
+        "1",
+        "5",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-29",
+       "home": false,
+       "opp": "IND",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "DAL",
+     "n": 3,
+     "text": "avg 0.3 rec, 1 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-01-04",
+       "home": true,
+       "opp": "DAL",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2025-11-23",
+       "home": false,
+       "opp": "DAL",
+       "result": "L",
+       "cells": [
+        "1",
+        "1",
+        "3",
+        "0"
+       ]
+      },
+      {
+       "date": "2023-09-17",
+       "home": false,
+       "opp": "DAL",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs DAL in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "DAL gives up the 21st-most receiving yards to receivers (125.9 a game, 15 games).",
+     "rec": "DAL gives up the 20th-most catches to receivers (9.5 a game, 15 games)."
+    },
+    "group": "WR",
+    "games": 15,
+    "stats": {
+     "rec_yds": {
+      "value": 125.9,
+      "rank": 21,
+      "of": 32,
+      "color": "yellow"
+     },
+     "rec": {
+      "value": 9.5,
+      "rank": 20,
+      "of": 32,
+      "color": "yellow"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 37,
+    "grade": "D",
+    "color": "yellow",
+    "best": "rec",
+    "note": "DAL gives up the 20th-most catches to receivers (9.5 a game, 15 games)."
+   },
+   "career": [],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "medium",
+     "headline": "Plays in Texas, where he was born.",
+     "detail": "Born in Dallas, TX. Whether he grew up there is not confirmed.",
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/4427278.png",
+   "team_logo": "img/nfl/teams/NYG.png",
+   "opponent_logo": "img/nfl/teams/DAL.png"
+  },
+  {
+   "player_id": 4386544,
+   "name": "Xavier Smith",
+   "team": "LAR",
+   "team_name": "Rams",
+   "team_color": "#003594",
+   "team_alt": "#ffd100",
+   "opponent": "TB",
+   "opponent_name": "Buccaneers",
+   "opponent_color": "#bd1c36",
+   "position": "WR",
+   "jersey": "14",
+   "home_away": "away",
+   "game_id": "401873159",
+   "game_kind": "Regular season",
+   "tip": "1:00 PM ET",
+   "tip_utc": "2027-01-03T18:00:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 69,
+    "wind": 7,
+    "gust": 8,
+    "rain": 0
+   },
+   "weather_text": "69\u00b0F, wind 7 mph",
+   "arena": "Raymond James Stadium",
+   "location": "Tampa, FL",
+   "local_team": null,
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays in Florida, where he was born.",
+   "score": 1.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/4386544",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 1 rec, 4.8 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-12-25",
+       "home": false,
+       "opp": "SEA",
+       "result": "L",
+       "cells": [
+        "1",
+        "1",
+        "5",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-20",
+       "home": true,
+       "opp": "DAL",
+       "result": "W",
+       "cells": [
+        "1",
+        "1",
+        "3",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": false,
+       "opp": "SF",
+       "result": "L",
+       "cells": [
+        "2",
+        "2",
+        "12",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-03",
+       "home": true,
+       "opp": "KC",
+       "result": "L",
+       "cells": [
+        "0",
+        "1",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-25",
+       "home": true,
+       "opp": "GB",
+       "result": "W",
+       "cells": [
+        "1",
+        "1",
+        "4",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "TB",
+     "n": 0,
+     "text": "",
+     "games": [],
+     "note": "No games vs TB in his NFL career so far."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "TB gives up the 8th-most receiving yards to receivers (149.2 a game, 15 games).",
+     "rec": "TB gives up the 12th-most catches to receivers (10.7 a game, 15 games)."
+    },
+    "group": "WR",
+    "games": 15,
+    "stats": {
+     "rec_yds": {
+      "value": 149.2,
+      "rank": 8,
+      "of": 32,
+      "color": "green"
+     },
+     "rec": {
+      "value": 10.7,
+      "rank": 12,
+      "of": 32,
+      "color": "yellow"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 71,
+    "grade": "B",
+    "color": "green",
+    "best": "rec_yds",
+    "note": "TB gives up the 8th-most receiving yards to receivers (149.2 a game, 15 games)."
+   },
+   "career": [],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "medium",
+     "headline": "Plays in Florida, where he was born.",
+     "detail": "Born in Haines City, FL. Whether he grew up there is not confirmed.",
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/4386544.png",
+   "team_logo": "img/nfl/teams/LAR.png",
+   "opponent_logo": "img/nfl/teams/TB.png"
+  },
+  {
+   "player_id": 15835,
+   "name": "Zach Ertz",
+   "team": "PHI",
+   "team_name": "Eagles",
+   "team_color": "#06424d",
+   "team_alt": "#000000",
+   "opponent": "SF",
+   "opponent_name": "49ers",
+   "opponent_color": "#aa0000",
+   "position": "TE",
+   "jersey": "86",
+   "home_away": "away",
+   "game_id": "401873170",
+   "game_kind": "Regular season",
+   "tip": "4:25 PM ET",
+   "tip_utc": "2027-01-03T21:25:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 48,
+    "wind": 12,
+    "gust": 33,
+    "rain": 86
+   },
+   "weather_text": "48\u00b0F, wind 12 mph, 86% rain",
+   "arena": "Levi's Stadium",
+   "location": "Santa Clara, CA",
+   "local_team": null,
+   "categories": [
+    "Hometown"
+   ],
+   "summary": "Plays in California, where he was born.",
+   "score": 1.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/15835",
+   "recent": {
+    "cols": [
+     "REC",
+     "TGT",
+     "YDS",
+     "TD"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 1.4 rec, 8.4 yds, 0 TD",
+     "games": [
+      {
+       "date": "2026-12-24",
+       "home": true,
+       "opp": "HOU",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-19",
+       "home": true,
+       "opp": "SEA",
+       "result": "L",
+       "cells": [
+        "2",
+        "2",
+        "12",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-13",
+       "home": true,
+       "opp": "IND",
+       "result": "L",
+       "cells": [
+        "5",
+        "6",
+        "30",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-12-06",
+       "home": false,
+       "opp": "ARI",
+       "result": "L",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-26",
+       "home": false,
+       "opp": "DAL",
+       "result": "W",
+       "cells": [
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "SF",
+     "n": 4,
+     "text": "avg 3.5 rec, 23.8 yds, 0 TD",
+     "games": [
+      {
+       "date": "2023-10-01",
+       "home": false,
+       "opp": "SF",
+       "result": "L",
+       "cells": [
+        "6",
+        "10",
+        "53",
+        "0"
+       ]
+      },
+      {
+       "date": "2021-11-07",
+       "home": false,
+       "opp": "SF",
+       "result": "W",
+       "cells": [
+        "3",
+        "5",
+        "27",
+        "0"
+       ]
+      },
+      {
+       "date": "2021-09-19",
+       "home": true,
+       "opp": "SF",
+       "result": "L",
+       "cells": [
+        "1",
+        "2",
+        "6",
+        "0"
+       ]
+      },
+      {
+       "date": "2020-10-04",
+       "home": false,
+       "opp": "SF",
+       "result": "W",
+       "cells": [
+        "4",
+        "5",
+        "9",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs SF in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "rec_yds": "SF gives up the 7th-most receiving yards to tight ends (58 a game, 15 games).",
+     "rec": "SF gives up the 1st-most catches to tight ends (6.3 a game, 15 games)."
+    },
+    "group": "TE",
+    "games": 15,
+    "stats": {
+     "rec_yds": {
+      "value": 58.0,
+      "rank": 7,
+      "of": 32,
+      "color": "green"
+     },
+     "rec": {
+      "value": 6.3,
+      "rank": 1,
+      "of": 32,
+      "color": "green"
+     }
+    },
+    "labels": {
+     "rec_yds": "REC YDS",
+     "rec": "REC"
+    },
+    "score": 90,
+    "grade": "A",
+    "color": "green",
+    "best": "rec",
+    "note": "SF gives up the 1st-most catches to tight ends (6.3 a game, 15 games)."
+   },
+   "career": [],
+   "projection": {
+    "lines": [
+     {
+      "label": "Rec",
+      "proj": 1.3,
+      "lo": 0.0,
+      "hi": 5.6
+     },
+     {
+      "label": "Rec yds",
+      "proj": 10,
+      "lo": 0,
+      "hi": 49
+     }
+    ],
+    "games_used": 9,
+    "sims": 1000,
+    "weather_factor": 0.97,
+    "opp_factor": 1.15,
+    "locked": false
+   },
+   "tags": [
+    {
+     "category": "Hometown",
+     "kind": "state",
+     "confidence": "medium",
+     "headline": "Plays in California, where he was born.",
+     "detail": "Born in Alamo, CA. Whether he grew up there is not confirmed.",
+     "sources": []
+    }
+   ],
+   "headshot": "img/nfl/players/15835.png",
+   "team_logo": "img/nfl/teams/PHI.png",
+   "opponent_logo": "img/nfl/teams/SF.png"
+  }
+ ],
+ "matchups": [
+  {
+   "away": "NO",
+   "home": "ATL",
+   "tip": "1:00 PM ET",
+   "away_logo": "img/nfl/teams/NO.png",
+   "home_logo": "img/nfl/teams/ATL.png"
+  },
+  {
+   "away": "IND",
+   "home": "CLE",
+   "tip": "1:00 PM ET",
+   "away_logo": "img/nfl/teams/IND.png",
+   "home_logo": "img/nfl/teams/CLE.png"
+  },
+  {
+   "away": "NYG",
+   "home": "DAL",
+   "tip": "1:00 PM ET",
+   "away_logo": "img/nfl/teams/NYG.png",
+   "home_logo": "img/nfl/teams/DAL.png"
+  },
+  {
+   "away": "PIT",
+   "home": "TEN",
+   "tip": "1:00 PM ET",
+   "away_logo": "img/nfl/teams/PIT.png",
+   "home_logo": "img/nfl/teams/TEN.png"
+  },
+  {
+   "away": "BUF",
+   "home": "MIA",
+   "tip": "1:00 PM ET",
+   "away_logo": "img/nfl/teams/BUF.png",
+   "home_logo": "img/nfl/teams/MIA.png"
+  },
+  {
+   "away": "MIN",
+   "home": "NYJ",
+   "tip": "1:00 PM ET",
+   "away_logo": "img/nfl/teams/MIN.png",
+   "home_logo": "img/nfl/teams/NYJ.png"
+  },
+  {
+   "away": "LAR",
+   "home": "TB",
+   "tip": "1:00 PM ET",
+   "away_logo": "img/nfl/teams/LAR.png",
+   "home_logo": "img/nfl/teams/TB.png"
+  },
+  {
+   "away": "SEA",
+   "home": "CAR",
+   "tip": "1:00 PM ET",
+   "away_logo": "img/nfl/teams/SEA.png",
+   "home_logo": "img/nfl/teams/CAR.png"
+  },
+  {
+   "away": "LV",
+   "home": "ARI",
+   "tip": "4:05 PM ET",
+   "away_logo": "img/nfl/teams/LV.png",
+   "home_logo": "img/nfl/teams/ARI.png"
+  },
+  {
+   "away": "DET",
+   "home": "CHI",
+   "tip": "4:25 PM ET",
+   "away_logo": "img/nfl/teams/DET.png",
+   "home_logo": "img/nfl/teams/CHI.png"
+  },
+  {
+   "away": "PHI",
+   "home": "SF",
+   "tip": "4:25 PM ET",
+   "away_logo": "img/nfl/teams/PHI.png",
+   "home_logo": "img/nfl/teams/SF.png"
+  },
+  {
+   "away": "DEN",
+   "home": "NE",
+   "tip": "8:20 PM ET",
+   "away_logo": "img/nfl/teams/DEN.png",
+   "home_logo": "img/nfl/teams/NE.png"
+  }
+ ],
+ "warnings": [
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Mcdonough%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Georgia%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Irmo%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22South+Carolina%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Tuscaloosa%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Mount+Enterprise%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Texas%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Lafayette%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Louisiana%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (Wikidata unavailable (skipped after repeated failures))"
+ ],
+ "generated_at": "2026-12-29T20:49:14+00:00"
+}

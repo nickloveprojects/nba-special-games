@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated_at": "2026-12-29T04:20:45Z",
+ "generated_at": "2026-12-29T20:44:37Z",
  "season": "2026-27",
  "games": 9,
  "entries": [
@@ -1429,8 +1429,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "McCollum (calf) is listed as questionable for Tuesday's game against the Bulls.",
-    "date": "2026-12-28T22:17Z"
+    "note": "McCollum (calf) has been upgraded to probable for Tuesday's game against the Bulls, Kevin Chouinard of the Hawks' official site reports.",
+    "date": "2026-12-29T17:06Z"
    },
    "status_note": "Out",
    "career": [],
@@ -2731,8 +2731,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "Lillard (calf) is questionable to play in Tuesday's game against the Nets.",
-    "date": "2026-12-29T01:24Z"
+    "note": "Lillard (calf), who remains listed as questionable, has been cleared to return to game action by the NBA's Fitness-to-Play Panel and is aiming to return Tuesday against the Nets, Chris Haynes of NBA TV reports.",
+    "date": "2026-12-29T17:46Z"
    },
    "status_note": "Out",
    "career": [],
@@ -2779,11 +2779,11 @@
    "score": 30,
    "local_team": null,
    "stats": {
-    "gp": 12,
-    "min": 13.3,
-    "pts": 3.8,
-    "reb": 5.2,
-    "ast": 0.9
+    "gp": 13,
+    "min": 12.8,
+    "pts": 3.6,
+    "reb": 4.9,
+    "ast": 0.8
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/2991235",
    "recent": {
@@ -3225,8 +3225,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "Jackson (illness) is listed as questionable for Tuesday's game against the Pacers, per Tomer Azarly of ClutchPoints.com.",
-    "date": "2026-12-28T22:09Z"
+    "note": "Jackson (illness) has been upgraded to probable for Tuesday's game against Indiana, per the Clippers' official injury report.",
+    "date": "2026-12-29T17:47Z"
    },
    "status_note": "Out",
    "career": [
@@ -3763,10 +3763,10 @@
    "local_team": null,
    "stats": {
     "gp": 22,
-    "min": 17.6,
+    "min": 17.9,
     "pts": 5.9,
-    "reb": 2.6,
-    "ast": 3.0
+    "reb": 2.7,
+    "ast": 3.1
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4997526",
    "recent": {
@@ -3971,7 +3971,7 @@
     "games_used": 20,
     "minutes": 20,
     "sims": 1000,
-    "opp_factor": 1.0,
+    "opp_factor": 1.01,
     "locked": false
    }
   },
@@ -4390,7 +4390,7 @@
     "notes": {
      "pts": "PHI gives up the 18th-most points to guards (55.7 a game, 32 games).",
      "reb": "PHI gives up the 1st-most rebounds to guards (17.7 a game, 32 games).",
-     "ast": "PHI gives up the 11th-most assists to guards (15.4 a game, 32 games)."
+     "ast": "PHI gives up the 12th-most assists to guards (15.4 a game, 32 games)."
     },
     "group": "G",
     "games": 32,
@@ -4409,12 +4409,12 @@
      },
      "ast": {
       "value": 15.4,
-      "rank": 11,
+      "rank": 12,
       "of": 30,
       "color": "yellow"
      }
     },
-    "score": 69,
+    "score": 68,
     "grade": "B",
     "color": "green",
     "best": "reb",
@@ -4481,10 +4481,10 @@
    "score": 14.31,
    "local_team": null,
    "stats": {
-    "gp": 24,
-    "min": 22.6,
-    "pts": 7.6,
-    "reb": 2.8,
+    "gp": 25,
+    "min": 22.4,
+    "pts": 7.3,
+    "reb": 2.7,
     "ast": 2.9
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/2990992",
@@ -4636,7 +4636,7 @@
    "matchup": {
     "notes": {
      "pts": "LAL gives up the 7th-most points to guards (58.7 a game, 32 games).",
-     "reb": "LAL gives up the 11th-most rebounds to guards (15.5 a game, 32 games).",
+     "reb": "LAL gives up the 10th-most rebounds to guards (15.5 a game, 32 games).",
      "ast": "LAL gives up the 2nd-most assists to guards (17.8 a game, 32 games)."
     },
     "group": "G",
@@ -4650,9 +4650,9 @@
      },
      "reb": {
       "value": 15.5,
-      "rank": 11,
+      "rank": 10,
       "of": 30,
-      "color": "yellow"
+      "color": "green"
      },
      "ast": {
       "value": 17.8,
@@ -4661,7 +4661,7 @@
       "color": "green"
      }
     },
-    "score": 80,
+    "score": 82,
     "grade": "A",
     "color": "green",
     "best": "ast",
@@ -5942,7 +5942,7 @@
    "opponent_logo": "img/teams/ORL.png",
    "matchup": {
     "notes": {
-     "pts": "ORL gives up the 26th-most points to guards (51.2 a game, 31 games).",
+     "pts": "ORL gives up the 27th-most points to guards (51.2 a game, 31 games).",
      "reb": "ORL gives up the 19th-most rebounds to guards (14.5 a game, 31 games).",
      "ast": "ORL gives up the 23rd-most assists to guards (14.3 a game, 31 games)."
     },
@@ -5951,7 +5951,7 @@
     "stats": {
      "pts": {
       "value": 51.2,
-      "rank": 26,
+      "rank": 27,
       "of": 30,
       "color": "red"
      },
@@ -5968,7 +5968,7 @@
       "color": "red"
      }
     },
-    "score": 25,
+    "score": 24,
     "grade": "D",
     "color": "red",
     "best": "reb",
@@ -5976,8 +5976,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "White (groin) won't play Tuesday against the Magic.",
-    "date": "2026-12-28T22:18Z"
+    "note": "White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte.",
+    "date": "2026-12-29T19:29Z"
    },
    "status_note": "Out",
    "career": [],
@@ -6241,8 +6241,8 @@
    },
    "injury": {
     "status": "Day-To-Day",
-    "note": "Garland (ankle) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com.",
-    "date": "2026-12-28T22:06Z"
+    "note": "Garland (ankle) has been downgraded to doubtful for Tuesday's game against Indiana, per the Clippers' official injury report.",
+    "date": "2026-12-29T17:43Z"
    },
    "status_note": "Day-To-Day",
    "career": [],
@@ -8318,10 +8318,10 @@
    "score": 10,
    "local_team": null,
    "stats": {
-    "gp": 20,
-    "min": 9.9,
+    "gp": 21,
+    "min": 10.1,
     "pts": 2.9,
-    "reb": 1.0,
+    "reb": 1.2,
     "ast": 0.4
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4279318",
@@ -8444,7 +8444,7 @@
     "notes": {
      "pts": "PHI gives up the 18th-most points to guards (55.7 a game, 32 games).",
      "reb": "PHI gives up the 1st-most rebounds to guards (17.7 a game, 32 games).",
-     "ast": "PHI gives up the 11th-most assists to guards (15.4 a game, 32 games)."
+     "ast": "PHI gives up the 12th-most assists to guards (15.4 a game, 32 games)."
     },
     "group": "G",
     "games": 32,
@@ -8463,12 +8463,12 @@
      },
      "ast": {
       "value": 15.4,
-      "rank": 11,
+      "rank": 12,
       "of": 30,
       "color": "yellow"
      }
     },
-    "score": 69,
+    "score": 68,
     "grade": "B",
     "color": "green",
     "best": "reb",
@@ -8523,11 +8523,11 @@
    "score": 10,
    "local_team": null,
    "stats": {
-    "gp": 27,
+    "gp": 28,
     "min": 33.9,
-    "pts": 14.7,
-    "reb": 4.6,
-    "ast": 2.0
+    "pts": 14.5,
+    "reb": 4.7,
+    "ast": 2.1
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4065732",
    "recent": {
@@ -8780,11 +8780,11 @@
    "score": 10,
    "local_team": null,
    "stats": {
-    "gp": 12,
+    "gp": 13,
     "min": 12.5,
-    "pts": 4.3,
-    "reb": 0.7,
-    "ast": 1.4
+    "pts": 4.2,
+    "reb": 0.8,
+    "ast": 1.5
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/3137259",
    "recent": {
@@ -8936,7 +8936,7 @@
     "notes": {
      "pts": "PHI gives up the 18th-most points to guards (55.7 a game, 32 games).",
      "reb": "PHI gives up the 1st-most rebounds to guards (17.7 a game, 32 games).",
-     "ast": "PHI gives up the 11th-most assists to guards (15.4 a game, 32 games)."
+     "ast": "PHI gives up the 12th-most assists to guards (15.4 a game, 32 games)."
     },
     "group": "G",
     "games": 32,
@@ -8955,12 +8955,12 @@
      },
      "ast": {
       "value": 15.4,
-      "rank": 11,
+      "rank": 12,
       "of": 30,
       "color": "yellow"
      }
     },
-    "score": 69,
+    "score": 68,
     "grade": "B",
     "color": "green",
     "best": "reb",
@@ -9412,11 +9412,11 @@
    "score": 10,
    "local_team": null,
    "stats": {
-    "gp": 29,
+    "gp": 30,
     "min": 32.5,
-    "pts": 16.8,
-    "reb": 6.9,
-    "ast": 3.2
+    "pts": 16.6,
+    "reb": 7.0,
+    "ast": 3.1
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4684740",
    "recent": {
@@ -9597,7 +9597,7 @@
    "matchup": {
     "notes": {
      "pts": "LAL gives up the 7th-most points to guards (58.7 a game, 32 games).",
-     "reb": "LAL gives up the 11th-most rebounds to guards (15.5 a game, 32 games).",
+     "reb": "LAL gives up the 10th-most rebounds to guards (15.5 a game, 32 games).",
      "ast": "LAL gives up the 2nd-most assists to guards (17.8 a game, 32 games)."
     },
     "group": "G",
@@ -9611,9 +9611,9 @@
      },
      "reb": {
       "value": 15.5,
-      "rank": 11,
+      "rank": 10,
       "of": 30,
-      "color": "yellow"
+      "color": "green"
      },
      "ast": {
       "value": 17.8,
@@ -9622,7 +9622,7 @@
       "color": "green"
      }
     },
-    "score": 80,
+    "score": 82,
     "grade": "A",
     "color": "green",
     "best": "ast",
@@ -10255,11 +10255,11 @@
    "score": 10,
    "local_team": null,
    "stats": {
-    "gp": 30,
-    "min": 24.2,
+    "gp": 31,
+    "min": 24.3,
     "pts": 10.8,
     "reb": 5.8,
-    "ast": 1.7
+    "ast": 1.6
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/4433192",
    "recent": {
@@ -10471,8 +10471,12 @@
     "best": "pts",
     "note": "LAL gives up the 15th-most points to forwards (41.1 a game, 32 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Day-To-Day",
+    "note": "Eason amassed 11 points (4-5 FG, 3-3 FT), seven rebounds, three steals and one assist across 25 minutes during Sunday's 119-102 loss to the Thunder.",
+    "date": "2026-12-29T20:33Z"
+   },
+   "status_note": "Day-To-Day",
    "career": [
     {
      "kind": "hometown",
