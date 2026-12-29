@@ -1,0 +1,212 @@
+{
+ "date": "2027-01-04",
+ "sport": "nfl",
+ "week": 17,
+ "games": 1,
+ "entries": [
+  {
+   "player_id": 14163,
+   "name": "Tyrod Taylor",
+   "team": "GB",
+   "team_name": "Packers",
+   "team_color": "#204e32",
+   "team_alt": "#ffb612",
+   "opponent": "HOU",
+   "opponent_name": "Texans",
+   "opponent_color": "#021018",
+   "position": "QB",
+   "jersey": "6",
+   "home_away": "home",
+   "game_id": "401873171",
+   "game_kind": "Regular season",
+   "tip": "8:15 PM ET",
+   "tip_utc": "2027-01-05T01:15:00+00:00",
+   "weather": {
+    "indoor": false,
+    "temp": 39,
+    "wind": 16,
+    "gust": 31,
+    "rain": 34
+   },
+   "weather_text": "39\u00b0F, wind 16 mph, 34% rain",
+   "arena": "Lambeau Field",
+   "location": "Green Bay, WI",
+   "local_team": null,
+   "categories": [
+    "Revenge"
+   ],
+   "summary": "Faces the Texans, his former team.",
+   "score": 2.0,
+   "stats": {},
+   "status_note": "",
+   "espn_url": "https://www.espn.com/nfl/player/_/id/14163",
+   "recent": {
+    "cols": [
+     "C/ATT",
+     "YDS",
+     "TD",
+     "INT",
+     "RUSH"
+    ],
+    "form": {
+     "n": 5,
+     "text": "avg 4 pass yds, 0 TD, 0.2 INT",
+     "games": [
+      {
+       "date": "2026-12-20",
+       "home": true,
+       "opp": "MIA",
+       "result": "W",
+       "cells": [
+        "1/1",
+        "11",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-15",
+       "home": true,
+       "opp": "MIN",
+       "result": "L",
+       "cells": [
+        "1/2",
+        "3",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-11-08",
+       "home": false,
+       "opp": "NE",
+       "result": "W",
+       "cells": [
+        "0/0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      {
+       "date": "2026-10-11",
+       "home": true,
+       "opp": "CHI",
+       "result": "W",
+       "cells": [
+        "0/0",
+        "0",
+        "0",
+        "0",
+        "-2"
+       ]
+      },
+      {
+       "date": "2025-12-07",
+       "home": true,
+       "opp": "MIA",
+       "result": "L",
+       "cells": [
+        "1/4",
+        "6",
+        "0",
+        "1",
+        "0"
+       ]
+      }
+     ]
+    },
+    "vs": {
+     "opp": "HOU",
+     "n": 1,
+     "text": "avg 0 pass yds, 0 TD, 0 INT",
+     "games": [
+      {
+       "date": "2019-09-22",
+       "home": true,
+       "opp": "HOU",
+       "result": "L",
+       "cells": [
+        "0/0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      }
+     ],
+     "note": "No games vs HOU in the last 8 seasons."
+    }
+   },
+   "matchup": {
+    "notes": {
+     "pass_yds": "HOU gives up the 27th-most passing yards to quarterbacks (175.7 a game, 15 games).",
+     "pass_td": "HOU gives up the 26th-most passing touchdowns to quarterbacks (0.9 a game, 15 games)."
+    },
+    "group": "QB",
+    "games": 15,
+    "stats": {
+     "pass_yds": {
+      "value": 175.7,
+      "rank": 27,
+      "of": 32,
+      "color": "red"
+     },
+     "pass_td": {
+      "value": 0.9,
+      "rank": 26,
+      "of": 32,
+      "color": "red"
+     }
+    },
+    "labels": {
+     "pass_yds": "PASS YDS",
+     "pass_td": "PASS TD"
+    },
+    "score": 18,
+    "grade": "F",
+    "color": "red",
+    "best": "pass_td",
+    "note": "HOU gives up the 26th-most passing touchdowns to quarterbacks (0.9 a game, 15 games)."
+   },
+   "career": [],
+   "projection": null,
+   "tags": [
+    {
+     "category": "Revenge",
+     "kind": "unknown",
+     "confidence": "low",
+     "headline": "Former Texans player.",
+     "detail": "Played for the Texans in 2021 (6 games).",
+     "how_left": "Played for the Texans in 2021 (6 games). No trade or release is in ESPN's log, so how he left is not confirmed. His next signing was with the Giants (Mar 12, 2022).",
+     "sources": [],
+     "when": "2021"
+    }
+   ],
+   "headshot": "img/nfl/players/14163.png",
+   "team_logo": "img/nfl/teams/GB.png",
+   "opponent_logo": "img/nfl/teams/HOU.png"
+  }
+ ],
+ "matchups": [
+  {
+   "away": "HOU",
+   "home": "GB",
+   "tip": "8:15 PM ET",
+   "away_logo": "img/nfl/teams/HOU.png",
+   "home_logo": "img/nfl/teams/GB.png"
+  }
+ ],
+ "warnings": [
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Mcdonough%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Georgia%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Irmo%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22South+Carolina%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Tuscaloosa%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Alabama%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Mount+Enterprise%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Texas%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Lafayette%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Louisiana%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
+  "Some birthplaces could not be located (Wikidata unavailable (skipped after repeated failures))"
+ ],
+ "generated_at": "2026-12-29T20:49:14+00:00"
+}
