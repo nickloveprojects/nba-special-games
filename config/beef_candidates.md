@@ -1,36 +1,32 @@
-# Beef candidates — run of 2026-12-28
+# Beef candidates (run: 2026-12-29)
 
-Games checked (next 2 days of data in web/data): NBA NOP@TOR, CLE@BOS, GSW@PHX, MIN@DEN (all 2026-12-28); NFL NYG@DET (2026-12-28, 8:15 PM ET).
-Pairs already in config/rivalries*.yaml were skipped (e.g. Jokic/McDaniels, Jokic/Randle, Reid/DiVincenzo).
+Games reviewed: NBA slate of 2026-12-29 (9 games, tip times Dec 29 ET). The NFL data folder has no upcoming games (latest file is 2026-12-28, week 16), so there is nothing to review there. web/data has no 2026-12-30 file yet.
+Approve or reject below. config/rivalries.yaml and config/rivalries_nfl.yaml were not edited.
 
-## 1. Draymond Green vs Dillon Brooks — GSW @ PHX, 2026-12-28 (9:00 PM ET)
+## 1. Amen Thompson vs Austin Reaves
 
-- **Kind:** Altercation
-- **Reason (checkable):** After Warriors forward Draymond Green threw Suns center Khaman Maluach to the floor, Green and Dillon Brooks grabbed each other's jerseys in a Nov. 2, 2026 game (Warriors won 116-113); both received technicals and Green was ejected, and Brooks said afterward "He was tweaking all game."
-- **Sources:**
-  - ABC7 San Francisco / ESPN (Anthony Slater), published Nov. 3, 2026: https://abc7news.com/post/warriors-draymond-green-ejected-scuffle-suns/20010515
-  - Newsweek (undated page; refers to "Monday night's matchup", Nov. 2026): https://www.newsweek.com/sports/nba/dillon-brooks-calls-out-draymond-green-after-tense-suns-warriors-altercation-12658487
-- **Supporting (optional second item):** Feb. 2, 2026, Phoenix Suns On SI — Brooks said Green "talks too much for me"; Green responded on his show that Brooks "was annihilated on this podcast." https://www.si.com/nba/suns/onsi/news/draymond-green-fires-back-dillon-brooks-viral-podcast-comment
+- Game: Lakers at Rockets, tips 2026-12-29 10:30 PM ET (game 401910219)
+- Kind: Altercation
+- Reason: In Game 6 of the 2026 first-round series (May 1, 2026, Lakers won 98-78), Thompson pulled Reaves to the ground in a rebounding battle with about five minutes left in the fourth quarter. Reaves limped off, grabbed his right thigh and did not return.
+- Caveat: Sports Illustrated says no punishment had been announced as of May 2, 2026, and quotes only fans. The reason therefore stays at what happened on the floor. No quote from either player was found.
+- Sources: [Sports Illustrated, May 2, 2026](https://www.si.com/nba/lakers/onsi/lakers-fans-furious-as-amen-thompson-sends-austin-reaves-limping-off-in-game-6), [Larry Brown Sports, May 2, 2026](https://larrybrownsports.com/basketball/amen-thompson-dirty-play-austin-reaves/752621)
 
 ```yaml
-  - players: ["Draymond Green", "Dillon Brooks"]
+  - players: ["Amen Thompson", "Austin Reaves"]
     kind: Altercation
-    date: "2026-11-02"
-    reason: "Green and Brooks grabbed each other's jerseys after Green threw Suns center Khaman Maluach to the floor in a Warriors-Suns game on Nov. 2, 2026; both got technicals and Green was ejected."
+    date: "2026-05-01"
+    reason: "In Game 6 of the 2026 first-round Lakers-Rockets series, Thompson pulled Reaves to the ground in a rebounding battle late in the fourth quarter; Reaves limped off and did not return."
     sources:
-      - {label: "ABC7 / ESPN", url: "https://abc7news.com/post/warriors-draymond-green-ejected-scuffle-suns/20010515"}
-      - {label: "Newsweek", url: "https://www.newsweek.com/sports/nba/dillon-brooks-calls-out-draymond-green-after-tense-suns-warriors-altercation-12658487"}
+      - {label: "Sports Illustrated", url: "https://www.si.com/nba/lakers/onsi/lakers-fans-furious-as-amen-thompson-sends-austin-reaves-limping-off-in-game-6"}
+      - {label: "Larry Brown Sports", url: "https://larrybrownsports.com/basketball/amen-thompson-dirty-play-austin-reaves/752621"}
 ```
 
-Note: Green/Maluach is a second possible pair from the same incident (Green grabbed Maluach and threw him down, drawing a technical); not drafted as YAML since the beef is mainly Green/Brooks. Say the word if you want it.
+## Claims I could not verify (not listed as candidates)
 
-## Other games
-- NOP@TOR, CLE@BOS: only older/unrelated incidents surfaced (nothing naming a current pair from these two teams). No new candidates.
-- MIN@DEN: only pairs already in rivalries.yaml. No new candidates.
-- NYG@DET: see unverified below.
-
-## Claims I could not verify
-- **Malik Nabers vs Kerby Joseph (NYG @ DET):** SI (Aug. 6, 2024) reports Nabers and Joseph traded punches in a Giants-Lions joint practice; FOX Sports/AP (Aug. 7, 2024) says the NFL fined each team $200,000. I confirmed Nabers is on the Giants (ABC7 NY preview, Dec. 25, 2026), but could not confirm Joseph is on the Lions' current roster/active for this game, and it was a practice fight, not a game. Not drafted.
-- Other players named in that 2024 FOX piece (Amon-Ra St. Brown with Dane Belton / Dru Phillips): the fetch summary's team attributions looked inconsistent, so not used.
-- The Newsweek page showed no explicit date; the date comes from the ABC7 piece.
-- Only 2026-12-27/28 data exists in web/data, so the "next 2 days" window covered just today's games.
+- Retroactive flagrant 1 on Thompson for the Reaves play: only an aggregator (particle.news) headline surfaced, and the page could not be fetched. Do not add it to the reason unless confirmed by NBA.com or a major outlet.
+- Marcus Smart vs Luke Kennard (Rockets-Lakers, 2026 playoffs): Sports Illustrated (Apr 28, 2026) says only that both were fined for comments toward officials after Game 4, and that players jawed generally. It names no direct player-vs-player incident. Also not confirmed that Kennard is on the current Lakers roster.
+- Isaiah Hartenstein vs Andre Jackson Jr. (Thunder-Bucks, NBA Cup final, Dec 17, 2024): the article has no date shown and is two years old. Not confirmed that both are on today's rosters.
+- Andre Drummond (76ers) gesture toward the Kings' bench: AP article names no Kings player, so it is not a two-player item.
+- Isaiah Stewart ejection vs Spurs (Dec 8, 2026 NBA Cup semifinal): ClutchPoints says the dispute was with officials and names no Spurs player.
+- Ivica Zubac vs Clippers, Dec 20, 2026: a former-team return, with no beef found.
+- Searches for Bulls-Hawks, Heat-Mavericks, Hornets-Magic, Bucks-Thunder and Trail Blazers-Nets returned incidents involving players who are not on these matchups' teams in this slate, or older items I did not confirm.
