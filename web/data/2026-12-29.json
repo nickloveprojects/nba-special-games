@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated_at": "2026-12-29T20:44:37Z",
+ "generated_at": "2026-12-30T02:21:21Z",
  "season": "2026-27",
  "games": 9,
  "entries": [
@@ -361,10 +361,10 @@
    "score": 52,
    "local_team": null,
    "stats": {
-    "gp": 21,
-    "min": 31.9,
-    "pts": 20.1,
-    "reb": 8.8,
+    "gp": 22,
+    "min": 31.8,
+    "pts": 19.9,
+    "reb": 8.9,
     "ast": 4.3
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/3059318",
@@ -854,7 +854,7 @@
     "minutes": 20,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -1178,7 +1178,7 @@
     "minutes": 13,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -1427,12 +1427,8 @@
     "best": "ast",
     "note": "CHI gives up the 7th-most assists to guards (15.9 a game, 31 games)."
    },
-   "injury": {
-    "status": "Out",
-    "note": "McCollum (calf) has been upgraded to probable for Tuesday's game against the Bulls, Kevin Chouinard of the Hawks' official site reports.",
-    "date": "2026-12-29T17:06Z"
-   },
-   "status_note": "Out",
+   "injury": null,
+   "status_note": null,
    "career": [],
    "projection": null
   },
@@ -1710,7 +1706,7 @@
     "minutes": 31,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -1754,11 +1750,11 @@
    "score": 30,
    "local_team": null,
    "stats": {
-    "gp": 2,
-    "min": 28.0,
-    "pts": 16.0,
-    "reb": 5.5,
-    "ast": 3.0
+    "gp": 4,
+    "min": 27.0,
+    "pts": 13.8,
+    "reb": 6.0,
+    "ast": 4.0
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/3064290",
    "recent": {
@@ -1968,7 +1964,7 @@
     "minutes": 27,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -2211,7 +2207,7 @@
     "minutes": 17,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -2499,7 +2495,7 @@
     "minutes": 13,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -2729,14 +2725,36 @@
     "best": "ast",
     "note": "BKN gives up the 9th-most assists to guards (15.7 a game, 32 games)."
    },
-   "injury": {
-    "status": "Out",
-    "note": "Lillard (calf), who remains listed as questionable, has been cleared to return to game action by the NBA's Fitness-to-Play Panel and is aiming to return Tuesday against the Nets, Chris Haynes of NBA TV reports.",
-    "date": "2026-12-29T17:46Z"
-   },
-   "status_note": "Out",
+   "injury": null,
+   "status_note": null,
    "career": [],
-   "projection": null
+   "projection": {
+    "lines": [
+     {
+      "label": "Pts",
+      "proj": 21,
+      "lo": 11,
+      "hi": 28
+     },
+     {
+      "label": "Reb",
+      "proj": 3.1,
+      "lo": 2,
+      "hi": 6
+     },
+     {
+      "label": "Ast",
+      "proj": 4.3,
+      "lo": 2,
+      "hi": 7
+     }
+    ],
+    "games_used": 18,
+    "minutes": 30,
+    "sims": 1000,
+    "opp_factor": 1.0,
+    "locked": false
+   }
   },
   {
    "player_id": 2991235,
@@ -3223,12 +3241,8 @@
     "best": "reb",
     "note": "IND gives up the 13th-most rebounds to forwards (18.2 a game, 32 games)."
    },
-   "injury": {
-    "status": "Out",
-    "note": "Jackson (illness) has been upgraded to probable for Tuesday's game against Indiana, per the Clippers' official injury report.",
-    "date": "2026-12-29T17:47Z"
-   },
-   "status_note": "Out",
+   "injury": null,
+   "status_note": null,
    "career": [
     {
      "kind": "revenge",
@@ -3479,7 +3493,7 @@
     "minutes": 28,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -3718,7 +3732,7 @@
     "minutes": 24,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -3972,7 +3986,7 @@
     "minutes": 20,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -4226,7 +4240,7 @@
     "minutes": 12,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -4975,7 +4989,7 @@
     "minutes": 26,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -5266,7 +5280,7 @@
     "minutes": 19,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -5496,7 +5510,7 @@
     "minutes": 15,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -5711,7 +5725,7 @@
     "minutes": 29,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -6240,39 +6254,13 @@
     "note": "IND gives up the 3rd-most points to guards (59.2 a game, 32 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "Garland (ankle) has been downgraded to doubtful for Tuesday's game against Indiana, per the Clippers' official injury report.",
-    "date": "2026-12-29T17:43Z"
+    "status": "Out",
+    "note": "Garland (ankle) has been ruled out for Tuesday's game at Indiana.",
+    "date": "2026-12-29T22:50Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 17,
-      "lo": 2,
-      "hi": 29
-     },
-     {
-      "label": "Reb",
-      "proj": 2.1,
-      "lo": 0,
-      "hi": 4
-     },
-     {
-      "label": "Ast",
-      "proj": 6.7,
-      "lo": 2,
-      "hi": 10
-     }
-    ],
-    "games_used": 20,
-    "minutes": 29,
-    "sims": 1000,
-    "opp_factor": 1.01,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 4066218,
@@ -6562,7 +6550,7 @@
     "minutes": 22,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -6864,7 +6852,7 @@
     "minutes": 27,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -7075,7 +7063,7 @@
     "minutes": 14,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -8057,11 +8045,11 @@
    "score": 10,
    "local_team": null,
    "stats": {
-    "gp": 23,
-    "min": 14.7,
-    "pts": 3.1,
+    "gp": 24,
+    "min": 14.6,
+    "pts": 3.0,
     "reb": 4.2,
-    "ast": 0.7
+    "ast": 0.6
    },
    "espn_url": "https://www.espn.com/nba/player/_/id/5105637",
    "recent": {
@@ -10472,11 +10460,11 @@
     "note": "LAL gives up the 15th-most points to forwards (41.1 a game, 32 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "Eason amassed 11 points (4-5 FG, 3-3 FT), seven rebounds, three steals and one assist across 25 minutes during Sunday's 119-102 loss to the Thunder.",
-    "date": "2026-12-29T20:33Z"
+    "status": "Out",
+    "note": "Eason (thigh) is questionable for Tuesday's game against the Lakers.",
+    "date": "2026-12-30T02:06Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [
     {
      "kind": "hometown",
@@ -10489,33 +10477,7 @@
      "scope": ""
     }
    ],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 11,
-      "lo": 7,
-      "hi": 15
-     },
-     {
-      "label": "Reb",
-      "proj": 5.8,
-      "lo": 3,
-      "hi": 7
-     },
-     {
-      "label": "Ast",
-      "proj": 1.7,
-      "lo": 0,
-      "hi": 3
-     }
-    ],
-    "games_used": 20,
-    "minutes": 25,
-    "sims": 1000,
-    "opp_factor": 1.0,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 4433137,
@@ -10791,7 +10753,7 @@
   }
  ],
  "warnings": [
-  "...and 45 more 'geocode' problems (same cause is likely)",
+  "...and 44 more 'geocode' problems (same cause is likely)",
   "Coordinates unavailable for E Malvern, VIC (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22E+Malvern%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP17+%3Fr+.+%3Fr+rdfs%3Alabel+%22Australia%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Coordinates unavailable for Plainfield, IL (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Plainfield%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Illinois%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)"
  ],
