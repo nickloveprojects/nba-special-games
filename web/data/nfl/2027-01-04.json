@@ -23,12 +23,12 @@
    "tip_utc": "2027-01-05T01:15:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 40,
-    "wind": 16,
-    "gust": 30,
-    "rain": 33
+    "temp": 37,
+    "wind": 19,
+    "gust": 36,
+    "rain": 29
    },
-   "weather_text": "40\u00b0F, wind 16 mph, 33% rain",
+   "weather_text": "37\u00b0F, wind 19 mph",
    "arena": "Lambeau Field",
    "location": "Green Bay, WI",
    "local_team": null,
@@ -208,5 +208,5 @@
   "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Lafayette%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Louisiana%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Some birthplaces could not be located (Wikidata unavailable (skipped after repeated failures))"
  ],
- "generated_at": "2026-12-30T02:25:19+00:00"
+ "generated_at": "2026-12-30T20:16:13+00:00"
 }
