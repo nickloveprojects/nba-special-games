@@ -1,32 +1,39 @@
-# Beef candidates (run: 2026-12-29)
+# Beef candidates (run 2026-12-30)
 
-Games reviewed: NBA slate of 2026-12-29 (9 games, tip times Dec 29 ET). The NFL data folder has no upcoming games (latest file is 2026-12-28, week 16), so there is nothing to review there. web/data has no 2026-12-30 file yet.
-Approve or reject below. config/rivalries.yaml and config/rivalries_nfl.yaml were not edited.
+Games scanned: NBA 2026-12-30 (DET-NOP, WAS-TOR, CHI-BOS, PHI-PHX, NYK-UTA, GSW-HOU) and NFL 2026-12-31 (BAL at CIN). No NBA/NFL data files exist yet for later dates.
+Nothing here has been added to rivalries.yaml or rivalries_nfl.yaml. Reply yes/no per item.
 
-## 1. Amen Thompson vs Austin Reaves
-
-- Game: Lakers at Rockets, tips 2026-12-29 10:30 PM ET (game 401910219)
+## 1. Devin Booker vs Joel Embiid — PHX vs PHI, 2026-12-30 (9:00 PM ET)
 - Kind: Altercation
-- Reason: In Game 6 of the 2026 first-round series (May 1, 2026, Lakers won 98-78), Thompson pulled Reaves to the ground in a rebounding battle with about five minutes left in the fourth quarter. Reaves limped off, grabbed his right thigh and did not return.
-- Caveat: Sports Illustrated says no punishment had been announced as of May 2, 2026, and quotes only fans. The reason therefore stays at what happened on the floor. No quote from either player was found.
-- Sources: [Sports Illustrated, May 2, 2026](https://www.si.com/nba/lakers/onsi/lakers-fans-furious-as-amen-thompson-sends-austin-reaves-limping-off-in-game-6), [Larry Brown Sports, May 2, 2026](https://larrybrownsports.com/basketball/amen-thompson-dirty-play-austin-reaves/752621)
+- Reason (per article): Booker and Embiid were each given double technical fouls after a heated exchange at the end of the first half of the Suns-76ers game on Feb. 7, 2026, which Philadelphia won 109-103; Booker said he told Embiid he was "too good of a player to be flopping like that."
+- Source: Arizona Sports, published Feb. 8, 2026 (updated Feb. 9): https://arizonasports.com/nba/phoenix-suns/devin-booker-joel-embiid
 
 ```yaml
-  - players: ["Amen Thompson", "Austin Reaves"]
+  - players: ["Devin Booker", "Joel Embiid"]
     kind: Altercation
-    date: "2026-05-01"
-    reason: "In Game 6 of the 2026 first-round Lakers-Rockets series, Thompson pulled Reaves to the ground in a rebounding battle late in the fourth quarter; Reaves limped off and did not return."
+    date: "2026-02-07"
+    reason: "Booker and Embiid each received double technical fouls after exchanging words at the end of the first half of the 76ers' 109-103 win over the Suns on Feb. 7, 2026."
     sources:
-      - {label: "Sports Illustrated", url: "https://www.si.com/nba/lakers/onsi/lakers-fans-furious-as-amen-thompson-sends-austin-reaves-limping-off-in-game-6"}
-      - {label: "Larry Brown Sports", url: "https://larrybrownsports.com/basketball/amen-thompson-dirty-play-austin-reaves/752621"}
+      - {label: "Arizona Sports", url: "https://arizonasports.com/nba/phoenix-suns/devin-booker-joel-embiid"}
+```
+
+## 2. Dillon Brooks vs Joel Embiid — PHX vs PHI, 2026-12-30 (9:00 PM ET)
+- Kind: Feud
+- Reason (per article): After the Feb. 7, 2026 Suns-76ers game, Brooks criticized Embiid for flopping and said the refs did a good job for Philadelphia.
+- Source: Arizona Sports, published Feb. 8, 2026: https://arizonasports.com/nba/phoenix-suns/devin-booker-joel-embiid
+- Weaker, undated supporting source (EssentiallySports; page shows no publication date): reports Brooks called Embiid "a punk" at the free-throw line in the same game. Only the Arizona Sports claim is used in the reason below.
+
+```yaml
+  - players: ["Dillon Brooks", "Joel Embiid"]
+    kind: Feud
+    date: "2026-02-07"
+    reason: "After the 76ers' 109-103 win over the Suns on Feb. 7, 2026, Brooks criticized Embiid for flopping and said the refs did a good job for Philadelphia."
+    sources:
+      - {label: "Arizona Sports", url: "https://arizonasports.com/nba/phoenix-suns/devin-booker-joel-embiid"}
 ```
 
 ## Claims I could not verify (not listed as candidates)
-
-- Retroactive flagrant 1 on Thompson for the Reaves play: only an aggregator (particle.news) headline surfaced, and the page could not be fetched. Do not add it to the reason unless confirmed by NBA.com or a major outlet.
-- Marcus Smart vs Luke Kennard (Rockets-Lakers, 2026 playoffs): Sports Illustrated (Apr 28, 2026) says only that both were fined for comments toward officials after Game 4, and that players jawed generally. It names no direct player-vs-player incident. Also not confirmed that Kennard is on the current Lakers roster.
-- Isaiah Hartenstein vs Andre Jackson Jr. (Thunder-Bucks, NBA Cup final, Dec 17, 2024): the article has no date shown and is two years old. Not confirmed that both are on today's rosters.
-- Andre Drummond (76ers) gesture toward the Kings' bench: AP article names no Kings player, so it is not a two-player item.
-- Isaiah Stewart ejection vs Spurs (Dec 8, 2026 NBA Cup semifinal): ClutchPoints says the dispute was with officials and names no Spurs player.
-- Ivica Zubac vs Clippers, Dec 20, 2026: a former-team return, with no beef found.
-- Searches for Bulls-Hawks, Heat-Mavericks, Hornets-Magic, Bucks-Thunder and Trail Blazers-Nets returned incidents involving players who are not on these matchups' teams in this slate, or older items I did not confirm.
+- Dre'Mont Jones (Ravens) shoving Joe Burrow on Dec. 14, 2025 (Fox News confirms the incident), but I could not confirm Jones is on the Ravens' current roster or in this game, and the pair is not in the game data. Left out.
+- Search results for Draymond Green / Tari Eason / Kevin Durant / Dillon Brooks (Warriors-Rockets-Suns drama) were headlines only. I did not fetch them, and the players named are not on opposing teams in a game in this window (Green appears on WAS in the data). Left out.
+- Embiid/Brooks "leaked audio" article has no publication date, so it is not used as a source.
+- Nothing documented and confirmed for DET-NOP, WAS-TOR, CHI-BOS, NYK-UTA or GSW-HOU. Search hits there were older incidents involving other players (e.g. Pistons-Hornets brawl Feb. 2026, Celtics-Bulls officiating disputes).
