@@ -23,12 +23,12 @@
    "tip_utc": "2027-01-03T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 42,
+    "temp": 43,
     "wind": 12,
-    "gust": 27,
-    "rain": 5
+    "gust": 30,
+    "rain": 1
    },
-   "weather_text": "42\u00b0F, wind 12 mph",
+   "weather_text": "43\u00b0F, wind 12 mph",
    "arena": "Soldier Field",
    "location": "Chicago, IL",
    "local_team": null,
@@ -292,12 +292,12 @@
    "tip_utc": "2027-01-03T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 40,
-    "wind": 7,
-    "gust": 10,
+    "temp": 42,
+    "wind": 5,
+    "gust": 9,
     "rain": 0
    },
-   "weather_text": "40\u00b0F, wind 7 mph",
+   "weather_text": "42\u00b0F, wind 5 mph",
    "arena": "Huntington Bank Field",
    "location": "Cleveland, OH",
    "local_team": null,
@@ -503,12 +503,12 @@
    "tip_utc": "2027-01-03T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 41,
-    "wind": 12,
-    "gust": 21,
-    "rain": 1
+    "temp": 42,
+    "wind": 13,
+    "gust": 19,
+    "rain": 0
    },
-   "weather_text": "41\u00b0F, wind 12 mph",
+   "weather_text": "42\u00b0F, wind 13 mph",
    "arena": "MetLife Stadium",
    "location": "East Rutherford, NJ",
    "local_team": null,
@@ -680,12 +680,12 @@
    "tip_utc": "2027-01-03T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 59,
-    "wind": 6,
-    "gust": 13,
-    "rain": 8
+    "temp": 54,
+    "wind": 7,
+    "gust": 20,
+    "rain": 11
    },
-   "weather_text": "59\u00b0F, wind 6 mph",
+   "weather_text": "54\u00b0F, wind 7 mph",
    "arena": "Nissan Stadium",
    "location": "Nashville, TN",
    "local_team": null,
@@ -786,21 +786,21 @@
    },
    "matchup": {
     "notes": {
-     "pass_yds": "PIT gives up the 30th-most passing yards to quarterbacks (161.4 a game, 15 games).",
-     "pass_td": "PIT gives up the 26th-most passing touchdowns to quarterbacks (0.9 a game, 15 games)."
+     "pass_yds": "PIT gives up the 30th-most passing yards to quarterbacks (160.7 a game, 15 games).",
+     "pass_td": "PIT gives up the 29th-most passing touchdowns to quarterbacks (0.8 a game, 15 games)."
     },
     "group": "QB",
     "games": 15,
     "stats": {
      "pass_yds": {
-      "value": 161.4,
+      "value": 160.7,
       "rank": 30,
       "of": 32,
       "color": "red"
      },
      "pass_td": {
-      "value": 0.9,
-      "rank": 26,
+      "value": 0.8,
+      "rank": 29,
       "of": 32,
       "color": "red"
      }
@@ -809,11 +809,11 @@
      "pass_yds": "PASS YDS",
      "pass_td": "PASS TD"
     },
-    "score": 13,
+    "score": 8,
     "grade": "F",
     "color": "red",
     "best": "pass_td",
-    "note": "PIT gives up the 26th-most passing touchdowns to quarterbacks (0.9 a game, 15 games)."
+    "note": "PIT gives up the 29th-most passing touchdowns to quarterbacks (0.8 a game, 15 games)."
    },
    "career": [],
    "projection": null,
@@ -1127,12 +1127,12 @@
    "tip_utc": "2027-01-03T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 48,
-    "wind": 4,
-    "gust": 6,
+    "temp": 47,
+    "wind": 5,
+    "gust": 7,
     "rain": 0
    },
-   "weather_text": "48\u00b0F, wind 4 mph",
+   "weather_text": "47\u00b0F, wind 5 mph",
    "arena": "Bank of America Stadium",
    "location": "Charlotte, NC",
    "local_team": null,
@@ -1142,7 +1142,7 @@
    "summary": "Hometown game.",
    "score": 3.0,
    "stats": {},
-   "status_note": "",
+   "status_note": "Questionable",
    "espn_url": "https://www.espn.com/nfl/player/_/id/4887558",
    "recent": {
     "cols": [
@@ -1342,12 +1342,12 @@
    "tip_utc": "2027-01-03T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 72,
-    "wind": 8,
-    "gust": 7,
-    "rain": 1
+    "temp": 73,
+    "wind": 10,
+    "gust": 10,
+    "rain": 0
    },
-   "weather_text": "72\u00b0F, wind 8 mph",
+   "weather_text": "73\u00b0F, wind 10 mph",
    "arena": "Hard Rock Stadium",
    "location": "Miami Gardens, FL",
    "local_team": null,
@@ -1745,7 +1745,7 @@
    },
    "matchup": {
     "notes": {
-     "pass_yds": "NO gives up the 26th-most passing yards to quarterbacks (175.8 a game, 15 games).",
+     "pass_yds": "NO gives up the 25th-most passing yards to quarterbacks (175.8 a game, 15 games).",
      "pass_td": "NO gives up the 14th-most passing touchdowns to quarterbacks (1.3 a game, 15 games)."
     },
     "group": "QB",
@@ -1753,7 +1753,7 @@
     "stats": {
      "pass_yds": {
       "value": 175.8,
-      "rank": 26,
+      "rank": 25,
       "of": 32,
       "color": "red"
      },
@@ -1768,8 +1768,8 @@
      "pass_yds": "PASS YDS",
      "pass_td": "PASS TD"
     },
-    "score": 39,
-    "grade": "D",
+    "score": 40,
+    "grade": "C",
     "color": "yellow",
     "best": "pass_td",
     "note": "NO gives up the 14th-most passing touchdowns to quarterbacks (1.3 a game, 15 games)."
@@ -1779,15 +1779,15 @@
     "lines": [
      {
       "label": "Pass yds",
-      "proj": 257,
-      "lo": 231,
+      "proj": 258,
+      "lo": 232,
       "hi": 301
      },
      {
       "label": "Pass TD",
       "proj": 2.0,
       "lo": 1.0,
-      "hi": 2.9
+      "hi": 3.0
      },
      {
       "label": "Rush yds",
@@ -1799,7 +1799,7 @@
     "games_used": 3,
     "sims": 1000,
     "weather_factor": 1.0,
-    "opp_factor": 0.94,
+    "opp_factor": 0.95,
     "locked": false
    },
    "tags": [
@@ -1837,12 +1837,12 @@
    "tip_utc": "2027-01-03T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 40,
-    "wind": 7,
-    "gust": 10,
+    "temp": 42,
+    "wind": 5,
+    "gust": 9,
     "rain": 0
    },
-   "weather_text": "40\u00b0F, wind 7 mph",
+   "weather_text": "42\u00b0F, wind 5 mph",
    "arena": "Huntington Bank Field",
    "location": "Cleveland, OH",
    "local_team": null,
@@ -2017,11 +2017,11 @@
    "weather": {
     "indoor": false,
     "temp": 29,
-    "wind": 8,
-    "gust": 26,
-    "rain": 1
+    "wind": 6,
+    "gust": 22,
+    "rain": 0
    },
-   "weather_text": "29\u00b0F, wind 8 mph",
+   "weather_text": "29\u00b0F, wind 6 mph",
    "arena": "Gillette Stadium",
    "location": "Foxborough, MA",
    "local_team": null,
@@ -2136,7 +2136,7 @@
    },
    "matchup": {
     "notes": {
-     "pass_yds": "NE gives up the 14th-most passing yards to quarterbacks (203.2 a game, 15 games).",
+     "pass_yds": "NE gives up the 13th-most passing yards to quarterbacks (203.2 a game, 15 games).",
      "pass_td": "NE gives up the 14th-most passing touchdowns to quarterbacks (1.3 a game, 15 games)."
     },
     "group": "QB",
@@ -2144,7 +2144,7 @@
     "stats": {
      "pass_yds": {
       "value": 203.2,
-      "rank": 14,
+      "rank": 13,
       "of": 32,
       "color": "yellow"
      },
@@ -2159,11 +2159,11 @@
      "pass_yds": "PASS YDS",
      "pass_td": "PASS TD"
     },
-    "score": 58,
-    "grade": "C",
+    "score": 60,
+    "grade": "B",
     "color": "yellow",
     "best": "pass_yds",
-    "note": "NE gives up the 14th-most passing yards to quarterbacks (203.2 a game, 15 games)."
+    "note": "NE gives up the 13th-most passing yards to quarterbacks (203.2 a game, 15 games)."
    },
    "career": [],
    "projection": null,
@@ -2202,12 +2202,12 @@
    "tip_utc": "2027-01-03T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 42,
+    "temp": 43,
     "wind": 12,
-    "gust": 27,
-    "rain": 5
+    "gust": 30,
+    "rain": 1
    },
-   "weather_text": "42\u00b0F, wind 12 mph",
+   "weather_text": "43\u00b0F, wind 12 mph",
    "arena": "Soldier Field",
    "location": "Chicago, IL",
    "local_team": null,
@@ -2401,12 +2401,12 @@
    "tip_utc": "2027-01-03T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 59,
-    "wind": 6,
-    "gust": 13,
-    "rain": 8
+    "temp": 54,
+    "wind": 7,
+    "gust": 20,
+    "rain": 11
    },
-   "weather_text": "59\u00b0F, wind 6 mph",
+   "weather_text": "54\u00b0F, wind 7 mph",
    "arena": "Nissan Stadium",
    "location": "Nashville, TN",
    "local_team": null,
@@ -2507,34 +2507,34 @@
    },
    "matchup": {
     "notes": {
-     "pass_yds": "TEN gives up the 19th-most passing yards to quarterbacks (193.5 a game, 15 games).",
-     "pass_td": "TEN gives up the 25th-most passing touchdowns to quarterbacks (1 a game, 15 games)."
+     "pass_yds": "TEN gives up the 8th-most passing yards to quarterbacks (211.5 a game, 15 games).",
+     "pass_td": "TEN gives up the 21st-most passing touchdowns to quarterbacks (1.1 a game, 15 games)."
     },
     "group": "QB",
     "games": 15,
     "stats": {
      "pass_yds": {
-      "value": 193.5,
-      "rank": 19,
+      "value": 211.5,
+      "rank": 8,
       "of": 32,
-      "color": "yellow"
+      "color": "green"
      },
      "pass_td": {
-      "value": 1.0,
-      "rank": 25,
+      "value": 1.1,
+      "rank": 21,
       "of": 32,
-      "color": "red"
+      "color": "yellow"
      }
     },
     "labels": {
      "pass_yds": "PASS YDS",
      "pass_td": "PASS TD"
     },
-    "score": 32,
-    "grade": "D",
-    "color": "red",
+    "score": 56,
+    "grade": "C",
+    "color": "yellow",
     "best": "pass_yds",
-    "note": "TEN gives up the 19th-most passing yards to quarterbacks (193.5 a game, 15 games)."
+    "note": "TEN gives up the 8th-most passing yards to quarterbacks (211.5 a game, 15 games)."
    },
    "career": [],
    "projection": null,
@@ -2573,12 +2573,12 @@
    "tip_utc": "2027-01-03T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 48,
-    "wind": 4,
-    "gust": 6,
+    "temp": 47,
+    "wind": 5,
+    "gust": 7,
     "rain": 0
    },
-   "weather_text": "48\u00b0F, wind 4 mph",
+   "weather_text": "47\u00b0F, wind 5 mph",
    "arena": "Bank of America Stadium",
    "location": "Charlotte, NC",
    "local_team": null,
@@ -2693,21 +2693,21 @@
    },
    "matchup": {
     "notes": {
-     "pass_yds": "CAR gives up the 3rd-most passing yards to quarterbacks (238.1 a game, 15 games).",
-     "pass_td": "CAR gives up the 14th-most passing touchdowns to quarterbacks (1.3 a game, 15 games)."
+     "pass_yds": "CAR gives up the 5th-most passing yards to quarterbacks (225.7 a game, 15 games).",
+     "pass_td": "CAR gives up the 19th-most passing touchdowns to quarterbacks (1.2 a game, 15 games)."
     },
     "group": "QB",
     "games": 15,
     "stats": {
      "pass_yds": {
-      "value": 238.1,
-      "rank": 3,
+      "value": 225.7,
+      "rank": 5,
       "of": 32,
       "color": "green"
      },
      "pass_td": {
-      "value": 1.3,
-      "rank": 14,
+      "value": 1.2,
+      "rank": 19,
       "of": 32,
       "color": "yellow"
      }
@@ -2716,26 +2716,26 @@
      "pass_yds": "PASS YDS",
      "pass_td": "PASS TD"
     },
-    "score": 76,
+    "score": 65,
     "grade": "B",
-    "color": "green",
+    "color": "yellow",
     "best": "pass_yds",
-    "note": "CAR gives up the 3rd-most passing yards to quarterbacks (238.1 a game, 15 games)."
+    "note": "CAR gives up the 5th-most passing yards to quarterbacks (225.7 a game, 15 games)."
    },
    "career": [],
    "projection": {
     "lines": [
      {
       "label": "Pass yds",
-      "proj": 221,
-      "lo": 131,
-      "hi": 295
+      "proj": 216,
+      "lo": 128,
+      "hi": 287
      },
      {
       "label": "Pass TD",
       "proj": 1.7,
       "lo": 0.0,
-      "hi": 4.8
+      "hi": 4.7
      },
      {
       "label": "Rush yds",
@@ -2747,7 +2747,7 @@
     "games_used": 10,
     "sims": 1000,
     "weather_factor": 1.0,
-    "opp_factor": 1.1,
+    "opp_factor": 1.07,
     "locked": false
    },
    "tags": [
@@ -2785,12 +2785,12 @@
    "tip_utc": "2027-01-03T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 40,
-    "wind": 7,
-    "gust": 10,
+    "temp": 42,
+    "wind": 5,
+    "gust": 9,
     "rain": 0
    },
-   "weather_text": "40\u00b0F, wind 7 mph",
+   "weather_text": "42\u00b0F, wind 5 mph",
    "arena": "Huntington Bank Field",
    "location": "Cleveland, OH",
    "local_team": null,
@@ -2982,12 +2982,12 @@
    "tip_utc": "2027-01-03T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 55,
-    "wind": 4,
-    "gust": 5,
-    "rain": 87
+    "temp": 52,
+    "wind": 10,
+    "gust": 18,
+    "rain": 79
    },
-   "weather_text": "55\u00b0F, wind 4 mph, 87% rain",
+   "weather_text": "52\u00b0F, wind 10 mph, 79% rain",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "local_team": null,
@@ -3132,7 +3132,7 @@
    "matchup": {
     "notes": {
      "rec_yds": "PHI gives up the 5th-most receiving yards to receivers (156.4 a game, 15 games).",
-     "rec": "PHI gives up the 10th-most catches to receivers (11.5 a game, 15 games)."
+     "rec": "PHI gives up the 9th-most catches to receivers (11.5 a game, 15 games)."
     },
     "group": "WR",
     "games": 15,
@@ -3145,7 +3145,7 @@
      },
      "rec": {
       "value": 11.5,
-      "rank": 10,
+      "rank": 9,
       "of": 32,
       "color": "green"
      }
@@ -3154,8 +3154,8 @@
      "rec_yds": "REC YDS",
      "rec": "REC"
     },
-    "score": 79,
-    "grade": "B",
+    "score": 81,
+    "grade": "A",
     "color": "green",
     "best": "rec_yds",
     "note": "PHI gives up the 5th-most receiving yards to receivers (156.4 a game, 15 games)."
@@ -3167,18 +3167,18 @@
       "label": "Rec",
       "proj": 1.0,
       "lo": 0.0,
-      "hi": 2.4
+      "hi": 2.3
      },
      {
       "label": "Rec yds",
       "proj": 13,
       "lo": 0,
-      "hi": 37
+      "hi": 36
      }
     ],
     "games_used": 6,
     "sims": 1000,
-    "weather_factor": 1.0,
+    "weather_factor": 0.97,
     "opp_factor": 1.07,
     "locked": false
    },
@@ -3373,21 +3373,21 @@
    },
    "matchup": {
     "notes": {
-     "rec_yds": "NYG gives up the 28th-most receiving yards to receivers (112.8 a game, 15 games).",
-     "rec": "NYG gives up the 29th-most catches to receivers (8.2 a game, 15 games)."
+     "rec_yds": "NYG gives up the 28th-most receiving yards to receivers (112.1 a game, 15 games).",
+     "rec": "NYG gives up the 31st-most catches to receivers (8.1 a game, 15 games)."
     },
     "group": "WR",
     "games": 15,
     "stats": {
      "rec_yds": {
-      "value": 112.8,
+      "value": 112.1,
       "rank": 28,
       "of": 32,
       "color": "red"
      },
      "rec": {
-      "value": 8.2,
-      "rank": 29,
+      "value": 8.1,
+      "rank": 31,
       "of": 32,
       "color": "red"
      }
@@ -3396,18 +3396,18 @@
      "rec_yds": "REC YDS",
      "rec": "REC"
     },
-    "score": 11,
+    "score": 8,
     "grade": "F",
     "color": "red",
     "best": "rec_yds",
-    "note": "NYG gives up the 28th-most receiving yards to receivers (112.8 a game, 15 games)."
+    "note": "NYG gives up the 28th-most receiving yards to receivers (112.1 a game, 15 games)."
    },
    "career": [],
    "projection": {
     "lines": [
      {
       "label": "Rec",
-      "proj": 5.6,
+      "proj": 5.5,
       "lo": 1.8,
       "hi": 9.1
      },
@@ -3421,7 +3421,7 @@
     "games_used": 10,
     "sims": 1000,
     "weather_factor": 1.0,
-    "opp_factor": 0.91,
+    "opp_factor": 0.9,
     "locked": false
    },
    "tags": [
@@ -3679,12 +3679,12 @@
    "tip_utc": "2027-01-03T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 55,
-    "wind": 4,
-    "gust": 5,
-    "rain": 87
+    "temp": 52,
+    "wind": 10,
+    "gust": 18,
+    "rain": 79
    },
-   "weather_text": "55\u00b0F, wind 4 mph, 87% rain",
+   "weather_text": "52\u00b0F, wind 10 mph, 79% rain",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "local_team": null,
@@ -3816,15 +3816,15 @@
    },
    "matchup": {
     "notes": {
-     "rec_yds": "SF gives up the 8th-most receiving yards to tight ends (55.5 a game, 15 games).",
+     "rec_yds": "SF gives up the 9th-most receiving yards to tight ends (54.7 a game, 15 games).",
      "rec": "SF gives up the 3rd-most catches to tight ends (6.1 a game, 15 games)."
     },
     "group": "TE",
     "games": 15,
     "stats": {
      "rec_yds": {
-      "value": 55.5,
-      "rank": 8,
+      "value": 54.7,
+      "rank": 9,
       "of": 32,
       "color": "green"
      },
@@ -3839,7 +3839,7 @@
      "rec_yds": "REC YDS",
      "rec": "REC"
     },
-    "score": 85,
+    "score": 84,
     "grade": "A",
     "color": "green",
     "best": "rec",
@@ -3850,20 +3850,20 @@
     "lines": [
      {
       "label": "Rec",
-      "proj": 3.8,
+      "proj": 3.7,
       "lo": 1.1,
-      "hi": 6.7
+      "hi": 6.5
      },
      {
       "label": "Rec yds",
-      "proj": 38,
+      "proj": 37,
       "lo": 2,
-      "hi": 67
+      "hi": 64
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 1.0,
+    "weather_factor": 0.97,
     "opp_factor": 1.15,
     "locked": false
    },
@@ -3900,12 +3900,12 @@
    "tip_utc": "2027-01-03T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 40,
-    "wind": 7,
-    "gust": 10,
+    "temp": 42,
+    "wind": 5,
+    "gust": 9,
     "rain": 0
    },
-   "weather_text": "40\u00b0F, wind 7 mph",
+   "weather_text": "42\u00b0F, wind 5 mph",
    "arena": "Huntington Bank Field",
    "location": "Cleveland, OH",
    "local_team": null,
@@ -4077,12 +4077,12 @@
    "tip_utc": "2027-01-03T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 55,
-    "wind": 4,
-    "gust": 5,
-    "rain": 87
+    "temp": 52,
+    "wind": 10,
+    "gust": 18,
+    "rain": 79
    },
-   "weather_text": "55\u00b0F, wind 4 mph, 87% rain",
+   "weather_text": "52\u00b0F, wind 10 mph, 79% rain",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "local_team": null,
@@ -4214,15 +4214,15 @@
    },
    "matchup": {
     "notes": {
-     "rec_yds": "SF gives up the 8th-most receiving yards to tight ends (55.5 a game, 15 games).",
+     "rec_yds": "SF gives up the 9th-most receiving yards to tight ends (54.7 a game, 15 games).",
      "rec": "SF gives up the 3rd-most catches to tight ends (6.1 a game, 15 games)."
     },
     "group": "TE",
     "games": 15,
     "stats": {
      "rec_yds": {
-      "value": 55.5,
-      "rank": 8,
+      "value": 54.7,
+      "rank": 9,
       "of": 32,
       "color": "green"
      },
@@ -4237,7 +4237,7 @@
      "rec_yds": "REC YDS",
      "rec": "REC"
     },
-    "score": 85,
+    "score": 84,
     "grade": "A",
     "color": "green",
     "best": "rec",
@@ -4278,12 +4278,12 @@
    "tip_utc": "2027-01-03T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 40,
-    "wind": 7,
-    "gust": 10,
+    "temp": 42,
+    "wind": 5,
+    "gust": 9,
     "rain": 0
    },
-   "weather_text": "40\u00b0F, wind 7 mph",
+   "weather_text": "42\u00b0F, wind 5 mph",
    "arena": "Huntington Bank Field",
    "location": "Cleveland, OH",
    "local_team": null,
@@ -4462,12 +4462,12 @@
    "tip_utc": "2027-01-03T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 55,
-    "wind": 4,
-    "gust": 5,
-    "rain": 87
+    "temp": 52,
+    "wind": 10,
+    "gust": 18,
+    "rain": 79
    },
-   "weather_text": "55\u00b0F, wind 4 mph, 87% rain",
+   "weather_text": "52\u00b0F, wind 10 mph, 79% rain",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "local_team": null,
@@ -4623,15 +4623,15 @@
    },
    "matchup": {
     "notes": {
-     "rec_yds": "SF gives up the 8th-most receiving yards to tight ends (55.5 a game, 15 games).",
+     "rec_yds": "SF gives up the 9th-most receiving yards to tight ends (54.7 a game, 15 games).",
      "rec": "SF gives up the 3rd-most catches to tight ends (6.1 a game, 15 games)."
     },
     "group": "TE",
     "games": 15,
     "stats": {
      "rec_yds": {
-      "value": 55.5,
-      "rank": 8,
+      "value": 54.7,
+      "rank": 9,
       "of": 32,
       "color": "green"
      },
@@ -4646,7 +4646,7 @@
      "rec_yds": "REC YDS",
      "rec": "REC"
     },
-    "score": 85,
+    "score": 84,
     "grade": "A",
     "color": "green",
     "best": "rec",
@@ -4687,12 +4687,12 @@
    "tip_utc": "2027-01-03T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 42,
+    "temp": 43,
     "wind": 12,
-    "gust": 27,
-    "rain": 5
+    "gust": 30,
+    "rain": 1
    },
-   "weather_text": "42\u00b0F, wind 12 mph",
+   "weather_text": "43\u00b0F, wind 12 mph",
    "arena": "Soldier Field",
    "location": "Chicago, IL",
    "local_team": null,
@@ -4974,21 +4974,21 @@
    },
    "matchup": {
     "notes": {
-     "pass_yds": "LV gives up the 12th-most passing yards to quarterbacks (204.4 a game, 15 games).",
-     "pass_td": "LV gives up the 3rd-most passing touchdowns to quarterbacks (1.8 a game, 15 games)."
+     "pass_yds": "LV gives up the 21st-most passing yards to quarterbacks (187.4 a game, 15 games).",
+     "pass_td": "LV gives up the 8th-most passing touchdowns to quarterbacks (1.5 a game, 15 games)."
     },
     "group": "QB",
     "games": 15,
     "stats": {
      "pass_yds": {
-      "value": 204.4,
-      "rank": 12,
+      "value": 187.4,
+      "rank": 21,
       "of": 32,
       "color": "yellow"
      },
      "pass_td": {
-      "value": 1.8,
-      "rank": 3,
+      "value": 1.5,
+      "rank": 8,
       "of": 32,
       "color": "green"
      }
@@ -4997,26 +4997,26 @@
      "pass_yds": "PASS YDS",
      "pass_td": "PASS TD"
     },
-    "score": 79,
-    "grade": "B",
-    "color": "green",
+    "score": 56,
+    "grade": "C",
+    "color": "yellow",
     "best": "pass_td",
-    "note": "LV gives up the 3rd-most passing touchdowns to quarterbacks (1.8 a game, 15 games)."
+    "note": "LV gives up the 8th-most passing touchdowns to quarterbacks (1.5 a game, 15 games)."
    },
    "career": [],
    "projection": {
     "lines": [
      {
       "label": "Pass yds",
-      "proj": 115,
+      "proj": 110,
       "lo": 0,
-      "hi": 337
+      "hi": 323
      },
      {
       "label": "Pass TD",
       "proj": 0.9,
       "lo": 0.0,
-      "hi": 3.1
+      "hi": 3.0
      },
      {
       "label": "Rush yds",
@@ -5028,7 +5028,7 @@
     "games_used": 5,
     "sims": 1000,
     "weather_factor": 1.0,
-    "opp_factor": 1.02,
+    "opp_factor": 0.97,
     "locked": false
    },
    "tags": [
@@ -5271,12 +5271,12 @@
    "tip_utc": "2027-01-03T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 55,
-    "wind": 4,
-    "gust": 5,
-    "rain": 87
+    "temp": 52,
+    "wind": 10,
+    "gust": 18,
+    "rain": 79
    },
-   "weather_text": "55\u00b0F, wind 4 mph, 87% rain",
+   "weather_text": "52\u00b0F, wind 10 mph, 79% rain",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "local_team": null,
@@ -5409,7 +5409,7 @@
    "matchup": {
     "notes": {
      "rec_yds": "PHI gives up the 5th-most receiving yards to receivers (156.4 a game, 15 games).",
-     "rec": "PHI gives up the 10th-most catches to receivers (11.5 a game, 15 games)."
+     "rec": "PHI gives up the 9th-most catches to receivers (11.5 a game, 15 games)."
     },
     "group": "WR",
     "games": 15,
@@ -5422,7 +5422,7 @@
      },
      "rec": {
       "value": 11.5,
-      "rank": 10,
+      "rank": 9,
       "of": 32,
       "color": "green"
      }
@@ -5431,8 +5431,8 @@
      "rec_yds": "REC YDS",
      "rec": "REC"
     },
-    "score": 79,
-    "grade": "B",
+    "score": 81,
+    "grade": "A",
     "color": "green",
     "best": "rec_yds",
     "note": "PHI gives up the 5th-most receiving yards to receivers (156.4 a game, 15 games)."
@@ -5478,12 +5478,12 @@
    "tip_utc": "2027-01-03T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 55,
-    "wind": 4,
-    "gust": 5,
-    "rain": 87
+    "temp": 52,
+    "wind": 10,
+    "gust": 18,
+    "rain": 79
    },
-   "weather_text": "55\u00b0F, wind 4 mph, 87% rain",
+   "weather_text": "52\u00b0F, wind 10 mph, 79% rain",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "local_team": null,
@@ -5612,20 +5612,20 @@
     "lines": [
      {
       "label": "Rec",
-      "proj": 4.0,
-      "lo": 2.9,
-      "hi": 5.8
+      "proj": 3.9,
+      "lo": 2.8,
+      "hi": 5.6
      },
      {
       "label": "Rec yds",
-      "proj": 42,
-      "lo": 13,
-      "hi": 68
+      "proj": 41,
+      "lo": 12,
+      "hi": 66
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 1.0,
+    "weather_factor": 0.97,
     "opp_factor": 0.99,
     "locked": false
    },
@@ -5773,7 +5773,7 @@
    "matchup": {
     "notes": {
      "rec_yds": "ATL gives up the 16th-most receiving yards to tight ends (46.7 a game, 15 games).",
-     "rec": "ATL gives up the 14th-most catches to tight ends (4.7 a game, 15 games)."
+     "rec": "ATL gives up the 13th-most catches to tight ends (4.7 a game, 15 games)."
     },
     "group": "TE",
     "games": 15,
@@ -5786,7 +5786,7 @@
      },
      "rec": {
       "value": 4.7,
-      "rank": 14,
+      "rank": 13,
       "of": 32,
       "color": "yellow"
      }
@@ -5795,11 +5795,11 @@
      "rec_yds": "REC YDS",
      "rec": "REC"
     },
-    "score": 55,
+    "score": 56,
     "grade": "C",
     "color": "yellow",
     "best": "rec",
-    "note": "ATL gives up the 14th-most catches to tight ends (4.7 a game, 15 games)."
+    "note": "ATL gives up the 13th-most catches to tight ends (4.7 a game, 15 games)."
    },
    "career": [],
    "projection": null,
@@ -5836,12 +5836,12 @@
    "tip_utc": "2027-01-03T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 42,
+    "temp": 43,
     "wind": 12,
-    "gust": 27,
-    "rain": 5
+    "gust": 30,
+    "rain": 1
    },
-   "weather_text": "42\u00b0F, wind 12 mph",
+   "weather_text": "43\u00b0F, wind 12 mph",
    "arena": "Soldier Field",
    "location": "Chicago, IL",
    "local_team": null,
@@ -6037,7 +6037,7 @@
      },
      {
       "label": "Rec yds",
-      "proj": 27,
+      "proj": 28,
       "lo": 9,
       "hi": 45
      }
@@ -6081,12 +6081,12 @@
    "tip_utc": "2027-01-03T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 55,
-    "wind": 4,
-    "gust": 5,
-    "rain": 87
+    "temp": 52,
+    "wind": 10,
+    "gust": 18,
+    "rain": 79
    },
-   "weather_text": "55\u00b0F, wind 4 mph, 87% rain",
+   "weather_text": "52\u00b0F, wind 10 mph, 79% rain",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "local_team": null,
@@ -6187,15 +6187,15 @@
    },
    "matchup": {
     "notes": {
-     "pass_yds": "SF gives up the 10th-most passing yards to quarterbacks (210.1 a game, 15 games).",
+     "pass_yds": "SF gives up the 9th-most passing yards to quarterbacks (209.3 a game, 15 games).",
      "pass_td": "SF gives up the 14th-most passing touchdowns to quarterbacks (1.3 a game, 15 games)."
     },
     "group": "QB",
     "games": 15,
     "stats": {
      "pass_yds": {
-      "value": 210.1,
-      "rank": 10,
+      "value": 209.3,
+      "rank": 9,
       "of": 32,
       "color": "green"
      },
@@ -6210,20 +6210,20 @@
      "pass_yds": "PASS YDS",
      "pass_td": "PASS TD"
     },
-    "score": 65,
+    "score": 66,
     "grade": "B",
     "color": "yellow",
     "best": "pass_yds",
-    "note": "SF gives up the 10th-most passing yards to quarterbacks (210.1 a game, 15 games)."
+    "note": "SF gives up the 9th-most passing yards to quarterbacks (209.3 a game, 15 games)."
    },
    "career": [],
    "projection": {
     "lines": [
      {
       "label": "Pass yds",
-      "proj": 127,
+      "proj": 123,
       "lo": 0,
-      "hi": 254
+      "hi": 247
      },
      {
       "label": "Pass TD",
@@ -6240,7 +6240,7 @@
     ],
     "games_used": 9,
     "sims": 1000,
-    "weather_factor": 1.0,
+    "weather_factor": 0.97,
     "opp_factor": 1.03,
     "locked": false
    },
@@ -6277,12 +6277,12 @@
    "tip_utc": "2027-01-03T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 59,
-    "wind": 6,
-    "gust": 13,
-    "rain": 8
+    "temp": 54,
+    "wind": 7,
+    "gust": 20,
+    "rain": 11
    },
-   "weather_text": "59\u00b0F, wind 6 mph",
+   "weather_text": "54\u00b0F, wind 7 mph",
    "arena": "Nissan Stadium",
    "location": "Nashville, TN",
    "local_team": null,
@@ -6487,12 +6487,12 @@
    "tip_utc": "2027-01-03T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 69,
-    "wind": 6,
-    "gust": 8,
+    "temp": 68,
+    "wind": 8,
+    "gust": 10,
     "rain": 0
    },
-   "weather_text": "69\u00b0F, wind 6 mph",
+   "weather_text": "68\u00b0F, wind 8 mph",
    "arena": "Raymond James Stadium",
    "location": "Tampa, FL",
    "local_team": null,
@@ -6587,21 +6587,21 @@
    },
    "matchup": {
     "notes": {
-     "rec_yds": "TB gives up the 8th-most receiving yards to receivers (149.2 a game, 15 games).",
-     "rec": "TB gives up the 12th-most catches to receivers (10.7 a game, 15 games)."
+     "rec_yds": "TB gives up the 9th-most receiving yards to receivers (147.9 a game, 15 games).",
+     "rec": "TB gives up the 13th-most catches to receivers (10.6 a game, 15 games)."
     },
     "group": "WR",
     "games": 15,
     "stats": {
      "rec_yds": {
-      "value": 149.2,
-      "rank": 8,
+      "value": 147.9,
+      "rank": 9,
       "of": 32,
       "color": "green"
      },
      "rec": {
-      "value": 10.7,
-      "rank": 12,
+      "value": 10.6,
+      "rank": 13,
       "of": 32,
       "color": "yellow"
      }
@@ -6610,11 +6610,11 @@
      "rec_yds": "REC YDS",
      "rec": "REC"
     },
-    "score": 71,
+    "score": 68,
     "grade": "B",
     "color": "green",
     "best": "rec_yds",
-    "note": "TB gives up the 8th-most receiving yards to receivers (149.2 a game, 15 games)."
+    "note": "TB gives up the 9th-most receiving yards to receivers (147.9 a game, 15 games)."
    },
    "career": [],
    "projection": {
@@ -6623,19 +6623,19 @@
       "label": "Rec",
       "proj": 1.2,
       "lo": 0.0,
-      "hi": 3.3
+      "hi": 3.2
      },
      {
       "label": "Rec yds",
-      "proj": 18,
+      "proj": 17,
       "lo": 0,
-      "hi": 55
+      "hi": 53
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 1.0,
-    "opp_factor": 1.03,
+    "weather_factor": 0.97,
+    "opp_factor": 1.02,
     "locked": false
    },
    "tags": [
@@ -6671,12 +6671,12 @@
    "tip_utc": "2027-01-03T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 69,
-    "wind": 6,
-    "gust": 8,
+    "temp": 68,
+    "wind": 8,
+    "gust": 10,
     "rain": 0
    },
-   "weather_text": "69\u00b0F, wind 6 mph",
+   "weather_text": "68\u00b0F, wind 8 mph",
    "arena": "Raymond James Stadium",
    "location": "Tampa, FL",
    "local_team": null,
@@ -6832,55 +6832,55 @@
    },
    "matchup": {
     "notes": {
-     "rec_yds": "TB gives up the 5th-most receiving yards to tight ends (57.6 a game, 15 games).",
-     "rec": "TB gives up the 9th-most catches to tight ends (5.1 a game, 15 games)."
+     "rec_yds": "TB gives up the 5th-most receiving yards to tight ends (57 a game, 15 games).",
+     "rec": "TB gives up the 12th-most catches to tight ends (5 a game, 15 games)."
     },
     "group": "TE",
     "games": 15,
     "stats": {
      "rec_yds": {
-      "value": 57.6,
+      "value": 57.0,
       "rank": 5,
       "of": 32,
       "color": "green"
      },
      "rec": {
-      "value": 5.1,
-      "rank": 9,
+      "value": 5.0,
+      "rank": 12,
       "of": 32,
-      "color": "green"
+      "color": "yellow"
      }
     },
     "labels": {
      "rec_yds": "REC YDS",
      "rec": "REC"
     },
-    "score": 81,
-    "grade": "A",
+    "score": 76,
+    "grade": "B",
     "color": "green",
     "best": "rec_yds",
-    "note": "TB gives up the 5th-most receiving yards to tight ends (57.6 a game, 15 games)."
+    "note": "TB gives up the 5th-most receiving yards to tight ends (57 a game, 15 games)."
    },
    "career": [],
    "projection": {
     "lines": [
      {
       "label": "Rec",
-      "proj": 2.4,
+      "proj": 2.3,
       "lo": 1.2,
-      "hi": 3.7
+      "hi": 3.5
      },
      {
       "label": "Rec yds",
-      "proj": 26,
+      "proj": 25,
       "lo": 0,
-      "hi": 52
+      "hi": 51
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 1.0,
-    "opp_factor": 1.04,
+    "weather_factor": 0.97,
+    "opp_factor": 1.03,
     "locked": false
    },
    "tags": [
@@ -7114,12 +7114,12 @@
    "tip_utc": "2027-01-03T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 69,
-    "wind": 6,
-    "gust": 8,
+    "temp": 68,
+    "wind": 8,
+    "gust": 10,
     "rain": 0
    },
-   "weather_text": "69\u00b0F, wind 6 mph",
+   "weather_text": "68\u00b0F, wind 8 mph",
    "arena": "Raymond James Stadium",
    "location": "Tampa, FL",
    "local_team": null,
@@ -7214,21 +7214,21 @@
    },
    "matchup": {
     "notes": {
-     "rec_yds": "TB gives up the 8th-most receiving yards to receivers (149.2 a game, 15 games).",
-     "rec": "TB gives up the 12th-most catches to receivers (10.7 a game, 15 games)."
+     "rec_yds": "TB gives up the 9th-most receiving yards to receivers (147.9 a game, 15 games).",
+     "rec": "TB gives up the 13th-most catches to receivers (10.6 a game, 15 games)."
     },
     "group": "WR",
     "games": 15,
     "stats": {
      "rec_yds": {
-      "value": 149.2,
-      "rank": 8,
+      "value": 147.9,
+      "rank": 9,
       "of": 32,
       "color": "green"
      },
      "rec": {
-      "value": 10.7,
-      "rank": 12,
+      "value": 10.6,
+      "rank": 13,
       "of": 32,
       "color": "yellow"
      }
@@ -7237,11 +7237,11 @@
      "rec_yds": "REC YDS",
      "rec": "REC"
     },
-    "score": 71,
+    "score": 68,
     "grade": "B",
     "color": "green",
     "best": "rec_yds",
-    "note": "TB gives up the 8th-most receiving yards to receivers (149.2 a game, 15 games)."
+    "note": "TB gives up the 9th-most receiving yards to receivers (147.9 a game, 15 games)."
    },
    "career": [],
    "projection": null,
@@ -7278,12 +7278,12 @@
    "tip_utc": "2027-01-03T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 55,
-    "wind": 4,
-    "gust": 5,
-    "rain": 87
+    "temp": 52,
+    "wind": 10,
+    "gust": 18,
+    "rain": 79
    },
-   "weather_text": "55\u00b0F, wind 4 mph, 87% rain",
+   "weather_text": "52\u00b0F, wind 10 mph, 79% rain",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "local_team": null,
@@ -7427,15 +7427,15 @@
    },
    "matchup": {
     "notes": {
-     "rec_yds": "SF gives up the 8th-most receiving yards to tight ends (55.5 a game, 15 games).",
+     "rec_yds": "SF gives up the 9th-most receiving yards to tight ends (54.7 a game, 15 games).",
      "rec": "SF gives up the 3rd-most catches to tight ends (6.1 a game, 15 games)."
     },
     "group": "TE",
     "games": 15,
     "stats": {
      "rec_yds": {
-      "value": 55.5,
-      "rank": 8,
+      "value": 54.7,
+      "rank": 9,
       "of": 32,
       "color": "green"
      },
@@ -7450,7 +7450,7 @@
      "rec_yds": "REC YDS",
      "rec": "REC"
     },
-    "score": 85,
+    "score": 84,
     "grade": "A",
     "color": "green",
     "best": "rec",
@@ -7463,18 +7463,18 @@
       "label": "Rec",
       "proj": 1.3,
       "lo": 0.0,
-      "hi": 5.8
+      "hi": 5.6
      },
      {
       "label": "Rec yds",
       "proj": 10,
       "lo": 0,
-      "hi": 50
+      "hi": 48
      }
     ],
     "games_used": 9,
     "sims": 1000,
-    "weather_factor": 1.0,
+    "weather_factor": 0.97,
     "opp_factor": 1.15,
     "locked": false
    },
@@ -7587,5 +7587,5 @@
   "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Lafayette%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Louisiana%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Some birthplaces could not be located (Wikidata unavailable (skipped after repeated failures))"
  ],
- "generated_at": "2026-12-31T02:05:45+00:00"
+ "generated_at": "2026-12-31T20:36:17+00:00"
 }
