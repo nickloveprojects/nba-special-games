@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated_at": "2026-12-30T20:11:04Z",
+ "generated_at": "2026-12-31T02:02:11Z",
  "season": "2026-27",
  "games": 6,
  "entries": [
@@ -301,7 +301,7 @@
     "minutes": 34,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -649,8 +649,12 @@
     "best": "ast",
     "note": "PHX gives up the 8th-most assists to forwards (8.5 a game, 32 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Out",
+    "note": "James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports.",
+    "date": "2026-12-30T20:04Z"
+   },
+   "status_note": "Out",
    "career": [
     {
      "kind": "birthday",
@@ -673,33 +677,7 @@
      "scope": "2017-18 to now, regular season and playoffs"
     }
    ],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 18,
-      "lo": 11,
-      "hi": 23
-     },
-     {
-      "label": "Reb",
-      "proj": 6.7,
-      "lo": 4,
-      "hi": 10
-     },
-     {
-      "label": "Ast",
-      "proj": 6.8,
-      "lo": 4,
-      "hi": 11
-     }
-    ],
-    "games_used": 20,
-    "minutes": 32,
-    "sims": 1000,
-    "opp_factor": 1.0,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 3062679,
@@ -975,7 +953,7 @@
     "minutes": 33,
     "sims": 1000,
     "opp_factor": 1.03,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -1179,36 +1157,14 @@
     "best": "ast",
     "note": "PHX gives up the 5th-most assists to centers (3.6 a game, 32 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Out",
+    "note": "Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports.",
+    "date": "2026-12-30T20:06Z"
+   },
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 21,
-      "lo": 14,
-      "hi": 31
-     },
-     {
-      "label": "Reb",
-      "proj": 8.9,
-      "lo": 4,
-      "hi": 11
-     },
-     {
-      "label": "Ast",
-      "proj": 4.1,
-      "lo": 1,
-      "hi": 9
-     }
-    ],
-    "games_used": 20,
-    "minutes": 31,
-    "sims": 1000,
-    "opp_factor": 1.02,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 4066336,
@@ -1484,7 +1440,7 @@
     "minutes": 32,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -1750,8 +1706,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "Curry (knee) has been ruled out for Wednesday's game against Houston.",
-    "date": "2026-12-30T00:36Z"
+    "note": "Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a \"possibility\" that he could return for Saturday's game versus the Nets, Marc J. Spears of ESPN.com reports.",
+    "date": "2026-12-31T01:26Z"
    },
    "status_note": "Out",
    "career": [],
@@ -2271,7 +2227,7 @@
     "minutes": 20,
     "sims": 1000,
     "opp_factor": 0.96,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -2780,7 +2736,7 @@
     "minutes": 36,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -3053,7 +3009,7 @@
     "minutes": 34,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -3646,8 +3602,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "Brooks remains week-to-week in his recovery from a left knee strain, Hayden Cilley of ClutchPoints.com reports.",
-    "date": "2026-12-24T00:34Z"
+    "note": "Brooks (knee) is out for Wednesday's game against the 76ers.",
+    "date": "2026-12-30T23:21Z"
    },
    "status_note": "Out",
    "career": [
@@ -4158,7 +4114,7 @@
     "minutes": 15,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -4665,8 +4621,12 @@
     "best": "ast",
     "note": "GSW gives up the 1st-most assists to forwards (9.9 a game, 33 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Out",
+    "note": "Durant (rest) is out for Wednesday's game against the Warriors.",
+    "date": "2026-12-30T21:19Z"
+   },
+   "status_note": "Out",
    "career": [
     {
      "kind": "revenge",
@@ -4679,33 +4639,7 @@
      "scope": ""
     }
    ],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 21,
-      "lo": 16,
-      "hi": 27
-     },
-     {
-      "label": "Reb",
-      "proj": 4.0,
-      "lo": 1,
-      "hi": 10
-     },
-     {
-      "label": "Ast",
-      "proj": 4.2,
-      "lo": 2,
-      "hi": 9
-     }
-    ],
-    "games_used": 20,
-    "minutes": 33,
-    "sims": 1000,
-    "opp_factor": 1.03,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 3133602,
@@ -4973,7 +4907,7 @@
     "minutes": 23,
     "sims": 1000,
     "opp_factor": 0.97,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -5503,7 +5437,7 @@
     "minutes": 26,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -5696,8 +5630,8 @@
    },
    "injury": {
     "status": "Out",
-    "note": "Peat (ankle) remains week-to-week in his recover from a left ankle boney edema, Hayden Cilley of ClutchPoints.com reports.",
-    "date": "2026-12-24T00:29Z"
+    "note": "Peat (ankle) remains on the inactive list for Wednesday's game against the 76ers.",
+    "date": "2026-12-30T23:25Z"
    },
    "status_note": "Out",
    "career": [
@@ -5987,7 +5921,7 @@
     "minutes": 23,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -7264,39 +7198,13 @@
     "note": "GSW gives up the 1st-most assists to forwards (9.9 a game, 33 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "Eason (thigh) has been ruled out for Tuesday's game against the Lakers, Benjamin Royer of The Orange County Register reports.",
-    "date": "2026-12-30T06:24Z"
+    "status": "Out",
+    "note": "Eason (thigh) has been ruled out for Wednesday's game against the Warriors, Varun Shankar of the Houston Chronicle reports.",
+    "date": "2026-12-31T01:44Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 11,
-      "lo": 7,
-      "hi": 16
-     },
-     {
-      "label": "Reb",
-      "proj": 5.9,
-      "lo": 3,
-      "hi": 7
-     },
-     {
-      "label": "Ast",
-      "proj": 1.8,
-      "lo": 0,
-      "hi": 3
-     }
-    ],
-    "games_used": 20,
-    "minutes": 25,
-    "sims": 1000,
-    "opp_factor": 1.03,
-    "locked": false
-   }
+   "projection": null
   }
  ],
  "warnings": [
