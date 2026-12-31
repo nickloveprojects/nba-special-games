@@ -1,39 +1,41 @@
-# Beef candidates (run 2026-12-30)
+# Beef candidates (run: 2026-12-31)
 
-Games scanned: NBA 2026-12-30 (DET-NOP, WAS-TOR, CHI-BOS, PHI-PHX, NYK-UTA, GSW-HOU) and NFL 2026-12-31 (BAL at CIN). No NBA/NFL data files exist yet for later dates.
-Nothing here has been added to rivalries.yaml or rivalries_nfl.yaml. Reply yes/no per item.
+Games scanned: NBA Dec 31 (9 games); NFL Dec 31 BAL@CIN, Jan 2 WSH@JAX and KC@LAC.
+Nothing here is in config/rivalries*.yaml. Awaiting your yes/no.
 
-## 1. Devin Booker vs Joel Embiid — PHX vs PHI, 2026-12-30 (9:00 PM ET)
+## 1. Karl-Anthony Towns vs Dillon Brooks
+- Game: Knicks at Suns, Dec 31, 2026, 9:00 PM ET (Phoenix)
 - Kind: Altercation
-- Reason (per article): Booker and Embiid were each given double technical fouls after a heated exchange at the end of the first half of the Suns-76ers game on Feb. 7, 2026, which Philadelphia won 109-103; Booker said he told Embiid he was "too good of a player to be flopping like that."
-- Source: Arizona Sports, published Feb. 8, 2026 (updated Feb. 9): https://arizonasports.com/nba/phoenix-suns/devin-booker-joel-embiid
+- Reason: Towns was called for his fourth foul after hitting Brooks in the face with his right hand; the two exchanged words and scuffled until officials separated them in a Knicks-Suns game on Jan. 17, 2026 (Suns won 106-99).
+- Sources: Sports Illustrated Knicks On SI, Jan. 18, 2026, by Jayesh Pagar. Roster check: Brooks signed a 3-year extension with Phoenix (AP via Fox Sports, Aug. 5, 2026).
 
 ```yaml
-  - players: ["Devin Booker", "Joel Embiid"]
+  - players: ["Karl-Anthony Towns", "Dillon Brooks"]
     kind: Altercation
-    date: "2026-02-07"
-    reason: "Booker and Embiid each received double technical fouls after exchanging words at the end of the first half of the 76ers' 109-103 win over the Suns on Feb. 7, 2026."
+    date: "2026-01-17"
+    reason: "Towns was called for a foul after hitting Brooks in the face, and the two exchanged words and scuffled until officials separated them in a Knicks-Suns game on Jan. 17, 2026."
     sources:
-      - {label: "Arizona Sports", url: "https://arizonasports.com/nba/phoenix-suns/devin-booker-joel-embiid"}
+      - {label: "Sports Illustrated", url: "https://www.si.com/nba/knicks/onsi/news/new-york-knicks-karl-anthony-towns-gets-into-heated-exchange-against-phoenix-suns-dillon-brooks"}
 ```
 
-## 2. Dillon Brooks vs Joel Embiid — PHX vs PHI, 2026-12-30 (9:00 PM ET)
-- Kind: Feud
-- Reason (per article): After the Feb. 7, 2026 Suns-76ers game, Brooks criticized Embiid for flopping and said the refs did a good job for Philadelphia.
-- Source: Arizona Sports, published Feb. 8, 2026: https://arizonasports.com/nba/phoenix-suns/devin-booker-joel-embiid
-- Weaker, undated supporting source (EssentiallySports; page shows no publication date): reports Brooks called Embiid "a punk" at the free-throw line in the same game. Only the Arizona Sports claim is used in the reason below.
+## 2. Luka Doncic vs Jeremiah Fears
+- Game: Lakers at Pelicans, Dec 31, 2026, 8:00 PM ET (New Orleans)
+- Kind: Altercation
+- Reason: Both were given technical fouls in the third quarter (4:46) of the Lakers' 133-121 win over the Pelicans on Nov. 30, 2025, after a confrontation; no one was ejected.
+- Sources: CBS Sports play-by-play (double technical, confirmed); EssentiallySports (describes nose-to-nose confrontation and the "hostile act" review, undated page).
+- Caveat: the two sources differ on how it started (EssentiallySports: Fears blocked Doncic with an arm in his face; SSBCrack: a hard foul). The reason below uses only the double technical plus the confrontation. I did not confirm Fears is on New Orleans' current roster beyond the matchup; please check.
 
 ```yaml
-  - players: ["Dillon Brooks", "Joel Embiid"]
-    kind: Feud
-    date: "2026-02-07"
-    reason: "After the 76ers' 109-103 win over the Suns on Feb. 7, 2026, Brooks criticized Embiid for flopping and said the refs did a good job for Philadelphia."
+  - players: ["Luka Doncic", "Jeremiah Fears"]
+    kind: Altercation
+    date: "2025-11-30"
+    reason: "Doncic and Fears were both assessed technical fouls after a confrontation in the third quarter of the Lakers' 133-121 win over the Pelicans on Nov. 30, 2025."
     sources:
-      - {label: "Arizona Sports", url: "https://arizonasports.com/nba/phoenix-suns/devin-booker-joel-embiid"}
+      - {label: "CBS Sports", url: "https://www.cbssports.com/nba/gametracker/recap/NBA_20251130_NO@LAL"}
+      - {label: "EssentiallySports", url: "https://www.essentiallysports.com/nba-active-basketball-news-what-happened-between-luka-doncic-and-jeremiah-fears-hostile-act-leads-to-double-tech-in-lakers-pelicans"}
 ```
 
-## Claims I could not verify (not listed as candidates)
-- Dre'Mont Jones (Ravens) shoving Joe Burrow on Dec. 14, 2025 (Fox News confirms the incident), but I could not confirm Jones is on the Ravens' current roster or in this game, and the pair is not in the game data. Left out.
-- Search results for Draymond Green / Tari Eason / Kevin Durant / Dillon Brooks (Warriors-Rockets-Suns drama) were headlines only. I did not fetch them, and the players named are not on opposing teams in a game in this window (Green appears on WAS in the data). Left out.
-- Embiid/Brooks "leaked audio" article has no publication date, so it is not used as a source.
-- Nothing documented and confirmed for DET-NOP, WAS-TOR, CHI-BOS, NYK-UTA or GSW-HOU. Search hits there were older incidents involving other players (e.g. Pistons-Hornets brawl Feb. 2026, Celtics-Bulls officiating disputes).
+## Not verified / dropped
+- Teair Tart slapping Travis Kelce (Chargers-Chiefs, Sep. 2025, SI Sept. 9, 2025): confirmed, but Kelce's 2026 status is unclear (coverage suggests his Chiefs tenure ended) and he is not in the KC data. Not proposed.
+- Ravens-Bengals (Burrow/Ravens defenders, Chase/Ramsey): search snippets only, articles not fetched, no clear two-player pair for tonight's game.
+- Commanders-Jaguars, Chiefs-Chargers (other), Spurs-Hornets, Bucks-Hawks, Clippers-Cavs, Magic-Pacers, Nets-Kings, Heat-Thunder: no confirmed two-player item between players on these teams. Nuggets-Wolves (Jokic/McDaniels, Jokic/Randle) already listed.
