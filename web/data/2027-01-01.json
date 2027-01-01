@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01T02:21:58Z",
+ "generated_at": "2027-01-01T03:03:23Z",
  "season": "2026-27",
  "games": 6,
  "entries": [
@@ -915,6 +915,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910227",
+       "date": "2026-12-31",
+       "venue": "ATL",
+       "opp": "ATL",
+       "tm": "MIL",
+       "home": false,
+       "result": "L",
+       "score": "128-111",
+       "min": 34,
+       "pts": 13,
+       "reb": 3,
+       "ast": 6,
+       "playoff": false
+      },
+      {
        "gid": "401910216",
        "date": "2026-12-29",
        "venue": "OKC",
@@ -973,28 +988,13 @@
        "reb": 2,
        "ast": 5,
        "playoff": false
-      },
-      {
-       "gid": "401910090",
-       "date": "2026-12-12",
-       "venue": "MEM",
-       "opp": "MEM",
-       "tm": "MIL",
-       "home": false,
-       "result": "L",
-       "score": "136-103",
-       "min": 32,
-       "pts": 17,
-       "reb": 1,
-       "ast": 4,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 14.8,
-     "reb": 3.8,
-     "ast": 3.6,
-     "min": 30.6
+     "pts": 14.0,
+     "reb": 4.2,
+     "ast": 4.0,
+     "min": 31.0
     },
     "vs": {
      "opp": "PHI",
@@ -1144,7 +1144,7 @@
      },
      {
       "label": "Reb",
-      "proj": 4.3,
+      "proj": 4.2,
       "lo": 1,
       "hi": 7
      },
@@ -2728,6 +2728,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910228",
+       "date": "2026-12-31",
+       "venue": "CLE",
+       "opp": "CLE",
+       "tm": "LAC",
+       "home": false,
+       "result": "L",
+       "score": "135-123",
+       "min": 24,
+       "pts": 8,
+       "reb": 2,
+       "ast": 2,
+       "playoff": false
+      },
+      {
        "gid": "401910213",
        "date": "2026-12-29",
        "venue": "IND",
@@ -2786,28 +2801,13 @@
        "reb": 3,
        "ast": 3,
        "playoff": false
-      },
-      {
-       "gid": "401910168",
-       "date": "2026-12-21",
-       "venue": "LAC",
-       "opp": "DEN",
-       "tm": "LAC",
-       "home": true,
-       "result": "L",
-       "score": "126-88",
-       "min": 19,
-       "pts": 2,
-       "reb": 11,
-       "ast": 3,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 6.2,
-     "reb": 4.8,
-     "ast": 1.8,
-     "min": 17.6
+     "pts": 7.4,
+     "reb": 3.0,
+     "ast": 1.6,
+     "min": 18.6
     },
     "vs": {
      "opp": "TOR",
@@ -2903,13 +2903,13 @@
      },
      {
       "label": "Ast",
-      "proj": 1.1,
+      "proj": 1.2,
       "lo": 0,
       "hi": 3
      }
     ],
     "games_used": 20,
-    "minutes": 16,
+    "minutes": 17,
     "sims": 1000,
     "opp_factor": 1.0,
     "locked": false
@@ -3000,6 +3000,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910228",
+       "date": "2026-12-31",
+       "venue": "CLE",
+       "opp": "CLE",
+       "tm": "LAC",
+       "home": false,
+       "result": "L",
+       "score": "135-123",
+       "min": 24,
+       "pts": 10,
+       "reb": 5,
+       "ast": 2,
+       "playoff": false
+      },
+      {
        "gid": "401910213",
        "date": "2026-12-29",
        "venue": "IND",
@@ -3058,28 +3073,13 @@
        "reb": 3,
        "ast": 0,
        "playoff": false
-      },
-      {
-       "gid": "401910158",
-       "date": "2026-12-20",
-       "venue": "LAC",
-       "opp": "IND",
-       "tm": "LAC",
-       "home": true,
-       "result": "L",
-       "score": "132-124",
-       "min": 30,
-       "pts": 22,
-       "reb": 3,
-       "ast": 2,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 15.2,
-     "reb": 2.8,
+     "pts": 12.8,
+     "reb": 3.2,
      "ast": 2.8,
-     "min": 30.8
+     "min": 29.6
     },
     "vs": {
      "opp": "TOR",
@@ -3136,25 +3136,25 @@
     "lines": [
      {
       "label": "Pts",
-      "proj": 16,
+      "proj": 15,
       "lo": 6,
       "hi": 22
      },
      {
       "label": "Reb",
-      "proj": 4.0,
+      "proj": 4.1,
       "lo": 3,
       "hi": 6
      },
      {
       "label": "Ast",
-      "proj": 3.7,
+      "proj": 3.5,
       "lo": 0,
       "hi": 8
      }
     ],
-    "games_used": 15,
-    "minutes": 30,
+    "games_used": 16,
+    "minutes": 29,
     "sims": 1000,
     "opp_factor": 0.99,
     "locked": false
@@ -3554,6 +3554,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910229",
+       "date": "2026-12-31",
+       "venue": "IND",
+       "opp": "IND",
+       "tm": "ORL",
+       "home": false,
+       "result": "W",
+       "score": "135-110",
+       "min": 25,
+       "pts": 16,
+       "reb": 5,
+       "ast": 2,
+       "playoff": false
+      },
+      {
        "gid": "401910212",
        "date": "2026-12-29",
        "venue": "CHA",
@@ -3612,28 +3627,13 @@
        "reb": 1,
        "ast": 0,
        "playoff": false
-      },
-      {
-       "gid": "401910161",
-       "date": "2026-12-21",
-       "venue": "ORL",
-       "opp": "SAC",
-       "tm": "ORL",
-       "home": true,
-       "result": "W",
-       "score": "136-103",
-       "min": 6,
-       "pts": 5,
-       "reb": 5,
-       "ast": 0,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 4.6,
+     "pts": 6.8,
      "reb": 3.4,
-     "ast": 0.4,
-     "min": 11.6
+     "ast": 0.8,
+     "min": 15.4
     },
     "vs": {
      "opp": "DET",
@@ -5051,6 +5051,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910227",
+       "date": "2026-12-31",
+       "venue": "ATL",
+       "opp": "ATL",
+       "tm": "MIL",
+       "home": false,
+       "result": "L",
+       "score": "128-111",
+       "min": 20,
+       "pts": 5,
+       "reb": 4,
+       "ast": 4,
+       "playoff": false
+      },
+      {
        "gid": "401910216",
        "date": "2026-12-29",
        "venue": "OKC",
@@ -5109,27 +5124,12 @@
        "reb": 3,
        "ast": 2,
        "playoff": false
-      },
-      {
-       "gid": "401910157",
-       "date": "2026-12-20",
-       "venue": "MIL",
-       "opp": "GSW",
-       "tm": "MIL",
-       "home": true,
-       "result": "L",
-       "score": "116-101",
-       "min": 20,
-       "pts": 4,
-       "reb": 1,
-       "ast": 1,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 3.8,
-     "reb": 2.0,
-     "ast": 0.8,
+     "pts": 4.0,
+     "reb": 2.6,
+     "ast": 1.4,
      "min": 20.6
     },
     "vs": {
@@ -5246,22 +5246,22 @@
       "label": "Pts",
       "proj": 6,
       "lo": 2,
-      "hi": 11
+      "hi": 10
      },
      {
       "label": "Reb",
-      "proj": 2.7,
+      "proj": 2.8,
       "lo": 1,
       "hi": 5
      },
      {
       "label": "Ast",
-      "proj": 1.2,
+      "proj": 1.4,
       "lo": 0,
-      "hi": 3
+      "hi": 4
      }
     ],
-    "games_used": 17,
+    "games_used": 18,
     "minutes": 21,
     "sims": 1000,
     "opp_factor": 0.99,
@@ -8020,6 +8020,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910226",
+       "date": "2026-12-31",
+       "venue": "CHA",
+       "opp": "CHA",
+       "tm": "SAS",
+       "home": false,
+       "result": "W",
+       "score": "115-93",
+       "min": 15,
+       "pts": 7,
+       "reb": 3,
+       "ast": 0,
+       "playoff": false
+      },
+      {
        "gid": "401910215",
        "date": "2026-12-29",
        "venue": "MEM",
@@ -8078,28 +8093,13 @@
        "reb": 1,
        "ast": 0,
        "playoff": false
-      },
-      {
-       "gid": "401910166",
-       "date": "2026-12-21",
-       "venue": "SAS",
-       "opp": "MIL",
-       "tm": "SAS",
-       "home": true,
-       "result": "W",
-       "score": "118-103",
-       "min": 22,
-       "pts": 6,
-       "reb": 5,
-       "ast": 3,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 4.0,
-     "reb": 4.2,
-     "ast": 0.8,
-     "min": 16.2
+     "pts": 4.2,
+     "reb": 3.8,
+     "ast": 0.2,
+     "min": 14.8
     },
     "vs": {
      "opp": "WAS",
@@ -8232,13 +8232,13 @@
     "lines": [
      {
       "label": "Pts",
-      "proj": 4,
+      "proj": 5,
       "lo": 0,
       "hi": 9
      },
      {
       "label": "Reb",
-      "proj": 4.0,
+      "proj": 3.8,
       "lo": 1,
       "hi": 7
      },
@@ -8873,6 +8873,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910228",
+       "date": "2026-12-31",
+       "venue": "CLE",
+       "opp": "CLE",
+       "tm": "LAC",
+       "home": false,
+       "result": "L",
+       "score": "135-123",
+       "min": 21,
+       "pts": 7,
+       "reb": 6,
+       "ast": 2,
+       "playoff": false
+      },
+      {
        "gid": "401910213",
        "date": "2026-12-29",
        "venue": "IND",
@@ -8931,28 +8946,13 @@
        "reb": 4,
        "ast": 5,
        "playoff": false
-      },
-      {
-       "gid": "401910168",
-       "date": "2026-12-21",
-       "venue": "LAC",
-       "opp": "DEN",
-       "tm": "LAC",
-       "home": true,
-       "result": "L",
-       "score": "126-88",
-       "min": 23,
-       "pts": 13,
-       "reb": 7,
-       "ast": 1,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 15.2,
-     "reb": 6.8,
-     "ast": 3.4,
-     "min": 27.2
+     "pts": 14.0,
+     "reb": 6.6,
+     "ast": 3.6,
+     "min": 26.8
     },
     "vs": {
      "opp": "TOR",
@@ -9085,25 +9085,25 @@
     "lines": [
      {
       "label": "Pts",
-      "proj": 15,
-      "lo": 10,
-      "hi": 20
+      "proj": 13,
+      "lo": 7,
+      "hi": 21
      },
      {
       "label": "Reb",
-      "proj": 6.7,
+      "proj": 6.5,
       "lo": 4,
       "hi": 10
      },
      {
       "label": "Ast",
-      "proj": 3.3,
+      "proj": 3.0,
       "lo": 1,
       "hi": 7
      }
     ],
-    "games_used": 5,
-    "minutes": 27,
+    "games_used": 6,
+    "minutes": 26,
     "sims": 1000,
     "opp_factor": 0.99,
     "locked": false
@@ -9474,6 +9474,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910228",
+       "date": "2026-12-31",
+       "venue": "CLE",
+       "opp": "CLE",
+       "tm": "LAC",
+       "home": false,
+       "result": "L",
+       "score": "135-123",
+       "min": 18,
+       "pts": 9,
+       "reb": 4,
+       "ast": 0,
+       "playoff": false
+      },
+      {
        "gid": "401910213",
        "date": "2026-12-29",
        "venue": "IND",
@@ -9532,28 +9547,13 @@
        "reb": 7,
        "ast": 3,
        "playoff": false
-      },
-      {
-       "gid": "401910168",
-       "date": "2026-12-21",
-       "venue": "LAC",
-       "opp": "DEN",
-       "tm": "LAC",
-       "home": true,
-       "result": "L",
-       "score": "126-88",
-       "min": 20,
-       "pts": 12,
-       "reb": 0,
-       "ast": 1,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 13.6,
-     "reb": 5.0,
-     "ast": 1.6,
-     "min": 24.4
+     "pts": 13.0,
+     "reb": 5.8,
+     "ast": 1.4,
+     "min": 24.0
     },
     "vs": {
      "opp": "TOR",
@@ -9692,13 +9692,13 @@
      },
      {
       "label": "Reb",
-      "proj": 5.0,
+      "proj": 4.9,
       "lo": 2,
       "hi": 9
      },
      {
       "label": "Ast",
-      "proj": 1.6,
+      "proj": 1.4,
       "lo": 0,
       "hi": 3
      }
@@ -10053,6 +10053,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910229",
+       "date": "2026-12-31",
+       "venue": "IND",
+       "opp": "IND",
+       "tm": "ORL",
+       "home": false,
+       "result": "W",
+       "score": "135-110",
+       "min": 25,
+       "pts": 22,
+       "reb": 2,
+       "ast": 3,
+       "playoff": false
+      },
+      {
        "gid": "401910212",
        "date": "2026-12-29",
        "venue": "CHA",
@@ -10111,28 +10126,13 @@
        "reb": 3,
        "ast": 4,
        "playoff": false
-      },
-      {
-       "gid": "401910161",
-       "date": "2026-12-21",
-       "venue": "ORL",
-       "opp": "SAC",
-       "tm": "ORL",
-       "home": true,
-       "result": "W",
-       "score": "136-103",
-       "min": 27,
-       "pts": 30,
-       "reb": 2,
-       "ast": 2,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 21.8,
+     "pts": 20.2,
      "reb": 2.6,
-     "ast": 3.2,
-     "min": 32.0
+     "ast": 3.4,
+     "min": 31.6
     },
     "vs": {
      "opp": "DET",
@@ -10271,19 +10271,19 @@
      },
      {
       "label": "Reb",
-      "proj": 3.1,
+      "proj": 2.9,
       "lo": 2,
-      "hi": 5
+      "hi": 4
      },
      {
       "label": "Ast",
-      "proj": 3.3,
+      "proj": 3.2,
       "lo": 2,
       "hi": 5
      }
     ],
     "games_used": 20,
-    "minutes": 33,
+    "minutes": 32,
     "sims": 1000,
     "opp_factor": 0.97,
     "locked": false
@@ -11200,6 +11200,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910228",
+       "date": "2026-12-31",
+       "venue": "CLE",
+       "opp": "CLE",
+       "tm": "LAC",
+       "home": false,
+       "result": "L",
+       "score": "135-123",
+       "min": 10,
+       "pts": 4,
+       "reb": 3,
+       "ast": 1,
+       "playoff": false
+      },
+      {
        "gid": "401910158",
        "date": "2026-12-20",
        "venue": "LAC",
@@ -11258,28 +11273,13 @@
        "reb": 6,
        "ast": 2,
        "playoff": false
-      },
-      {
-       "gid": "401937117",
-       "date": "2026-12-10",
-       "venue": "LAC",
-       "opp": "HOU",
-       "tm": "LAC",
-       "home": true,
-       "result": "L",
-       "score": "127-113",
-       "min": 11,
-       "pts": 7,
-       "reb": 3,
-       "ast": 0,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 3.8,
+     "pts": 3.2,
      "reb": 3.8,
-     "ast": 1.0,
-     "min": 12.8
+     "ast": 1.2,
+     "min": 12.6
     },
     "vs": {
      "opp": "TOR",
@@ -11403,7 +11403,7 @@
      },
      {
       "label": "Reb",
-      "proj": 3.8,
+      "proj": 3.7,
       "lo": 0,
       "hi": 6
      },
@@ -11415,7 +11415,7 @@
      }
     ],
     "games_used": 20,
-    "minutes": 14,
+    "minutes": 13,
     "sims": 1000,
     "opp_factor": 0.99,
     "locked": false
@@ -12331,6 +12331,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910229",
+       "date": "2026-12-31",
+       "venue": "IND",
+       "opp": "IND",
+       "tm": "ORL",
+       "home": false,
+       "result": "W",
+       "score": "135-110",
+       "min": 26,
+       "pts": 8,
+       "reb": 4,
+       "ast": 13,
+       "playoff": false
+      },
+      {
        "gid": "401910212",
        "date": "2026-12-29",
        "venue": "CHA",
@@ -12389,28 +12404,13 @@
        "reb": 7,
        "ast": 9,
        "playoff": false
-      },
-      {
-       "gid": "401910161",
-       "date": "2026-12-21",
-       "venue": "ORL",
-       "opp": "SAC",
-       "tm": "ORL",
-       "home": true,
-       "result": "W",
-       "score": "136-103",
-       "min": 25,
-       "pts": 22,
-       "reb": 2,
-       "ast": 11,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 12.8,
-     "reb": 4.2,
-     "ast": 5.8,
-     "min": 31.2
+     "pts": 10.0,
+     "reb": 4.6,
+     "ast": 6.2,
+     "min": 31.4
     },
     "vs": {
      "opp": "DET",
@@ -12543,25 +12543,25 @@
     "lines": [
      {
       "label": "Pts",
-      "proj": 14,
+      "proj": 13,
       "lo": 4,
-      "hi": 21
+      "hi": 25
      },
      {
       "label": "Reb",
-      "proj": 5.2,
+      "proj": 5.1,
       "lo": 2,
-      "hi": 8
+      "hi": 9
      },
      {
       "label": "Ast",
-      "proj": 5.0,
-      "lo": 2,
-      "hi": 9
+      "proj": 5.6,
+      "lo": 3,
+      "hi": 11
      }
     ],
     "games_used": 20,
-    "minutes": 30,
+    "minutes": 29,
     "sims": 1000,
     "opp_factor": 0.97,
     "locked": false
@@ -13474,6 +13474,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910229",
+       "date": "2026-12-31",
+       "venue": "IND",
+       "opp": "IND",
+       "tm": "ORL",
+       "home": false,
+       "result": "W",
+       "score": "135-110",
+       "min": 15,
+       "pts": 3,
+       "reb": 1,
+       "ast": 1,
+       "playoff": false
+      },
+      {
        "gid": "401910212",
        "date": "2026-12-29",
        "venue": "CHA",
@@ -13532,28 +13547,13 @@
        "reb": 0,
        "ast": 2,
        "playoff": false
-      },
-      {
-       "gid": "401910161",
-       "date": "2026-12-21",
-       "venue": "ORL",
-       "opp": "SAC",
-       "tm": "ORL",
-       "home": true,
-       "result": "W",
-       "score": "136-103",
-       "min": 17,
-       "pts": 0,
-       "reb": 4,
-       "ast": 1,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 0.4,
-     "reb": 1.2,
+     "pts": 1.0,
+     "reb": 0.6,
      "ast": 0.8,
-     "min": 10.6
+     "min": 10.2
     },
     "vs": {
      "opp": "DET",
@@ -13692,13 +13692,13 @@
      },
      {
       "label": "Reb",
-      "proj": 1.1,
+      "proj": 1.0,
       "lo": 0,
-      "hi": 4
+      "hi": 2
      },
      {
       "label": "Ast",
-      "proj": 1.3,
+      "proj": 1.2,
       "lo": 0,
       "hi": 3
      }
@@ -14328,6 +14328,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910229",
+       "date": "2026-12-31",
+       "venue": "IND",
+       "opp": "IND",
+       "tm": "ORL",
+       "home": false,
+       "result": "W",
+       "score": "135-110",
+       "min": 23,
+       "pts": 15,
+       "reb": 3,
+       "ast": 8,
+       "playoff": false
+      },
+      {
        "gid": "401910212",
        "date": "2026-12-29",
        "venue": "CHA",
@@ -14386,28 +14401,13 @@
        "reb": 2,
        "ast": 3,
        "playoff": false
-      },
-      {
-       "gid": "401910161",
-       "date": "2026-12-21",
-       "venue": "ORL",
-       "opp": "SAC",
-       "tm": "ORL",
-       "home": true,
-       "result": "W",
-       "score": "136-103",
-       "min": 19,
-       "pts": 12,
-       "reb": 3,
-       "ast": 2,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 14.2,
+     "pts": 14.8,
      "reb": 3.6,
-     "ast": 2.6,
-     "min": 17.4
+     "ast": 3.8,
+     "min": 18.2
     },
     "vs": {
      "opp": "DET",
@@ -14522,13 +14522,13 @@
      },
      {
       "label": "Ast",
-      "proj": 2.3,
+      "proj": 2.9,
       "lo": 0,
-      "hi": 4
+      "hi": 8
      }
     ],
-    "games_used": 13,
-    "minutes": 18,
+    "games_used": 14,
+    "minutes": 19,
     "sims": 1000,
     "opp_factor": 0.97,
     "locked": false
@@ -14595,6 +14595,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910228",
+       "date": "2026-12-31",
+       "venue": "CLE",
+       "opp": "CLE",
+       "tm": "LAC",
+       "home": false,
+       "result": "L",
+       "score": "135-123",
+       "min": 28,
+       "pts": 3,
+       "reb": 2,
+       "ast": 2,
+       "playoff": false
+      },
+      {
        "gid": "401910213",
        "date": "2026-12-29",
        "venue": "IND",
@@ -14653,28 +14668,13 @@
        "reb": 4,
        "ast": 0,
        "playoff": false
-      },
-      {
-       "gid": "401910168",
-       "date": "2026-12-21",
-       "venue": "LAC",
-       "opp": "DEN",
-       "tm": "LAC",
-       "home": true,
-       "result": "L",
-       "score": "126-88",
-       "min": 19,
-       "pts": 4,
-       "reb": 1,
-       "ast": 2,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 9.0,
-     "reb": 2.0,
+     "pts": 8.8,
+     "reb": 2.2,
      "ast": 1.2,
-     "min": 23.8
+     "min": 25.6
     },
     "vs": {
      "opp": "TOR",
@@ -14785,7 +14785,7 @@
       "label": "Reb",
       "proj": 1.9,
       "lo": 0,
-      "hi": 4
+      "hi": 3
      },
      {
       "label": "Ast",
@@ -14795,7 +14795,7 @@
      }
     ],
     "games_used": 20,
-    "minutes": 20,
+    "minutes": 21,
     "sims": 1000,
     "opp_factor": 1.0,
     "locked": false
@@ -14869,6 +14869,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910228",
+       "date": "2026-12-31",
+       "venue": "CLE",
+       "opp": "CLE",
+       "tm": "LAC",
+       "home": false,
+       "result": "L",
+       "score": "135-123",
+       "min": 23,
+       "pts": 12,
+       "reb": 3,
+       "ast": 1,
+       "playoff": false
+      },
+      {
        "gid": "401910213",
        "date": "2026-12-29",
        "venue": "IND",
@@ -14927,28 +14942,13 @@
        "reb": 12,
        "ast": 4,
        "playoff": false
-      },
-      {
-       "gid": "401910168",
-       "date": "2026-12-21",
-       "venue": "LAC",
-       "opp": "DEN",
-       "tm": "LAC",
-       "home": true,
-       "result": "L",
-       "score": "126-88",
-       "min": 20,
-       "pts": 5,
-       "reb": 4,
-       "ast": 1,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 10.6,
-     "reb": 6.6,
+     "pts": 12.0,
+     "reb": 6.4,
      "ast": 3.0,
-     "min": 28.2
+     "min": 28.8
     },
     "vs": {
      "opp": "TOR",
@@ -15081,19 +15081,19 @@
     "lines": [
      {
       "label": "Pts",
-      "proj": 9,
+      "proj": 10,
       "lo": 3,
       "hi": 18
      },
      {
       "label": "Reb",
-      "proj": 5.1,
-      "lo": 2,
+      "proj": 5.0,
+      "lo": 3,
       "hi": 9
      },
      {
       "label": "Ast",
-      "proj": 2.6,
+      "proj": 2.5,
       "lo": 1,
       "hi": 4
      }
@@ -15166,6 +15166,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910229",
+       "date": "2026-12-31",
+       "venue": "IND",
+       "opp": "IND",
+       "tm": "ORL",
+       "home": false,
+       "result": "W",
+       "score": "135-110",
+       "min": 28,
+       "pts": 13,
+       "reb": 9,
+       "ast": 4,
+       "playoff": false
+      },
+      {
        "gid": "401910212",
        "date": "2026-12-29",
        "venue": "CHA",
@@ -15224,28 +15239,13 @@
        "reb": 8,
        "ast": 1,
        "playoff": false
-      },
-      {
-       "gid": "401910161",
-       "date": "2026-12-21",
-       "venue": "ORL",
-       "opp": "SAC",
-       "tm": "ORL",
-       "home": true,
-       "result": "W",
-       "score": "136-103",
-       "min": 26,
-       "pts": 18,
-       "reb": 7,
-       "ast": 3,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 10.8,
-     "reb": 8.2,
-     "ast": 2.6,
-     "min": 26.0
+     "pts": 9.8,
+     "reb": 8.6,
+     "ast": 2.8,
+     "min": 26.4
     },
     "vs": {
      "opp": "DET",
@@ -15384,19 +15384,19 @@
      },
      {
       "label": "Reb",
-      "proj": 6.9,
+      "proj": 7.2,
       "lo": 3,
       "hi": 12
      },
      {
       "label": "Ast",
-      "proj": 2.0,
+      "proj": 2.2,
       "lo": 0,
       "hi": 4
      }
     ],
     "games_used": 20,
-    "minutes": 21,
+    "minutes": 22,
     "sims": 1000,
     "opp_factor": 1.02,
     "locked": false
@@ -16316,6 +16316,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910229",
+       "date": "2026-12-31",
+       "venue": "IND",
+       "opp": "IND",
+       "tm": "ORL",
+       "home": false,
+       "result": "W",
+       "score": "135-110",
+       "min": 27,
+       "pts": 11,
+       "reb": 2,
+       "ast": 1,
+       "playoff": false
+      },
+      {
        "gid": "401910212",
        "date": "2026-12-29",
        "venue": "CHA",
@@ -16374,28 +16389,13 @@
        "reb": 6,
        "ast": 3,
        "playoff": false
-      },
-      {
-       "gid": "401910161",
-       "date": "2026-12-21",
-       "venue": "ORL",
-       "opp": "SAC",
-       "tm": "ORL",
-       "home": true,
-       "result": "W",
-       "score": "136-103",
-       "min": 31,
-       "pts": 13,
-       "reb": 4,
-       "ast": 2,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 13.2,
-     "reb": 4.8,
-     "ast": 1.6,
-     "min": 33.6
+     "pts": 12.8,
+     "reb": 4.4,
+     "ast": 1.4,
+     "min": 32.8
     },
     "vs": {
      "opp": "DET",
@@ -16534,19 +16534,19 @@
      },
      {
       "label": "Reb",
-      "proj": 4.2,
+      "proj": 3.9,
       "lo": 1,
       "hi": 8
      },
      {
       "label": "Ast",
-      "proj": 1.6,
+      "proj": 1.5,
       "lo": 0,
       "hi": 3
      }
     ],
     "games_used": 20,
-    "minutes": 32,
+    "minutes": 31,
     "sims": 1000,
     "opp_factor": 0.98,
     "locked": false
@@ -16620,6 +16620,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910229",
+       "date": "2026-12-31",
+       "venue": "IND",
+       "opp": "IND",
+       "tm": "ORL",
+       "home": false,
+       "result": "W",
+       "score": "135-110",
+       "min": 25,
+       "pts": 16,
+       "reb": 5,
+       "ast": 2,
+       "playoff": false
+      },
+      {
        "gid": "401910212",
        "date": "2026-12-29",
        "venue": "CHA",
@@ -16678,28 +16693,13 @@
        "reb": 3,
        "ast": 2,
        "playoff": false
-      },
-      {
-       "gid": "401910161",
-       "date": "2026-12-21",
-       "venue": "ORL",
-       "opp": "SAC",
-       "tm": "ORL",
-       "home": true,
-       "result": "W",
-       "score": "136-103",
-       "min": 26,
-       "pts": 15,
-       "reb": 7,
-       "ast": 2,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 10.2,
-     "reb": 7.2,
+     "pts": 10.4,
+     "reb": 6.8,
      "ast": 3.0,
-     "min": 30.6
+     "min": 30.4
     },
     "vs": {
      "opp": "DET",
@@ -16834,12 +16834,12 @@
       "label": "Pts",
       "proj": 11,
       "lo": 6,
-      "hi": 16
+      "hi": 17
      },
      {
       "label": "Reb",
-      "proj": 8.5,
-      "lo": 3,
+      "proj": 8.2,
+      "lo": 5,
       "hi": 13
      },
      {
@@ -16917,6 +16917,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910228",
+       "date": "2026-12-31",
+       "venue": "CLE",
+       "opp": "CLE",
+       "tm": "LAC",
+       "home": false,
+       "result": "L",
+       "score": "135-123",
+       "min": 20,
+       "pts": 21,
+       "reb": 9,
+       "ast": 1,
+       "playoff": false
+      },
+      {
        "gid": "401910213",
        "date": "2026-12-29",
        "venue": "IND",
@@ -16975,27 +16990,12 @@
        "reb": 5,
        "ast": 0,
        "playoff": false
-      },
-      {
-       "gid": "401910168",
-       "date": "2026-12-21",
-       "venue": "LAC",
-       "opp": "DEN",
-       "tm": "LAC",
-       "home": true,
-       "result": "L",
-       "score": "126-88",
-       "min": 20,
-       "pts": 10,
-       "reb": 6,
-       "ast": 0,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 8.0,
-     "reb": 5.0,
-     "ast": 0.4,
+     "pts": 10.2,
+     "reb": 5.6,
+     "ast": 0.6,
      "min": 15.8
     },
     "vs": {
@@ -17069,25 +17069,25 @@
     "lines": [
      {
       "label": "Pts",
-      "proj": 7,
+      "proj": 8,
       "lo": 2,
-      "hi": 9
+      "hi": 20
      },
      {
       "label": "Reb",
-      "proj": 4.4,
+      "proj": 4.8,
       "lo": 1,
-      "hi": 7
+      "hi": 9
      },
      {
       "label": "Ast",
       "proj": 0.4,
       "lo": 0,
-      "hi": 2
+      "hi": 1
      }
     ],
-    "games_used": 11,
-    "minutes": 15,
+    "games_used": 12,
+    "minutes": 16,
     "sims": 1000,
     "opp_factor": 1.01,
     "locked": false
@@ -17154,6 +17154,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910227",
+       "date": "2026-12-31",
+       "venue": "ATL",
+       "opp": "ATL",
+       "tm": "MIL",
+       "home": false,
+       "result": "L",
+       "score": "128-111",
+       "min": 29,
+       "pts": 9,
+       "reb": 3,
+       "ast": 0,
+       "playoff": false
+      },
+      {
        "gid": "401910216",
        "date": "2026-12-29",
        "venue": "OKC",
@@ -17212,28 +17227,13 @@
        "reb": 4,
        "ast": 1,
        "playoff": false
-      },
-      {
-       "gid": "401910157",
-       "date": "2026-12-20",
-       "venue": "MIL",
-       "opp": "GSW",
-       "tm": "MIL",
-       "home": true,
-       "result": "L",
-       "score": "116-101",
-       "min": 19,
-       "pts": 1,
-       "reb": 4,
-       "ast": 1,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 8.0,
-     "reb": 3.0,
-     "ast": 1.8,
-     "min": 28.8
+     "pts": 9.6,
+     "reb": 2.8,
+     "ast": 1.6,
+     "min": 30.8
     },
     "vs": {
      "opp": "PHI",
@@ -17367,24 +17367,24 @@
      {
       "label": "Pts",
       "proj": 8,
-      "lo": 0,
-      "hi": 15
+      "lo": 1,
+      "hi": 13
      },
      {
       "label": "Reb",
-      "proj": 2.3,
+      "proj": 2.4,
       "lo": 0,
       "hi": 5
      },
      {
       "label": "Ast",
-      "proj": 1.6,
+      "proj": 1.5,
       "lo": 0,
       "hi": 3
      }
     ],
     "games_used": 20,
-    "minutes": 21,
+    "minutes": 22,
     "sims": 1000,
     "opp_factor": 1.0,
     "locked": false
@@ -19508,6 +19508,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910227",
+       "date": "2026-12-31",
+       "venue": "ATL",
+       "opp": "ATL",
+       "tm": "MIL",
+       "home": false,
+       "result": "L",
+       "score": "128-111",
+       "min": 20,
+       "pts": 9,
+       "reb": 4,
+       "ast": 1,
+       "playoff": false
+      },
+      {
        "gid": "401910216",
        "date": "2026-12-29",
        "venue": "OKC",
@@ -19566,28 +19581,13 @@
        "reb": 3,
        "ast": 1,
        "playoff": false
-      },
-      {
-       "gid": "401937097",
-       "date": "2026-12-06",
-       "venue": "UTA",
-       "opp": "UTA",
-       "tm": "MIL",
-       "home": false,
-       "result": "L",
-       "score": "136-109",
-       "min": 4,
-       "pts": 9,
-       "reb": 1,
-       "ast": 0,
-       "playoff": false
       }
      ],
      "n": 5,
      "pts": 9.4,
-     "reb": 3.0,
-     "ast": 2.0,
-     "min": 16.0
+     "reb": 3.6,
+     "ast": 2.2,
+     "min": 19.2
     },
     "vs": {
      "opp": "PHI",
@@ -19690,19 +19690,19 @@
     "lines": [
      {
       "label": "Pts",
-      "proj": 8,
+      "proj": 9,
       "lo": 1,
       "hi": 18
      },
      {
       "label": "Reb",
-      "proj": 2.7,
+      "proj": 2.8,
       "lo": 0,
       "hi": 4
      },
      {
       "label": "Ast",
-      "proj": 2.8,
+      "proj": 2.6,
       "lo": 0,
       "hi": 6
      }
@@ -19775,6 +19775,21 @@
     "form": {
      "games": [
       {
+       "gid": "401910227",
+       "date": "2026-12-31",
+       "venue": "ATL",
+       "opp": "ATL",
+       "tm": "MIL",
+       "home": false,
+       "result": "L",
+       "score": "128-111",
+       "min": 36,
+       "pts": 29,
+       "reb": 13,
+       "ast": 4,
+       "playoff": false
+      },
+      {
        "gid": "401910216",
        "date": "2026-12-29",
        "venue": "OKC",
@@ -19833,28 +19848,13 @@
        "reb": 10,
        "ast": 2,
        "playoff": false
-      },
-      {
-       "gid": "401910157",
-       "date": "2026-12-20",
-       "venue": "MIL",
-       "opp": "GSW",
-       "tm": "MIL",
-       "home": true,
-       "result": "L",
-       "score": "116-101",
-       "min": 32,
-       "pts": 20,
-       "reb": 6,
-       "ast": 2,
-       "playoff": false
       }
      ],
      "n": 5,
-     "pts": 16.8,
-     "reb": 11.2,
-     "ast": 2.4,
-     "min": 31.4
+     "pts": 18.6,
+     "reb": 12.6,
+     "ast": 2.8,
+     "min": 32.2
     },
     "vs": {
      "opp": "PHI",
@@ -19987,25 +19987,25 @@
     "lines": [
      {
       "label": "Pts",
-      "proj": 15,
+      "proj": 16,
       "lo": 7,
-      "hi": 27
+      "hi": 29
      },
      {
       "label": "Reb",
-      "proj": 10.3,
+      "proj": 10.7,
       "lo": 6,
       "hi": 15
      },
      {
       "label": "Ast",
-      "proj": 2.0,
-      "lo": 1,
+      "proj": 2.2,
+      "lo": 0,
       "hi": 4
      }
     ],
     "games_used": 20,
-    "minutes": 29,
+    "minutes": 30,
     "sims": 1000,
     "opp_factor": 1.01,
     "locked": false

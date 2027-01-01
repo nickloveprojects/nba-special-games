@@ -21,14 +21,8 @@
    "game_kind": "Regular season",
    "tip": "4:25 PM ET",
    "tip_utc": "2027-01-03T21:25:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 43,
-    "wind": 11,
-    "gust": 32,
-    "rain": 1
-   },
-   "weather_text": "43\u00b0F, wind 11 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "Soldier Field",
    "location": "Chicago, IL",
    "local_team": null,
@@ -237,18 +231,18 @@
       "label": "Rec",
       "proj": 2.7,
       "lo": 0.0,
-      "hi": 6.6
+      "hi": 6.8
      },
      {
       "label": "Rec yds",
-      "proj": 25,
+      "proj": 26,
       "lo": 0,
-      "hi": 111
+      "hi": 115
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.97,
+    "weather_factor": 1.0,
     "opp_factor": 0.87,
     "locked": false
    },
@@ -290,14 +284,8 @@
    "game_kind": "Regular season",
    "tip": "1:00 PM ET",
    "tip_utc": "2027-01-03T18:00:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 42,
-    "wind": 5,
-    "gust": 10,
-    "rain": 0
-   },
-   "weather_text": "42\u00b0F, wind 5 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "Huntington Bank Field",
    "location": "Cleveland, OH",
    "local_team": null,
@@ -501,14 +489,8 @@
    "game_kind": "Regular season",
    "tip": "1:00 PM ET",
    "tip_utc": "2027-01-03T18:00:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 42,
-    "wind": 12,
-    "gust": 18,
-    "rain": 0
-   },
-   "weather_text": "42\u00b0F, wind 12 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "MetLife Stadium",
    "location": "East Rutherford, NJ",
    "local_team": null,
@@ -678,14 +660,8 @@
    "game_kind": "Regular season",
    "tip": "1:00 PM ET",
    "tip_utc": "2027-01-03T18:00:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 52,
-    "wind": 7,
-    "gust": 23,
-    "rain": 12
-   },
-   "weather_text": "52\u00b0F, wind 7 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "Nissan Stadium",
    "location": "Nashville, TN",
    "local_team": null,
@@ -1125,14 +1101,8 @@
    "game_kind": "Regular season",
    "tip": "1:00 PM ET",
    "tip_utc": "2027-01-03T18:00:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 47,
-    "wind": 5,
-    "gust": 7,
-    "rain": 0
-   },
-   "weather_text": "47\u00b0F, wind 5 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "Bank of America Stadium",
    "location": "Charlotte, NC",
    "local_team": null,
@@ -1340,14 +1310,8 @@
    "game_kind": "Regular season",
    "tip": "1:00 PM ET",
    "tip_utc": "2027-01-03T18:00:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 73,
-    "wind": 9,
-    "gust": 9,
-    "rain": 0
-   },
-   "weather_text": "73\u00b0F, wind 9 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "Hard Rock Stadium",
    "location": "Miami Gardens, FL",
    "local_team": null,
@@ -1560,20 +1524,20 @@
      },
      {
       "label": "Rec",
-      "proj": 1.6,
+      "proj": 1.7,
       "lo": 0.0,
-      "hi": 3.6
+      "hi": 3.7
      },
      {
       "label": "Rec yds",
-      "proj": 14,
+      "proj": 15,
       "lo": 0,
-      "hi": 42
+      "hi": 43
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.97,
+    "weather_factor": 1.0,
     "opp_factor": 1.07,
     "locked": false
    },
@@ -1835,14 +1799,8 @@
    "game_kind": "Regular season",
    "tip": "1:00 PM ET",
    "tip_utc": "2027-01-03T18:00:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 42,
-    "wind": 5,
-    "gust": 10,
-    "rain": 0
-   },
-   "weather_text": "42\u00b0F, wind 5 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "Huntington Bank Field",
    "location": "Cleveland, OH",
    "local_team": null,
@@ -2014,14 +1972,8 @@
    "game_kind": "Regular season",
    "tip": "8:20 PM ET",
    "tip_utc": "2027-01-04T01:20:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 29,
-    "wind": 5,
-    "gust": 22,
-    "rain": 0
-   },
-   "weather_text": "29\u00b0F, wind 5 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "Gillette Stadium",
    "location": "Foxborough, MA",
    "local_team": null,
@@ -2200,14 +2152,8 @@
    "game_kind": "Regular season",
    "tip": "4:25 PM ET",
    "tip_utc": "2027-01-03T21:25:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 43,
-    "wind": 11,
-    "gust": 32,
-    "rain": 1
-   },
-   "weather_text": "43\u00b0F, wind 11 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "Soldier Field",
    "location": "Chicago, IL",
    "local_team": null,
@@ -2351,18 +2297,18 @@
       "label": "Rec",
       "proj": 2.8,
       "lo": 1.1,
-      "hi": 4.5
+      "hi": 4.6
      },
      {
       "label": "Rec yds",
-      "proj": 27,
+      "proj": 28,
       "lo": 3,
-      "hi": 73
+      "hi": 75
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.97,
+    "weather_factor": 1.0,
     "opp_factor": 1.08,
     "locked": false
    },
@@ -2399,14 +2345,8 @@
    "game_kind": "Regular season",
    "tip": "1:00 PM ET",
    "tip_utc": "2027-01-03T18:00:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 52,
-    "wind": 7,
-    "gust": 23,
-    "rain": 12
-   },
-   "weather_text": "52\u00b0F, wind 7 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "Nissan Stadium",
    "location": "Nashville, TN",
    "local_team": null,
@@ -2571,14 +2511,8 @@
    "game_kind": "Regular season",
    "tip": "1:00 PM ET",
    "tip_utc": "2027-01-03T18:00:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 47,
-    "wind": 5,
-    "gust": 7,
-    "rain": 0
-   },
-   "weather_text": "47\u00b0F, wind 5 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "Bank of America Stadium",
    "location": "Charlotte, NC",
    "local_team": null,
@@ -2783,14 +2717,8 @@
    "game_kind": "Regular season",
    "tip": "1:00 PM ET",
    "tip_utc": "2027-01-03T18:00:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 42,
-    "wind": 5,
-    "gust": 10,
-    "rain": 0
-   },
-   "weather_text": "42\u00b0F, wind 5 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "Huntington Bank Field",
    "location": "Cleveland, OH",
    "local_team": null,
@@ -2980,14 +2908,8 @@
    "game_kind": "Regular season",
    "tip": "4:25 PM ET",
    "tip_utc": "2027-01-03T21:25:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 51,
-    "wind": 6,
-    "gust": 11,
-    "rain": 64
-   },
-   "weather_text": "51\u00b0F, wind 6 mph, 64% rain",
+   "weather": null,
+   "weather_text": "",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "local_team": null,
@@ -3677,14 +3599,8 @@
    "game_kind": "Regular season",
    "tip": "4:25 PM ET",
    "tip_utc": "2027-01-03T21:25:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 51,
-    "wind": 6,
-    "gust": 11,
-    "rain": 64
-   },
-   "weather_text": "51\u00b0F, wind 6 mph, 64% rain",
+   "weather": null,
+   "weather_text": "",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "local_team": null,
@@ -3898,14 +3814,8 @@
    "game_kind": "Regular season",
    "tip": "1:00 PM ET",
    "tip_utc": "2027-01-03T18:00:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 42,
-    "wind": 5,
-    "gust": 10,
-    "rain": 0
-   },
-   "weather_text": "42\u00b0F, wind 5 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "Huntington Bank Field",
    "location": "Cleveland, OH",
    "local_team": null,
@@ -4075,14 +3985,8 @@
    "game_kind": "Regular season",
    "tip": "4:25 PM ET",
    "tip_utc": "2027-01-03T21:25:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 51,
-    "wind": 6,
-    "gust": 11,
-    "rain": 64
-   },
-   "weather_text": "51\u00b0F, wind 6 mph, 64% rain",
+   "weather": null,
+   "weather_text": "",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "local_team": null,
@@ -4276,14 +4180,8 @@
    "game_kind": "Regular season",
    "tip": "1:00 PM ET",
    "tip_utc": "2027-01-03T18:00:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 42,
-    "wind": 5,
-    "gust": 10,
-    "rain": 0
-   },
-   "weather_text": "42\u00b0F, wind 5 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "Huntington Bank Field",
    "location": "Cleveland, OH",
    "local_team": null,
@@ -4460,14 +4358,8 @@
    "game_kind": "Regular season",
    "tip": "4:25 PM ET",
    "tip_utc": "2027-01-03T21:25:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 51,
-    "wind": 6,
-    "gust": 11,
-    "rain": 64
-   },
-   "weather_text": "51\u00b0F, wind 6 mph, 64% rain",
+   "weather": null,
+   "weather_text": "",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "local_team": null,
@@ -4685,14 +4577,8 @@
    "game_kind": "Regular season",
    "tip": "4:25 PM ET",
    "tip_utc": "2027-01-03T21:25:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 43,
-    "wind": 11,
-    "gust": 32,
-    "rain": 1
-   },
-   "weather_text": "43\u00b0F, wind 11 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "Soldier Field",
    "location": "Chicago, IL",
    "local_team": null,
@@ -5269,14 +5155,8 @@
    "game_kind": "Regular season",
    "tip": "4:25 PM ET",
    "tip_utc": "2027-01-03T21:25:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 51,
-    "wind": 6,
-    "gust": 11,
-    "rain": 64
-   },
-   "weather_text": "51\u00b0F, wind 6 mph, 64% rain",
+   "weather": null,
+   "weather_text": "",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "local_team": null,
@@ -5476,14 +5356,8 @@
    "game_kind": "Regular season",
    "tip": "4:25 PM ET",
    "tip_utc": "2027-01-03T21:25:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 51,
-    "wind": 6,
-    "gust": 11,
-    "rain": 64
-   },
-   "weather_text": "51\u00b0F, wind 6 mph, 64% rain",
+   "weather": null,
+   "weather_text": "",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "local_team": null,
@@ -5834,14 +5708,8 @@
    "game_kind": "Regular season",
    "tip": "4:25 PM ET",
    "tip_utc": "2027-01-03T21:25:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 43,
-    "wind": 11,
-    "gust": 32,
-    "rain": 1
-   },
-   "weather_text": "43\u00b0F, wind 11 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "Soldier Field",
    "location": "Chicago, IL",
    "local_team": null,
@@ -6031,20 +5899,20 @@
     "lines": [
      {
       "label": "Rec",
-      "proj": 3.0,
-      "lo": 0.9,
-      "hi": 4.7
+      "proj": 3.1,
+      "lo": 1.0,
+      "hi": 4.8
      },
      {
       "label": "Rec yds",
       "proj": 28,
       "lo": 9,
-      "hi": 45
+      "hi": 47
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.97,
+    "weather_factor": 1.0,
     "opp_factor": 0.91,
     "locked": false
    },
@@ -6079,14 +5947,8 @@
    "game_kind": "Regular season",
    "tip": "4:25 PM ET",
    "tip_utc": "2027-01-03T21:25:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 51,
-    "wind": 6,
-    "gust": 11,
-    "rain": 64
-   },
-   "weather_text": "51\u00b0F, wind 6 mph, 64% rain",
+   "weather": null,
+   "weather_text": "",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "local_team": null,
@@ -6275,14 +6137,8 @@
    "game_kind": "Regular season",
    "tip": "1:00 PM ET",
    "tip_utc": "2027-01-03T18:00:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 52,
-    "wind": 7,
-    "gust": 23,
-    "rain": 12
-   },
-   "weather_text": "52\u00b0F, wind 7 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "Nissan Stadium",
    "location": "Nashville, TN",
    "local_team": null,
@@ -6485,14 +6341,8 @@
    "game_kind": "Regular season",
    "tip": "1:00 PM ET",
    "tip_utc": "2027-01-03T18:00:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 68,
-    "wind": 8,
-    "gust": 10,
-    "rain": 0
-   },
-   "weather_text": "68\u00b0F, wind 8 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "Raymond James Stadium",
    "location": "Tampa, FL",
    "local_team": null,
@@ -6623,18 +6473,18 @@
       "label": "Rec",
       "proj": 1.2,
       "lo": 0.0,
-      "hi": 3.2
+      "hi": 3.3
      },
      {
       "label": "Rec yds",
-      "proj": 17,
+      "proj": 18,
       "lo": 0,
-      "hi": 53
+      "hi": 55
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.97,
+    "weather_factor": 1.0,
     "opp_factor": 1.02,
     "locked": false
    },
@@ -6669,14 +6519,8 @@
    "game_kind": "Regular season",
    "tip": "1:00 PM ET",
    "tip_utc": "2027-01-03T18:00:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 68,
-    "wind": 8,
-    "gust": 10,
-    "rain": 0
-   },
-   "weather_text": "68\u00b0F, wind 8 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "Raymond James Stadium",
    "location": "Tampa, FL",
    "local_team": null,
@@ -6866,20 +6710,20 @@
     "lines": [
      {
       "label": "Rec",
-      "proj": 2.3,
+      "proj": 2.4,
       "lo": 1.2,
-      "hi": 3.5
+      "hi": 3.7
      },
      {
       "label": "Rec yds",
-      "proj": 25,
+      "proj": 26,
       "lo": 0,
-      "hi": 51
+      "hi": 52
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.97,
+    "weather_factor": 1.0,
     "opp_factor": 1.03,
     "locked": false
    },
@@ -7112,14 +6956,8 @@
    "game_kind": "Regular season",
    "tip": "1:00 PM ET",
    "tip_utc": "2027-01-03T18:00:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 68,
-    "wind": 8,
-    "gust": 10,
-    "rain": 0
-   },
-   "weather_text": "68\u00b0F, wind 8 mph",
+   "weather": null,
+   "weather_text": "",
    "arena": "Raymond James Stadium",
    "location": "Tampa, FL",
    "local_team": null,
@@ -7276,14 +7114,8 @@
    "game_kind": "Regular season",
    "tip": "4:25 PM ET",
    "tip_utc": "2027-01-03T21:25:00+00:00",
-   "weather": {
-    "indoor": false,
-    "temp": 51,
-    "wind": 6,
-    "gust": 11,
-    "rain": 64
-   },
-   "weather_text": "51\u00b0F, wind 6 mph, 64% rain",
+   "weather": null,
+   "weather_text": "",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "local_team": null,
@@ -7587,5 +7419,5 @@
   "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Lafayette%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Louisiana%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Some birthplaces could not be located (Wikidata unavailable (skipped after repeated failures))"
  ],
- "generated_at": "2027-01-01T02:24:10+00:00"
+ "generated_at": "2027-01-01T03:06:34+00:00"
 }
