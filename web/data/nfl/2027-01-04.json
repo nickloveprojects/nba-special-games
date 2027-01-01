@@ -23,12 +23,12 @@
    "tip_utc": "2027-01-05T01:15:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 46,
-    "wind": 18,
-    "gust": 38,
-    "rain": 22
+    "temp": 43,
+    "wind": 16,
+    "gust": 33,
+    "rain": 11
    },
-   "weather_text": "46\u00b0F, wind 18 mph",
+   "weather_text": "43\u00b0F, wind 16 mph",
    "arena": "Lambeau Field",
    "location": "Green Bay, WI",
    "local_team": null,
@@ -143,7 +143,7 @@
    },
    "matchup": {
     "notes": {
-     "pass_yds": "HOU gives up the 14th-most passing yards to quarterbacks (201 a game, 15 games).",
+     "pass_yds": "HOU gives up the 13th-most passing yards to quarterbacks (201 a game, 15 games).",
      "pass_td": "HOU gives up the 25th-most passing touchdowns to quarterbacks (1 a game, 15 games)."
     },
     "group": "QB",
@@ -151,7 +151,7 @@
     "stats": {
      "pass_yds": {
       "value": 201.0,
-      "rank": 14,
+      "rank": 13,
       "of": 32,
       "color": "yellow"
      },
@@ -166,11 +166,11 @@
      "pass_yds": "PASS YDS",
      "pass_td": "PASS TD"
     },
-    "score": 40,
+    "score": 42,
     "grade": "C",
     "color": "yellow",
     "best": "pass_yds",
-    "note": "HOU gives up the 14th-most passing yards to quarterbacks (201 a game, 15 games)."
+    "note": "HOU gives up the 13th-most passing yards to quarterbacks (201 a game, 15 games)."
    },
    "career": [],
    "projection": null,
@@ -208,5 +208,5 @@
   "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Lafayette%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Louisiana%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Some birthplaces could not be located (Wikidata unavailable (skipped after repeated failures))"
  ],
- "generated_at": "2027-01-01T03:06:34+00:00"
+ "generated_at": "2027-01-01T20:54:52+00:00"
 }
