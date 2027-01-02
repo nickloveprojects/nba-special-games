@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01T20:48:30Z",
+ "generated_at": "2027-01-02T02:20:51Z",
  "season": "2026-27",
  "games": 6,
  "entries": [
@@ -274,7 +274,7 @@
     "minutes": 32,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -592,7 +592,7 @@
     "minutes": 22,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -895,7 +895,7 @@
     "minutes": 31,
     "sims": 1000,
     "opp_factor": 1.03,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -1477,7 +1477,7 @@
     "minutes": 32,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -2072,7 +2072,7 @@
     "minutes": 13,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -2386,7 +2386,7 @@
     "minutes": 34,
     "sims": 1000,
     "opp_factor": 1.03,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -2692,7 +2692,7 @@
     "minutes": 13,
     "sims": 1000,
     "opp_factor": 0.97,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -3204,7 +3204,7 @@
     "minutes": 17,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -3449,7 +3449,7 @@
     "minutes": 29,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -4342,8 +4342,12 @@
     "best": "ast",
     "note": "ORL gives up the 7th-most assists to forwards (8.5 a game, 33 games)."
    },
-   "injury": null,
-   "status_note": null,
+   "injury": {
+    "status": "Day-To-Day",
+    "note": "Reed is being evaluated for a head injury and is considered questionable to return to Friday's game against the Magic, per Hunter Patterson of The Athletic.",
+    "date": "2027-01-02T02:00Z"
+   },
+   "status_note": "Day-To-Day",
    "career": [
     {
      "kind": "hometown",
@@ -4381,7 +4385,7 @@
     "minutes": 22,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -4977,11 +4981,11 @@
     "note": "DAL gives up the 8th-most assists to guards (15.8 a game, 31 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "Smart is questionable for Friday's game against the Mavericks due to an illness.",
-    "date": "2027-01-01T17:40Z"
+    "status": "Out",
+    "note": "Smart (illness) has been ruled out for Friday's game against the Mavericks, per Michael C. Wright of ESPN.com.",
+    "date": "2027-01-02T00:10Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [
     {
      "kind": "hometown",
@@ -4994,33 +4998,7 @@
      "scope": ""
     }
    ],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 8,
-      "lo": 2,
-      "hi": 16
-     },
-     {
-      "label": "Reb",
-      "proj": 2.6,
-      "lo": 0,
-      "hi": 5
-     },
-     {
-      "label": "Ast",
-      "proj": 3.0,
-      "lo": 2,
-      "hi": 5
-     }
-    ],
-    "games_used": 20,
-    "minutes": 23,
-    "sims": 1000,
-    "opp_factor": 1.01,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 3195,
@@ -5561,7 +5539,7 @@
     "minutes": 21,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -5785,12 +5763,8 @@
     "best": "pts",
     "note": "SAS gives up the 18th-most points to centers (14.3 a game, 37 games)."
    },
-   "injury": {
-    "status": "Day-To-Day",
-    "note": "Sarr (thumb) is listed as questionable for Friday's game against the Spurs.",
-    "date": "2026-12-31T21:52Z"
-   },
-   "status_note": "Day-To-Day",
+   "injury": null,
+   "status_note": null,
    "career": [],
    "projection": {
     "lines": [
@@ -5817,7 +5791,7 @@
     "minutes": 28,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -6084,7 +6058,7 @@
     "minutes": 22,
     "sims": 1000,
     "opp_factor": 0.97,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -6366,7 +6340,7 @@
     "minutes": 14,
     "sims": 1000,
     "opp_factor": 0.97,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -6923,7 +6897,7 @@
     "minutes": 13,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -7205,7 +7179,7 @@
     "minutes": 32,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -7992,7 +7966,7 @@
     "minutes": 13,
     "sims": 1000,
     "opp_factor": 0.97,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -8549,7 +8523,7 @@
     "minutes": 15,
     "sims": 1000,
     "opp_factor": 1.06,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -8853,7 +8827,7 @@
     "minutes": 23,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -9105,7 +9079,7 @@
     "minutes": 33,
     "sims": 1000,
     "opp_factor": 0.97,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -9402,7 +9376,7 @@
     "minutes": 26,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -9706,7 +9680,7 @@
     "minutes": 30,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -10003,7 +9977,7 @@
     "minutes": 24,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -10582,7 +10556,7 @@
     "minutes": 32,
     "sims": 1000,
     "opp_factor": 0.97,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -10879,7 +10853,7 @@
     "minutes": 30,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -11400,12 +11374,8 @@
     "best": "ast",
     "note": "LAC gives up the 8th-most assists to guards (15.8 a game, 33 games)."
    },
-   "injury": {
-    "status": "Day-To-Day",
-    "note": "Quickley (finger) is questionable for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.",
-    "date": "2026-12-31T17:52Z"
-   },
-   "status_note": "Day-To-Day",
+   "injury": null,
+   "status_note": null,
    "career": [],
    "projection": {
     "lines": [
@@ -11432,7 +11402,7 @@
     "minutes": 32,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -11714,7 +11684,7 @@
     "minutes": 13,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -11981,7 +11951,7 @@
     "minutes": 31,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -12221,39 +12191,13 @@
     "note": "LAC gives up the 12th-most assists to centers (3.1 a game, 33 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "Poeltl (rib) is listed as questionable for Friday's game against the Clippers.",
-    "date": "2026-12-31T21:19Z"
+    "status": "Out",
+    "note": "Poeltl (rib) is out for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.",
+    "date": "2027-01-01T22:54Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 13,
-      "lo": 6,
-      "hi": 20
-     },
-     {
-      "label": "Reb",
-      "proj": 7.8,
-      "lo": 4,
-      "hi": 10
-     },
-     {
-      "label": "Ast",
-      "proj": 1.9,
-      "lo": 0,
-      "hi": 4
-     }
-    ],
-    "games_used": 20,
-    "minutes": 28,
-    "sims": 1000,
-    "opp_factor": 1.0,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 4433621,
@@ -12556,7 +12500,7 @@
     "minutes": 22,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -12860,7 +12804,7 @@
     "minutes": 29,
     "sims": 1000,
     "opp_factor": 0.97,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -13142,7 +13086,7 @@
     "minutes": 25,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -13409,7 +13353,7 @@
     "minutes": 22,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -13706,7 +13650,7 @@
     "minutes": 14,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -14003,7 +13947,7 @@
     "minutes": 12,
     "sims": 1000,
     "opp_factor": 0.97,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -14560,7 +14504,7 @@
     "minutes": 28,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -14827,7 +14771,7 @@
     "minutes": 19,
     "sims": 1000,
     "opp_factor": 0.97,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -15094,7 +15038,7 @@
     "minutes": 21,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -15398,7 +15342,7 @@
     "minutes": 27,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -15680,7 +15624,7 @@
     "minutes": 34,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -15984,7 +15928,7 @@
     "minutes": 18,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -16548,7 +16492,7 @@
     "minutes": 31,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -16852,7 +16796,7 @@
     "minutes": 30,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -17089,7 +17033,7 @@
     "minutes": 16,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -17386,7 +17330,7 @@
     "minutes": 22,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -17683,7 +17627,7 @@
     "minutes": 16,
     "sims": 1000,
     "opp_factor": 1.03,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -17980,7 +17924,7 @@
     "minutes": 22,
     "sims": 1000,
     "opp_factor": 1.03,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -18277,7 +18221,7 @@
     "minutes": 24,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -18574,7 +18518,7 @@
     "minutes": 21,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -18871,7 +18815,7 @@
     "minutes": 14,
     "sims": 1000,
     "opp_factor": 1.02,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -19443,7 +19387,7 @@
     "minutes": 31,
     "sims": 1000,
     "opp_factor": 1.03,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -19710,7 +19654,7 @@
     "minutes": 16,
     "sims": 1000,
     "opp_factor": 1.0,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -20007,7 +19951,7 @@
     "minutes": 30,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -20277,39 +20221,13 @@
     "note": "MIL gives up the 3rd-most points to guards (60.7 a game, 35 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "Caldwell-Pope (toe) is listed as questionable for Friday's game against the Bucks.",
-    "date": "2026-12-31T23:10Z"
+    "status": "Out",
+    "note": "Caldwell-Pope (toe) is out for Friday's game versus the Bucks, Adam Aaronson of PhillyVoice.com reports.",
+    "date": "2027-01-01T23:37Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 6,
-      "lo": 0,
-      "hi": 12
-     },
-     {
-      "label": "Reb",
-      "proj": 2.1,
-      "lo": 0,
-      "hi": 4
-     },
-     {
-      "label": "Ast",
-      "proj": 1.2,
-      "lo": 0,
-      "hi": 2
-     }
-    ],
-    "games_used": 20,
-    "minutes": 22,
-    "sims": 1000,
-    "opp_factor": 1.03,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 3133628,
@@ -20853,39 +20771,13 @@
     "note": "MIL gives up the 3rd-most points to guards (60.7 a game, 35 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "Edgecombe (lumbar spine contusion) is questionable for Friday's game in Milwaukee, Austin Krell of Vertical 76 reports.",
-    "date": "2026-12-31T23:08Z"
+    "status": "Out",
+    "note": "Edgecombe (back) is listed as out for Friday's game in Milwaukee.",
+    "date": "2027-01-01T23:36Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 14,
-      "lo": 7,
-      "hi": 22
-     },
-     {
-      "label": "Reb",
-      "proj": 5.1,
-      "lo": 3,
-      "hi": 8
-     },
-     {
-      "label": "Ast",
-      "proj": 4.6,
-      "lo": 3,
-      "hi": 6
-     }
-    ],
-    "games_used": 20,
-    "minutes": 34,
-    "sims": 1000,
-    "opp_factor": 1.03,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 4871144,
@@ -21188,7 +21080,7 @@
     "minutes": 34,
     "sims": 1000,
     "opp_factor": 0.97,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -21485,7 +21377,7 @@
     "minutes": 33,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -21755,39 +21647,13 @@
     "note": "HOU gives up the 18th-most rebounds to forwards (17.5 a game, 33 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "Martin (left ankle contusion) is doubtful for Friday's game against the Rockets.",
-    "date": "2026-12-31T22:50Z"
+    "status": "Out",
+    "note": "Martin (ankle) has been ruled out for Friday's game against Houston.",
+    "date": "2027-01-02T00:05Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 9,
-      "lo": 2,
-      "hi": 15
-     },
-     {
-      "label": "Reb",
-      "proj": 3.7,
-      "lo": 2,
-      "hi": 6
-     },
-     {
-      "label": "Ast",
-      "proj": 2.9,
-      "lo": 2,
-      "hi": 5
-     }
-    ],
-    "games_used": 20,
-    "minutes": 26,
-    "sims": 1000,
-    "opp_factor": 0.98,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 5041939,
@@ -22056,39 +21922,13 @@
     "note": "HOU gives up the 18th-most rebounds to forwards (17.5 a game, 33 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "Flagg (arm) is listed as doubtful for Friday's game against the Rockets.",
-    "date": "2026-12-31T22:54Z"
+    "status": "Out",
+    "note": "Flagg (arm) won't play in Friday's game against Houston.",
+    "date": "2027-01-01T23:59Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 29,
-      "lo": 16,
-      "hi": 38
-     },
-     {
-      "label": "Reb",
-      "proj": 7.4,
-      "lo": 6,
-      "hi": 11
-     },
-     {
-      "label": "Ast",
-      "proj": 9.1,
-      "lo": 5,
-      "hi": 14
-     }
-    ],
-    "games_used": 20,
-    "minutes": 37,
-    "sims": 1000,
-    "opp_factor": 0.98,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 4278049,
@@ -22364,39 +22204,13 @@
     "note": "HOU gives up the 18th-most rebounds to forwards (17.5 a game, 33 games)."
    },
    "injury": {
-    "status": "Day-To-Day",
-    "note": "Gafford (left knee sprain) is doubtful for Friday's game against the Rockets.",
-    "date": "2026-12-31T22:48Z"
+    "status": "Out",
+    "note": "Gafford (knee) is listed as out for Friday's game against the Rockets.",
+    "date": "2027-01-02T00:03Z"
    },
-   "status_note": "Day-To-Day",
+   "status_note": "Out",
    "career": [],
-   "projection": {
-    "lines": [
-     {
-      "label": "Pts",
-      "proj": 11,
-      "lo": 4,
-      "hi": 22
-     },
-     {
-      "label": "Reb",
-      "proj": 7.1,
-      "lo": 4,
-      "hi": 11
-     },
-     {
-      "label": "Ast",
-      "proj": 2.1,
-      "lo": 0,
-      "hi": 5
-     }
-    ],
-    "games_used": 20,
-    "minutes": 28,
-    "sims": 1000,
-    "opp_factor": 0.98,
-    "locked": false
-   }
+   "projection": null
   },
   {
    "player_id": 2991230,
@@ -22699,7 +22513,7 @@
     "minutes": 29,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -23003,7 +22817,7 @@
     "minutes": 30,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -23300,7 +23114,7 @@
     "minutes": 33,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -23879,7 +23693,7 @@
     "minutes": 16,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -24176,7 +23990,7 @@
     "minutes": 21,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -24755,7 +24569,7 @@
     "minutes": 20,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -25024,12 +24838,8 @@
     "best": "ast",
     "note": "DAL gives up the 14th-most assists to forwards (8.1 a game, 31 games)."
    },
-   "injury": {
-    "status": "Day-To-Day",
-    "note": "Eason (thigh) is listed as questionable for Friday's game against the Rockets.",
-    "date": "2026-12-31T22:58Z"
-   },
-   "status_note": "Day-To-Day",
+   "injury": null,
+   "status_note": null,
    "career": [],
    "projection": {
     "lines": [
@@ -25056,7 +24866,7 @@
     "minutes": 25,
     "sims": 1000,
     "opp_factor": 0.99,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -25338,7 +25148,7 @@
     "minutes": 14,
     "sims": 1000,
     "opp_factor": 1.01,
-    "locked": false
+    "locked": true
    }
   },
   {
@@ -25620,7 +25430,7 @@
     "minutes": 26,
     "sims": 1000,
     "opp_factor": 0.98,
-    "locked": false
+    "locked": true
    }
   },
   {

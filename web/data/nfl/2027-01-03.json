@@ -24,11 +24,11 @@
    "weather": {
     "indoor": false,
     "temp": 43,
-    "wind": 12,
+    "wind": 16,
     "gust": 31,
     "rain": 0
    },
-   "weather_text": "43\u00b0F, wind 12 mph",
+   "weather_text": "43\u00b0F, wind 16 mph",
    "arena": "Soldier Field",
    "location": "Chicago, IL",
    "local_team": null,
@@ -235,20 +235,20 @@
      },
      {
       "label": "Rec",
-      "proj": 2.7,
+      "proj": 2.4,
       "lo": 0.0,
-      "hi": 6.6
+      "hi": 6.0
      },
      {
       "label": "Rec yds",
-      "proj": 25,
+      "proj": 23,
       "lo": 0,
-      "hi": 111
+      "hi": 101
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.97,
+    "weather_factor": 0.88,
     "opp_factor": 0.87,
     "locked": false
    },
@@ -503,12 +503,12 @@
    "tip_utc": "2027-01-03T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 39,
-    "wind": 12,
-    "gust": 20,
+    "temp": 35,
+    "wind": 13,
+    "gust": 25,
     "rain": 0
    },
-   "weather_text": "39\u00b0F, wind 12 mph",
+   "weather_text": "35\u00b0F, wind 13 mph",
    "arena": "MetLife Stadium",
    "location": "East Rutherford, NJ",
    "local_team": null,
@@ -680,12 +680,12 @@
    "tip_utc": "2027-01-03T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 55,
+    "temp": 53,
     "wind": 8,
-    "gust": 15,
+    "gust": 16,
     "rain": 0
    },
-   "weather_text": "55\u00b0F, wind 8 mph",
+   "weather_text": "53\u00b0F, wind 8 mph",
    "arena": "Nissan Stadium",
    "location": "Nashville, TN",
    "local_team": null,
@@ -1127,12 +1127,12 @@
    "tip_utc": "2027-01-03T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 47,
+    "temp": 46,
     "wind": 5,
-    "gust": 9,
+    "gust": 11,
     "rain": 0
    },
-   "weather_text": "47\u00b0F, wind 5 mph",
+   "weather_text": "46\u00b0F, wind 5 mph",
    "arena": "Bank of America Stadium",
    "location": "Charlotte, NC",
    "local_team": null,
@@ -1343,11 +1343,11 @@
    "weather": {
     "indoor": false,
     "temp": 73,
-    "wind": 7,
-    "gust": 8,
+    "wind": 4,
+    "gust": 6,
     "rain": 0
    },
-   "weather_text": "73\u00b0F, wind 7 mph",
+   "weather_text": "73\u00b0F, wind 4 mph",
    "arena": "Hard Rock Stadium",
    "location": "Miami Gardens, FL",
    "local_team": null,
@@ -2016,12 +2016,12 @@
    "tip_utc": "2027-01-04T01:20:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 30,
-    "wind": 8,
-    "gust": 25,
+    "temp": 32,
+    "wind": 9,
+    "gust": 26,
     "rain": 0
    },
-   "weather_text": "30\u00b0F, wind 8 mph",
+   "weather_text": "32\u00b0F, wind 9 mph",
    "arena": "Gillette Stadium",
    "location": "Foxborough, MA",
    "local_team": null,
@@ -2203,11 +2203,11 @@
    "weather": {
     "indoor": false,
     "temp": 43,
-    "wind": 12,
+    "wind": 16,
     "gust": 31,
     "rain": 0
    },
-   "weather_text": "43\u00b0F, wind 12 mph",
+   "weather_text": "43\u00b0F, wind 16 mph",
    "arena": "Soldier Field",
    "location": "Chicago, IL",
    "local_team": null,
@@ -2349,20 +2349,20 @@
     "lines": [
      {
       "label": "Rec",
-      "proj": 2.8,
-      "lo": 1.1,
-      "hi": 4.5
+      "proj": 2.5,
+      "lo": 1.0,
+      "hi": 4.0
      },
      {
       "label": "Rec yds",
-      "proj": 27,
+      "proj": 25,
       "lo": 3,
-      "hi": 73
+      "hi": 66
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.97,
+    "weather_factor": 0.88,
     "opp_factor": 1.08,
     "locked": false
    },
@@ -2401,12 +2401,12 @@
    "tip_utc": "2027-01-03T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 55,
+    "temp": 53,
     "wind": 8,
-    "gust": 15,
+    "gust": 16,
     "rain": 0
    },
-   "weather_text": "55\u00b0F, wind 8 mph",
+   "weather_text": "53\u00b0F, wind 8 mph",
    "arena": "Nissan Stadium",
    "location": "Nashville, TN",
    "local_team": null,
@@ -2573,12 +2573,12 @@
    "tip_utc": "2027-01-03T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 47,
+    "temp": 46,
     "wind": 5,
-    "gust": 9,
+    "gust": 11,
     "rain": 0
    },
-   "weather_text": "47\u00b0F, wind 5 mph",
+   "weather_text": "46\u00b0F, wind 5 mph",
    "arena": "Bank of America Stadium",
    "location": "Charlotte, NC",
    "local_team": null,
@@ -2982,12 +2982,12 @@
    "tip_utc": "2027-01-03T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 50,
-    "wind": 8,
-    "gust": 13,
-    "rain": 61
+    "temp": 57,
+    "wind": 10,
+    "gust": 18,
+    "rain": 0
    },
-   "weather_text": "50\u00b0F, wind 8 mph, 61% rain",
+   "weather_text": "57\u00b0F, wind 10 mph",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "local_team": null,
@@ -3659,12 +3659,12 @@
    "tip_utc": "2027-01-03T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 50,
-    "wind": 8,
-    "gust": 13,
-    "rain": 61
+    "temp": 57,
+    "wind": 10,
+    "gust": 18,
+    "rain": 0
    },
-   "weather_text": "50\u00b0F, wind 8 mph, 61% rain",
+   "weather_text": "57\u00b0F, wind 10 mph",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "local_team": null,
@@ -4057,12 +4057,12 @@
    "tip_utc": "2027-01-03T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 50,
-    "wind": 8,
-    "gust": 13,
-    "rain": 61
+    "temp": 57,
+    "wind": 10,
+    "gust": 18,
+    "rain": 0
    },
-   "weather_text": "50\u00b0F, wind 8 mph, 61% rain",
+   "weather_text": "57\u00b0F, wind 10 mph",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "local_team": null,
@@ -4442,12 +4442,12 @@
    "tip_utc": "2027-01-03T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 50,
-    "wind": 8,
-    "gust": 13,
-    "rain": 61
+    "temp": 57,
+    "wind": 10,
+    "gust": 18,
+    "rain": 0
    },
-   "weather_text": "50\u00b0F, wind 8 mph, 61% rain",
+   "weather_text": "57\u00b0F, wind 10 mph",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "local_team": null,
@@ -4668,11 +4668,11 @@
    "weather": {
     "indoor": false,
     "temp": 43,
-    "wind": 12,
+    "wind": 16,
     "gust": 31,
     "rain": 0
    },
-   "weather_text": "43\u00b0F, wind 12 mph",
+   "weather_text": "43\u00b0F, wind 16 mph",
    "arena": "Soldier Field",
    "location": "Chicago, IL",
    "local_team": null,
@@ -5251,12 +5251,12 @@
    "tip_utc": "2027-01-03T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 50,
-    "wind": 8,
-    "gust": 13,
-    "rain": 61
+    "temp": 57,
+    "wind": 10,
+    "gust": 18,
+    "rain": 0
    },
-   "weather_text": "50\u00b0F, wind 8 mph, 61% rain",
+   "weather_text": "57\u00b0F, wind 10 mph",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "local_team": null,
@@ -5458,12 +5458,12 @@
    "tip_utc": "2027-01-03T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 50,
-    "wind": 8,
-    "gust": 13,
-    "rain": 61
+    "temp": 57,
+    "wind": 10,
+    "gust": 18,
+    "rain": 0
    },
-   "weather_text": "50\u00b0F, wind 8 mph, 61% rain",
+   "weather_text": "57\u00b0F, wind 10 mph",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "local_team": null,
@@ -5817,11 +5817,11 @@
    "weather": {
     "indoor": false,
     "temp": 43,
-    "wind": 12,
+    "wind": 16,
     "gust": 31,
     "rain": 0
    },
-   "weather_text": "43\u00b0F, wind 12 mph",
+   "weather_text": "43\u00b0F, wind 16 mph",
    "arena": "Soldier Field",
    "location": "Chicago, IL",
    "local_team": null,
@@ -6011,20 +6011,20 @@
     "lines": [
      {
       "label": "Rec",
-      "proj": 3.0,
+      "proj": 2.7,
       "lo": 0.9,
-      "hi": 4.7
+      "hi": 4.3
      },
      {
       "label": "Rec yds",
-      "proj": 28,
-      "lo": 9,
-      "hi": 45
+      "proj": 25,
+      "lo": 8,
+      "hi": 41
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.97,
+    "weather_factor": 0.88,
     "opp_factor": 0.92,
     "locked": false
    },
@@ -6061,12 +6061,12 @@
    "tip_utc": "2027-01-03T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 50,
-    "wind": 8,
-    "gust": 13,
-    "rain": 61
+    "temp": 57,
+    "wind": 10,
+    "gust": 18,
+    "rain": 0
    },
-   "weather_text": "50\u00b0F, wind 8 mph, 61% rain",
+   "weather_text": "57\u00b0F, wind 10 mph",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "local_team": null,
@@ -6257,12 +6257,12 @@
    "tip_utc": "2027-01-03T18:00:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 55,
+    "temp": 53,
     "wind": 8,
-    "gust": 15,
+    "gust": 16,
     "rain": 0
    },
-   "weather_text": "55\u00b0F, wind 8 mph",
+   "weather_text": "53\u00b0F, wind 8 mph",
    "arena": "Nissan Stadium",
    "location": "Nashville, TN",
    "local_team": null,
@@ -6468,11 +6468,11 @@
    "weather": {
     "indoor": false,
     "temp": 68,
-    "wind": 8,
+    "wind": 7,
     "gust": 10,
     "rain": 0
    },
-   "weather_text": "68\u00b0F, wind 8 mph",
+   "weather_text": "68\u00b0F, wind 7 mph",
    "arena": "Raymond James Stadium",
    "location": "Tampa, FL",
    "local_team": null,
@@ -6603,18 +6603,18 @@
       "label": "Rec",
       "proj": 1.2,
       "lo": 0.0,
-      "hi": 3.2
+      "hi": 3.3
      },
      {
       "label": "Rec yds",
-      "proj": 17,
+      "proj": 18,
       "lo": 0,
-      "hi": 53
+      "hi": 55
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.97,
+    "weather_factor": 1.0,
     "opp_factor": 1.02,
     "locked": false
    },
@@ -6652,11 +6652,11 @@
    "weather": {
     "indoor": false,
     "temp": 68,
-    "wind": 8,
+    "wind": 7,
     "gust": 10,
     "rain": 0
    },
-   "weather_text": "68\u00b0F, wind 8 mph",
+   "weather_text": "68\u00b0F, wind 7 mph",
    "arena": "Raymond James Stadium",
    "location": "Tampa, FL",
    "local_team": null,
@@ -6848,18 +6848,18 @@
       "label": "Rec",
       "proj": 2.3,
       "lo": 1.2,
-      "hi": 3.5
+      "hi": 3.6
      },
      {
       "label": "Rec yds",
-      "proj": 24,
+      "proj": 25,
       "lo": 0,
-      "hi": 50
+      "hi": 52
      }
     ],
     "games_used": 10,
     "sims": 1000,
-    "weather_factor": 0.97,
+    "weather_factor": 1.0,
     "opp_factor": 1.02,
     "locked": false
    },
@@ -7095,11 +7095,11 @@
    "weather": {
     "indoor": false,
     "temp": 68,
-    "wind": 8,
+    "wind": 7,
     "gust": 10,
     "rain": 0
    },
-   "weather_text": "68\u00b0F, wind 8 mph",
+   "weather_text": "68\u00b0F, wind 7 mph",
    "arena": "Raymond James Stadium",
    "location": "Tampa, FL",
    "local_team": null,
@@ -7258,12 +7258,12 @@
    "tip_utc": "2027-01-03T21:25:00+00:00",
    "weather": {
     "indoor": false,
-    "temp": 50,
-    "wind": 8,
-    "gust": 13,
-    "rain": 61
+    "temp": 57,
+    "wind": 10,
+    "gust": 18,
+    "rain": 0
    },
-   "weather_text": "50\u00b0F, wind 8 mph, 61% rain",
+   "weather_text": "57\u00b0F, wind 10 mph",
    "arena": "Levi's Stadium",
    "location": "Santa Clara, CA",
    "local_team": null,
@@ -7567,5 +7567,5 @@
   "Some birthplaces could not be located (https://query.wikidata.org/sparql: 403 Client Error: Please give a real contact address in your User-Agent (09aa3eb) for url: https://query.wikidata.org/sparql?query=SELECT+%3Fp+%3Fcoord+%3Fpop+WHERE+%7B%0A++%3Fp+rdfs%3Alabel+%22Lafayette%22%40en+%3B+wdt%3AP625+%3Fcoord+%3B+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ486972+.%0A++%3Fp+wdt%3AP131%2B+%3Fr+.+%3Fr+rdfs%3Alabel+%22Louisiana%22%40en+.%0A++OPTIONAL+%7B+%3Fp+wdt%3AP1082+%3Fpop+%7D%0A%7D+ORDER+BY+DESC%28%3Fpop%29+LIMIT+1&format=json)",
   "Some birthplaces could not be located (Wikidata unavailable (skipped after repeated failures))"
  ],
- "generated_at": "2027-01-01T20:54:17+00:00"
+ "generated_at": "2027-01-02T02:24:52+00:00"
 }
